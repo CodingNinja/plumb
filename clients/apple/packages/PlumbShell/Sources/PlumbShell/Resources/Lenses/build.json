@@ -1,0 +1,15 @@
+{
+  "id": "build",
+  "titleKey": "lens.build.title",
+  "home": ["today", "criticalAndHighFindings", "contestedSourcesOfTruth"],
+  "sidebarOrder": ["today", "agentContext", "documents", "findings", "systems", "decisions", "ideas", "timeline", "agents"],
+  "hiddenSidebarItems": [],
+  "defaultFilters": { "showSessionNotes": true, "showAgentFiles": true },
+  "detailLevel": "full",
+  "terminology": {
+    "findings": "lens.build.term.findings",
+    "today": "lens.build.term.today"
+  },
+  "audience": "developer",
+  "notificationProfile": "standard"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoIntegrationKind.json",
+  "title": "RepoIntegrationKind",
+  "description": "The way Plumb connects to something outside itself.",
+  "type": "string",
+  "enum": [
+    "hook",
+    "mcp",
+    "cli",
+    "pre_push"
+  ],
+  "x-enum-descriptions": {
+    "hook": "A hook that tells Plumb when an AI agent starts or stops.",
+    "mcp": "A tool connection that lets AI agents ask Plumb about the repository.",
+    "cli": "The plumb command in Terminal.",
+    "pre_push": "A check that runs before a push, in the repository's git hooks."
+  }
+}

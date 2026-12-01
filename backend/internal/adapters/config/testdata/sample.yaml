@@ -1,0 +1,20 @@
+# comment
+server:
+  host: localhost
+  port: 8080
+  tls:
+    cert: /etc/cert.pem
+    deep:
+      too: far
+db:
+  password: hunter2
+  url: "postgres://x"
+  note: |
+    multi
+    line
+list: [1, 2, 3]
+base: &base
+  retries: 3
+other:
+  <<: *base
+  extra: yes

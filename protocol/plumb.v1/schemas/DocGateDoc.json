@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocGateDoc.json",
+  "title": "DocGateDoc",
+  "description": "One document the documentation gate flagged.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Document, repository-relative.",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why it needs a look, in plain words, for example \"describes internal/can/decoder.go, which this session changed\".",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "path",
+    "reason"
+  ]
+}

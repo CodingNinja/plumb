@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SyntaxToken.json",
+  "title": "SyntaxToken",
+  "description": "Syntax token class (APP_DESIGN 5.4.9).",
+  "type": "string",
+  "enum": ["keyword", "string", "number", "comment", "type", "function", "property", "plain"],
+  "x-enum-descriptions": {
+    "keyword": "Keyword.",
+    "string": "String.",
+    "number": "Number.",
+    "comment": "Comment.",
+    "type": "Type.",
+    "function": "Function.",
+    "property": "Property.",
+    "plain": "Plain."
+  }
+}

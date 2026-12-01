@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DiffHunk.json",
+  "title": "DiffHunk",
+  "description": "A unified-diff hunk.",
+  "type": "object",
+  "properties": {
+    "old_start": {"type": "integer", "minimum": 0, "description": "First old line (0 for an added file)."},
+    "old_lines": {"type": "integer", "minimum": 0, "description": "Old line count."},
+    "new_start": {"type": "integer", "minimum": 0, "description": "First new line (0 for a deleted file)."},
+    "new_lines": {"type": "integer", "minimum": 0, "description": "New line count."},
+    "lines": {"type": "array", "items": {"$ref": "DiffLine.json"}, "maxItems": 400, "description": "The hunk's lines."}
+  },
+  "required": ["old_start", "old_lines", "new_start", "new_lines", "lines"]
+}

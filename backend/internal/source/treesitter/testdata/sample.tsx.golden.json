@@ -1,0 +1,147 @@
+{
+  "language": "tsx",
+  "extractor": "ts:tsx@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.tsx::BadgeProps",
+      "name": "BadgeProps",
+      "qualified_name": "BadgeProps",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 63,
+        "end_byte": 104,
+        "start_line": 4,
+        "end_line": 6,
+        "col": 8
+      },
+      "signature": "interface BadgeProps",
+      "signature_hash": "866c587857187048f2fb1f610d783f7dc3abc7d4469f87047b3c15ba2e6e88ad",
+      "body_hash": "4d13d1427c442ac43a5c7de8e837cb5c90fcfef3eeb68b6a2f0df311f150d376",
+      "doc_comment": "Props for the badge.",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::BadgeProps.label",
+      "name": "label",
+      "qualified_name": "BadgeProps.label",
+      "kind": "field",
+      "container": "BadgeProps",
+      "range": {
+        "start_byte": 88,
+        "end_byte": 101,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 3
+      },
+      "signature": "label: string",
+      "signature_hash": "55a7686dba6bd10d619771c56a950213327db926279d76fbaad057f9782441f7",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Badge",
+      "name": "Badge",
+      "qualified_name": "Badge",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 135,
+        "end_byte": 225,
+        "start_line": 9,
+        "end_line": 11,
+        "col": 8
+      },
+      "signature": "function Badge({ label }: BadgeProps)",
+      "signature_hash": "46d8fe3680e56e25da5215c26d111e2288a6b0d38d7b6de40cdaea2cc9dc8087",
+      "body_hash": "8deabff1be81c08266187f3a9117152c7c9488c1f370aef832eb59fcfe16d248",
+      "doc_comment": "A small badge.",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Inner",
+      "name": "Inner",
+      "qualified_name": "Inner",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 233,
+        "end_byte": 254,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 7
+      },
+      "signature": "Inner = ()",
+      "signature_hash": "1dcaaaba2851d5bb6ee13c4dfdc2666cb6eec3b23fd1d50769adf026198cbaca",
+      "body_hash": "409d9581353fa18caac7c2cefe15c8c319dd1b416ef4b52a19747414bbbd9451",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.tsx::Panel",
+      "name": "Panel",
+      "qualified_name": "Panel",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 272,
+        "end_byte": 387,
+        "start_line": 15,
+        "end_line": 19,
+        "col": 16
+      },
+      "signature": "class Panel extends React.Component<BadgeProps>",
+      "signature_hash": "e98cb79ffd03157ce934468eba4913dbe712cfafbd1e9d8aafe059b11ca75f87",
+      "body_hash": "ce25a8c0113132a9b4fa12dd2c1ee744779b3cdcda3debcab2b28783df4d4319",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Panel.render",
+      "name": "render",
+      "qualified_name": "Panel.render",
+      "kind": "method",
+      "container": "Panel",
+      "range": {
+        "start_byte": 324,
+        "end_byte": 385,
+        "start_line": 16,
+        "end_line": 18,
+        "col": 3
+      },
+      "signature": "render()",
+      "signature_hash": "32e122e0f466a800de17b860d39b9ec0b2135af68ac3ef4266aaacb3da6eddb9",
+      "body_hash": "3f55c1ec159e73f3f1df8c8fa6a7472abd1449a79295f66e1ff902caab57a86e",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Props for the badge.",
+      "range": {
+        "start_byte": 28,
+        "end_byte": 55,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "BadgeProps"
+    },
+    {
+      "kind": "doc",
+      "text": "A small badge.",
+      "range": {
+        "start_byte": 106,
+        "end_byte": 127,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": "Badge"
+    }
+  ]
+}

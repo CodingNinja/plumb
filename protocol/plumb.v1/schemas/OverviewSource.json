@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/OverviewSource.json",
+  "title": "OverviewSource",
+  "description": "One row of SOURCES OF TRUTH.",
+  "type": "object",
+  "properties": {
+    "area": {"type": "string", "minLength": 1, "description": "Area, for example Architecture."},
+    "doc": {"$ref": "DocRef.json", "description": "The source of truth, when there is one."},
+    "health": {"$ref": "SourceHealth.json"},
+    "detail": {"type": "string", "description": "Detail text, for example '3 competing guides'."}
+  },
+  "required": ["area", "health", "detail"]
+}

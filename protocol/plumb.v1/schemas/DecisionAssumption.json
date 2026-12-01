@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionAssumption.json",
+  "title": "DecisionAssumption",
+  "description": "An assumption a decision rests on.",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "description": "The assumption or open question as a plain sentence: no list markers, link syntax or backticks.", "minLength": 1},
+    "kind": {"type": "string", "description": "An open string: assumption (something the decision takes as true) or open_question (something not yet known or decided). Absent on records indexed before kinds existed: read it as assumption."},
+    "points": {"type": "array", "items": {"type": "string"}, "maxItems": 20, "description": "The short plain sub-points of an item that ends in a colon (one per brand, say), in the order written. Absent when there are none."},
+    "state": {"type": "string", "description": "An open string: holds, changed or unknown."}
+  },
+  "required": ["text", "state"]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingsUpdateResult.json",
+  "title": "SettingsUpdateResult",
+  "description": "settings.update: the settings after the change and what it set in motion.",
+  "type": "object",
+  "properties": {
+    "settings": {
+      "$ref": "SettingsState.json",
+      "description": "settings"
+    },
+    "reindex": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The changed keys that need the index updated; the service has started that in the background."
+    },
+    "job_id": {
+      "type": "string",
+      "description": "The index job started for them, when one was; progress arrives on index.progress."
+    }
+  },
+  "required": [
+    "settings",
+    "reindex"
+  ]
+}

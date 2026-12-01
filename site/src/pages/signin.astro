@@ -1,0 +1,18 @@
+---
+// signin: the seam for the web portal (BRIEF 8.6). Accounts are closed, so this shows the closed state and stays out of
+// search results. No form, password field or provider is built; src/lib/auth.ts says when accounts open.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import Notice from "../components/page/Notice.astro";
+import { account } from "../copy/account.ts";
+import { accountsOpen } from "../lib/auth.ts";
+
+// The closed state would be untrue once accounts are open: whoever opens them builds this page first.
+if (accountsOpen) throw new Error("PUBLIC_ACCOUNTS_OPEN is true but this page only has the closed state. Build the sign-in and sign-up forms before opening accounts.");
+const c = account.signIn;
+---
+<Page title={c.meta.title} description={c.meta.description} noindex>
+  <Section ground="window" class="page-ground--notice">
+    <Notice headingLevel={1} lead title={c.title} message={c.body} actions={[account.action, account.home]} />
+  </Section>
+</Page>

@@ -1,0 +1,20 @@
+{"note":"AM1 5.5 back-pressure: a send queue of 3 events; the client stops reading, so the subscription that lags past the queue gets sub.reset (its queued events are dropped) and the connection carries on"}
+{"open":{"subprotocols":["plumb.v1+json"],"send_queue_events":3}}
+{"send":{"jsonrpc":"2.0","id":"1","method":"session.hello","params":{"client":{"name":"conformance","version":"1.0","platform":"test","build":"1"},"auth":{"kind":"peer"},"want":{"ops_version":"plumb.v1.0","features":[]},"capabilities":[]}}}
+{"recv":{"jsonrpc":"2.0","id":"1","result":{"session_id":"ses_test","server":{"version":"test","build":"test","protocol":"plumb.v1.6"},"principal":{"subject_id":"user:local","kind":"user","display":"tester","org_id":"local","scopes":[]},"account":{"subject_id":"user:local","display":"tester","org":{"id":"local","name":"Personal","plan":"unlimited"},"features":{},"limits":{},"billing_state":"none"},"limits":{"max_frame":1048576,"max_inflight":32,"max_subscriptions":64,"rate_per_second":-1},"features":[],"ops":["system.ping","account.get","subscribe","unsubscribe"]}}}
+{"send":{"jsonrpc":"2.0","id":"2","method":"subscribe","params":{"topic":"system.ticks","params":{"interval_ms":100}}}}
+{"recv":{"jsonrpc":"2.0","id":"2","result":{"sub":"sub-1","topic":"system.ticks","cursor":"0","snapshot":{"tick":0}}},"at_ms":0}
+{"pause_reading":true,"note":"the read already waiting still takes tick 1; tick 2 blocks the writer; ticks 3-5 fill the queue; tick 6 overflows"}
+{"sleep_ms":1000}
+{"resume_reading":true}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-1","seq":1,"cursor":"1","kind":"system.tick.v1","data":{"tick":1,"at":"2000-01-01T00:00:00.1Z"}}}}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-1","seq":2,"cursor":"2","kind":"system.tick.v1","data":{"tick":2,"at":"2000-01-01T00:00:00.2Z"}}}}
+{"recv":{"jsonrpc":"2.0","method":"sub.reset","params":{"sub":"sub-1","reason":"overflow"}},"at_ms":1000}
+{"silence_ms":1000}
+{"send":{"jsonrpc":"2.0","id":"3","method":"unsubscribe","params":{"sub":"sub-1"}}}
+{"recv":{"jsonrpc":"2.0","id":"3","error":{"code":-32000,"message":"no subscription sub-1 on this connection","data":{"plumb_code":"not_found","message_key":"error.not_found.subscription","retryable":false}}}}
+{"send":{"jsonrpc":"2.0","id":"4","method":"subscribe","params":{"topic":"system.ticks","params":{"interval_ms":100}}}}
+{"recv":{"jsonrpc":"2.0","id":"4","result":{"sub":"sub-2","topic":"system.ticks","cursor":"0","snapshot":{"tick":0}}}}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-2","seq":1,"cursor":"1","kind":"system.tick.v1","data":{"tick":1,"at":"2000-01-01T00:00:02.1Z"}}},"at_ms":2100}
+{"send":{"jsonrpc":"2.0","id":"5","method":"unsubscribe","params":{"sub":"sub-2"}}}
+{"recv":{"jsonrpc":"2.0","id":"5","result":{}}}

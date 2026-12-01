@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionOptionRow.json",
+  "title": "DecisionOptionRow",
+  "description": "One option a decision weighed, as extracted.",
+  "type": "object",
+  "properties": {
+    "title": {"type": "string", "description": "The option.", "minLength": 1},
+    "outcome": {"type": "string", "description": "What became of it, an open string: chosen, rejected, deferred or considered."},
+    "pros": {"type": "string", "description": "Advantages as written; absent when none."},
+    "cons": {"type": "string", "description": "Drawbacks as written; absent when none."},
+    "reason": {"type": "string", "description": "Why it was chosen or turned down, as written; absent when none."}
+  },
+  "required": ["title", "outcome"]
+}

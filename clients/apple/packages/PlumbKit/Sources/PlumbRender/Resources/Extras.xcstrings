@@ -1,0 +1,162 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "callout.caution": {
+      "comment": "Default title of a CAUTION callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caution"
+          }
+        }
+      }
+    },
+    "callout.glyph.caution": {
+      "comment": "VoiceOver label of the glyph of a caution callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caution"
+          }
+        }
+      }
+    },
+    "callout.glyph.important": {
+      "comment": "VoiceOver label of the glyph of an important callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Important"
+          }
+        }
+      }
+    },
+    "callout.glyph.note": {
+      "comment": "VoiceOver label of the glyph of a note callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "callout.glyph.tip": {
+      "comment": "VoiceOver label of the glyph of a tip callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip"
+          }
+        }
+      }
+    },
+    "callout.glyph.warning": {
+      "comment": "VoiceOver label of the glyph of a warning callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warning"
+          }
+        }
+      }
+    },
+    "callout.important": {
+      "comment": "Default title of an IMPORTANT callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Important"
+          }
+        }
+      }
+    },
+    "callout.note": {
+      "comment": "Default title of a NOTE callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "callout.tip": {
+      "comment": "Default title of a TIP callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip"
+          }
+        }
+      }
+    },
+    "callout.warning": {
+      "comment": "Default title of a WARNING callout.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warning"
+          }
+        }
+      }
+    },
+    "details.disclosure": {
+      "comment": "VoiceOver label of the disclosure chevron of an expanded HTML details block.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expanded"
+          }
+        }
+      }
+    },
+    "image.glyph": {
+      "comment": "VoiceOver label of the image glyph that leads an image's alt-text caption.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image"
+          }
+        }
+      }
+    },
+    "image.remoteBlocked": {
+      "comment": "Shown after the alt text of a remote image. Plumb never loads a remote image without the repository's consent; the app fetches no URL.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote image not loaded"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

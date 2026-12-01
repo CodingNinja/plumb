@@ -1,0 +1,102 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "modes.changes.added": {
+      "comment": "Chip label of a section that is new since the verified version, in the Changes mode of the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added"
+          }
+        }
+      }
+    },
+    "modes.changes.changed": {
+      "comment": "Chip label of a section whose text changed since the verified version, in the Changes mode of the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changed"
+          }
+        }
+      }
+    },
+    "modes.changes.removed": {
+      "comment": "Chip label of a section that was deleted since the verified version, in the Changes mode of the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed"
+          }
+        }
+      }
+    },
+    "modes.changes.before": {
+      "comment": "Small heading above the old text of a changed section.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before"
+          }
+        }
+      }
+    },
+    "modes.changes.preamble": {
+      "comment": "Title of the changes entry for the text before the first heading.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beginning of the document"
+          }
+        }
+      }
+    },
+    "modes.changes.empty": {
+      "comment": "Empty state of the Changes mode when the document matches its verified version.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing has changed since this document was verified."
+          }
+        }
+      }
+    },
+    "modes.changes.emptyFallback": {
+      "comment": "Empty state of the Changes mode when the document is not verified and matches its previous commit.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing has changed since the previous commit."
+          }
+        }
+      }
+    },
+    "modes.changes.fallbackNote": {
+      "comment": "Note at the top of the Changes mode when there is no verified version to compare with.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document is not verified yet, so these changes are shown against the previous commit."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

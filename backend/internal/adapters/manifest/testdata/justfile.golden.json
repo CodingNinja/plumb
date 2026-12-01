@@ -1,0 +1,44 @@
+{
+  "facts": [
+    {
+      "key": "just:build",
+      "value": "cargo build",
+      "line": 5,
+      "rule_id": "manifest.justfile@1"
+    },
+    {
+      "key": "just:test",
+      "value": "cargo test {{target}}",
+      "line": 8,
+      "rule_id": "manifest.justfile@1"
+    },
+    {
+      "key": "just:fmt",
+      "value": "",
+      "line": 11,
+      "rule_id": "manifest.justfile@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [
+    {
+      "kind": "make_target",
+      "name": "build",
+      "line": 5,
+      "signature": "cargo build"
+    },
+    {
+      "kind": "make_target",
+      "name": "test",
+      "line": 8,
+      "signature": "cargo test {{target}}"
+    },
+    {
+      "kind": "make_target",
+      "name": "fmt",
+      "line": 11,
+      "signature": ""
+    }
+  ],
+  "diagnostics": []
+}

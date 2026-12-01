@@ -1,0 +1,256 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 125,
+      "line_count": 5,
+      "word_count": 19,
+      "title": "Agents",
+      "title_source": "h1",
+      "first_paragraph": "",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "2c9398749f8797a986b9e513f426d0a6b3014fc8b9a933b507c53c24e39e90e5",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 3
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Agents",
+        "anchor": "agents",
+        "path": "Agents",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 124,
+          "start_line": 1,
+          "end_line": 5,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 8,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 19,
+        "body_sha256": "770e820c1a687579608fc77a6e8957de61b66dc5ee2d7c9900a28a182f46374c",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [
+      {
+        "section_ordinal": 1,
+        "text": "You must not push to main.",
+        "normalised_text": "you must not push to main",
+        "modality": "must_not",
+        "subject": "",
+        "subject_tokens": [],
+        "scope_glob": "services/api/**",
+        "agents": [
+          "codex"
+        ],
+        "is_absolute": false,
+        "range": {
+          "start_byte": 12,
+          "end_byte": 38,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      },
+      {
+        "section_ordinal": 1,
+        "text": "Use Postgres for the test database.",
+        "normalised_text": "use postgres for the test database",
+        "modality": "should",
+        "subject": "postgres",
+        "subject_tokens": [
+          {
+            "kind": "framework",
+            "value": "Postgres"
+          }
+        ],
+        "scope_glob": "services/api/**",
+        "agents": [
+          "codex"
+        ],
+        "is_absolute": false,
+        "range": {
+          "start_byte": 41,
+          "end_byte": 76,
+          "start_line": 4,
+          "end_line": 4,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      },
+      {
+        "section_ordinal": 1,
+        "text": "Avoid adding new dependencies without asking.",
+        "normalised_text": "avoid adding new dependencies without asking",
+        "modality": "avoid",
+        "subject": "adding new dependencies",
+        "subject_tokens": [],
+        "scope_glob": "services/api/**",
+        "agents": [
+          "codex"
+        ],
+        "is_absolute": false,
+        "range": {
+          "start_byte": 79,
+          "end_byte": 124,
+          "start_line": 5,
+          "end_line": 5,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      }
+    ],
+    "decisions": [],
+    "ideas": [],
+    "facts": [
+      {
+        "key": "instructions.scope",
+        "value": "services/api/**",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.agent",
+        "value": "codex",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.layer:codex",
+        "value": "nested",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.role:codex",
+        "value": "instructions",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.stack:codex",
+        "value": "root>nested",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "edges": [
+      {
+        "src": {
+          "kind": "doc",
+          "id": "."
+        },
+        "type": "INSTRUCTS",
+        "dst": {
+          "kind": "file",
+          "id": "services/api/**"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "instructions.scope@1"
+      }
+    ],
+    "intent_hints": [
+      {
+        "intent": "agent_instructions",
+        "weight": 6,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "instructions.directive",
+        "version": 2
+      }
+    ]
+  },
+  "minhash_sha256": "dbfa7e80dda1444f0f4afd4aab1a697684ac96a992a4611492aebed0eab47cde"
+}

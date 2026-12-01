@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexActivityStage.json",
+  "title": "IndexActivityStage",
+  "description": "One step of a repository's index run, in plain words. Stages are data: a client shows the ones it is given, in order, and an unknown id is shown by its title.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "Stable stage id (for example history, files, documents, checking, others, symbols); a client may key its own wording or icon on it."},
+    "title": {"type": "string", "minLength": 1, "description": "The stage in plain words, without its count (for example \"Read history\", \"Checking main\")."},
+    "detail": {"type": "string", "description": "What the stage covers, in plain words (for example \"claims, links, findings\"); absent when there is nothing to add."},
+    "status": {"$ref": "IndexStageStatus.json"},
+    "done": {"type": "integer", "minimum": 0, "description": "Units done while running (a determinate bar when total is above 0)."},
+    "total": {"type": "integer", "minimum": 0, "description": "Units in the stage; 0 when unknown."},
+    "count": {"type": "integer", "minimum": 0, "description": "How many things the stage handled (finished), or are waiting for it; 0 when it has no count."},
+    "unit": {"type": "string", "description": "What the stage counts, as a plural noun: commits, documents or files; absent when it has no unit. A client shows it next to count (or done, while running) and may ignore an unknown one."},
+    "started_at": {"type": "string", "format": "date-time", "description": "When the stage began (UTC); absent while waiting."},
+    "moved_at": {"type": "string", "format": "date-time", "description": "When the count last moved (UTC); a client that sees it older than about 10 s while the stage runs says it is still working. Absent while waiting."},
+    "finished_at": {"type": "string", "format": "date-time", "description": "When the stage ended (UTC); absent until done."}
+  },
+  "required": ["id", "title", "status", "done", "total", "count"]
+}

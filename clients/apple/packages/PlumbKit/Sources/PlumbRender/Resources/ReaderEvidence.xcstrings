@@ -1,0 +1,318 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "claim.lastVerified": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last verified %@ · %@ · by %@"
+          }
+        }
+      }
+    },
+    "claim.neverVerified": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never verified"
+          }
+        }
+      }
+    },
+    "claim.refuted": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded as refuted"
+          }
+        }
+      }
+    },
+    "claim.refuted.by": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        }
+      }
+    },
+    "claim.refuted.correct": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correct statement: %@"
+          }
+        }
+      }
+    },
+    "claim.repoLabel": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repo label: %@ → %@"
+          }
+        }
+      }
+    },
+    "claim.strength.asserted": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asserted"
+          }
+        }
+      }
+    },
+    "claim.strength.hedged": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hedged"
+          }
+        }
+      }
+    },
+    "claim.strength.hedged.cue": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hedged: ‘%@’"
+          }
+        }
+      }
+    },
+    "evidence.actionKey": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, key %@"
+          }
+        }
+      }
+    },
+    "evidence.added": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added"
+          }
+        }
+      }
+    },
+    "evidence.aiRead": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI read"
+          }
+        }
+      }
+    },
+    "evidence.claim": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claim"
+          }
+        }
+      }
+    },
+    "evidence.loading": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the claim…"
+          }
+        }
+      }
+    },
+    "evidence.moreActions": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More actions"
+          }
+        }
+      }
+    },
+    "evidence.notChecked": {
+      "comment": "Evidence card and claim popover: the claim has not been through the checker yet, so there is no evidence to show.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked yet. Plumb has not looked for evidence for this claim."
+          }
+        }
+      }
+    },
+    "evidence.none": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No supporting evidence found"
+          }
+        }
+      }
+    },
+    "evidence.openCode": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open code"
+          }
+        }
+      }
+    },
+    "evidence.recordRefuted": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record as refuted…"
+          }
+        }
+      }
+    },
+    "evidence.removed": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed"
+          }
+        }
+      }
+    },
+    "evidence.summary.aiRead": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Includes an AI read, a hypothesis"
+          }
+        }
+      }
+    },
+    "evidence.summary.count": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld evidence items"
+          }
+        }
+      }
+    },
+    "evidence.summary.count.one": {
+      "comment": "Evidence card and claim popover: one item.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 evidence item"
+          }
+        }
+      }
+    },
+    "evidence.supportedBy": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supported by"
+          }
+        }
+      }
+    },
+    "evidence.verifiedSeal": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "verified %@"
+          }
+        }
+      }
+    },
+    "evidence.whatChanged": {
+      "comment": "Evidence card and claim popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What changed"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

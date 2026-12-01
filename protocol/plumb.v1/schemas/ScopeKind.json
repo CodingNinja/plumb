@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ScopeKind.json",
+  "title": "ScopeKind",
+  "description": "Which reality a Scope names (APP_DESIGN 4.2 scope pill).",
+  "type": "string",
+  "enum": ["default", "branch", "worktree", "commit", "working_tree"],
+  "x-enum-descriptions": {
+    "default": "The repository's default branch at its tip.",
+    "branch": "A tracked branch at its tip.",
+    "worktree": "A linked worktree, including its uncommitted changes.",
+    "commit": "A fixed commit or tag (read-only past snapshot).",
+    "working_tree": "The main checkout's working tree, including uncommitted changes."
+  }
+}

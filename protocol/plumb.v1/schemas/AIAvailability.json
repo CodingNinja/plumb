@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIAvailability.json",
+  "title": "AIAvailability",
+  "description": "Whether AI hypotheses are available; a missing AI is never an error.",
+  "type": "object",
+  "properties": {
+    "available": {"type": "boolean", "description": "True when AI lines can appear."},
+    "reason": {"$ref": "AIUnavailableReason.json", "description": "Set when available is false."}
+  },
+  "required": ["available"]
+}

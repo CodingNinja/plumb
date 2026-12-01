@@ -1,0 +1,51 @@
+{
+  "freshness": {
+    "score": 81,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "9be9cf9",
+      "date": "2026-02-09",
+      "age_days": 264.5
+    },
+    "signals": [
+      {
+        "id": "missing",
+        "points": 15,
+        "detail": "1 referenced item no longer exists",
+        "items": [
+          "src/legacy/auth.ts"
+        ]
+      },
+      {
+        "id": "age",
+        "points": 3.8,
+        "detail": "265 days; agent_instructions half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "evidence_broken",
+      "reason": "1 missing direct reference"
+    }
+  },
+  "path": "CLAUDE.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "evidence_broken",
+    "reason": "1 missing direct reference",
+    "missing": [
+      {
+        "kind": "file",
+        "label": "src/legacy/auth.ts",
+        "source": "reference",
+        "path": "CLAUDE.md",
+        "line": 12
+      }
+    ]
+  }
+}

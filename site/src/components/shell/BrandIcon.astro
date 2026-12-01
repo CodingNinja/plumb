@@ -1,0 +1,14 @@
+---
+// The app icon at the size it is shown (28px in the header), WebP with a PNG fallback, 1x to 3x.
+// Decorative where the name "Plumb" sits beside it; pass `alt` (site.iconAlt) where it stands alone.
+interface Props {
+  size?: 28;
+  alt?: string;
+}
+const { size = 28, alt = "" } = Astro.props;
+const at = (n: number, ext: string) => `/icons/plumb-${size * n}.${ext}`;
+---
+<picture>
+  <source type="image/webp" srcset={`${at(1, "webp")} 1x, ${at(2, "webp")} 2x, ${at(3, "webp")} 3x`} />
+  <img src={at(1, "png")} srcset={`${at(2, "png")} 2x, ${at(3, "png")} 3x`} width={size} height={size} alt={alt} decoding="async" />
+</picture>

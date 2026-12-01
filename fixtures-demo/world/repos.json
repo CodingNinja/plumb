@@ -1,0 +1,232 @@
+[
+  {
+    "id": "r_9776797959db",
+    "name": "telltale",
+    "description": "The full telltale fixture: boat telemetry, 148 docs and about 420 commits.",
+    "design": "full",
+    "access": "ok",
+    "index_state": "ready",
+    "quiet_start": {
+      "day": 7,
+      "of": 7,
+      "held": 0,
+      "over": true,
+      "transition_announced": true,
+      "dismissable": false
+    },
+    "last_snapshot_at": "2026-10-23T08:58:00Z",
+    "default_branch": "main",
+    "head_commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "branches": [
+      {
+        "name": "main",
+        "head": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+        "default": true
+      },
+      {
+        "name": "feature/can-decoder",
+        "head": "728059e5e285f3e9a1b1b70d7f7c1856e6f64010",
+        "ahead": 3,
+        "new_docs": 2
+      },
+      {
+        "name": "feature/ci-notes",
+        "head": "70b6301f2304b02e28d2c572266fcdbcd5cb25b2",
+        "merged": true
+      },
+      {
+        "name": "fix/trim-rate-restore",
+        "head": "aa6a7138b4afc27ddaa67a467f2b5c731be137c8",
+        "ahead": 1
+      }
+    ],
+    "worktrees": [
+      {
+        "name": "telltale-wt-can",
+        "branch": "feature/can-decoder",
+        "head": "728059e5e285f3e9a1b1b70d7f7c1856e6f64010",
+        "dirty_docs": [
+          "docs/can/bring-up-notes.md",
+          "docs/can/error-handling.md",
+          "docs/can/frame-layout.md"
+        ]
+      }
+    ],
+    "tags": [],
+    "doc_count": 156,
+    "commit_count": 424,
+    "menu_bar": {
+      "state": "needs_you",
+      "needs_you": 13,
+      "line": "Claude Code live · 3 docs touched",
+      "detail": "Dead reference: src/legacy/auth.ts was deleted"
+    },
+    "demo_label": "Demo repository derived from the Entropy telltale fixture"
+  },
+  {
+    "id": "r_743d614118b3",
+    "name": "helm-ios",
+    "description": "A labelled subset of telltale's documents under its own repo id: the first index is still running.",
+    "design": "subset",
+    "access": "ok",
+    "index_state": "indexing",
+    "indexing": {
+      "done": 28,
+      "total": 44
+    },
+    "quiet_start": {
+      "day": 2,
+      "of": 7,
+      "held": 58,
+      "over": false,
+      "transition_announced": false,
+      "dismissable": true
+    },
+    "last_snapshot_at": "2026-10-23T08:58:00Z",
+    "default_branch": "main",
+    "head_commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "branches": [
+      {
+        "name": "main",
+        "head": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+        "default": true
+      }
+    ],
+    "worktrees": [],
+    "tags": [],
+    "doc_count": 28,
+    "commit_count": 43,
+    "menu_bar": {
+      "state": "drifting",
+      "needs_you": 4,
+      "line": "⇄ CLAUDE.md vs .cursor/rules conflict"
+    },
+    "state_copy": [
+      "Indexing 28/44"
+    ],
+    "demo_label": "Demo repository: documents are labelled copies of telltale's"
+  },
+  {
+    "id": "r_c11923f4a508",
+    "name": "edge-proxy",
+    "description": "A small repo that Plumb can no longer reach: the snapshot is two days old.",
+    "design": "lost_access",
+    "access": "lost",
+    "index_state": "stale",
+    "quiet_start": {
+      "day": 7,
+      "of": 7,
+      "held": 0,
+      "over": true,
+      "transition_announced": true,
+      "dismissable": false
+    },
+    "last_snapshot_at": "2026-10-21T09:00:00Z",
+    "results_stale": true,
+    "default_branch": "main",
+    "head_commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "branches": [
+      {
+        "name": "main",
+        "head": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+        "default": true
+      }
+    ],
+    "worktrees": [],
+    "tags": [],
+    "doc_count": 14,
+    "commit_count": 16,
+    "menu_bar": {
+      "state": "lost_access",
+      "needs_you": 0,
+      "line": "Lost access to edge-proxy [Locate…]"
+    },
+    "state_copy": [
+      "edge-proxy moved or Plumb lost access. [Locate…] [Remove]",
+      "Snapshot from 2 days ago",
+      "Results are stale: they were computed before access was lost."
+    ],
+    "demo_label": "Demo repository: documents are labelled copies of telltale's"
+  },
+  {
+    "id": "r_fdde05ab68e7",
+    "name": "empty-notes",
+    "description": "A repository with no documents yet: every empty state.",
+    "design": "empty",
+    "access": "ok",
+    "index_state": "empty",
+    "quiet_start": {
+      "day": 1,
+      "of": 7,
+      "held": 0,
+      "over": false,
+      "transition_announced": false,
+      "dismissable": true
+    },
+    "branches": [],
+    "worktrees": [],
+    "tags": [],
+    "doc_count": 0,
+    "commit_count": 0,
+    "menu_bar": {
+      "state": "all_quiet",
+      "needs_you": 0,
+      "line": "No documents yet"
+    },
+    "state_copy": [
+      "Nothing needs your judgment. Plumb will let you know.",
+      "No documents yet. Plumb indexes Markdown files as soon as the repository has some.",
+      "No findings, no claims and no sessions yet."
+    ],
+    "demo_label": "Demo repository: documents are labelled copies of telltale's"
+  },
+  {
+    "id": "r_4aec32be734a",
+    "name": "telltale-shallow",
+    "description": "A depth-20 clone of telltale: its history is partial.",
+    "design": "shallow",
+    "access": "ok",
+    "index_state": "ready",
+    "quiet_start": {
+      "day": 7,
+      "of": 7,
+      "held": 0,
+      "over": true,
+      "transition_announced": true,
+      "dismissable": false
+    },
+    "last_snapshot_at": "2026-10-23T08:58:00Z",
+    "default_branch": "main",
+    "head_commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "branches": [
+      {
+        "name": "main",
+        "head": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+        "default": true
+      },
+      {
+        "name": "grafted",
+        "head": "272f7f947637aed0b89e65add2de7b0ba0a2d1af",
+        "merged": true
+      }
+    ],
+    "worktrees": [],
+    "tags": [],
+    "shallow": {
+      "depth": 20,
+      "history_starts": "2026-10-04T10:57:37Z",
+      "message": "History starts 4 Oct (shallow clone). [How to fetch full history]"
+    },
+    "doc_count": 149,
+    "commit_count": 20,
+    "menu_bar": {
+      "state": "all_quiet",
+      "needs_you": 0,
+      "line": "All quiet"
+    },
+    "state_copy": [
+      "History starts 4 Oct (shallow clone). [How to fetch full history]"
+    ],
+    "demo_label": "Demo repository: documents are labelled copies of telltale's"
+  }
+]

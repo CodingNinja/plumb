@@ -1,0 +1,14 @@
+{"demo":{"events_ms":2000}}
+{"note":"Bus: the area publishes on the demo timer; the subscription gets the snapshot, then events with seq +1, the bus cursor and the demo clock (as_of + elapsed)"}
+{"send":{"jsonrpc":"2.0","id":"1","method":"session.hello","params":{"client":{"name":"conformance","version":"1.0","platform":"test","build":"1"},"auth":{"kind":"peer"},"want":{"ops_version":"plumb.v1.0","features":["demo"]},"capabilities":["open_in_editor","render_mermaid","native_notifications"]}}}
+{"recv":{"jsonrpc":"2.0","id":"1","result":{"session_id":"ses_test","server":{"version":"test","build":"test+demo","protocol":"plumb.v1.6"},"principal":{"subject_id":"user:local","kind":"user","display":"tester","org_id":"local","scopes":[]},"account":{"subject_id":"user:local","display":"tester","org":{"id":"local","name":"Personal","plan":"unlimited"},"features":{},"limits":{},"billing_state":"none"},"limits":{"max_frame":1048576,"max_inflight":32,"max_subscriptions":64,"rate_per_second":-1},"features":["demo"],"ops":["system.ping","account.get","subscribe","unsubscribe"]}}}
+{"send":{"jsonrpc":"2.0","id":"2","method":"subscribe","params":{"topic":"system.ticks","params":{}}}}
+{"recv":{"jsonrpc":"2.0","id":"2","result":{"sub":"sub-1","topic":"system.ticks","cursor":"0","snapshot":{"tick":0}}}}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-1","seq":1,"cursor":"1","kind":"system.tick.v1","data":{"tick":1,"at":"2026-10-23T09:00:02Z"}}},"at_ms":2000}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-1","seq":2,"cursor":"2","kind":"system.tick.v1","data":{"tick":2,"at":"2026-10-23T09:00:04Z"}}},"at_ms":4000}
+{"send":{"jsonrpc":"2.0","id":"3","method":"unsubscribe","params":{"sub":"sub-1"}}}
+{"recv":{"jsonrpc":"2.0","id":"3","result":{}}}
+{"silence_ms":10000}
+{"send":{"jsonrpc":"2.0","id":"4","method":"subscribe","params":{"topic":"system.ticks","params":{}}}}
+{"recv":{"jsonrpc":"2.0","id":"4","result":{"sub":"sub-2","topic":"system.ticks","cursor":"7","snapshot":{"tick":0}}}}
+{"recv":{"jsonrpc":"2.0","method":"sub.event","params":{"sub":"sub-2","seq":1,"cursor":"8","kind":"system.tick.v1","data":{"tick":8,"at":"2026-10-23T09:00:16Z"}}},"at_ms":16000}

@@ -1,0 +1,4 @@
+{
+  "iphone": { "deviceType": "iPhone 17 Pro", "runtimePrefix": "iOS 26" },
+  "ipad": { "deviceType": "iPad Pro 13-inch (M5)", "runtimePrefix": "iOS 26" }
+}

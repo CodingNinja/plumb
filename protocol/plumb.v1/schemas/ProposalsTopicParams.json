@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalsTopicParams.json",
+  "title": "ProposalsTopicParams",
+  "description": "Params for topic proposals.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "description": "One repository, or absent for all repositories."
+    }
+  }
+}

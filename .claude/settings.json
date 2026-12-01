@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(make *)",
+      "Bash(xcodebuild *)",
+      "Bash(xcrun *)",
+      "Bash(swift *)",
+      "Bash(xcodegen *)",
+      "Bash(python3 *)",
+      "Bash(cd *)",
+      "Bash(swairm *)",
+      "Bash(//Users/davidmann/www/markdown-doc-app/.worktrees/*)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(grep *)",
+      "Bash(find *)",
+      "Bash(wc *)",
+      "Bash(mkdir *)",
+      "Bash(diff *)",
+      "Read(//Users/davidmann/www/markdown-doc-app/**)",
+      "Edit(//Users/davidmann/www/markdown-doc-app/**)"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+---
+// The site header (BRIEF 8.1): icon and name as a link home, the nav links, the one primary button (compact).
+// Sticky and translucent with a solid fallback; on phones the links move into a details menu that needs no script.
+import { site } from "../../copy/site.ts";
+import { accountsOpen, accountRoutes } from "../../lib/auth.ts";
+import BrandIcon from "./BrandIcon.astro";
+import Button from "../ui/Button.astro";
+import GitHubMark from "./GitHubMark.astro";
+import { repoUrl } from "../../lib/github.ts";
+import { releases, latest } from "../../lib/release.ts";
+
+interface Props {
+  /** The current route, for aria-current. */
+  path: string;
+}
+const { path } = Astro.props;
+// The page itself is "page"; a page inside a section (a docs page under /docs) marks the section's link "true".
+const current = (href: string) => (path === href ? "page" : href !== "/" && path.startsWith(`${href}/`) ? "true" : undefined);
+const cta = latest(releases) ? site.ctaReleased : site.cta;
+
+// The sign-in link appears only when accounts are open (BRIEF 8.6). Its words belong in site.ts as `signIn`.
+const signInCopy = (site as unknown as { signIn?: { label: string } }).signIn;
+if (accountsOpen && !signInCopy) {
+  throw new Error("Accounts are open (PUBLIC_ACCOUNTS_OPEN) but src/copy/site.ts has no signIn label for the header link.");
+}
+const links: { label: string; href: string }[] = [...site.nav];
+if (accountsOpen && signInCopy) links.push({ label: signInCopy.label, href: accountRoutes.signIn });
+---
+<a class="pl-button pl-button--prominent pl-button--compact site-skip" href="#main">{site.skipLink}</a>
+<header class="site-header">
+  <div class="site-width site-header__inner">
+    <a class="site-brand" href="/" aria-label={site.homeLabel} aria-current={current("/")}><BrandIcon /><span class="site-brand__name">{site.name}</span></a>
+    <nav class="site-nav" aria-label={site.navLabel}>
+      <ul>
+        {links.map((l) => <li><a href={l.href} aria-current={current(l.href)}>{l.label}</a></li>)}
+        <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>
+      </ul>
+    </nav>
+    <Button variant="prominent" compact href={cta.href} class="site-header__cta" aria-current={current(cta.href)}>{cta.label}</Button>
+    <details class="site-menu" data-site-menu>
+      <summary class="site-menu__toggle">
+        <span class="site-menu__opened"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 7h14M3 13h14" /></svg><span class="visually-hidden">{site.menuOpen}</span></span>
+        <span class="site-menu__shut"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5 5 15" /></svg><span class="visually-hidden">{site.menuClose}</span></span>
+      </summary>
+      <nav class="site-menu__panel" aria-label={site.navLabel}>
+        <div class="site-width"><ul>
+          {links.map((l) => <li><a href={l.href} aria-current={current(l.href)}>{l.label}</a></li>)}
+          <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>
+        </ul></div>
+      </nav>
+    </details>
+  </div>
+</header>
+<script>
+  // Enhancement only (the menu works without script): Esc closes the phone menu and returns focus to its button;
+  // a click outside it closes it too, as menus do on the Mac.
+  const menu = document.querySelector<HTMLDetailsElement>("[data-site-menu]");
+  if (menu) {
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary")?.focus();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
+    });
+  }
+</script>

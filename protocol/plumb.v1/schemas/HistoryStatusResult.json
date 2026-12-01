@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryStatusResult.json",
+  "title": "HistoryStatusResult",
+  "description": "history.status: how far back Plumb has read this repository's history, and whether it is reading more now.",
+  "type": "object",
+  "properties": {
+    "since": {"type": "string", "format": "date-time", "description": "The date of the oldest change read (the edge); absent when none has been read yet."},
+    "complete": {"type": "boolean", "description": "True when all history has been read; nothing is older than the edge."},
+    "running": {"type": "boolean", "description": "True while Plumb is reading history (the first read or a deepen)."},
+    "paused": {"type": "boolean", "description": "True when reading is on hold because the repository is paused or offline; it carries on by itself."},
+    "commits": {"type": "integer", "minimum": 0, "description": "How many changes have been read."},
+    "total": {"type": "integer", "minimum": 0, "description": "How many changes the repository had when the window was chosen; 0 when unknown."},
+    "_meta": {"$ref": "ResultMeta.json"},
+    "setting": {"type": "string", "description": "The how-much-history setting the window came from (auto, 182, 365, 730 or all)."}
+  },
+  "required": ["_meta", "complete", "running", "paused", "commits", "total"]
+}

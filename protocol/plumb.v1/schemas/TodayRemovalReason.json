@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayRemovalReason.json",
+  "title": "TodayRemovalReason",
+  "description": "Why an item left Today.",
+  "type": "string",
+  "enum": ["judged", "resolved_auto", "acknowledged", "snoozed", "held"],
+  "x-enum-descriptions": {
+    "judged": "A human judged it.",
+    "resolved_auto": "Its condition disappeared.",
+    "acknowledged": "Acknowledged (done or session reviewed).",
+    "snoozed": "Snoozed.",
+    "held": "Moved to LATER by the attention budget."
+  }
+}

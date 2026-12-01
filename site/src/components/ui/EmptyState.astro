@@ -1,0 +1,29 @@
+---
+// EmptyState (EmptyState README): what a view says when it has nothing to show. A mark, a title, at most two lines
+// saying what is happening, and at most one secondary action.
+import Button from "./Button.astro";
+import type { MarkName, Tone } from "../../lib/marks.ts";
+
+interface Props {
+  mark: MarkName;
+  /** The art's colour. Omitted: ds-label-tertiary, the README's default. */
+  tone?: Tone;
+  title: string;
+  message: string;
+  action?: { label: string; href?: string };
+  headingLevel?: 2 | 3 | 4;
+  class?: string;
+}
+const { mark, tone, title, message, action, headingLevel = 3, class: cls } = Astro.props;
+const H = `h${headingLevel}` as "h2" | "h3" | "h4";
+---
+<div class:list={["pl-empty", cls]}>
+  {tone ? (
+    <span class={`pl-tone-${tone}`}><svg class="pl-empty__art" style="color:inherit" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href={`#m-${mark}`} /></svg></span>
+  ) : (
+    <svg class="pl-empty__art" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href={`#m-${mark}`} /></svg>
+  )}
+  <H class="pl-empty__title">{title}</H>
+  <p class="pl-empty__message">{message}</p>
+  {action && (action.href ? <Button variant="secondary" compact href={action.href}>{action.label}</Button> : <Button variant="secondary" compact>{action.label}</Button>)}
+</div>

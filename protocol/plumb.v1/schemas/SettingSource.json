@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingSource.json",
+  "title": "SettingSource",
+  "description": "Which layer a value comes from (seam 32: defaults < user < environment < flag < policy).",
+  "type": "string",
+  "enum": [
+    "default",
+    "user",
+    "environment",
+    "flag",
+    "policy"
+  ],
+  "x-enum-descriptions": {
+    "default": "Nobody set it: the built-in default.",
+    "user": "Set from Settings (stored by the service).",
+    "environment": "Set by an environment variable when the service started; locked.",
+    "flag": "Set by a command-line flag when the service started; locked.",
+    "policy": "Set by your organisation's policy; locked."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalsListResult.json",
+  "title": "ProposalsListResult",
+  "description": "Result of proposals.list: the review queue, newest first.",
+  "type": "object",
+  "properties": {
+    "proposals": {
+      "type": "array",
+      "items": {
+        "$ref": "Proposal.json"
+      },
+      "description": "The page of proposals.",
+      "x-page-items": true
+    },
+    "pending": {
+      "type": "integer",
+      "description": "How many proposals wait for review in the repository.",
+      "minimum": 0
+    },
+    "next_cursor": {
+      "type": "string",
+      "description": "Cursor of the next page; absent after the last one."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "proposals",
+    "pending",
+    "_meta"
+  ]
+}

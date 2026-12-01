@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexActivityEvent.json",
+  "title": "IndexActivityEvent",
+  "description": "One line of the rolled-up activity log: a plain sentence about an index run (\"Reading 4,310 files…\", \"Read 1,240 of 4,310 files\", \"Skipped 66 merged worktrees\"). A stage writes a few lines, one of which updates in place under the same id; this is not a raw log.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "description": "Stable id of the line. A line that updates in place keeps its id while its text and live change; absent for a line that never changes."},
+    "at": {"type": "string", "format": "date-time", "description": "When the line first appeared (UTC)."},
+    "text": {"type": "string", "minLength": 1, "description": "The sentence."},
+    "live": {"type": "boolean", "description": "True while the line is still updating (a progress line); a client may add the time since at to it, ticking locally."}
+  },
+  "required": ["at", "text"]
+}

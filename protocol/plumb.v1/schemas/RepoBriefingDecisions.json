@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingDecisions.json",
+  "title": "RepoBriefingDecisions",
+  "description": "The decisions on record.",
+  "type": "object",
+  "properties": {
+    "total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "All decisions found."
+    },
+    "adrs": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Written as decision records (ADRs)."
+    },
+    "trailers": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded in commit messages."
+    },
+    "agent_registered": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded by an AI agent through Plumb."
+    }
+  },
+  "required": [
+    "total",
+    "adrs",
+    "trailers",
+    "agent_registered"
+  ]
+}

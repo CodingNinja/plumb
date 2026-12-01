@@ -1,0 +1,15 @@
+{
+  "score": null,
+  "band": "exempt",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "5e55100",
+    "date": "2026-07-04",
+    "age_days": 120
+  },
+  "reason": "intent session_notes",
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

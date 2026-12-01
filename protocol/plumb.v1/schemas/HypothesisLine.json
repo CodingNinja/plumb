@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HypothesisLine.json",
+  "title": "HypothesisLine",
+  "description": "An AI line (basis hypothesis, rule 4): never a fact, always with its model, prompt version, input hash and date.",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "minLength": 1, "description": "The model's statement, shown with the hypothesis grammar."},
+    "model": {"type": "string", "minLength": 1, "description": "Model id."},
+    "prompt_version": {"type": "string", "minLength": 1, "description": "Prompt version."},
+    "input_hash": {"type": "string", "minLength": 1, "description": "Hash of the model input."},
+    "generated_at": {"type": "string", "format": "date-time", "description": "When it was generated (UTC)."},
+    "on_device": {"type": "boolean", "description": "True when it ran on this device."},
+    "evidence": {"type": "array", "items": {"$ref": "EvidenceRef.json"}, "minItems": 1, "description": "Validated citations; an AI line without them is never shown as a finding."}
+  },
+  "required": ["text", "model", "prompt_version", "input_hash", "generated_at", "evidence"]
+}

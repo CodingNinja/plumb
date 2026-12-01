@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RulePack.json",
+  "title": "RulePack",
+  "description": "A pack of checks: a named bundle of rules that ships together (design/ideas.profiles-packs-graph.md). Plumb's own checks are the pack core. A client shows any pack it is sent, including ones this build has never seen.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "The pack's id, an open string (core today). Not for display."},
+    "title": {"type": "string", "minLength": 1, "description": "The pack's name in plain words, ready to show."},
+    "summary": {"type": "string", "minLength": 1, "description": "One plain sentence about what the pack is for."},
+    "rules": {"type": "array", "items": {"$ref": "CatalogRule.json"}, "maxItems": 500, "description": "Every check in the pack, ordered by category and then name."}
+  },
+  "required": ["id", "title", "summary", "rules"]
+}

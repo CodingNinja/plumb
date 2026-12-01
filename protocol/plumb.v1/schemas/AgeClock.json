@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgeClock.json",
+  "title": "AgeClock",
+  "description": "Age: when the document last changed (plain text).",
+  "type": "object",
+  "properties": {
+    "changed_at": {"type": "string", "format": "date-time", "description": "Last change (UTC); absent for an uncommitted new file."},
+    "changed_commit": {"type": "string", "description": "Commit of the last change."},
+    "created_at": {"type": "string", "format": "date-time", "description": "Creation (UTC)."}
+  }
+}

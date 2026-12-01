@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentHeader.json",
+  "title": "DocumentHeader",
+  "description": "The reader header.",
+  "type": "object",
+  "properties": {
+    "title": {"type": "string", "minLength": 1, "description": "Title."},
+    "intent": {"$ref": "IntentInfo.json"},
+    "authority": {"$ref": "AuthorityInfo.json"},
+    "lifecycle": {"$ref": "LifecycleInfo.json"},
+    "words": {"type": "integer", "minimum": 0, "description": "Word count."},
+    "reading_minutes": {"type": "integer", "minimum": 0, "description": "Reading time in minutes."},
+    "tags": {"type": "array", "items": {"type": "string"}, "description": "Tags."},
+    "frontmatter_count": {"type": "integer", "minimum": 0, "description": "Frontmatter keys ('Show frontmatter (6)')."}
+  },
+  "required": ["title", "intent", "authority", "lifecycle", "words", "reading_minutes", "tags", "frontmatter_count"]
+}

@@ -1,0 +1,7 @@
+{"sub":"sub-1","topic":"index.progress","cursor":"0","snapshot":{"running":[{"repo_id":"r_743d614118b3","phase":"derive","done":28,"total":44}]}}
+{"sub":"sub-1","seq":1,"cursor":"2","kind":"index.progress.v1","data":{"repo_id":"r_743d614118b3","phase":"publish","done":32,"total":44}}
+{"sub":"sub-1","seq":2,"cursor":"4","kind":"index.progress.v1","data":{"repo_id":"r_743d614118b3","phase":"publish","done":36,"total":44}}
+{"sub":"sub-1","seq":3,"cursor":"6","kind":"index.progress.v1","data":{"repo_id":"r_743d614118b3","phase":"enrich","done":40,"total":44}}
+{"sub":"sub-1","seq":4,"cursor":"8","kind":"index.progress.v1","data":{"repo_id":"r_743d614118b3","phase":"enrich","done":44,"total":44}}
+{"sub":"sub-1","seq":5,"cursor":"10","kind":"index.idle.v1","data":{"repo_id":"r_743d614118b3"}}
+{"sub":"sub-1","seq":6,"cursor":"12","kind":"index.progress.v1","data":{"repo_id":"r_743d614118b3","phase":"identify","done":0,"total":44}}

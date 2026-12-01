@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReconcileKind.json",
+  "title": "ReconcileKind",
+  "description": "How thoroughly repos.reconcile looks.",
+  "type": "string",
+  "enum": [
+    "deep",
+    "fast"
+  ],
+  "x-enum-descriptions": {
+    "deep": "Re-read everything and rebuild the index (Rebuild index).",
+    "fast": "Look for changes since the last check (Check for changes now)."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentSubmission.json",
+  "title": "AgentSubmission",
+  "description": "Something the agent sent Plumb for the person to review in this session.",
+  "type": "object",
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "description": "The proposal, as proposals.list shows it.",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "description": "What it is: session_report, change, decision, idea or supersede (proposals.list kinds).",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "description": "Its one-line title.",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "proposal_id",
+    "kind",
+    "title"
+  ]
+}

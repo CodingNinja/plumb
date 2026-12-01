@@ -1,0 +1,48 @@
+---
+// The privacy promise (BRIEF 8.5, 4.1 item 2): a reading page, on warm paper edge to edge. The title and lead at page
+// scale; then each section's title at the side of its statements, which keep the reading measure (one column of
+// text). Every sentence is from src/copy/privacy.ts, unchanged.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import { privacy } from "../copy/privacy.ts";
+---
+<Page title={privacy.meta.title} description={privacy.meta.description}>
+  <Section ground="reader" labelledby="privacy-title" class="pl-paper privacy">
+    <h1 id="privacy-title" class="t-web-display page-title privacy__title">{privacy.title}</h1>
+    <p class="privacy__lead">{privacy.lead}</p>
+    {privacy.sections.map((section, i) => (
+      <div class="page-split page-split--wide page-split--top privacy__section">
+        <h2 id={`privacy-${i + 1}`} class="t-web-h1 page-title page-split__words">{section.title}</h2>
+        <ul class="pl-prose privacy__list page-split__visual" aria-labelledby={`privacy-${i + 1}`}>
+          {section.items.map((item) => (
+            <li><strong class="privacy__promise">{item.title}</strong> <span>{item.body}</span></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    <p class="privacy__updated">{privacy.updated}</p>
+  </Section>
+</Page>
+
+<style>
+  .privacy__title { max-width: 12em; }
+  .privacy__lead { margin-top: var(--ds-space-xl); max-width: 30em; font: 400 24px/34px var(--font-sans); color: var(--ds-reader-text); }
+  .privacy__section { margin-top: var(--web-space-block); padding-top: var(--ds-space-xxl); border-top: 1px solid var(--ds-separator); row-gap: var(--ds-space-xl); }
+  .privacy__list { list-style: none; margin: 0; padding: 0; font: 400 17px/27px var(--font-sans); }
+  .privacy__list > li { margin: 0; }
+  .privacy__list > li + li { margin-top: var(--ds-space-xl); }
+  .privacy__promise { display: block; margin-bottom: var(--ds-space-xxs); font: 600 21px/28px var(--font-serif); color: var(--ds-label-primary); }
+  .privacy__updated { margin-top: var(--web-space-block); padding-top: var(--ds-space-l); border-top: 1px solid var(--ds-separator); font-size: 14px; line-height: 21px; color: var(--ds-label-secondary); }
+  @media (max-width: 734px) {
+    .privacy__lead { font: 400 18px/28px var(--font-sans); }
+    .privacy__section { margin-top: var(--ds-space-xxxl); padding-top: var(--ds-space-xl); }
+    .privacy__promise { font-size: 19px; line-height: 26px; }
+  }
+  @media print {
+    .privacy__lead { font-size: 13pt; line-height: 1.4; }
+    .privacy__section { margin-top: 18pt; padding-top: 12pt; }
+    .privacy__section h2 { margin-bottom: 8pt; }
+    .privacy__list { font-size: 11pt; line-height: 1.5; }
+    .privacy__promise { font-size: 12pt; line-height: 1.4; }
+  }
+</style>

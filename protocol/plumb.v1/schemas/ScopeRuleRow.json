@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ScopeRuleRow.json",
+  "title": "ScopeRuleRow",
+  "description": "A scope rule the person made: findings of this check on documents matching the glob are intentional (ledger suppressions).",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "The rule's id, for annotations.revoke.",
+      "minLength": 1
+    },
+    "rule": {
+      "type": "string",
+      "description": "The check it applies to, for example orphan.no_inbound@1.",
+      "minLength": 1
+    },
+    "path_glob": {
+      "type": "string",
+      "description": "The documents it covers, as a glob, for example docs/notes/**.",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "The person's reason; empty when none was given."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was made (UTC)."
+    }
+  },
+  "required": [
+    "id",
+    "rule",
+    "path_glob",
+    "reason",
+    "created_at"
+  ]
+}

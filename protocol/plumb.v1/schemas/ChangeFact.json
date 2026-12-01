@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeFact.json",
+  "title": "ChangeFact",
+  "description": "A deterministic or semantic change fact (retry limit 5 → 8).",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "minLength": 1, "description": "The fact sentence."},
+    "basis": {"$ref": "Basis.json"},
+    "was": {"type": "string", "description": "Old value, when the fact is a value change."},
+    "now": {"type": "string", "description": "New value."}
+  },
+  "required": ["text", "basis"]
+}

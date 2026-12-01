@@ -1,0 +1,51 @@
+{
+  "score": 63,
+  "band": "drifting",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "a91e0f0",
+    "date": "2026-08-03",
+    "age_days": 90
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 27.8,
+      "detail": "4 of 4 dependencies changed (weighted drift 0.69)",
+      "top": [
+        {
+          "path": "api/openapi.yaml",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+96 −40"
+        },
+        {
+          "symbol": "decode_frame()",
+          "tier": "direct",
+          "drift": 1,
+          "note": "signature changed"
+        },
+        {
+          "symbol": "encode_frame()",
+          "tier": "direct",
+          "drift": 0.5,
+          "note": "body changed"
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "points": 3,
+      "detail": "1 broken internal link"
+    },
+    {
+      "id": "age",
+      "points": 6.1,
+      "detail": "90 days; api_reference half-life 90 d; damped by churn"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

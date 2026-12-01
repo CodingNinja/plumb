@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TimelineDocChange.json",
+  "title": "TimelineDocChange",
+  "description": "One document a timeline entry touched.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "path": {"type": "string", "minLength": 1, "description": "Its path after the change (before it, for a deletion)."},
+    "change": {"$ref": "CommitChange.json"},
+    "renamed_from": {"type": "string", "description": "Old path, for renames."}
+  },
+  "required": ["doc_uid", "path", "change"]
+}

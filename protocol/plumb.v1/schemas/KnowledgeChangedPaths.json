@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeChangedPaths.json",
+  "title": "KnowledgeChangedPaths",
+  "description": "What a change touched, split into source files and documents.",
+  "type": "object",
+  "properties": {
+    "source": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Changed files that are not documents."
+    },
+    "docs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Changed documents."
+    }
+  },
+  "required": [
+    "source",
+    "docs"
+  ]
+}

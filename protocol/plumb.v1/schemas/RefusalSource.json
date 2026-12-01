@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefusalSource.json",
+  "title": "RefusalSource",
+  "description": "One place the refusal most likely comes from (APP_DESIGN 4.5.11): an agent instruction or a document that states the premise.",
+  "type": "object",
+  "properties": {
+    "kind": {"type": "string", "description": "An open string: instruction (a rule in an agent instruction file) or claim (a document that states the premise)."},
+    "doc_uid": {"type": "string", "description": "The document, so the reader can open it; absent when it cannot be read."},
+    "path": {"type": "string", "description": "Repository-relative path of the document; absent when it cannot be read."},
+    "line": {"type": "integer", "minimum": 1, "description": "Line in the document; absent when unknown."},
+    "text": {"type": "string", "minLength": 1, "description": "The rule or sentence as written."},
+    "match": {"type": "string", "description": "How it was matched, an open string: quote (the refusal quotes the rule), close_wording (most of the rule's words are in the refusal), same_subject (the refusal and the rule are about the same thing) or states_premise (the document states what the refusal rests on)."},
+    "currency": {"type": "string", "description": "Whether it is still true as far as the repository shows, an open string: current, superseded (the document is marked superseded), contradicted (an owner-stated claim says otherwise), hedged (the document only hedges it) or unknown."},
+    "assertion": {"type": "string", "description": "For a claim: asserted, hedged or speculative; absent otherwise."},
+    "origin": {"type": "string", "description": "For an instruction: human, agent or unknown; absent when not known."},
+    "written_at": {"type": "string", "format": "date-time", "description": "When the rule was written, if known (UTC)."},
+    "scope_glob": {"type": "string", "description": "For an instruction: the folder or pattern it is limited to; absent when it applies everywhere."}
+  },
+  "required": ["kind", "text", "match", "currency"]
+}

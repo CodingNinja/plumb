@@ -1,0 +1,71 @@
+---
+// What Plumb does (BRIEF 8.2, 4.1 items 1 and 2): three parts, each a heading, a paragraph and a note beside a large
+// product window built from the copy's sample data. Sides alternate on wide screens; on narrow ones the words come
+// first. The pictures are pictures: nothing in them pretends to be a link.
+import Section from "../page/Section.astro";
+import AppWindow from "../ui/AppWindow.astro";
+import FindingCard from "../ui/FindingCard.astro";
+import DocumentRow from "../ui/DocumentRow.astro";
+import KnowledgeCard from "../ui/KnowledgeCard.astro";
+import { home } from "../../copy/home.ts";
+import { demo } from "../../copy/demo.ts";
+
+const d = home.does;
+const [finds, trust, remembers] = d.items;
+---
+<Section ground="content" labelledby="does-title">
+  <h2 id="does-title" class="t-web-h2 page-title does__title">{d.title}</h2>
+
+  <div class="does__parts">
+    <div class="page-split does__part">
+      <div class="page-split__words">
+        <h3 id={`does-${finds.id}`} class="t-web-h1 page-title">{finds.title}</h3>
+        <p class="t-web-body page-body does__body">{finds.body}</p>
+        <p class="t-web-small page-note">{finds.note}</p>
+      </div>
+      <div class="page-split__visual">
+        <AppWindow showcase title={demo.windowTitle} bodyClass="page-window-body does__well">
+          <FindingCard {...finds.sample} headingLevel={4} />
+        </AppWindow>
+      </div>
+    </div>
+
+    <div class="page-split page-split--flip does__part">
+      <div class="page-split__words">
+        <h3 id={`does-${trust.id}`} class="t-web-h1 page-title">{trust.title}</h3>
+        <p class="t-web-body page-body does__body">{trust.body}</p>
+        <p class="t-web-small page-note">{trust.note}</p>
+      </div>
+      <div class="page-split__visual">
+        <AppWindow showcase title={demo.windowTitle} bodyClass="does__rows">
+          {trust.rows.map((r) => <DocumentRow {...r} />)}
+        </AppWindow>
+      </div>
+    </div>
+
+    <div class="page-split does__part">
+      <div class="page-split__words">
+        <h3 id={`does-${remembers.id}`} class="t-web-h1 page-title">{remembers.title}</h3>
+        <p class="t-web-body page-body does__body">{remembers.body}</p>
+        <p class="t-web-small page-note">{remembers.note}</p>
+      </div>
+      <div class="page-split__visual">
+        <AppWindow showcase title={demo.windowTitle} bodyClass="page-window-body does__well">
+          <KnowledgeCard {...remembers.card} headingLevel={4} />
+        </AppWindow>
+      </div>
+    </div>
+  </div>
+</Section>
+
+<style>
+  .does__title { max-width: 14em; }
+  .does__parts { display: grid; gap: var(--web-space-section); margin-top: var(--web-space-block); }
+  .does__body { font-size: 19px; line-height: 30px; }
+  .does__part :global(.does__well) { background: var(--ds-bg-window); }
+  .does__part :global(.does__rows) { padding: var(--ds-space-s); }
+  @media (max-width: 734px) {
+    .does__parts { gap: var(--web-space-block); }
+    .does__body { font-size: 17px; line-height: 27px; }
+  }
+</style>

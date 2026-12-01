@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CodeLines.json",
+  "title": "CodeLines",
+  "description": "Code lines for a peek.",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "minLength": 1, "description": "File path."},
+    "start_line": {"type": "integer", "minimum": 1, "description": "First line number."},
+    "lines": {"type": "array", "items": {"type": "string"}, "maxItems": 400, "description": "The lines."},
+    "language": {"type": "string", "description": "Language."}
+  },
+  "required": ["path", "start_line", "lines"]
+}

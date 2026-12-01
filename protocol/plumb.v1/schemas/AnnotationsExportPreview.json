@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationsExportPreview.json",
+  "title": "AnnotationsExportPreview",
+  "description": "annotations.exportPreview: what \"Export annotations to repository…\" would write to .plumb/annotations.json, as a line diff against the file there now. Nothing is written; annotations.export writes it.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Repository-relative path, always .plumb/annotations.json.",
+      "minLength": 1
+    },
+    "current_text": {
+      "type": "string",
+      "description": "The file as it is now; empty when it does not exist."
+    },
+    "proposed_text": {
+      "type": "string",
+      "description": "The file the export would write (sorted keys, stable order)."
+    },
+    "proposed_sha256": {
+      "type": "string",
+      "description": "SHA-256 of proposed_text, lowercase hex; annotations.export takes it to prove the person saw this preview.",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "unchanged": {
+      "type": "boolean",
+      "description": "The file already holds exactly this: exporting changes nothing."
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "$ref": "ExportLine.json"
+      },
+      "description": "The whole file as a line diff, current to proposed, in file order."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the ledger state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "path",
+    "current_text",
+    "proposed_text",
+    "proposed_sha256",
+    "unchanged",
+    "lines",
+    "_meta"
+  ]
+}

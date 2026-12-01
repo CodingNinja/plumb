@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderImage.json",
+  "title": "RenderImage",
+  "description": "An image; clients never fetch remote images (APP_DESIGN 10.3).",
+  "type": "object",
+  "properties": {
+    "alt": {"type": "string", "description": "Alt text, the caption until bytes are available."},
+    "raw_src": {"type": "string", "description": "The source as written."},
+    "title": {"type": "string", "description": "Image title."},
+    "resolution": {"$ref": "LinkResolution.json"},
+    "remote_blocked": {"type": "boolean", "description": "True for a remote image that is not loaded (no remote_images consent)."},
+    "byte_size": {"type": "integer", "minimum": 1, "description": "Size of a repository image, when known."}
+  },
+  "required": ["alt", "raw_src", "resolution", "remote_blocked"]
+}

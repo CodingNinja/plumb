@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeReport.json",
+  "title": "ChangeReport",
+  "description": "documents.changeReport: what changed in a document between two versions (APP_DESIGN 4.5.12).",
+  "type": "object",
+  "properties": {
+    "doc_uid": {
+      "type": "string",
+      "description": "The document.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "Where it lives."
+    },
+    "from_commit": {
+      "type": "string",
+      "description": "The earlier version's commit.",
+      "minLength": 1
+    },
+    "to_commit": {
+      "type": "string",
+      "description": "The later version's commit; absent when the later version is the uncommitted working copy."
+    },
+    "headline": {
+      "type": "string",
+      "description": "One sentence on the change, for example 3 sections changed, 2 facts changed.",
+      "minLength": 1
+    },
+    "facts": {
+      "$ref": "ChangeReportFacts.json"
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "$ref": "ChangeReportConcept.json"
+      },
+      "description": "Absent when AI is off or has not run; the Concepts tab then does not appear."
+    },
+    "concepts_prompt_version": {
+      "type": "string",
+      "description": "Which prompt wrote the concepts, shown beside them."
+    },
+    "knock_on": {
+      "type": "array",
+      "items": {
+        "$ref": "ChangeReportKnockOn.json"
+      },
+      "description": "Absent when nothing elsewhere seems affected."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "doc_uid",
+    "path",
+    "from_commit",
+    "headline",
+    "facts",
+    "_meta"
+  ]
+}

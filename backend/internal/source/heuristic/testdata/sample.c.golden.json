@@ -1,0 +1,204 @@
+{
+  "language": "c",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.c::MAX_FRAME",
+      "name": "MAX_FRAME",
+      "qualified_name": "MAX_FRAME",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 21,
+        "end_byte": 40,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "signature": "#define MAX_FRAME 8",
+      "signature_hash": "e5b08247e14f9958c9746e6cabea6c316f08ae4a743a1404b77b274e8343c662",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::CHECK",
+      "name": "CHECK",
+      "qualified_name": "CHECK",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 41,
+        "end_byte": 101,
+        "start_line": 4,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "#define CHECK(x) do { \\",
+      "signature_hash": "4c5ecb319800339e1603a711e71869dce6d10a1565603dadbe03f5d873a92730",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::can_frame_t",
+      "name": "can_frame_t",
+      "qualified_name": "can_frame_t",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 122,
+        "end_byte": 178,
+        "start_line": 9,
+        "end_line": 12,
+        "col": 1
+      },
+      "signature": "typedef struct",
+      "signature_hash": "1e208f2e391025b21683ab190a6774c6b218d52842a99e300c2a2a2aed10f321",
+      "body_hash": "2c53cfc43a4a2e6ac71719bb5ff68213a3dacdd2de33c278e5d197d57afd7af3",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::can_mode_t",
+      "name": "can_mode_t",
+      "qualified_name": "can_mode_t",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 193,
+        "end_byte": 230,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      },
+      "signature": "typedef enum",
+      "signature_hash": "a35edcd3e3dbff270ef27deaf3b2dafe10e9449798d447ff3eaeef152a69a60c",
+      "body_hash": "b110f6093afb457c3c450ddd577d0081f942d699bf11b5a889239d86d5a56497",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::reader",
+      "name": "reader",
+      "qualified_name": "reader",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 244,
+        "end_byte": 308,
+        "start_line": 16,
+        "end_line": 19,
+        "col": 1
+      },
+      "signature": "struct reader",
+      "signature_hash": "7b1dd18a28020e5d4a0b7bf3461fb9d1f2bae569a4432a74e96e92856ab8718d",
+      "body_hash": "9cf907f27bded7da05751fb920ec091561d791fd9d91e789224e91649bffeb83",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::kTimeout",
+      "name": "kTimeout",
+      "qualified_name": "kTimeout",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 311,
+        "end_byte": 342,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 1
+      },
+      "signature": "static const int kTimeout = 30",
+      "signature_hash": "965b91401814427daf4832f9cadef4c1d4e51fa3896efdf981274f38e1ea7ee0",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::can_decode",
+      "name": "can_decode",
+      "qualified_name": "can_decode",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 368,
+        "end_byte": 522,
+        "start_line": 24,
+        "end_line": 31,
+        "col": 1
+      },
+      "signature": "int can_decode(const uint8_t *buf, size_t len, can_frame_t *out)",
+      "signature_hash": "a42021d6276053a314ba72655d0875afa4285ca4b87cf5fd4ece897bc77e994c",
+      "body_hash": "644b4653e7e42af34589fff2f7eb37d661aac480d93d0fd38f933c970f1a3521",
+      "doc_comment": "Decodes a frame.",
+      "exported": null
+    },
+    {
+      "key": "sample.c::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 524,
+        "end_byte": 577,
+        "start_line": 33,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "static void helper(void)",
+      "signature_hash": "fd7d44fa907aaa893a8e95b5bfd1ed6c5772f4f2b70570a144aaf79e4535eb34",
+      "body_hash": "0ee285922558b6e2dd2ab38ead64e0d9cb74a538acd4b25b4fd11c4bbca46332",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::can_send",
+      "name": "can_send",
+      "qualified_name": "can_send",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 579,
+        "end_byte": 622,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 1
+      },
+      "signature": "int can_send(int fd, const can_frame_t *f)",
+      "signature_hash": "dbdf4cf2b1aae444ffba50bbdad253ca9f0c68e7537b3bd95466087ab9819bf1",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "block",
+      "text": "A CAN frame.",
+      "range": {
+        "start_byte": 103,
+        "end_byte": 121,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes a frame.",
+      "range": {
+        "start_byte": 344,
+        "end_byte": 367,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 1
+      },
+      "documents": "can_decode"
+    }
+  ]
+}

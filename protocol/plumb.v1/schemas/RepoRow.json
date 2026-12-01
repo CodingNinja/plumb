@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoRow.json",
+  "title": "RepoRow",
+  "description": "One repository in repos.list, the switcher and the menu bar.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Opaque repository id."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Display name."
+    },
+    "health": {
+      "$ref": "RepoHealth.json"
+    },
+    "state": {
+      "$ref": "RepoState.json"
+    },
+    "needs_you_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Items needing a judgment."
+    },
+    "top_item": {
+      "$ref": "TodayItemRef.json",
+      "description": "The most important Today item."
+    },
+    "live_session": {
+      "$ref": "LiveSessionRef.json",
+      "description": "An agent session in progress."
+    },
+    "quiet_start": {
+      "$ref": "QuietStart.json",
+      "description": "Set during quiet start."
+    },
+    "default_branch": {
+      "type": "string",
+      "description": "The default branch."
+    },
+    "local_root": {
+      "type": "string",
+      "description": "Absolute path of the checkout; only when the client declared capability local_files (S48)."
+    },
+    "last_indexed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the last index finished (UTC)."
+    },
+    "not_computed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."
+    },
+    "confidential": {
+      "type": "boolean",
+      "description": "True when the person marked this repository confidential: its text is not sent to any outside AI service."
+    }
+  },
+  "required": [
+    "repo_id",
+    "name",
+    "health",
+    "state",
+    "needs_you_count"
+  ]
+}

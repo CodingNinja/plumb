@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderPage.json",
+  "title": "RenderPage",
+  "description": "One page of documents.render (S9, S10): blocks in document order; a page is never over 768 KiB encoded.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "content_oid": {"type": "string", "minLength": 1, "description": "Blob id of the rendered content; block ids are stable for it."},
+    "renderer_version": {"type": "string", "minLength": 1, "description": "Version of the backend's Markdown converter; caches key on it with content_oid."},
+    "frontmatter": {"$ref": "RenderFrontmatter.json", "description": "First page only."},
+    "anchors": {"type": "array", "items": {"$ref": "RenderAnchor.json"}, "maxItems": 5000, "description": "Every anchor of the document on the first page; empty on later pages."},
+    "blocks": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "x-page-items": true, "description": "Top-level blocks of this page, in order."},
+    "total_blocks": {"type": "integer", "minimum": 0, "description": "Top-level blocks in the whole document."},
+    "next_cursor": {"type": "string", "description": "Cursor of the next page; absent on the last page (S9)."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["doc_uid", "content_oid", "renderer_version", "anchors", "blocks", "total_blocks", "_meta"]
+}

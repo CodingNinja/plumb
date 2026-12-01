@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PrivacyDeleteActivityResult.json",
+  "title": "PrivacyDeleteActivityResult",
+  "description": "privacy.deleteActivity: the activity record is gone.",
+  "type": "object",
+  "properties": {
+    "deleted_rows": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many records of activity (what Plumb and agents did) were deleted. Documents, decisions and judgments are not counted: they are kept."
+    }
+  },
+  "required": [
+    "deleted_rows"
+  ]
+}

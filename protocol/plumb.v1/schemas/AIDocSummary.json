@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIDocSummary.json",
+  "title": "AIDocSummary",
+  "description": "doc.summarize output.",
+  "type": "object",
+  "properties": {
+    "one_liner": {
+      "type": "string",
+      "description": "One sentence, keeping the source's uncertainty words."
+    },
+    "abstract": {
+      "type": "string",
+      "description": "At most 3 sentences."
+    },
+    "key_sentences": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Evidence positions it rests on."
+    }
+  },
+  "required": [
+    "one_liner",
+    "key_sentences"
+  ]
+}

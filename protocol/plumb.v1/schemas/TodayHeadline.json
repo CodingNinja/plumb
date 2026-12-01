@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayHeadline.json",
+  "title": "TodayHeadline",
+  "description": "The headline sentence; the same sentence feeds the menu bar and the digest.",
+  "type": "object",
+  "properties": {
+    "template": {"$ref": "HeadlineTemplate.json"},
+    "text": {"type": "string", "minLength": 1, "description": "The sentence, rendered from template and counts."},
+    "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}, "description": "Template arguments, for example needs_you and resolved_overnight."}
+  },
+  "required": ["template", "text", "counts"]
+}

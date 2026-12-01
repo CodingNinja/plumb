@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SidebarCounts.json",
+  "title": "SidebarCounts",
+  "description": "The sidebar's counts for a scope (APP_DESIGN 4.4); they reflect the scope.",
+  "type": "object",
+  "properties": {
+    "today": {"type": "integer", "minimum": 0, "description": "Items needing judgment (the only attention badge)."},
+    "systems": {"type": "integer", "minimum": 0, "description": "Systems."},
+    "decisions": {"type": "integer", "minimum": 0, "description": "Decisions."},
+    "ideas": {"type": "integer", "minimum": 0, "description": "Ideas."},
+    "documents": {"type": "integer", "minimum": 0, "description": "Documents."},
+    "agent_context": {"type": "integer", "minimum": 0, "description": "Findings on agent instruction files."},
+    "agents_live": {"type": "integer", "minimum": 0, "description": "Agent sessions in progress ('● live' when above 0)."},
+    "findings": {"type": "integer", "minimum": 0, "description": "Open findings: those that need a look (confirmed) plus those only possible (suspected), excluding dismissed, historical, intentional, verified, resolved and suppressed."},
+    "findings_possible": {"type": "integer", "minimum": 0, "description": "How many of `findings` are only possible (suspected, not confirmed). The rest, `findings` minus this, need a look. Absent from an older daemon: then every finding counts as needing a look."},
+    "safe_to_archive": {"type": "integer", "minimum": 0, "description": "The saved Findings filter Safe to archive."},
+    "conflicts": {"type": "integer", "minimum": 0, "description": "The saved Findings filter Conflicts."},
+    "agent_files": {"type": "integer", "minimum": 0, "description": "The saved Findings filter Agent files."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["today", "systems", "decisions", "ideas", "documents", "agent_context", "agents_live", "findings", "safe_to_archive", "conflicts", "agent_files"]
+}

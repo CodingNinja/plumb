@@ -1,0 +1,12 @@
+swagger: "2.0"
+info:
+  title: Legacy
+paths:
+  /things:
+    get:
+      operationId: getThings
+    put:
+      operationId: getThings
+definitions:
+  Thing:
+    type: object

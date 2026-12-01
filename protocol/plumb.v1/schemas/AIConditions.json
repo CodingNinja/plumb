@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIConditions.json",
+  "title": "AIConditions",
+  "description": "What the worker reports about the Mac and its model: the v1 scheduler runs every job once the model is ready; power and idle are kept for the Low Power Mode rules to come (APP_DESIGN 11.5).",
+  "type": "object",
+  "properties": {
+    "ready": {
+      "type": "boolean",
+      "description": "True when the model can run now."
+    },
+    "reason": {
+      "$ref": "AIUnavailableReason.json",
+      "description": "Why not ready."
+    },
+    "on_power": {
+      "type": "boolean",
+      "description": "True on AC power."
+    },
+    "idle_seconds": {
+      "type": "integer",
+      "description": "Seconds since the last keyboard or mouse input.",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "ready",
+    "on_power",
+    "idle_seconds"
+  ]
+}

@@ -1,0 +1,5 @@
+### m0-dependency-versions · 2026-11-13 · M0 · Pinned dependency versions
+Context: §8.4.3, V8, V11, V12, V30. Resolved on 2026-11-13 with `git ls-remote --tags`; exact pins in Packages/PlumbKit/Package.swift and Package.resolved.
+Decision: GRDB 7.12.0 · swift-markdown 0.9.0 · Yams 6.2.2 · hummingbird 2.28.1 · swift-openapi-generator 1.14.4 · swift-openapi-runtime 1.13.4 · MCP swift-sdk 0.12.1 (pre-1.0, exact) · swift-argument-parser 1.8.2 · swift-async-algorithms 1.1.7 · swift-collections 1.7.6 · swift-crypto 5.1.1 · swift-certificates 1.21.1 · swift-asn1 1.7.4 (direct: DER serialisation). Declared in later milestones where first used (SwiftPM warns on unused declarations, and the zero-warnings gate forbids that): swift-tree-sitter 0.25.0 (M3) · swift-openapi-hummingbird 2.1.0 (M8) · SwiftMath 1.7.3 (M6, V12 still to verify) · swift-snapshot-testing 1.19.7 (M6). Sparkle 2.10.1 (app project, M12). swift-syntax 603.0.2 (tools/DesignLint; matches Swift 6.3).
+Why: Exact pins keep builds reproducible; each package is linked only in the milestone that needs it.
+Revisit if: a pinned version has a security fix or an API break.

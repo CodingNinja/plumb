@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexDumpRow.json",
+  "title": "IndexDumpRow",
+  "description": "One row of what Plumb derived from a repository, for checking that an incremental update equals a rebuild.",
+  "type": "object",
+  "properties": {
+    "table": {"type": "string", "minLength": 1, "description": "The kind of row, for example documents or claims."},
+    "key": {"type": "string", "description": "The row's natural key (not an internal row number), so two dumps line up."},
+    "json": {"type": "string", "description": "The row's values as one line of JSON text."}
+  },
+  "required": ["table", "key", "json"]
+}

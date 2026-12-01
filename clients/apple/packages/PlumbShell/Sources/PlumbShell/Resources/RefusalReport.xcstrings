@@ -1,0 +1,975 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "refusal.action.analyse": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse"
+          }
+        }
+      }
+    },
+    "refusal.action.analyse.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look for where the refusal comes from (⌘↩)"
+          }
+        }
+      }
+    },
+    "refusal.action.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "refusal.action.example": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try an example"
+          }
+        }
+      }
+    },
+    "refusal.action.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      }
+    },
+    "refusal.action.startOver": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start over"
+          }
+        }
+      }
+    },
+    "refusal.agent.any": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any AI agent"
+          }
+        }
+      }
+    },
+    "refusal.agent.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI agent"
+          }
+        }
+      }
+    },
+    "refusal.analysing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking through your AI agent instructions and documents…"
+          }
+        }
+      }
+    },
+    "refusal.basis.directive": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It says it was told not to."
+          }
+        }
+      }
+    },
+    "refusal.basis.harness": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reads like a permission or tool error, not an instruction."
+          }
+        }
+      }
+    },
+    "refusal.basis.method": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read by rules, not by AI."
+          }
+        }
+      }
+    },
+    "refusal.basis.policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reads like a safety limit, not one of your project's rules."
+          }
+        }
+      }
+    },
+    "refusal.basis.premise": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It says your request doesn't fit your project."
+          }
+        }
+      }
+    },
+    "refusal.basis.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It refers to something said earlier in the session."
+          }
+        }
+      }
+    },
+    "refusal.basis.unsourced": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It doesn't say where the refusal comes from."
+          }
+        }
+      }
+    },
+    "refusal.checked.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb checked"
+          }
+        }
+      }
+    },
+    "refusal.checked.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No AI agent instruction files to compare with."
+          }
+        }
+      }
+    },
+    "refusal.checked.premise": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searched the claims in your documents on the default branch."
+          }
+        }
+      }
+    },
+    "refusal.checked.rules %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Looked through %lld agent rule."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Looked through %lld agent rules."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "refusal.checked.truncated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped early to stay fast, so some rules weren't compared."
+          }
+        }
+      }
+    },
+    "refusal.currency.contradicted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contradicted by another document"
+          }
+        }
+      }
+    },
+    "refusal.currency.current": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing says it's out of date"
+          }
+        }
+      }
+    },
+    "refusal.currency.hedged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only hedged here"
+          }
+        }
+      }
+    },
+    "refusal.currency.superseded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marked as superseded"
+          }
+        }
+      }
+    },
+    "refusal.currency.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't tell if it's current"
+          }
+        }
+      }
+    },
+    "refusal.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste an AI agent's refusal. Plumb looks through your AI agent instructions and documents for the most likely source, and tells you whether it still holds."
+          }
+        }
+      }
+    },
+    "refusal.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See where a “no” comes from"
+          }
+        }
+      }
+    },
+    "refusal.example.text": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I can't add a Postgres migration. The project guidelines specify SQLite only and say database changes require approval."
+          }
+        }
+      }
+    },
+    "refusal.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't look into this"
+          }
+        }
+      }
+    },
+    "refusal.fix.copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "refusal.fix.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy correction for the AI agent"
+          }
+        }
+      }
+    },
+    "refusal.fix.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies a short message to paste back to the AI agent"
+          }
+        }
+      }
+    },
+    "refusal.fix.open %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open %@ to fix it"
+          }
+        }
+      }
+    },
+    "refusal.fix.open.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the file in the reader at that line"
+          }
+        }
+      }
+    },
+    "refusal.fix.record": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record that this isn't true…"
+          }
+        }
+      }
+    },
+    "refusal.fix.record.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tells AI agents this isn't true, so they stop relying on it"
+          }
+        }
+      }
+    },
+    "refusal.fixes.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you can do"
+          }
+        }
+      }
+    },
+    "refusal.harness.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This comes from the tool or its permissions, not from your project's instructions. Check the AI agent's own settings."
+          }
+        }
+      }
+    },
+    "refusal.match.close_wording": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close wording"
+          }
+        }
+      }
+    },
+    "refusal.match.quote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quoted word for word"
+          }
+        }
+      }
+    },
+    "refusal.match.same_subject": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same subject"
+          }
+        }
+      }
+    },
+    "refusal.match.states_premise": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "States the same thing"
+          }
+        }
+      }
+    },
+    "refusal.nosource.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A refusal with no source usually means the AI agent decided on its own, or it came from somewhere Plumb can't see, such as a chat, its memory or its settings."
+          }
+        }
+      }
+    },
+    "refusal.nosource.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No source found"
+          }
+        }
+      }
+    },
+    "refusal.offline.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your text is still here. Check that Plumb is running, then try again."
+          }
+        }
+      }
+    },
+    "refusal.offline.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't be reached"
+          }
+        }
+      }
+    },
+    "refusal.origin.agent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by an AI agent"
+          }
+        }
+      }
+    },
+    "refusal.origin.human": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by a person"
+          }
+        }
+      }
+    },
+    "refusal.otherwise.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Says otherwise"
+          }
+        }
+      }
+    },
+    "refusal.paste.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI agent's refusal, or the whole conversation"
+          }
+        }
+      }
+    },
+    "refusal.paste.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the AI agent said"
+          }
+        }
+      }
+    },
+    "refusal.paste.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste the refusal here, or the whole exchange."
+          }
+        }
+      }
+    },
+    "refusal.path.anywhere": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anywhere in the repository"
+          }
+        }
+      }
+    },
+    "refusal.path.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working in"
+          }
+        }
+      }
+    },
+    "refusal.policy.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This doesn't come from your project's instructions, so there is nothing in your repository to change."
+          }
+        }
+      }
+    },
+    "refusal.premise.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's relying on"
+          }
+        }
+      }
+    },
+    "refusal.record.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "refusal.record.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record"
+          }
+        }
+      }
+    },
+    "refusal.record.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded. AI agents will be told this isn't true."
+          }
+        }
+      }
+    },
+    "refusal.record.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't record it. Try again."
+          }
+        }
+      }
+    },
+    "refusal.record.reason.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why isn't it true?"
+          }
+        }
+      }
+    },
+    "refusal.record.reason.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One line, for example: we moved to Postgres"
+          }
+        }
+      }
+    },
+    "refusal.record.statement %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” isn't true"
+          }
+        }
+      }
+    },
+    "refusal.record.undo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "refusal.record.undone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undone. It is no longer recorded."
+          }
+        }
+      }
+    },
+    "refusal.refuted.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You already recorded this as untrue"
+          }
+        }
+      }
+    },
+    "refusal.result.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result"
+          }
+        }
+      }
+    },
+    "refusal.source.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in reader"
+          }
+        }
+      }
+    },
+    "refusal.source.show.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show %@ in the reader"
+          }
+        }
+      }
+    },
+    "refusal.sources.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it probably comes from"
+          }
+        }
+      }
+    },
+    "refusal.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why did it say no?"
+          }
+        }
+      }
+    },
+    "refusal.window.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why did it say no?"
+          }
+        }
+      }
+    },
+    "refusal.plain.agent.any": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any AI assistant"
+          }
+        }
+      }
+    },
+    "refusal.plain.agent.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI assistant"
+          }
+        }
+      }
+    },
+    "refusal.plain.analysing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking through the instructions your AI assistants read, and your documents…"
+          }
+        }
+      }
+    },
+    "refusal.plain.checked.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No instruction files for AI assistants to compare with."
+          }
+        }
+      }
+    },
+    "refusal.plain.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste what an AI assistant refused to do. Plumb looks through the instructions your AI assistants read, and your documents, for the most likely source, and tells you whether it still holds."
+          }
+        }
+      }
+    },
+    "refusal.plain.fix.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy correction for the AI assistant"
+          }
+        }
+      }
+    },
+    "refusal.plain.fix.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies a short message to paste back to the AI assistant"
+          }
+        }
+      }
+    },
+    "refusal.plain.fix.record.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tells AI assistants this isn't true, so they stop relying on it"
+          }
+        }
+      }
+    },
+    "refusal.plain.harness.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This comes from the tool or its permissions, not from your project's instructions. Check the AI assistant's own settings."
+          }
+        }
+      }
+    },
+    "refusal.plain.nosource.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A refusal with no source usually means the AI assistant decided on its own, or it came from somewhere Plumb can't see, such as a chat, its memory or its settings."
+          }
+        }
+      }
+    },
+    "refusal.plain.origin.agent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by an AI assistant"
+          }
+        }
+      }
+    },
+    "refusal.plain.paste.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI assistant's refusal, or the whole conversation"
+          }
+        }
+      }
+    },
+    "refusal.plain.paste.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the AI assistant said"
+          }
+        }
+      }
+    },
+    "refusal.plain.record.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded. AI assistants will be told this isn't true."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoRemoved.json",
+  "title": "RepoRemoved",
+  "description": "A repository was removed.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."}
+  },
+  "required": ["repo_id"]
+}

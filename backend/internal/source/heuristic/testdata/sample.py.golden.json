@@ -1,0 +1,190 @@
+{
+  "language": "python",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.py::MAX_FRAME",
+      "name": "MAX_FRAME",
+      "qualified_name": "MAX_FRAME",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 41,
+        "end_byte": 54,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      },
+      "signature": "MAX_FRAME = 8",
+      "signature_hash": "77c9e4cc8609053339d76383002cdf91b1258297113c9bf10dbcf435ea18d12e",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::decode",
+      "name": "decode",
+      "qualified_name": "decode",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 87,
+        "end_byte": 340,
+        "start_line": 8,
+        "end_line": 17,
+        "col": 1
+      },
+      "signature": "def decode(data: bytes, *, strict: bool = False) -> dict",
+      "signature_hash": "9da82233e8bd41aedfd5116d0c292673f1c268bd7f54968fe927955d9c460c37",
+      "body_hash": "e7a007a3768a28ec7f601fd3814773ccd4e7e5c23a84d1ad491a208a06853ab0",
+      "doc_comment": "Decode bytes into a dict.\n\nRaises ValueError on short input.",
+      "exported": true
+    },
+    {
+      "key": "sample.py::Frame",
+      "name": "Frame",
+      "qualified_name": "Frame",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 354,
+        "end_byte": 633,
+        "start_line": 21,
+        "end_line": 34,
+        "col": 1
+      },
+      "signature": "class Frame(Base)",
+      "signature_hash": "7dd66e9d37d873b3df4dfca76721061e356194f098246778106b707e26d62aac",
+      "body_hash": "f1b333b48336e82df7c1276c475d67059e5524cfecba7aea46952a87c1e8e645",
+      "doc_comment": "One frame.",
+      "exported": true
+    },
+    {
+      "key": "sample.py::Frame.__init__",
+      "name": "__init__",
+      "qualified_name": "Frame.__init__",
+      "kind": "method",
+      "container": "Frame",
+      "range": {
+        "start_byte": 417,
+        "end_byte": 479,
+        "start_line": 26,
+        "end_line": 27,
+        "col": 5
+      },
+      "signature": "def __init__(self, ident, payload)",
+      "signature_hash": "3acef46cc4ac64667d8f052475a68388e715ea4abe5dbc4ad851d02189dd4576",
+      "body_hash": "830e935827bede8663e75030616173691bb4e46626bcb753fd5f7aad5247d808",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::Frame.send",
+      "name": "send",
+      "qualified_name": "Frame.send",
+      "kind": "method",
+      "container": "Frame",
+      "range": {
+        "start_byte": 485,
+        "end_byte": 604,
+        "start_line": 29,
+        "end_line": 32,
+        "col": 5
+      },
+      "signature": "async def send(self, transport, timeout=1.0)",
+      "signature_hash": "a4945181efd415bc052abd6fa2f2278b19dbd7bfe230d702089632c80d155937",
+      "body_hash": "67d376e4dcef74875aa649b0dea96f17c91ef4ca9e0dec4ed711db04b9f6df0f",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::Frame._helper",
+      "name": "_helper",
+      "qualified_name": "Frame._helper",
+      "kind": "method",
+      "container": "Frame",
+      "range": {
+        "start_byte": 610,
+        "end_byte": 633,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 5
+      },
+      "signature": "def _helper(self)",
+      "signature_hash": "e4047ac1a54dc08826ed7c7a7466bf79c1f59e8bbf06601ade2ae9a7740e484e",
+      "body_hash": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.py::test_decode_short",
+      "name": "test_decode_short",
+      "qualified_name": "test_decode_short",
+      "kind": "test",
+      "container": "",
+      "range": {
+        "start_byte": 636,
+        "end_byte": 691,
+        "start_line": 37,
+        "end_line": 38,
+        "col": 1
+      },
+      "signature": "def test_decode_short()",
+      "signature_hash": "de89161e4110eb9b9df84a01e06eeb9ef90d4ec8160126f7594425a901c4abc3",
+      "body_hash": "4051a07d6a653dc0576c0840f93a74917a13c1892bf74765cf97fe4daadbab3f",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Frame decoding helpers.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 29,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "line",
+      "text": "Decode a frame.",
+      "range": {
+        "start_byte": 69,
+        "end_byte": 86,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Decode bytes into a dict.\n\nRaises ValueError on short input.",
+      "range": {
+        "start_byte": 149,
+        "end_byte": 224,
+        "start_line": 9,
+        "end_line": 12,
+        "col": 5
+      },
+      "documents": "decode"
+    },
+    {
+      "kind": "doc",
+      "text": "One frame.",
+      "range": {
+        "start_byte": 377,
+        "end_byte": 393,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 5
+      },
+      "documents": "Frame"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexProgressSnapshot.json",
+  "title": "IndexProgressSnapshot",
+  "description": "Index runs in progress.",
+  "type": "object",
+  "properties": {
+    "running": {"type": "array", "items": {"$ref": "IndexProgress.json"}, "description": "Repositories indexing now; empty when idle."}
+  },
+  "required": ["running"]
+}

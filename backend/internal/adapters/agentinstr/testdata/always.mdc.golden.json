@@ -1,0 +1,240 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 78,
+      "line_count": 6,
+      "word_count": 4,
+      "title": "always",
+      "title_source": "filename",
+      "first_paragraph": "",
+      "frontmatter": {
+        "format": "yaml",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 49,
+          "start_line": 1,
+          "end_line": 4,
+          "col": 1
+        },
+        "fields": [
+          {
+            "key": "description",
+            "value": {
+              "kind": "string",
+              "text": "Always on",
+              "items": [],
+              "fields": []
+            },
+            "line": 2
+          },
+          {
+            "key": "alwaysApply",
+            "value": {
+              "kind": "bool",
+              "text": "true",
+              "items": [],
+              "fields": []
+            },
+            "line": 3
+          }
+        ]
+      },
+      "frontmatter_error": "",
+      "normalized_sha256": "a6ef2a531bcbb3a919ae12959849c46a9ad665b0d9ac0241fb161261669aab26",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 0
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 1
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 0,
+        "parent": -1,
+        "level": 0,
+        "heading": "",
+        "anchor": "",
+        "path": "",
+        "range": {
+          "start_byte": 50,
+          "end_byte": 77,
+          "start_line": 6,
+          "end_line": 6,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 0,
+          "start_line": 0,
+          "end_line": 0,
+          "col": 0
+        },
+        "word_count": 4,
+        "body_sha256": "a6ef2a531bcbb3a919ae12959849c46a9ad665b0d9ac0241fb161261669aab26",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [
+      {
+        "section_ordinal": 0,
+        "text": "Always write tests first.",
+        "normalised_text": "always write tests first",
+        "modality": "must",
+        "subject": "tests first",
+        "subject_tokens": [],
+        "scope_glob": "**",
+        "agents": [
+          "cursor"
+        ],
+        "is_absolute": true,
+        "range": {
+          "start_byte": 52,
+          "end_byte": 77,
+          "start_line": 6,
+          "end_line": 6,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      }
+    ],
+    "decisions": [],
+    "ideas": [],
+    "facts": [
+      {
+        "key": "instructions.scope",
+        "value": "**",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.agent",
+        "value": "cursor",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.layer:cursor",
+        "value": "matching-rules",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.role:cursor",
+        "value": "rule",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.stack:cursor",
+        "value": "matching-rules>legacy-file",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "edges": [
+      {
+        "src": {
+          "kind": "doc",
+          "id": "."
+        },
+        "type": "INSTRUCTS",
+        "dst": {
+          "kind": "file",
+          "id": "**"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "instructions.scope@1"
+      }
+    ],
+    "intent_hints": [
+      {
+        "intent": "agent_instructions",
+        "weight": 6,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "instructions.directive",
+        "version": 2
+      }
+    ]
+  },
+  "minhash_sha256": "c7b687044449bd2c0e93edc14a3cacb02ad8b666b67f53500dd75da9f2e1fcbc"
+}

@@ -1,0 +1,589 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "briefing.refresh": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        }
+      }
+    },
+    "briefing.refresh.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read this repository again and update the briefing."
+          }
+        }
+      }
+    },
+    "briefing.status.scanning %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still reading this repository. %lld documents found so far; this page fills in by itself."
+          }
+        }
+      }
+    },
+    "briefing.status.partial %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents found. Some parts couldn’t be read, so this briefing is incomplete (see Notes below)."
+          }
+        }
+      }
+    },
+    "briefing.status.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documents found yet."
+          }
+        }
+      }
+    },
+    "briefing.status.ready %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents found."
+          }
+        }
+      }
+    },
+    "briefing.purpose.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What this project is"
+          }
+        }
+      }
+    },
+    "briefing.purpose.source %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From %@"
+          }
+        }
+      }
+    },
+    "briefing.systems.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its systems"
+          }
+        }
+      }
+    },
+    "briefing.systems.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The parts of this project that have their own documents and code."
+          }
+        }
+      }
+    },
+    "briefing.systems.col.part": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Part"
+          }
+        }
+      }
+    },
+    "briefing.systems.col.part.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The part of the project."
+          }
+        }
+      }
+    },
+    "briefing.systems.col.docs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents"
+          }
+        }
+      }
+    },
+    "briefing.systems.col.docs.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How many documents are about this part."
+          }
+        }
+      }
+    },
+    "briefing.systems.col.code": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code files"
+          }
+        }
+      }
+    },
+    "briefing.systems.col.code.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How many code files make up this part."
+          }
+        }
+      }
+    },
+    "briefing.systems.col.truth": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main document"
+          }
+        }
+      }
+    },
+    "briefing.systems.col.truth.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document to trust first when the others disagree."
+          }
+        }
+      }
+    },
+    "briefing.systems.col.fresh": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to date?"
+          }
+        }
+      }
+    },
+    "briefing.systems.col.fresh.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How current this part’s documents are compared with its code."
+          }
+        }
+      }
+    },
+    "briefing.systems.truth.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is the main reference for this part."
+          }
+        }
+      }
+    },
+    "briefing.systems.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None yet"
+          }
+        }
+      }
+    },
+    "briefing.systems.none.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document is the main reference for this part. Pick one, or write one, so people know what to trust."
+          }
+        }
+      }
+    },
+    "briefing.strata.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the documents are for"
+          }
+        }
+      }
+    },
+    "briefing.strata.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents in this repository grouped by purpose, biggest group first."
+          }
+        }
+      }
+    },
+    "briefing.strata.a11y %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %lld documents"
+          }
+        }
+      }
+    },
+    "briefing.read.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read these first"
+          }
+        }
+      }
+    },
+    "briefing.read.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents that explain this project best, in the order to read them."
+          }
+        }
+      }
+    },
+    "briefing.read.minutes %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min"
+          }
+        }
+      }
+    },
+    "briefing.read.minutes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About how long this document takes to read."
+          }
+        }
+      }
+    },
+    "briefing.decisions.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where decisions live"
+          }
+        }
+      }
+    },
+    "briefing.decisions.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choices the team wrote down, and where Plumb found them."
+          }
+        }
+      }
+    },
+    "briefing.decisions.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No written decisions found. When your team decides something, writing it down helps the next person."
+          }
+        }
+      }
+    },
+    "briefing.decisions.line %lld %lld %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld found: %2$lld written as decision records, %3$lld in commit messages, %4$lld added by an AI agent."
+          }
+        }
+      }
+    },
+    "briefing.active.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What’s being worked on"
+          }
+        }
+      }
+    },
+    "briefing.active.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plans and tasks that look in progress right now."
+          }
+        }
+      }
+    },
+    "briefing.thin.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thin spots"
+          }
+        }
+      }
+    },
+    "briefing.thin.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parts of the code with little or no documentation."
+          }
+        }
+      }
+    },
+    "briefing.abandoned.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probably abandoned"
+          }
+        }
+      }
+    },
+    "briefing.abandoned.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents nobody has touched for a long time and nothing links to."
+          }
+        }
+      }
+    },
+    "briefing.abandoned.line %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents look forgotten."
+          }
+        }
+      }
+    },
+    "briefing.entry.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to start in the code"
+          }
+        }
+      }
+    },
+    "briefing.entry.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files where a newcomer would start reading the code."
+          }
+        }
+      }
+    },
+    "briefing.notes.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        }
+      }
+    },
+    "briefing.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the briefing…"
+          }
+        }
+      }
+    },
+    "briefing.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documentation yet. That’s a clean slate."
+          }
+        }
+      }
+    },
+    "briefing.empty.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When documents are added to this repository, the briefing appears here. Connect your coding agent in the Integrations tab so documents it writes are tracked from the start."
+          }
+        }
+      }
+    },
+    "briefing.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t read the briefing"
+          }
+        }
+      }
+    },
+    "briefing.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "briefing.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The briefing isn’t available here"
+          }
+        }
+      }
+    },
+    "briefing.unavailable.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This copy of Plumb isn’t connected to its helper, so it can’t read the repository. Reconnect from the connection message and try again."
+          }
+        }
+      }
+    },
+    "briefing.norepo.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No repository is open"
+          }
+        }
+      }
+    },
+    "briefing.norepo.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a repository in the sidebar to see its briefing."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

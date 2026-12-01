@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CalloutKind.json",
+  "title": "CalloutKind",
+  "description": "Callout type (GitHub alerts and Obsidian callouts).",
+  "type": "string",
+  "enum": ["note", "tip", "important", "warning", "caution", "other"],
+  "x-enum-descriptions": {
+    "note": "NOTE.",
+    "tip": "TIP.",
+    "important": "IMPORTANT.",
+    "warning": "WARNING.",
+    "caution": "CAUTION.",
+    "other": "Another Obsidian type; raw_type has it."
+  }
+}

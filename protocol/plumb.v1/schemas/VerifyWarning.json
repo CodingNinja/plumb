@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerifyWarning.json",
+  "title": "VerifyWarning",
+  "description": "A Verify sheet warning.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "VerifyWarningKind.json"},
+    "message_key": {"type": "string", "minLength": 1, "description": "Localisation key."},
+    "text": {"type": "string", "minLength": 1, "description": "Deterministic English text."},
+    "paths": {"type": "array", "items": {"type": "string"}, "maxItems": 50, "description": "Paths it concerns."}
+  },
+  "required": ["kind", "message_key", "text", "paths"]
+}

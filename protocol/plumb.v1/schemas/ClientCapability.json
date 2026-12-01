@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClientCapability.json",
+  "title": "ClientCapability",
+  "description": "An action this client can perform for the server (seam 48). Open: servers ignore values they do not know.",
+  "type": "string",
+  "enum": ["open_in_editor", "native_notifications", "render_mermaid", "local_files", "quick_look"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "open_in_editor": "The client can open a file in the user's editor.",
+    "native_notifications": "The client can show operating-system notifications.",
+    "render_mermaid": "The client can render Mermaid diagrams itself.",
+    "local_files": "The client shares the daemon's file system, so results may carry local paths (repos.list local_root).",
+    "quick_look": "The client can show a Quick Look preview of a file."
+  }
+}

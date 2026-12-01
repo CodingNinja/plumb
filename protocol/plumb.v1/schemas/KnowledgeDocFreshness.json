@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDocFreshness.json",
+  "title": "KnowledgeDocFreshness",
+  "description": "How up to date one document is.",
+  "type": "object",
+  "properties": {
+    "doc": {
+      "$ref": "KnowledgeDocRef.json"
+    },
+    "band": {
+      "$ref": "FreshnessBand.json"
+    },
+    "score": {
+      "type": "integer",
+      "description": "Freshness, 0 to 100; absent when exempt or unknown.",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "age_days": {
+      "type": "number",
+      "description": "Days since the change it is measured from.",
+      "minimum": 0
+    },
+    "validity": {
+      "$ref": "ValidityState.json",
+      "description": "Whether what it describes still matches the code (lockfile drift shows here as drifted)."
+    },
+    "reason": {
+      "type": "string",
+      "description": "The main reason, in plain words."
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The signals that moved the score, strongest first."
+    },
+    "last_changed": {
+      "type": "string",
+      "description": "Commit that last changed it in this snapshot."
+    }
+  },
+  "required": [
+    "doc",
+    "band",
+    "age_days",
+    "validity",
+    "reason",
+    "signals"
+  ]
+}

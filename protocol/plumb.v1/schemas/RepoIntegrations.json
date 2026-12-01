@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoIntegrations.json",
+  "title": "RepoIntegrations",
+  "description": "repos.integrations: how Plumb is connected to this repository, and what it keeps.",
+  "type": "object",
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoIntegrationItem.json"
+      },
+      "description": "The connections."
+    },
+    "index": {
+      "$ref": "RepoIndexFacts.json"
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "items",
+    "index",
+    "_meta"
+  ]
+}

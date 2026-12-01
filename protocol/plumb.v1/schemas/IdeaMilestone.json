@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IdeaMilestone.json",
+  "title": "IdeaMilestone",
+  "description": "The milestone an idea's 'revisit' sentence names (for example M4b), found in the repository's plans.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "description": "The milestone as the idea writes it, for example M4b.", "minLength": 1},
+    "name": {"type": "string", "description": "The milestone's name in the plan, for example 'M4b Weather view'."},
+    "path": {"type": "string", "description": "Repository-relative path of the plan that names it."},
+    "doc_uid": {"type": "string", "description": "That plan's id, so a client can open it."}
+  },
+  "required": ["id", "name", "path", "doc_uid"]
+}

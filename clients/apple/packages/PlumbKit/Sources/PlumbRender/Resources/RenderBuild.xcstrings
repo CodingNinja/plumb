@@ -1,0 +1,42 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "fallback.unrecognizedKind %@": {
+      "comment": "Shown dimmed in the reader for a block kind this app version does not know (from a newer plumbd). The argument is the kind's wire name, verbatim.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of Plumb doesn't show %@ blocks."
+          }
+        }
+      }
+    },
+    "task.done": {
+      "comment": "VoiceOver label of a read-only task list marker whose task is done.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task, done"
+          }
+        }
+      }
+    },
+    "task.open": {
+      "comment": "VoiceOver label of a read-only task list marker whose task is not done.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task, not done"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

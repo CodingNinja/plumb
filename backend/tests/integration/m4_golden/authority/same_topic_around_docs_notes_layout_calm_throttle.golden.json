@@ -1,0 +1,29 @@
+{
+  "explanation": {
+    "kind": "same_topic",
+    "members": [
+      {
+        "doc": "docs/notes/layout-calm-throttle.md",
+        "path": "docs/notes/layout-calm-throttle.md",
+        "authority": 49,
+        "rank": 1,
+        "role": "member"
+      },
+      {
+        "doc": "docs/notes/layout-stable-current.md",
+        "path": "docs/notes/layout-stable-current.md",
+        "authority": 49,
+        "rank": 2,
+        "role": "member"
+      }
+    ],
+    "authority_gap": 0,
+    "contested": false,
+    "source_of_truth_min_authority": 60,
+    "source_of_truth_min_gap": 15,
+    "members_not_listed": 0,
+    "why": "no document leads: docs/notes/layout-calm-throttle.md has authority 49 against 49 for docs/notes/layout-stable-current.md"
+  },
+  "kind": "same_topic",
+  "label": "Same topic around docs/notes/layout-calm-throttle.md"
+}

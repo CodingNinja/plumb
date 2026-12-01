@@ -1,0 +1,309 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "profile.cards.spoken": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How you use Plumb"
+          }
+        }
+      }
+    },
+    "profile.developer.cardTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I’m a developer"
+          }
+        }
+      }
+    },
+    "profile.developer.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer"
+          }
+        }
+      }
+    },
+    "profile.developer.summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repositories, branches and findings, with paths and commit details."
+          }
+        }
+      }
+    },
+    "profile.firstLaunch.continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "profile.firstLaunch.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This sets how pages open and how things are worded. You can switch any view at any time, and change this later in Settings › General."
+          }
+        }
+      }
+    },
+    "profile.firstLaunch.notNow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        }
+      }
+    },
+    "profile.firstLaunch.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How will you use Plumb?"
+          }
+        }
+      }
+    },
+    "profile.menu.useProfileDefault": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Profile Default"
+          }
+        }
+      }
+    },
+    "profile.reader.cardTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I’m not technical"
+          }
+        }
+      }
+    },
+    "profile.reader.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reader"
+          }
+        }
+      }
+    },
+    "profile.reader.summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plain words and an overview first. Every detail is still one click away."
+          }
+        }
+      }
+    },
+    "profile.seal.alwaysUse %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always Use %@"
+          }
+        }
+      }
+    },
+    "profile.seal.changeProfile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Profile…"
+          }
+        }
+      }
+    },
+    "profile.seal.reason.developer %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shown as %@, picked for you because you use Plumb as a developer. Change it here, or in Settings › General."
+          }
+        }
+      }
+    },
+    "profile.seal.reason.reader %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shown as %@, picked for you because you use Plumb as a reader. Change it here, or in Settings › General."
+          }
+        }
+      }
+    },
+    "profile.seal.spoken %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chosen by your profile, %@"
+          }
+        }
+      }
+    },
+    "profile.settings.changes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What this changes"
+          }
+        }
+      }
+    },
+    "profile.settings.changes.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing follows your profile yet. Not built yet: the folder page (Overview or Files) is the first to use it."
+          }
+        }
+      }
+    },
+    "profile.settings.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your profile only sets defaults. Every view stays one click away, and a choice you make in a window is kept."
+          }
+        }
+      }
+    },
+    "profile.settings.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How you use Plumb"
+          }
+        }
+      }
+    },
+    "profile.wording.pageNames.title": {
+      "comment": "Settings > General, What this changes: the sidebar, window titles and breadcrumb names.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Names of pages"
+          }
+        }
+      }
+    },
+    "profile.wording.pageNames.plain": {
+      "comment": "Settings > General: the reader profile's page names.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyday words (Things to check)"
+          }
+        }
+      }
+    },
+    "profile.wording.pageNames.technical": {
+      "comment": "Settings > General: the developer profile's page names.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technical terms (Findings)"
+          }
+        }
+      }
+    },
+    "profile.wording.documentLocation.title": {
+      "comment": "Settings > General, What this changes: how a document's place shows at the top of the reading page.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where a document is"
+          }
+        }
+      }
+    },
+    "profile.wording.documentLocation.plain": {
+      "comment": "Settings > General: the reader profile's document location.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The folder, in words"
+          }
+        }
+      }
+    },
+    "profile.wording.documentLocation.technical": {
+      "comment": "Settings > General: the developer profile's document location.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The full path and branch"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

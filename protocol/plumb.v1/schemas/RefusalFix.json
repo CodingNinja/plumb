@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefusalFix.json",
+  "title": "RefusalFix",
+  "description": "One suggested next step. Nothing is applied: the app copies the text, opens the source or asks the person to record a refutation.",
+  "type": "object",
+  "properties": {
+    "kind": {"type": "string", "description": "An open string: correct_agent (text to give the agent), open_source (go to the source and change it) or record_refutation (record that the premise is not true)."},
+    "text": {"type": "string", "description": "For correct_agent: the correction to paste to the agent."},
+    "path": {"type": "string", "description": "For open_source: the document to open."},
+    "line": {"type": "integer", "minimum": 1, "description": "For open_source: the line to open at."},
+    "refutation": {"$ref": "RefutationPrefill.json", "description": "For record_refutation: the statement to record as refuted."}
+  },
+  "required": ["kind"]
+}

@@ -1,0 +1,20 @@
+---
+// The site footer (BRIEF 8.1): the requirement line, the links, the legal line. Quiet: web-small, secondary.
+import { site } from "../../copy/site.ts";
+import { resolveHref } from "../../lib/github.ts";
+
+interface Props {
+  path: string;
+}
+const { path } = Astro.props;
+const f = site.footer;
+---
+<footer class="site-footer">
+  <div class="site-width site-footer__inner">
+    <p>{f.line}</p>
+    <nav aria-label={f.navLabel}>
+      <ul>{f.links.map((l) => <li><a href={resolveHref(l.href)} aria-current={path === l.href ? "page" : undefined}>{l.label}</a></li>)}</ul>
+    </nav>
+    <p class="site-footer__legal">{f.legal}</p>
+  </div>
+</footer>

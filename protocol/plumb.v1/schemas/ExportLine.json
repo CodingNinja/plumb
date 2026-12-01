@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ExportLine.json",
+  "title": "ExportLine",
+  "description": "One line of the annotations export preview.",
+  "type": "object",
+  "properties": {
+    "op": {
+      "$ref": "ExportLineOp.json",
+      "description": "Added, removed or unchanged."
+    },
+    "text": {
+      "type": "string",
+      "description": "The line without its newline."
+    }
+  },
+  "required": [
+    "op",
+    "text"
+  ]
+}

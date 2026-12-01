@@ -1,0 +1,21 @@
+# m3a-23: the Markdown converter to the render tree (choices the spec leaves open)
+
+**Context.** `render.Build` turns `parse.Result` into `gen.RenderPage` (decisions/m6a-01-render-tree.md fixes the shape, units, id rules and paging). Several details were not fixed by the spec or that decision.
+
+**Decision.**
+- **API.** `Build(ctx, *parse.Result, *Options) (*gen.RenderPage, error)`. The catalogue has no `RenderDocument`; `RenderPage` is the document type. Build returns the whole document as one page (`total_blocks` = all top-level blocks, no `next_cursor`); cutting pages by the 400/2000/768 KiB rules is the op's job. `Options.Resolve func(*doc.Link) gen.LinkResolution` is required (Build fails with `ErrNoResolver`); it gets the parser's own record (matched by original byte range and link kind), so the resolver sees exactly what M3b indexes. `Highlighter` nil means no highlights (render plain).
+- **Block ids.** `"b" + hex(sha256(parent id, kind, section path, normalised block source)[:8])`, plus `-n` for the n-th identical sibling. Hashing the source (not only kind and path, as m6a-01 suggests) keeps every other block's id when one block is edited (tested). Ids are equal for LF, CRLF, BOM and UTF-16 bytes of the same text (tested). List items are not blocks; their children use `<list id>/<item index>` as parent.
+- **Section path** comes from `Tree.SectionAt` and `doc.Sections` (top-level headings only): a heading's own path ends with its own title, like the demo converter.
+- **Empty heading** (`#` alone) has no slug, but the schema requires `anchor`: it gets its block id, and no entry in `anchors`.
+- **Anchors** land on the heading for heading and `{#id}` anchors, on the innermost block holding the tag for `<a name|id>`. At most 5000 (schema), at most 200 properties.
+- **Inline HTML.** `<br>` and paired `<kbd>/<sup>/<sub>` are `html_inline`; paired `<a href>` is a link and `<img src>` an image (APP_DESIGN §10.3 lists both in the safe subset; the schema says link and image may be HTML). `<a name|id>` without href is transparent: its text is shown, the tags are not. An unpaired tag, a comment, or any other tag is `html_raw`. HTML blocks other than `<details>` are `html_raw`, including ones that hold an `<img>` (follow-up below).
+- **Details.** A `<details>` HTML block takes the sibling blocks up to the block holding the matching `</details>` (nested ones counted); unclosed, it runs to the end of its container, as browsers do. The summary is its text with tags removed and references decoded. Body text inside the opening or closing HTML block becomes a paragraph (no tags) or `html_raw`.
+- **Callouts.** `[!TYPE]` on the first line of a quote's first paragraph. GitHub source only for the five GitHub types written without `+`/`-` and without a title; anything else is Obsidian. Kinds: the five names (any case), plus Obsidian aliases info→note, hint→tip, attention→warning, danger and error→caution; others `other`.
+- **Numeric cells**: one text run matching an optional sign, optional currency symbol ($ € £ ¥), digits with optional `,` thousands groups, optional decimals, optional `%`.
+- **Text.** Adjacent text nodes are merged into one run, then split around the parser's prose path mentions (`mention` inlines). Escapes and entities are decoded the way goldmark's HTML writer does. Soft and hard breaks cover the trailing spaces or backslash and the line ending. Code text keeps every line's newline (schema); a mermaid block's `diagram_key` is the sha256 hex of that source.
+- **Frontmatter error line.** The parser keeps only the message. A YAML message `yaml: [N:col]` gives file line fence+N; otherwise the opening fence's line.
+- **Not rendered:** link reference definitions (GitHub shows nothing), footnote definitions goldmark drops because nothing refers to them, and everything after the cut of a partial parse.
+
+**Why.** Each choice is the smallest one that fits the schema and §10.3 without making clients detect anything themselves; the source in the id hash buys stable overlays across edits at no extra cost.
+
+**Revisit if** M6b needs per-page ids that survive across content_oids, READMEs with `<p align=center><img></p>` should show the image (then parse HTML blocks for img), or the reader needs block-level paging inside a very long list.

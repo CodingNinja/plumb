@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingsSchemaResult.json",
+  "title": "SettingsSchemaResult",
+  "description": "settings.schema: every key.",
+  "type": "object",
+  "properties": {
+    "keys": {
+      "type": "array",
+      "items": {
+        "$ref": "SettingKey.json"
+      },
+      "description": "Every key, in display order."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness (AM1 5.4). Settings are not indexed state: snapshot_id names the settings revision, generation is 0 and stale is false."
+    }
+  },
+  "required": [
+    "keys",
+    "_meta"
+  ]
+}

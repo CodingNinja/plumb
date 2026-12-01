@@ -1,0 +1,226 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "sre.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review an Agent Session"
+          }
+        }
+      }
+    },
+    "sre.intro.list": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a recent Claude Code session. Plumb shows what the agent had read when it made each decision, and helps you fix what misled it."
+          }
+        }
+      }
+    },
+    "sre.intro.choose": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a Claude Code session file (it ends in .jsonl), or drop one on this window. Plumb shows what the agent had read when it made each decision."
+          }
+        }
+      }
+    },
+    "sre.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking for recent sessions…"
+          }
+        }
+      }
+    },
+    "sre.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb isn't looking for recent sessions on this Mac. To list them here, turn on “Find recent Claude Code sessions” in Settings › Repositories."
+          }
+        }
+      }
+    },
+    "sre.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No recent Claude Code sessions were found for this repository. Choose a session file yourself."
+          }
+        }
+      }
+    },
+    "sre.notFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't find the file for that session on this Mac. Choose it yourself, or pick another one."
+          }
+        }
+      }
+    },
+    "sre.row.reviewed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviewed before"
+          }
+        }
+      }
+    },
+    "sre.row.reviewed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb already has this session. Opening it again shows the same review."
+          }
+        }
+      }
+    },
+    "sre.row.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review this session. Its file is %@."
+          }
+        }
+      }
+    },
+    "sre.choose": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose File…"
+          }
+        }
+      }
+    },
+    "sre.choose.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a Claude Code session file from your Mac. It ends in .jsonl."
+          }
+        }
+      }
+    },
+    "sre.panel.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a Claude Code session file"
+          }
+        }
+      }
+    },
+    "sre.panel.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review"
+          }
+        }
+      }
+    },
+    "sre.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "sre.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "sre.close.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closes the review and goes back to the repository."
+          }
+        }
+      }
+    },
+    "sre.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "sre.drop.needsRepo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a repository first, then drop the session file."
+          }
+        }
+      }
+    },
+    "sre.drop.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop to review this agent session"
+          }
+        }
+      }
+    }
+  }
+}

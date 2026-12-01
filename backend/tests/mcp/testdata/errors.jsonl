@@ -1,0 +1,11 @@
+-> {"id":1,"jsonrpc":"2.0","method":"initialize","params":{"capabilities":{},"clientInfo":{"name":"m8a-acceptance","version":"1"},"protocolVersion":"2025-06-18"}}
+<- {"id":1,"jsonrpc":"2.0","result":{"capabilities":{"logging":{},"tools":{"listChanged":true}},"protocolVersion":"2025-06-18","serverInfo":{"name":"plumb-mcp","version":"dev"}}}
+-> {"jsonrpc":"2.0","method":"notifications/initialized"}
+-> {"id":2,"jsonrpc":"2.0","method":"tools/call","params":{"arguments":{"doc":"d_aaaaaaaaaaaaaaaaaaaa"},"name":"get_document"}}
+<- {"id":2,"jsonrpc":"2.0","result":{"content":[{"text":"not_found: not found","type":"text"}],"isError":true}}
+-> {"id":3,"jsonrpc":"2.0","method":"tools/call","params":{"arguments":{"path":"docs/nope.md"},"name":"get_document"}}
+<- {"id":3,"jsonrpc":"2.0","result":{"content":[{"text":"not_found: not found","type":"text"}],"isError":true}}
+-> {"id":4,"jsonrpc":"2.0","method":"tools/call","params":{"arguments":{"part":"section","path":"docs/decisions/0004-store-trip-logs-in-sqlite.md","section":"nope"},"name":"get_document"}}
+<- {"id":4,"jsonrpc":"2.0","result":{"content":[{"text":"anchor_not_found: no section with anchor \"nope\"; nearest anchors: context, decision, consequences, adr-0004-store-trip-logs-in-sqlite","type":"text"}],"isError":true}}
+-> {"id":5,"jsonrpc":"2.0","method":"tools/call","params":{"arguments":{"query":"storage","repo_path":"<ROOT>/elsewhere"},"name":"search"}}
+<- {"id":5,"jsonrpc":"2.0","result":{"content":[{"text":"repo_not_registered: This repository isn't in Plumb. Open Plumb › Add Repository, or run `plumb add .`.","type":"text"}],"isError":true}}

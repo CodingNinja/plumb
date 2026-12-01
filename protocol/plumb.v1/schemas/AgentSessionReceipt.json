@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentSessionReceipt.json",
+  "title": "AgentSessionReceipt",
+  "description": "What one hooked agent session did, from the hook spool (APP_DESIGN 12.8). Paths are repository-relative. A session whose hooks stopped reporting without a SessionEnd stays live until the daemon marks it ended after a quiet hour. Receipt fields after impact_checked (detection to gate) are additive (as-01); old clients ignore them, and docs_written stays for them.",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The agent's own session id."
+    },
+    "repo_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Repository the session worked in."
+    },
+    "agent": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Agent name, for example claude-code."
+    },
+    "branch": {
+      "type": "string",
+      "description": "Branch checked out when the session started; absent when detached or unknown."
+    },
+    "worktree": {
+      "type": "string",
+      "description": "Absolute path of the worktree the session ran in."
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Start (UTC)."
+    },
+    "ended_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "End (UTC); absent while live."
+    },
+    "live": {
+      "type": "boolean",
+      "description": "True until the session ends."
+    },
+    "head_before": {
+      "type": "string",
+      "description": "HEAD commit when the session started; absent when unknown."
+    },
+    "head_after": {
+      "type": "string",
+      "description": "HEAD commit when it ended; absent while live or unknown."
+    },
+    "files_read_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Files the agent read."
+    },
+    "files_written_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Files the agent wrote or edited."
+    },
+    "files_read": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Files read, repository-relative, at most 50 (the count has the total)."
+    },
+    "files_written": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Files written or edited, repository-relative, at most 50."
+    },
+    "docs_read": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Documents (Markdown and similar) the agent read, at most 50."
+    },
+    "docs_written": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Documents the agent wrote or edited, at most 50."
+    },
+    "docs_to_update": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "description": "Documents the written source files affect that the session did not update, strongest first, at most 10. Meaningful only when impact_checked."
+    },
+    "mcp_tools": {
+      "type": "array",
+      "maxItems": 50,
+      "description": "MCP tools the agent called, most used first (tool names only, never their input). Absent when none were seen.",
+      "items": {
+        "$ref": "AgentMcpToolUse.json"
+      }
+    },
+    "git_check": {
+      "$ref": "AgentGitCheck.json",
+      "description": "What the agent reported writing compared with what its commits changed (HEAD before to HEAD after). Present for an ended session whose two HEADs are known."
+    },
+    "impact_checked": {
+      "type": "boolean",
+      "description": "True when docs_to_update was worked out from the index; false when it could not be (index not ready, repository not indexed), which is not the same as nothing to update."
+    },
+    "detection": {
+      "$ref": "AgentDetection.json",
+      "description": "How Plumb knows the session happened. Absent from older daemons."
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "How sure Plumb is that an agent did this: 1 for hooked, 0.8 for mcp, the combined signal weights for inferred (APP_DESIGN 12.8)."
+    },
+    "detection_reason": {
+      "type": "string",
+      "description": "Why Plumb thinks an agent did this, in plain words, for example \"Commit says Co-Authored-By: Claude\"."
+    },
+    "docs_created": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Documents the session created, at most 50 (from its writes and git).",
+      "maxItems": 50
+    },
+    "docs_updated": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Documents the session changed, at most 50.",
+      "maxItems": 50
+    },
+    "docs_deleted": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Documents the session deleted, at most 50.",
+      "maxItems": 50
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Notes the agent left for itself rather than for people (for example *_SUMMARY.md, IMPLEMENTATION_*.md), at most 50; also listed in docs_created.",
+      "maxItems": 50
+    },
+    "docs_read_with_findings": {
+      "type": "array",
+      "items": {
+        "$ref": "AgentDocReadFinding.json"
+      },
+      "description": "Documents the agent read while they had open findings, at most 50.",
+      "maxItems": 50
+    },
+    "consulted_context": {
+      "type": "boolean",
+      "description": "The agent called get_context or check_prior_decisions before working. Only hooked and mcp sessions can show it; for inferred ones it is always false."
+    },
+    "submissions": {
+      "type": "array",
+      "items": {
+        "$ref": "AgentSubmission.json"
+      },
+      "description": "Proposals the agent sent for review in this session (report_session, propose_change, register_decision …), at most 50.",
+      "maxItems": 50
+    },
+    "could_not_verify": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "What Plumb or the agent's own report could not confirm, in plain words, at most 50 (\"Agent said it updated TRIM.md; TRIM.md unchanged\").",
+      "maxItems": 50
+    },
+    "gate": {
+      "$ref": "DocGate.json",
+      "description": "The documentation gate for the session's changes; absent while the session is live."
+    }
+  },
+  "required": [
+    "session_id",
+    "repo_id",
+    "agent",
+    "started_at",
+    "live",
+    "files_read_count",
+    "files_written_count",
+    "files_read",
+    "files_written",
+    "docs_read",
+    "docs_written",
+    "docs_to_update",
+    "impact_checked"
+  ]
+}

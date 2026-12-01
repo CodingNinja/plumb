@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReadProblem.json",
+  "title": "ReadProblem",
+  "description": "A problem reading the document's content.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "ReadProblemKind.json"},
+    "shown_from_commit": {"type": "string", "description": "The commit whose version is shown instead."},
+    "message_key": {"type": "string", "minLength": 1, "description": "Localisation key of the message."}
+  },
+  "required": ["kind", "message_key"]
+}

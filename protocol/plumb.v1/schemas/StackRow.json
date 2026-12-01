@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/StackRow.json",
+  "title": "StackRow",
+  "description": "One row of the Agent Context stacks list (APP_DESIGN 4.5.8): what one agent reads when it works in one folder.",
+  "type": "object",
+  "properties": {
+    "agent": {"type": "string", "description": "The agent.", "minLength": 1},
+    "directory": {"type": "string", "description": "The folder; empty for the repository root."},
+    "tokens_est": {"type": "integer", "minimum": 0, "description": "Estimated size of the whole stack in tokens."},
+    "entries": {"type": "array", "items": {"$ref": "StackEntry.json"}, "description": "The instruction files, in the order the agent reads them."}
+  },
+  "required": ["agent", "directory", "tokens_est", "entries"]
+}

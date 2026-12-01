@@ -1,0 +1,299 @@
+{
+  "language": "csharp",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.cs::App.Frames.Decoder",
+      "name": "Decoder",
+      "qualified_name": "App.Frames.Decoder",
+      "kind": "class",
+      "container": "App.Frames",
+      "range": {
+        "start_byte": 86,
+        "end_byte": 658,
+        "start_line": 6,
+        "end_line": 30,
+        "col": 5
+      },
+      "signature": "public class Decoder : IDisposable",
+      "signature_hash": "22d1add86366f17a34e3b528f5ac5014c0039d58d6f2301eb51ea53de87c1465",
+      "body_hash": "34f746fa5d4fe7542d7813c1b2cbdecd15bb2310ce088cb8c7f9853cff60cd00",
+      "doc_comment": "<summary>A frame decoder.</summary>",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.Max",
+      "name": "Max",
+      "qualified_name": "App.Frames.Decoder.Max",
+      "kind": "const",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 135,
+        "end_byte": 160,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 9
+      },
+      "signature": "public const int Max = 8",
+      "signature_hash": "e5de7bb4a5e0952912926f94964e35eeabf9cebaac0915a4d3e1776191d9449b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.depth",
+      "name": "depth",
+      "qualified_name": "App.Frames.Decoder.depth",
+      "kind": "field",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 169,
+        "end_byte": 196,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 9
+      },
+      "signature": "private readonly int depth",
+      "signature_hash": "03ebd574210a6c16372bd3171fb5014f5019b6011e5f941aaee9add8dc72fda0",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.Name",
+      "name": "Name",
+      "qualified_name": "App.Frames.Decoder.Name",
+      "kind": "field",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 205,
+        "end_byte": 237,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 9
+      },
+      "signature": "public string Name",
+      "signature_hash": "371cfe7dd1349933dbbd20788637161f37d5c7aa8a2339c48f1189644a9e22f5",
+      "body_hash": "8588d4578d31f942c120b462af2a38202c368fc9e3aa14b6c953eb826f358135",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.Decoder",
+      "name": "Decoder",
+      "qualified_name": "App.Frames.Decoder.Decoder",
+      "kind": "method",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 247,
+        "end_byte": 324,
+        "start_line": 12,
+        "end_line": 15,
+        "col": 9
+      },
+      "signature": "public Decoder(int depth)",
+      "signature_hash": "238a055686433ba014191bd9c876bbaf99a1c5bd2c48810ea76a4403121620be",
+      "body_hash": "8eb1f122d1aaf4b643a5352ea803cb84163f868e97db952c1c8075883bc4b00b",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.Decode",
+      "name": "Decode",
+      "qualified_name": "App.Frames.Decoder.Decode",
+      "kind": "method",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 380,
+        "end_byte": 504,
+        "start_line": 18,
+        "end_line": 22,
+        "col": 9
+      },
+      "signature": "public Frame Decode(byte[] bytes, int off = 0)",
+      "signature_hash": "f23d8a632ed19c3f68f1c2945023bbe0e3df202094aa5ef21e307e99a01e07bf",
+      "body_hash": "29f6a2895e6920f84b9c1c4d1751349b862333c1c13b554092bf888510933d65",
+      "doc_comment": "<summary>Decodes bytes.</summary>",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.Size",
+      "name": "Size",
+      "qualified_name": "App.Frames.Decoder.Size",
+      "kind": "field",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 514,
+        "end_byte": 539,
+        "start_line": 24,
+        "end_line": 24,
+        "col": 9
+      },
+      "signature": "public int Size",
+      "signature_hash": "50fd5ea1bed80984ce6d79f27b03bdf5276f15ad3fa88a53352aeda636ef71ce",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.DecodesShort",
+      "name": "DecodesShort",
+      "qualified_name": "App.Frames.Decoder.DecodesShort",
+      "kind": "test",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 564,
+        "end_byte": 594,
+        "start_line": 27,
+        "end_line": 27,
+        "col": 9
+      },
+      "signature": "public void DecodesShort()",
+      "signature_hash": "9d3aa1467f773f7813279e5e0c4a1ad3b8bb0cb046d5296522d92ffe774706df",
+      "body_hash": "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Decoder.RunAsync",
+      "name": "RunAsync",
+      "qualified_name": "App.Frames.Decoder.RunAsync",
+      "kind": "method",
+      "container": "App.Frames.Decoder",
+      "range": {
+        "start_byte": 604,
+        "end_byte": 652,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 9
+      },
+      "signature": "static async Task<int> RunAsync<T>(T item)",
+      "signature_hash": "0f4a98f06ad171609550391d7698d39e78d03b5510e07b5cd07a69653938c307",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.cs::App.Frames.ISource",
+      "name": "ISource",
+      "qualified_name": "App.Frames.ISource",
+      "kind": "interface",
+      "container": "App.Frames",
+      "range": {
+        "start_byte": 664,
+        "end_byte": 722,
+        "start_line": 32,
+        "end_line": 35,
+        "col": 5
+      },
+      "signature": "public interface ISource",
+      "signature_hash": "a06ae8f357835c70e26f3793f7e93d3005d4d23cab7a97e3963528592a627c2c",
+      "body_hash": "54a7b0f03f2836691ab8d73cb8afbf723ba4b854315248d4ea8bc9e71c3d8d43",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.ISource.Next",
+      "name": "Next",
+      "qualified_name": "App.Frames.ISource.Next",
+      "kind": "method",
+      "container": "App.Frames.ISource",
+      "range": {
+        "start_byte": 703,
+        "end_byte": 716,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 9
+      },
+      "signature": "Frame Next()",
+      "signature_hash": "ccd38aa2d48fd3b077de01a3cb11e73c0ddc29644d0b19852d0af63a66a652a2",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Mode",
+      "name": "Mode",
+      "qualified_name": "App.Frames.Mode",
+      "kind": "enum",
+      "container": "App.Frames",
+      "range": {
+        "start_byte": 728,
+        "end_byte": 759,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 5
+      },
+      "signature": "public enum Mode",
+      "signature_hash": "82501f7e2d3362a96abd681f9b9d819cfc269da0ad0ca018ee79c6826896bb2b",
+      "body_hash": "7ab3ed9cb692990a440991638303bc0547e42a3f930c25eda26acc666a8fbbd6",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Pair",
+      "name": "Pair",
+      "qualified_name": "App.Frames.Pair",
+      "kind": "class",
+      "container": "App.Frames",
+      "range": {
+        "start_byte": 765,
+        "end_byte": 798,
+        "start_line": 39,
+        "end_line": 39,
+        "col": 5
+      },
+      "signature": "public record Pair(int A, int B)",
+      "signature_hash": "62287d13f92b2113ed13807c36e66a8a370b90dba9a0416e03b32d3bb49c3cfc",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cs::App.Frames.Point",
+      "name": "Point",
+      "qualified_name": "App.Frames.Point",
+      "kind": "struct",
+      "container": "App.Frames",
+      "range": {
+        "start_byte": 804,
+        "end_byte": 841,
+        "start_line": 41,
+        "end_line": 41,
+        "col": 5
+      },
+      "signature": "public struct Point",
+      "signature_hash": "c5df13ec0cbe5719226f82ec9527a42d1868476bd047bd035c48668fc62f5a15",
+      "body_hash": "b6112a2b411b22c3653aaa4e55ae84914daf05344efb2bebbad08cba9c16f0a8",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "<summary>A frame decoder.</summary>",
+      "range": {
+        "start_byte": 42,
+        "end_byte": 81,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 5
+      },
+      "documents": "App.Frames.Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "<summary>Decodes bytes.</summary>",
+      "range": {
+        "start_byte": 334,
+        "end_byte": 371,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 9
+      },
+      "documents": "App.Frames.Decoder.Decode"
+    }
+  ]
+}

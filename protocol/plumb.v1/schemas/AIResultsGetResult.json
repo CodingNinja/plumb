@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIResultsGetResult.json",
+  "title": "AIResultsGetResult",
+  "description": "Result of ai.results.get. Empty results are normal: AI is optional and every screen works without it.",
+  "type": "object",
+  "properties": {
+    "ai": {
+      "$ref": "AIAvailability.json",
+      "description": "Whether AI answers can appear."
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "$ref": "AISubjectResult.json"
+      },
+      "description": "One per task and audience."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the repository the results are about."
+    }
+  },
+  "required": [
+    "ai",
+    "results",
+    "_meta"
+  ]
+}

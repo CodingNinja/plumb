@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderCode.json",
+  "title": "RenderCode",
+  "description": "A fenced or indented code block.",
+  "type": "object",
+  "properties": {
+    "language": {"type": "string", "description": "Language from the info string, lower case; empty when none or unknown."},
+    "info": {"type": "string", "description": "The whole info string as written."},
+    "text": {"type": "string", "description": "The code, without the fences; lines end in newline."},
+    "highlights": {"type": "array", "items": {"$ref": "CodeHighlight.json"}, "description": "Token spans in order, not overlapping; absent when not highlighted (render plain)."}
+  },
+  "required": ["language", "info", "text"]
+}

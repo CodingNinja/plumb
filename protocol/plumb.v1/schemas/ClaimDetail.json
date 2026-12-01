@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClaimDetail.json",
+  "title": "ClaimDetail",
+  "description": "The evidence card of a claim.",
+  "type": "object",
+  "properties": {
+    "claim_id": {"type": "string", "minLength": 1, "description": "The claim."},
+    "doc_uid": {"type": "string", "minLength": 1, "description": "Its document."},
+    "block_id": {"type": "string", "minLength": 1, "description": "Its block."},
+    "range": {"$ref": "SourceRange.json"},
+    "text": {"type": "string", "minLength": 1, "description": "The claim text."},
+    "status": {"$ref": "ClaimStatus.json"},
+    "strength": {"$ref": "AssertionStrength.json"},
+    "hedge": {"type": "string", "description": "The hedge cue, when hedged."},
+    "supported_by": {"type": "array", "items": {"$ref": "EvidenceRef.json"}, "maxItems": 20, "description": "SUPPORTED BY chips."},
+    "what_changed": {"type": "array", "items": {"$ref": "ChangeFact.json"}, "maxItems": 20, "description": "WHAT CHANGED facts."},
+    "changed_hunks": {"type": "array", "items": {"$ref": "DiffHunk.json"}, "maxItems": 10, "description": "The hunks behind what_changed."},
+    "ai_read": {"$ref": "HypothesisLine.json", "description": "AI READ."},
+    "finding_id": {"type": "string", "description": "The finding the actions judge."},
+    "actions": {"type": "array", "items": {"$ref": "ClaimActionMapping.json"}, "description": "Actions and the states they set."},
+    "refutation_prefill": {"$ref": "RefutationPrefill.json"},
+    "refutation": {"$ref": "RefutationInfo.json", "description": "Set when refuted."},
+    "epistemic_label": {"$ref": "EpistemicLabel.json"},
+    "last_verified": {"$ref": "VerificationStamp.json"},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["claim_id", "doc_uid", "block_id", "range", "text", "status", "strength", "supported_by", "what_changed", "changed_hunks", "actions", "refutation_prefill", "_meta"]
+}

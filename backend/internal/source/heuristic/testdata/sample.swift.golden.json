@@ -1,0 +1,330 @@
+{
+  "language": "swift",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.swift::CanFrame",
+      "name": "CanFrame",
+      "qualified_name": "CanFrame",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 57,
+        "end_byte": 591,
+        "start_line": 4,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "public struct CanFrame: Equatable",
+      "signature_hash": "0144ef45bd096b5f78b33dd50089d4e5b7d1b73c568ec5b05be157c31dd7148b",
+      "body_hash": "064409a000e1703975004810c1046a9fc03b46e8ace3a661c6f450a3d0847b21",
+      "doc_comment": "A CAN frame as read from the bus.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::CanFrame.id",
+      "name": "id",
+      "qualified_name": "CanFrame.id",
+      "kind": "field",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 97,
+        "end_byte": 118,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 5
+      },
+      "signature": "public let id: UInt32",
+      "signature_hash": "77f8a00bcabe63b94ac2cc45ad5020db7a1d4275f775a2daf334de3a68c48e1b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::CanFrame.payload",
+      "name": "payload",
+      "qualified_name": "CanFrame.payload",
+      "kind": "field",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 123,
+        "end_byte": 148,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 5
+      },
+      "signature": "var payload: [UInt8] = []",
+      "signature_hash": "57e42eed275176985ace72d01923f0ff9de287af554ad73983079822e62ba384",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::CanFrame.decode#e7bfdedb",
+      "name": "decode",
+      "qualified_name": "CanFrame.decode",
+      "kind": "method",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 194,
+        "end_byte": 399,
+        "start_line": 9,
+        "end_line": 14,
+        "col": 5
+      },
+      "signature": "public static func decode(_ bytes: [UInt8]) -> CanFrame?",
+      "signature_hash": "e7bfdedbcc65828a171aeb7dbe5c7d8c64def08f18613c603c55893bb925540b",
+      "body_hash": "e9d227e8e863ccd91a6b5b0f4122108df677a4e3d1ca9d73258487327523418b",
+      "doc_comment": "Decodes a frame from raw bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::CanFrame.decode#47f96c7d",
+      "name": "decode",
+      "qualified_name": "CanFrame.decode",
+      "kind": "method",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 405,
+        "end_byte": 549,
+        "start_line": 16,
+        "end_line": 19,
+        "col": 5
+      },
+      "signature": "func decode(_ text: String, strict: Bool) throws -> CanFrame",
+      "signature_hash": "47f96c7db9f993327bcf3c03e82e1d323d9691ee522f7a2f07f163a7f8624431",
+      "body_hash": "0f56bcf40031969520ab0ed3b44cbcdff7142ac471db8595d67b8116cbef3f6e",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::CanFrame.init",
+      "name": "init",
+      "qualified_name": "CanFrame.init",
+      "kind": "method",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 555,
+        "end_byte": 589,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 5
+      },
+      "signature": "init?(id: UInt32)",
+      "signature_hash": "716a0ad16124a53dd7b58ab837267409d31ad05233dd3a802f922836c3ae8c65",
+      "body_hash": "5c2a38da225939b5ac122101fa162e58100c0431e7c180ea36f1584707d7628f",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Transport",
+      "name": "Transport",
+      "qualified_name": "Transport",
+      "kind": "protocol",
+      "container": "",
+      "range": {
+        "start_byte": 593,
+        "end_byte": 690,
+        "start_line": 24,
+        "end_line": 27,
+        "col": 1
+      },
+      "signature": "protocol Transport",
+      "signature_hash": "022a07e814e0c3781ec57af6d9ecd4e49f2823ed2b08de84eaf9ae92361df4e1",
+      "body_hash": "1c3c5fdea23e38feaeacaba94b276b9b6f246f346b821a1d86f4ced0122deda2",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Transport.send",
+      "name": "send",
+      "qualified_name": "Transport.send",
+      "kind": "method",
+      "container": "Transport",
+      "range": {
+        "start_byte": 618,
+        "end_byte": 659,
+        "start_line": 25,
+        "end_line": 25,
+        "col": 5
+      },
+      "signature": "func send(_ frame: CanFrame) async throws",
+      "signature_hash": "f650dedeb51015e9624b56ed95092603ab696c237fb892a964dce7d4a75bb80b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::Transport.isOpen",
+      "name": "isOpen",
+      "qualified_name": "Transport.isOpen",
+      "kind": "field",
+      "container": "Transport",
+      "range": {
+        "start_byte": 664,
+        "end_byte": 688,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 5
+      },
+      "signature": "var isOpen: Bool { get }",
+      "signature_hash": "76a404edb4acde99a5d4659814cfc064108f1f6bc2fca58aa7dcbadc74291c29",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::CanFrame.description",
+      "name": "description",
+      "qualified_name": "CanFrame.description",
+      "kind": "field",
+      "container": "CanFrame",
+      "range": {
+        "start_byte": 742,
+        "end_byte": 783,
+        "start_line": 30,
+        "end_line": 30,
+        "col": 5
+      },
+      "signature": "var description: String { \"frame \\(id)\" }",
+      "signature_hash": "1a6e35a1d4e61385c16bc29a52211ebba727056ded57c8e890cc4dca67af1af1",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 787,
+        "end_byte": 816,
+        "start_line": 33,
+        "end_line": 33,
+        "col": 1
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "39d5bb84d4519ff91308628a684b32a1ae6ce0acbd5d78e2dd9431ff9d29d5d5",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Handler",
+      "name": "Handler",
+      "qualified_name": "Handler",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 818,
+        "end_byte": 856,
+        "start_line": 35,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "typealias Handler = (CanFrame) -> Void",
+      "signature_hash": "458dfae0e2017f756443028efdaf8a7eb882e213dbe7e726602c12f7b6f8d1a0",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::defaultTimeout",
+      "name": "defaultTimeout",
+      "qualified_name": "defaultTimeout",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 857,
+        "end_byte": 880,
+        "start_line": 36,
+        "end_line": 36,
+        "col": 1
+      },
+      "signature": "let defaultTimeout = 30",
+      "signature_hash": "c876636330cb6de1871d1e5316da65588dba4e7877de0908103e6285e6640012",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::FrameTests",
+      "name": "FrameTests",
+      "qualified_name": "FrameTests",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 882,
+        "end_byte": 945,
+        "start_line": 38,
+        "end_line": 40,
+        "col": 1
+      },
+      "signature": "final class FrameTests",
+      "signature_hash": "fea7218b654de761028d10260742d2473638ac25c1f7a1febb490c4169145f56",
+      "body_hash": "ec8fc772f99880324e1efd7f0ea9614cbd82aa0a7d1e4034edd7aba32f455fae",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::FrameTests.testDecodeRejectsShort",
+      "name": "testDecodeRejectsShort",
+      "qualified_name": "FrameTests.testDecodeRejectsShort",
+      "kind": "test",
+      "container": "FrameTests",
+      "range": {
+        "start_byte": 911,
+        "end_byte": 943,
+        "start_line": 39,
+        "end_line": 39,
+        "col": 5
+      },
+      "signature": "func testDecodeRejectsShort()",
+      "signature_hash": "576c9c388ef9943aced90558bad9f7c336a21395a1ba520781bbc437c8d89a0e",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A CAN frame as read from the bus.",
+      "range": {
+        "start_byte": 19,
+        "end_byte": 56,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "CanFrame"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes a frame from raw bytes.",
+      "range": {
+        "start_byte": 154,
+        "end_byte": 189,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 5
+      },
+      "documents": "CanFrame.decode"
+    },
+    {
+      "kind": "line",
+      "text": "braces in comments { do not count",
+      "range": {
+        "start_byte": 476,
+        "end_byte": 512,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 9
+      },
+      "documents": ""
+    }
+  ]
+}

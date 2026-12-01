@@ -1,0 +1,36 @@
+{
+  "freshness": {
+    "score": null,
+    "band": "exempt",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "182a1c3",
+      "date": "2025-10-11",
+      "age_days": 385.2
+    },
+    "reason": "lifecycle superseded",
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)"
+    ],
+    "validity": {
+      "state": "evidence_broken",
+      "reason": "1 missing direct reference"
+    }
+  },
+  "path": "docs/architecture.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "evidence_broken",
+    "reason": "1 missing direct reference",
+    "missing": [
+      {
+        "kind": "file",
+        "label": "src/gateway/engine_gateway.cpp",
+        "source": "reference",
+        "path": "docs/architecture.md",
+        "line": 7
+      }
+    ]
+  }
+}

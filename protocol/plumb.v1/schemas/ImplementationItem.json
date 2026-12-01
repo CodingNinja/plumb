@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ImplementationItem.json",
+  "title": "ImplementationItem",
+  "description": "One ranked file or symbol of the Thread.",
+  "type": "object",
+  "properties": {
+    "rank": {"type": "integer", "minimum": 1, "description": "Rank, 1 first."},
+    "target_kind": {"$ref": "TargetKind.json"},
+    "path": {"type": "string", "minLength": 1, "description": "File path."},
+    "symbol": {"type": "string", "description": "Symbol."},
+    "tier": {"$ref": "RelationshipTier.json"},
+    "basis": {"$ref": "Basis.json"},
+    "peek": {"$ref": "CodeLines.json", "description": "Peek lines."},
+    "changed_hunks": {"type": "array", "items": {"$ref": "DiffHunk.json"}, "maxItems": 20, "description": "Hunks changed since verified."},
+    "block_ids": {"type": "array", "items": {"type": "string"}, "description": "Blocks that discuss it."},
+    "derivation": {"$ref": "Derivation.json"}
+  },
+  "required": ["rank", "target_kind", "path", "tier", "basis", "changed_hunks", "block_ids"]
+}

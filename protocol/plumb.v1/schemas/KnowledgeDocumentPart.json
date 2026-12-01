@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDocumentPart.json",
+  "title": "KnowledgeDocumentPart",
+  "description": "How much of a document knowledge.getDocument returns (APP_DESIGN 12.2.1).",
+  "type": "string",
+  "enum": ["outline", "section", "full"],
+  "x-enum-descriptions": {
+    "outline": "The heading outline only.",
+    "section": "One section, named by section.",
+    "full": "The whole document, up to max_tokens."
+  }
+}

@@ -1,0 +1,50 @@
+---
+// KnowledgeCard (KnowledgeCard README): a document, decision or idea as an object. Serif title, flat with a hairline,
+// a 2px top rule in the category tint. A card that may be out of date stays calm: only its small mark changes.
+// The props match the sample objects in src/copy: <KnowledgeCard {...card} />.
+import Tile from "./Tile.astro";
+import Mark from "./Mark.astro";
+import Tip from "./Tip.astro";
+import Pill from "./Pill.astro";
+import { healthMark, intentFor, pillVariantFor, type Intent, type PillVariant } from "../../lib/marks.ts";
+
+interface Props {
+  /** The kind, as a word: "Decision", "Architecture", "Guide"… */
+  category: string;
+  /** The tint; defaults from the category word. */
+  intent?: Intent;
+  title: string;
+  summary: string;
+  /** One of the health words. Shown as its mark, with the word as a tooltip and accessible label. */
+  health: string;
+  /** What the health means here and what to do; defaults to the health word. */
+  healthHelp?: string;
+  /** The seal's word ("Verified") and its tooltip; omit for no seal. */
+  verified?: { label: string; help?: string };
+  /** At most three; "Source of truth" is the only filled one. */
+  pills?: readonly { label: string; variant?: PillVariant; help?: string }[];
+  /** One line in plain words: "Decided 14 March · 2 alternatives recorded". */
+  meta: string;
+  headingLevel?: 2 | 3 | 4;
+  /** Lifts on hover. Only for a card that opens something. */
+  interactive?: boolean;
+  class?: string;
+}
+const { category, intent, title, summary, health, healthHelp, verified, pills = [], meta, headingLevel = 3, interactive = false, class: cls } = Astro.props;
+if (pills.length > 3) throw new Error(`KnowledgeCard "${title}" has ${pills.length} pills; at most three.`);
+const tint = intent ?? intentFor(category);
+const H = `h${headingLevel}` as "h2" | "h3" | "h4";
+---
+<article class:list={["pl-card", "pl-card--top-rule", "pl-kcard", interactive && "pl-card--interactive", cls]} style={`--pl-rule:var(--ds-intent-${tint})`}>
+  <div class="pl-kcard__head">
+    <Tile intent={tint} />{category}<span class="pl-spacer"></span>
+    <Tip text={healthHelp ?? health} label={health} align="end"><Mark name={healthMark(health)} size={10} /></Tip>
+    {verified && <Tip text={verified.help ?? verified.label} label={verified.label} align="end"><Mark name="verified" size={12} /></Tip>}
+  </div>
+  <H class="pl-kcard__title">{title}</H>
+  <p class="pl-kcard__summary">{summary}</p>
+  {pills.length > 0 && (
+    <div class="pl-kcard__pills">{pills.map((p) => <Pill variant={p.variant ?? pillVariantFor(p.label)} compact help={p.help}>{p.label}</Pill>)}</div>
+  )}
+  <div class="pl-kcard__meta">{meta}</div>
+</article>

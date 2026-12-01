@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRef.json",
+  "title": "KnowledgeRef",
+  "description": "A short reference to a decision or idea: enough to show a line and open it.",
+  "type": "object",
+  "properties": {
+    "key": {"type": "string", "description": "Its key.", "minLength": 1},
+    "title": {"type": "string", "description": "Title.", "minLength": 1},
+    "status": {"type": "string", "description": "Its status, an open string."},
+    "asked_by_doc_uid": {"type": "string", "description": "For an open question in systems.get: the id of the document that asks it; absent when unknown."},
+    "asked_by_path": {"type": "string", "description": "For an open question in systems.get: the asking document's repository-relative path; absent when unknown."},
+    "raised_at": {"type": "string", "format": "date-time", "description": "For an open question in systems.get: when the asking document first appeared (UTC); absent when unknown."}
+  },
+  "required": ["key", "title", "status"]
+}

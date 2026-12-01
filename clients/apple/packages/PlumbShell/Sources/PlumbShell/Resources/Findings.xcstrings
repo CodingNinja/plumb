@@ -1,0 +1,2132 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "findings.action.copyFix.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies written instructions for fixing this. Paste them into Claude Code or another AI agent."
+          }
+        }
+      }
+    },
+    "findings.action.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in document"
+          }
+        }
+      }
+    },
+    "findings.action.show.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the document at the line this is about."
+          }
+        }
+      }
+    },
+    "findings.archive.clutter %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root clutter: %1$lld Markdown files at the top of the repository; %2$lld left behind by AI agent sessions."
+          }
+        }
+      }
+    },
+    "findings.archive.commit.subject %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive %lld documents nothing uses"
+          }
+        }
+      }
+    },
+    "findings.archive.copyCommands": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy archive commands"
+          }
+        }
+      }
+    },
+    "findings.archive.copyCommands.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies git commands that move the selected documents into docs/_archive. Plumb never moves anything itself."
+          }
+        }
+      }
+    },
+    "findings.archive.copyFix.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies instructions asking an AI agent to archive the selected documents and fix the links that pointed to them."
+          }
+        }
+      }
+    },
+    "findings.archive.counting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counting…"
+          }
+        }
+      }
+    },
+    "findings.archive.kind.duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exact duplicates"
+          }
+        }
+      }
+    },
+    "findings.archive.kind.islands": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isolated groups"
+          }
+        }
+      }
+    },
+    "findings.archive.kind.plans": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished plans"
+          }
+        }
+      }
+    },
+    "findings.archive.kind.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left by AI agent sessions"
+          }
+        }
+      }
+    },
+    "findings.archive.kind.superseded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replaced by a newer document"
+          }
+        }
+      }
+    },
+    "findings.archive.list.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that are safe to archive"
+          }
+        }
+      }
+    },
+    "findings.archive.manySelected %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld document selected"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld documents selected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.archive.manySelected.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the commands to move them, or ask an AI agent to do it."
+          }
+        }
+      }
+    },
+    "findings.archive.markHistorical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark historical in Plumb"
+          }
+        }
+      }
+    },
+    "findings.archive.markHistorical.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb notes that these documents describe the past. AI agents then treat them as history. Nothing in your files changes."
+          }
+        }
+      }
+    },
+    "findings.archive.neverMoves": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb never moves or deletes files. Copy the commands and run them yourself."
+          }
+        }
+      }
+    },
+    "findings.archive.noneSelected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a document to see why it is safe to archive"
+          }
+        }
+      }
+    },
+    "findings.archive.note.duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identical to a document you are keeping."
+          }
+        }
+      }
+    },
+    "findings.archive.note.islands": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that only link to each other. Nothing else links in, so readers and AI agents are unlikely to find them."
+          }
+        }
+      }
+    },
+    "findings.archive.note.plans": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearly every task is done and nobody has touched them for a month."
+          }
+        }
+      }
+    },
+    "findings.archive.note.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes an AI agent session left at the top of the repository. Old, and nothing links to them."
+          }
+        }
+      }
+    },
+    "findings.archive.note.superseded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A newer document is the main one for this topic."
+          }
+        }
+      }
+    },
+    "findings.archive.prompt.intro %lld %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please archive these %1$lld documents by moving each one into %2$@, keeping its folder path. Use git mv so history is kept."
+          }
+        }
+      }
+    },
+    "findings.archive.prompt.outro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After moving them, find every link that pointed to the old locations and update it. Then tell me what you changed."
+          }
+        }
+      }
+    },
+    "findings.archive.selectAll": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select all"
+          }
+        }
+      }
+    },
+    "findings.archive.selectAll.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selects every document in the list."
+          }
+        }
+      }
+    },
+    "findings.archive.selected %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld selected"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld selected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.archive.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safe to archive"
+          }
+        }
+      }
+    },
+    "findings.basis.attested": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by an AI agent"
+          }
+        }
+      }
+    },
+    "findings.basis.hypothesis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by an AI model"
+          }
+        }
+      }
+    },
+    "findings.basis.inferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worked out by a rule"
+          }
+        }
+      }
+    },
+    "findings.basis.judged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your decision"
+          }
+        }
+      }
+    },
+    "findings.basis.observed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read from your files"
+          }
+        }
+      }
+    },
+    "findings.basis.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not known"
+          }
+        }
+      }
+    },
+    "findings.category.agent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code changed, docs did not"
+          }
+        }
+      }
+    },
+    "findings.category.authority": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competing main documents"
+          }
+        }
+      }
+    },
+    "findings.category.classification": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document type to confirm"
+          }
+        }
+      }
+    },
+    "findings.category.consistency": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that disagree"
+          }
+        }
+      }
+    },
+    "findings.category.coverage": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing documentation"
+          }
+        }
+      }
+    },
+    "findings.category.duplication": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicates"
+          }
+        }
+      }
+    },
+    "findings.category.instructions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instructions for AI agents"
+          }
+        }
+      }
+    },
+    "findings.category.integrity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Broken links and mentions"
+          }
+        }
+      }
+    },
+    "findings.category.lifecycle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes and plans left behind"
+          }
+        }
+      }
+    },
+    "findings.category.orphan": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not linked from anywhere"
+          }
+        }
+      }
+    },
+    "findings.category.provenance": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claims that lost their evidence"
+          }
+        }
+      }
+    },
+    "findings.category.quality": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thin or unstructured documents"
+          }
+        }
+      }
+    },
+    "findings.category.refusal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent refusals"
+          }
+        }
+      }
+    },
+    "findings.category.staleness": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May be out of date"
+          }
+        }
+      }
+    },
+    "findings.count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld finding"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld findings"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.detail.actions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you can do"
+          }
+        }
+      }
+    },
+    "findings.detail.evidence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evidence"
+          }
+        }
+      }
+    },
+    "findings.detail.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      }
+    },
+    "findings.detail.suggestion": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested fix"
+          }
+        }
+      }
+    },
+    "findings.detail.text": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The text this is about"
+          }
+        }
+      }
+    },
+    "findings.empty.archive.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb suggests session leftovers, finished plans, replaced documents, exact duplicates and isolated groups."
+          }
+        }
+      }
+    },
+    "findings.empty.archive.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing looks safe to archive"
+          }
+        }
+      }
+    },
+    "findings.empty.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear filters"
+          }
+        }
+      }
+    },
+    "findings.empty.filtered.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing matches the filters you chose. Clear them to see everything."
+          }
+        }
+      }
+    },
+    "findings.empty.filtered.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No findings match"
+          }
+        }
+      }
+    },
+    "findings.empty.healthy.checked %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb last checked %@."
+          }
+        }
+      }
+    },
+    "findings.empty.healthy.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb checked your documents. Nothing needs a look."
+          }
+        }
+      }
+    },
+    "findings.empty.healthy.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No open findings"
+          }
+        }
+      }
+    },
+    "findings.filter.basis %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Known by: %@"
+          }
+        }
+      }
+    },
+    "findings.filter.basis.any": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any way"
+          }
+        }
+      }
+    },
+    "findings.filter.basis.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Plumb knows: read from your files, worked out by a rule, or suggested by an AI model."
+          }
+        }
+      }
+    },
+    "findings.filter.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear filters"
+          }
+        }
+      }
+    },
+    "findings.filter.severity %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urgency: %@"
+          }
+        }
+      }
+    },
+    "findings.filter.severity.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any urgency"
+          }
+        }
+      }
+    },
+    "findings.filter.severity.any": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any"
+          }
+        }
+      }
+    },
+    "findings.filter.severity.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How soon a finding needs a look."
+          }
+        }
+      }
+    },
+    "findings.filter.state %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show: %@"
+          }
+        }
+      }
+    },
+    "findings.filter.state.dismissed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismissed"
+          }
+        }
+      }
+    },
+    "findings.filter.state.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose which findings to list. Open ones still need a look."
+          }
+        }
+      }
+    },
+    "findings.filter.state.historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "findings.filter.state.intentional": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intentional"
+          }
+        }
+      }
+    },
+    "findings.filter.state.open": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "findings.filter.state.resolved": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fixed"
+          }
+        }
+      }
+    },
+    "findings.filter.state.suppressed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted by a rule"
+          }
+        }
+      }
+    },
+    "findings.filter.state.verified": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified"
+          }
+        }
+      }
+    },
+    "findings.filter.type %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type: %@"
+          }
+        }
+      }
+    },
+    "findings.filter.type.any": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All types"
+          }
+        }
+      }
+    },
+    "findings.indexing.count %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld files"
+          }
+        }
+      }
+    },
+    "findings.indexing.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings appear as Plumb finishes reading your files."
+          }
+        }
+      }
+    },
+    "findings.indexing.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still indexing this repository"
+          }
+        }
+      }
+    },
+    "findings.list.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings"
+          }
+        }
+      }
+    },
+    "findings.manySelected %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld finding selected"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld findings selected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.manySelected.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose what to do with all of them."
+          }
+        }
+      }
+    },
+    "findings.noneSelected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a finding to see why it was raised"
+          }
+        }
+      }
+    },
+    "findings.notice.archiveCommandsCopied %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Commands for %lld document copied."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Commands for %lld documents copied."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.notice.archivePromptCopied %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Fix for %lld document copied. Paste it into your AI agent."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Fix for %lld documents copied. Paste it into your AI agent."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.notice.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss message"
+          }
+        }
+      }
+    },
+    "findings.notice.evidenceChanged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The evidence changed since you looked. Nothing was saved. Review it again."
+          }
+        }
+      }
+    },
+    "findings.notice.fixCopied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix copied. Paste it into your AI agent."
+          }
+        }
+      }
+    },
+    "findings.notice.markedHistorical %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld document marked as history. You can undo it from Edit."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld documents marked as history. You can undo it from Edit."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.reason.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "findings.reason.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark intentional"
+          }
+        }
+      }
+    },
+    "findings.reason.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark intentional"
+          }
+        }
+      }
+    },
+    "findings.reason.tooLong %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the reason under %lld characters."
+          }
+        }
+      }
+    },
+    "findings.search.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search findings"
+          }
+        }
+      }
+    },
+    "findings.search.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        }
+      }
+    },
+    "findings.selectGroup": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select all"
+          }
+        }
+      }
+    },
+    "findings.selectGroup.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selects every document in this group."
+          }
+        }
+      }
+    },
+    "findings.state.suppressed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted"
+          }
+        }
+      }
+    },
+    "findings.state.suppressed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A rule you set mutes this. Plumb stays quiet about it."
+          }
+        }
+      }
+    },
+    "findings.why": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why?"
+          }
+        }
+      }
+    },
+    "findings.why.basis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Plumb knows"
+          }
+        }
+      }
+    },
+    "findings.why.branch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
+          }
+        }
+      }
+    },
+    "findings.why.check": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check"
+          }
+        }
+      }
+    },
+    "findings.why.collapsed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden"
+          }
+        }
+      }
+    },
+    "findings.why.commit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commit"
+          }
+        }
+      }
+    },
+    "findings.why.expanded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shown"
+          }
+        }
+      }
+    },
+    "findings.why.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows how Plumb came to say this."
+          }
+        }
+      }
+    },
+    "findings.why.inputs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looked at"
+          }
+        }
+      }
+    },
+    "findings.why.model": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI model"
+          }
+        }
+      }
+    },
+    "findings.why.raisedBy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raised by"
+          }
+        }
+      }
+    },
+    "findings.search.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search findings"
+          }
+        }
+      }
+    },
+    "findings.archive.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search safe to archive"
+          }
+        }
+      }
+    },
+    "findings.empty.checking.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing has come up so far, but Plumb is still checking your documents. This page updates by itself when it finishes."
+          }
+        }
+      }
+    },
+    "findings.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings"
+          }
+        }
+      }
+    },
+    "findings.lens.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "findings.lens.all.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every finding Plumb has about this repository."
+          }
+        }
+      }
+    },
+    "findings.lens.safeToArchive": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safe to archive"
+          }
+        }
+      }
+    },
+    "findings.lens.safeToArchive.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents you can probably archive: session leftovers, finished plans, replaced documents and duplicates."
+          }
+        }
+      }
+    },
+    "findings.lens.conflicts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conflicts"
+          }
+        }
+      }
+    },
+    "findings.lens.conflicts.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Places where documents disagree, or where two documents both claim to be the source of truth. The number counts the ones in the list below, so it follows the filters you choose; the number beside Conflicts in the sidebar counts every open one."
+          }
+        }
+      }
+    },
+    "findings.lens.agentFiles": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent files"
+          }
+        }
+      }
+    },
+    "findings.lens.agentFiles.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings in the files AI agents read, such as CLAUDE.md and AGENTS.md."
+          }
+        }
+      }
+    },
+    "findings.counts.partial %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ so far · still loading the rest, so the sidebar number may be higher"
+          }
+        }
+      }
+    },
+    "findings.overview.headline %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "findings.overview.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing needs a look"
+          }
+        }
+      }
+    },
+    "findings.overview.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still checking. Nothing needs a look so far."
+          }
+        }
+      }
+    },
+    "findings.overview.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing open"
+          }
+        }
+      }
+    },
+    "findings.overview.noneYet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing open so far"
+          }
+        }
+      }
+    },
+    "findings.overview.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a group to see its findings and read each one. Press Return to open the highlighted group."
+          }
+        }
+      }
+    },
+    "findings.overview.card.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens this group of findings."
+          }
+        }
+      }
+    },
+    "findings.overview.collection.singular": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "group of findings"
+          }
+        }
+      }
+    },
+    "findings.overview.card.spoken %@ %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@. %2$@. %3$@"
+          }
+        }
+      }
+    },
+    "findings.overview.back.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to all the groups of findings."
+          }
+        }
+      }
+    },
+    "findings.subtitle.lens %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "findings.filter.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
+          }
+        }
+      }
+    },
+    "findings.filter.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Narrow the list by state, urgency, how Plumb knows, or type."
+          }
+        }
+      }
+    },
+    "findings.filter.help.on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filters are on. Change or clear them here."
+          }
+        }
+      }
+    },
+    "findings.empty.conflicts.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conflicts found"
+          }
+        }
+      }
+    },
+    "findings.empty.conflicts.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found no places where documents disagree. It checks again whenever your files change."
+          }
+        }
+      }
+    },
+    "findings.empty.agentFiles.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to fix in the agent files"
+          }
+        }
+      }
+    },
+    "findings.empty.agentFiles.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found nothing that needs a look in the files AI agents read."
+          }
+        }
+      }
+    },
+    "findings.empty.showAll": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show All Findings"
+          }
+        }
+      }
+    },
+    "findings.empty.showAll.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go back to the All lens."
+          }
+        }
+      }
+    },
+    "findings.quietStart.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is keeping these here, not in Today, while it learns this repository. Today starts showing the most important ones gradually after the first week."
+          }
+        }
+      }
+    },
+    "findings.plain.count %lld": {
+      "comment": "Reader wording of findings.count.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld thing to check"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld things to check"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.plain.manySelected %lld": {
+      "comment": "Reader wording of findings.manySelected.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld item selected"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld items selected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings.plain.empty.filtered.title": {
+      "comment": "Reader wording of findings.empty.filtered.title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing matches"
+          }
+        }
+      }
+    },
+    "findings.plain.empty.healthy.title": {
+      "comment": "Reader wording of findings.empty.healthy.title (shown only once Plumb has finished checking).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to check"
+          }
+        }
+      }
+    },
+    "findings.plain.empty.conflicts.title": {
+      "comment": "Reader wording of findings.empty.conflicts.title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documents disagree"
+          }
+        }
+      }
+    },
+    "findings.plain.empty.agentFiles.title": {
+      "comment": "Reader wording of findings.empty.agentFiles.title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to fix in the AI assistants' instructions"
+          }
+        }
+      }
+    },
+    "findings.plain.indexing.message": {
+      "comment": "Reader wording of findings.indexing.message.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things to check appear as Plumb finishes reading your files."
+          }
+        }
+      }
+    },
+    "findings.plain.search": {
+      "comment": "Reader wording of findings.search.prompt and findings.search.label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search things to check"
+          }
+        }
+      }
+    },
+    "findings.plain.empty.showAll": {
+      "comment": "Reader wording of findings.empty.showAll.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Everything"
+          }
+        }
+      }
+    },
+    "findings.plain.empty.showAll.help": {
+      "comment": "Reader wording of findings.empty.showAll.help.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go back to All."
+          }
+        }
+      }
+    },
+    "findings.plain.noneSelected": {
+      "comment": "Reader wording of findings.noneSelected.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item to see why it was raised"
+          }
+        }
+      }
+    },
+    "findings.plain.lens.all.help": {
+      "comment": "Reader wording of findings.lens.all.help.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything Plumb has found to check in this project."
+          }
+        }
+      }
+    },
+    "findings.plain.lens.conflicts.help": {
+      "comment": "Reader wording of findings.lens.conflicts.help.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Places where documents disagree, or where two documents both claim to be the one to trust. The number counts the ones in the list below, so it follows the filters you choose; the number beside Conflicts in the sidebar counts every open one."
+          }
+        }
+      }
+    },
+    "findings.plain.lens.agentFiles.help": {
+      "comment": "Reader wording of findings.lens.agentFiles.help.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things to check in the instructions AI assistants read, such as CLAUDE.md and AGENTS.md."
+          }
+        }
+      }
+    },
+    "findings.plain.empty.conflicts.message": {
+      "comment": "Reader wording of findings.empty.conflicts.message.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found no documents that disagree. It checks again whenever your files change."
+          }
+        }
+      }
+    },
+    "findings.plain.empty.agentFiles.message": {
+      "comment": "Reader wording of findings.empty.agentFiles.message.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found nothing to check in the instructions AI assistants read."
+          }
+        }
+      }
+    },
+    "findings.plain.category.instructions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instructions for AI assistants"
+          }
+        }
+      }
+    },
+    "findings.plain.basis.attested": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by an AI assistant"
+          }
+        }
+      }
+    },
+    "findings.plain.archive.kind.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left by AI assistant sessions"
+          }
+        }
+      }
+    },
+    "findings.plain.archive.note.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes an AI assistant session left at the top of the repository. Old, and nothing links to them."
+          }
+        }
+      }
+    },
+    "findings.plain.archive.note.islands": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that only link to each other. Nothing else links in, so readers and AI assistants are unlikely to find them."
+          }
+        }
+      }
+    },
+    "findings.plain.archive.markHistorical.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb notes that these documents describe the past. AI assistants then treat them as history. Nothing in your files changes."
+          }
+        }
+      }
+    },
+    "findings.plain.archive.copyFix.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies instructions asking an AI assistant to archive the selected documents and fix the links that pointed to them."
+          }
+        }
+      }
+    },
+    "findings.plain.archive.manySelected.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the commands to move them, or ask an AI assistant to do it."
+          }
+        }
+      }
+    },
+    "findings.plain.notice.fixCopied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix copied. Paste it into your AI assistant."
+          }
+        }
+      }
+    },
+    "findings.plain.category.refusal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI assistant refusals"
+          }
+        }
+      }
+    },
+    "findings.plain.filter.severity.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How soon this needs a look."
+          }
+        }
+      }
+    },
+    "findings.plain.filter.state.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose which ones to list. Open ones still need a look."
+          }
+        }
+      }
+    },
+    "findings.plain.archive.clutter %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root clutter: %1$lld Markdown files at the top of the project; %2$lld left behind by AI assistant sessions."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

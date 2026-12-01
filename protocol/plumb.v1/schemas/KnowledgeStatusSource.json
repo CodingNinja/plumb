@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeStatusSource.json",
+  "title": "KnowledgeStatusSource",
+  "description": "Where a decision document's status came from. Open: a client shows a value it does not know generically.",
+  "type": "string",
+  "enum": ["frontmatter", "heading", "body"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "frontmatter": "A status member in the YAML front matter.",
+    "heading": "A status in the title or a heading.",
+    "body": "A Status line in the body."
+  }
+}

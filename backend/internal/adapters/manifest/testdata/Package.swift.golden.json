@@ -1,0 +1,74 @@
+{
+  "facts": [
+    {
+      "key": "swift.tools",
+      "value": "5.9",
+      "line": 1,
+      "rule_id": "manifest.package-swift@1"
+    },
+    {
+      "key": "package.name",
+      "value": "PlumbKit",
+      "line": 5,
+      "rule_id": "manifest.package-swift@1"
+    },
+    {
+      "key": "module_root:Core",
+      "value": "kit/Sources/Core",
+      "line": 12,
+      "rule_id": "manifest.package-swift@1"
+    },
+    {
+      "key": "module_root:Net",
+      "value": "kit/Sources/Networking",
+      "line": 13,
+      "rule_id": "manifest.package-swift@1"
+    },
+    {
+      "key": "module_root:plumb-cli",
+      "value": "kit/Sources/plumb-cli",
+      "line": 14,
+      "rule_id": "manifest.package-swift@1"
+    },
+    {
+      "key": "module_root:CoreTests",
+      "value": "kit/Tests/CoreTests",
+      "line": 15,
+      "rule_id": "manifest.package-swift@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "swiftpm:https://github.com/apple/swift-argument-parser.git",
+      "name": "https://github.com/apple/swift-argument-parser.git",
+      "value": "from: \"1.3.0\"",
+      "range": {
+        "start_byte": 150,
+        "end_byte": 241,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "rule_id": "manifest.package-swift@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "swiftpm:../Local",
+      "name": "../Local",
+      "value": "",
+      "range": {
+        "start_byte": 242,
+        "end_byte": 277,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 1
+      },
+      "rule_id": "manifest.package-swift@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

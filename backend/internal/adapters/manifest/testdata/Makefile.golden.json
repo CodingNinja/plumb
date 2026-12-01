@@ -1,0 +1,78 @@
+{
+  "facts": [
+    {
+      "key": "make:build",
+      "value": "echo building",
+      "line": 4,
+      "rule_id": "manifest.makefile@1"
+    },
+    {
+      "key": "make:test",
+      "value": "go test ./...",
+      "line": 8,
+      "rule_id": "manifest.makefile@1"
+    },
+    {
+      "key": "make:lint",
+      "value": "golangci-lint run",
+      "line": 11,
+      "rule_id": "manifest.makefile@1"
+    },
+    {
+      "key": "make:test2",
+      "value": "golangci-lint run",
+      "line": 11,
+      "rule_id": "manifest.makefile@1"
+    },
+    {
+      "key": "make:clean",
+      "value": "rm -rf out",
+      "line": 17,
+      "rule_id": "manifest.makefile@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [
+    {
+      "kind": "make_target",
+      "name": "build",
+      "line": 4,
+      "signature": "echo building"
+    },
+    {
+      "kind": "make_target",
+      "name": "test",
+      "line": 8,
+      "signature": "go test ./..."
+    },
+    {
+      "kind": "make_target",
+      "name": "lint",
+      "line": 11,
+      "signature": "golangci-lint run"
+    },
+    {
+      "kind": "make_target",
+      "name": "test2",
+      "line": 11,
+      "signature": "golangci-lint run"
+    },
+    {
+      "kind": "make_target",
+      "name": "clean",
+      "line": 17,
+      "signature": "rm -rf out"
+    }
+  ],
+  "diagnostics": [
+    {
+      "kind": "fact_conflict",
+      "key": "make:test",
+      "value": "echo again",
+      "kept": "go test ./...",
+      "line": 20,
+      "rule_id": "manifest.makefile@1",
+      "message": "fact make:test is defined more than once in the file; the first value is kept"
+    }
+  ]
+}

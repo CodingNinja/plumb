@@ -1,0 +1,2111 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 1430,
+  "line_count": 46,
+  "word_count": 104,
+  "frontmatter": null,
+  "frontmatter_error": "",
+  "title": "Links",
+  "title_source": "h1",
+  "first_paragraph": "An inline link and a spaced one, plus encoded, root, up, external, mail and self.",
+  "sections": [
+    {
+      "ordinal": 1,
+      "parent": -1,
+      "level": 1,
+      "heading": "Links",
+      "anchor": "links",
+      "path": "Links",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 1429,
+        "start_line": 1,
+        "end_line": 46,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 0,
+        "end_byte": 7,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "word_count": 104,
+      "body_sha256": "9557c778f3e2c9cd9f0eeb91b2bbd2424c9c52c13bcdd6fe0c77d2cedf7cafc2",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "slug": "links",
+      "source": "heading",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 0,
+        "end_byte": 7,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "slug": "only-name",
+      "source": "html_name",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 542,
+        "end_byte": 558,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 84
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[inline link](other.md#intro \"title\")",
+      "destination": "other.md#intro",
+      "text": "inline link",
+      "target_path": "docs/other.md",
+      "target_anchor": "intro",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 12,
+        "end_byte": 49,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 4
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[spaced](<My Doc.md> \"t\")",
+      "destination": "My Doc.md",
+      "text": "spaced",
+      "target_path": "docs/My Doc.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 56,
+        "end_byte": 81,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 48
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[encoded](docs/a%20b.md?raw=1#top)",
+      "destination": "docs/a%20b.md?raw=1#top",
+      "text": "encoded",
+      "target_path": "docs/docs/a b.md",
+      "target_anchor": "top",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 92,
+        "end_byte": 126,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 84
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[root](/README.md)",
+      "destination": "/README.md",
+      "text": "root",
+      "target_path": "README.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 128,
+        "end_byte": 146,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[up](../../outside.md)",
+      "destination": "../../outside.md",
+      "text": "up",
+      "target_path": "../outside.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 148,
+        "end_byte": 170,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 21
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[external](https://example.com/x)",
+      "destination": "https://example.com/x",
+      "text": "external",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 172,
+        "end_byte": 205,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 45
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[mail](mailto:a@b.co)",
+      "destination": "mailto:a@b.co",
+      "text": "mail",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 207,
+        "end_byte": 228,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 80
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[self](#links)",
+      "destination": "#links",
+      "text": "self",
+      "target_path": "",
+      "target_anchor": "links",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 233,
+        "end_byte": 247,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 106
+      }
+    },
+    {
+      "kind": "reference",
+      "section_ordinal": 1,
+      "raw": "[reference link][ref]",
+      "destination": "refs/target.md#sec",
+      "text": "reference link",
+      "target_path": "docs/refs/target.md",
+      "target_anchor": "sec",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 252,
+        "end_byte": 273,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 3
+      }
+    },
+    {
+      "kind": "reference",
+      "section_ordinal": 1,
+      "raw": "[collapsed][]",
+      "destination": "collapsed.md",
+      "text": "collapsed",
+      "target_path": "docs/collapsed.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 277,
+        "end_byte": 290,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 28
+      }
+    },
+    {
+      "kind": "reference",
+      "section_ordinal": 1,
+      "raw": "[shortcut]",
+      "destination": "shortcut.md",
+      "text": "shortcut",
+      "target_path": "docs/shortcut.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 298,
+        "end_byte": 308,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 49
+      }
+    },
+    {
+      "kind": "image",
+      "section_ordinal": 1,
+      "raw": "![alt text](img/pic.png)",
+      "destination": "img/pic.png",
+      "text": "alt text",
+      "target_path": "docs/img/pic.png",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 326,
+        "end_byte": 350,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 77
+      }
+    },
+    {
+      "kind": "autolink",
+      "section_ordinal": 1,
+      "raw": "<https://autolink.example/a>",
+      "destination": "https://autolink.example/a",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 353,
+        "end_byte": 381,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      }
+    },
+    {
+      "kind": "url_mention",
+      "section_ordinal": 1,
+      "raw": "https://bare.example/b",
+      "destination": "https://bare.example/b",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 391,
+        "end_byte": 413,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 39
+      }
+    },
+    {
+      "kind": "url_mention",
+      "section_ordinal": 1,
+      "raw": "www.bare.example",
+      "destination": "http://www.bare.example",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 418,
+        "end_byte": 434,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 66
+      }
+    },
+    {
+      "kind": "autolink",
+      "section_ordinal": 1,
+      "raw": "<me@example.com>",
+      "destination": "mailto:me@example.com",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 440,
+        "end_byte": 456,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 88
+      }
+    },
+    {
+      "kind": "html",
+      "section_ordinal": 1,
+      "raw": "<a href=\"guide.md#x\">",
+      "destination": "guide.md#x",
+      "text": "",
+      "target_path": "docs/guide.md",
+      "target_anchor": "x",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 463,
+        "end_byte": 484,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 5
+      }
+    },
+    {
+      "kind": "html",
+      "section_ordinal": 1,
+      "raw": "<img src='pics/p.png' alt=\"p\">",
+      "destination": "pics/p.png",
+      "text": "",
+      "target_path": "docs/pics/p.png",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 504,
+        "end_byte": 534,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 46
+      }
+    },
+    {
+      "kind": "html",
+      "section_ordinal": 1,
+      "raw": "<a href=\"block.md\">",
+      "destination": "block.md",
+      "text": "",
+      "target_path": "docs/block.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 612,
+        "end_byte": 631,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      }
+    },
+    {
+      "kind": "wikilink",
+      "section_ordinal": 1,
+      "raw": "[[Some Page]]",
+      "destination": "Some Page",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 659,
+        "end_byte": 672,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 6
+      }
+    },
+    {
+      "kind": "wikilink",
+      "section_ordinal": 1,
+      "raw": "[[Other#Heading|shown]]",
+      "destination": "Other",
+      "text": "shown",
+      "target_path": "",
+      "target_anchor": "Heading",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 677,
+        "end_byte": 700,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 24
+      }
+    },
+    {
+      "kind": "wikilink",
+      "section_ordinal": 1,
+      "raw": "[[#Here]]",
+      "destination": "",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "Here",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 705,
+        "end_byte": 714,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 52
+      }
+    },
+    {
+      "kind": "reference",
+      "section_ordinal": 1,
+      "raw": "[^n]",
+      "destination": "n",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 724,
+        "end_byte": 728,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 71
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[the old one](old.md)",
+      "destination": "old.md",
+      "text": "the old one",
+      "target_path": "docs/old.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": true,
+      "range": {
+        "start_byte": 751,
+        "end_byte": 772,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 21
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[new one](new.md)",
+      "destination": "new.md",
+      "text": "new one",
+      "target_path": "docs/new.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 778,
+        "end_byte": 795,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 48
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[obsolete.md](x.md)",
+      "destination": "x.md",
+      "text": "obsolete.md",
+      "target_path": "docs/x.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": true,
+      "range": {
+        "start_byte": 811,
+        "end_byte": 830,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 81
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "docs/deprecated.md",
+      "destination": "docs/deprecated.md",
+      "text": "",
+      "target_path": "docs/deprecated.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 836,
+        "end_byte": 854,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 106
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "src/app/main.go",
+      "destination": "src/app/main.go",
+      "text": "",
+      "target_path": "src/app/main.go",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 868,
+        "end_byte": 883,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 12
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "go.mod",
+      "destination": "go.mod",
+      "text": "",
+      "target_path": "go.mod",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 899,
+        "end_byte": 905,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 43
+      }
+    },
+    {
+      "kind": "symbol_mention",
+      "section_ordinal": 1,
+      "raw": "parse_packet_v2()",
+      "destination": "parse_packet_v2",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 909,
+        "end_byte": 926,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 53
+      }
+    },
+    {
+      "kind": "symbol_mention",
+      "section_ordinal": 1,
+      "raw": "CanFrame.decode",
+      "destination": "CanFrame.decode",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 930,
+        "end_byte": 945,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 74
+      }
+    },
+    {
+      "kind": "symbol_mention",
+      "section_ordinal": 1,
+      "raw": "Pkg::run",
+      "destination": "Pkg::run",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 949,
+        "end_byte": 957,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 93
+      }
+    },
+    {
+      "kind": "command_mention",
+      "section_ordinal": 1,
+      "raw": "make test",
+      "destination": "make test",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 961,
+        "end_byte": 970,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 2
+      }
+    },
+    {
+      "kind": "command_mention",
+      "section_ordinal": 1,
+      "raw": "npm run build",
+      "destination": "npm run build",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 974,
+        "end_byte": 987,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 15
+      }
+    },
+    {
+      "kind": "url_mention",
+      "section_ordinal": 1,
+      "raw": "https://code.example/c",
+      "destination": "https://code.example/c",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": true,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1009,
+        "end_byte": 1031,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 50
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "main.go:42:7",
+      "destination": "main.go:42:7",
+      "text": "",
+      "target_path": "main.go",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1035,
+        "end_byte": 1047,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 76
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "docs/design.md",
+      "destination": "docs/design.md",
+      "text": "",
+      "target_path": "docs/design.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1077,
+        "end_byte": 1091,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 16
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "README.md",
+      "destination": "README.md",
+      "text": "",
+      "target_path": "README.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1094,
+        "end_byte": 1103,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 33
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "Node.js",
+      "destination": "Node.js",
+      "text": "",
+      "target_path": "Node.js",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1122,
+        "end_byte": 1129,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 61
+      }
+    },
+    {
+      "kind": "path_mention",
+      "section_ordinal": 1,
+      "raw": "snake_case_file.py",
+      "destination": "snake_case_file.py",
+      "text": "",
+      "target_path": "snake_case_file.py",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1131,
+        "end_byte": 1149,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 70
+      }
+    },
+    {
+      "kind": "command_mention",
+      "section_ordinal": 1,
+      "raw": "make lint",
+      "destination": "make lint",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1176,
+        "end_byte": 1185,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 3
+      }
+    },
+    {
+      "kind": "command_mention",
+      "section_ordinal": 1,
+      "raw": "swift test --filter X",
+      "destination": "swift test --filter X",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1198,
+        "end_byte": 1219,
+        "start_line": 28,
+        "end_line": 28,
+        "col": 1
+      }
+    },
+    {
+      "kind": "command_mention",
+      "section_ordinal": 1,
+      "raw": "go build ./...",
+      "destination": "go build ./...",
+      "text": "",
+      "target_path": "",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1293,
+        "end_byte": 1307,
+        "start_line": 39,
+        "end_line": 39,
+        "col": 1
+      }
+    },
+    {
+      "kind": "inline",
+      "section_ordinal": 1,
+      "raw": "[link](fn.md)",
+      "destination": "fn.md",
+      "text": "link",
+      "target_path": "docs/fn.md",
+      "target_anchor": "",
+      "is_external": false,
+      "context_supersedes": false,
+      "range": {
+        "start_byte": 1415,
+        "end_byte": 1428,
+        "start_line": 46,
+        "end_line": 46,
+        "col": 26
+      }
+    }
+  ],
+  "code_blocks": [
+    {
+      "section_ordinal": 1,
+      "info": "bash",
+      "language": "bash",
+      "fenced": true,
+      "is_mermaid": false,
+      "text": "$ make lint\n# a comment\nswift test --filter X \\\n  --parallel\necho hi\ncd x && npm test",
+      "range": {
+        "start_byte": 1166,
+        "end_byte": 1263,
+        "start_line": 25,
+        "end_line": 32,
+        "col": 1
+      },
+      "content_range": {
+        "start_byte": 1174,
+        "end_byte": 1259,
+        "start_line": 26,
+        "end_line": 31,
+        "col": 1
+      }
+    },
+    {
+      "section_ordinal": 1,
+      "info": "go",
+      "language": "go",
+      "fenced": true,
+      "is_mermaid": false,
+      "text": "make nothing",
+      "range": {
+        "start_byte": 1265,
+        "end_byte": 1287,
+        "start_line": 34,
+        "end_line": 36,
+        "col": 1
+      },
+      "content_range": {
+        "start_byte": 1271,
+        "end_byte": 1283,
+        "start_line": 35,
+        "end_line": 35,
+        "col": 1
+      }
+    },
+    {
+      "section_ordinal": 1,
+      "info": "",
+      "language": "",
+      "fenced": true,
+      "is_mermaid": false,
+      "text": "go build ./...",
+      "range": {
+        "start_byte": 1289,
+        "end_byte": 1311,
+        "start_line": 38,
+        "end_line": 40,
+        "col": 1
+      },
+      "content_range": {
+        "start_byte": 1293,
+        "end_byte": 1307,
+        "start_line": 39,
+        "end_line": 39,
+        "col": 1
+      }
+    }
+  ],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "heading",
+      "section_ordinal": 1,
+      "text": "Links",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 5,
+          "kind": "text",
+          "source": {
+            "start_byte": 2,
+            "end_byte": 7,
+            "start_line": 1,
+            "end_line": 1,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 0,
+        "end_byte": 7,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "An inline link and a spaced one, plus encoded, root, up, external, mail and self.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 3,
+          "kind": "text",
+          "source": {
+            "start_byte": 9,
+            "end_byte": 12,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 3,
+          "text_end": 14,
+          "kind": "link",
+          "source": {
+            "start_byte": 13,
+            "end_byte": 24,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 5
+          }
+        },
+        {
+          "text_start": 14,
+          "text_end": 21,
+          "kind": "text",
+          "source": {
+            "start_byte": 49,
+            "end_byte": 56,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 41
+          }
+        },
+        {
+          "text_start": 21,
+          "text_end": 27,
+          "kind": "link",
+          "source": {
+            "start_byte": 57,
+            "end_byte": 63,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 49
+          }
+        },
+        {
+          "text_start": 27,
+          "text_end": 38,
+          "kind": "text",
+          "source": {
+            "start_byte": 81,
+            "end_byte": 92,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 73
+          }
+        },
+        {
+          "text_start": 38,
+          "text_end": 45,
+          "kind": "link",
+          "source": {
+            "start_byte": 93,
+            "end_byte": 100,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 85
+          }
+        },
+        {
+          "text_start": 45,
+          "text_end": 46,
+          "kind": "text",
+          "source": {
+            "start_byte": 126,
+            "end_byte": 127,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 118
+          }
+        },
+        {
+          "text_start": 47,
+          "text_end": 51,
+          "kind": "link",
+          "source": {
+            "start_byte": 129,
+            "end_byte": 133,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 2
+          }
+        },
+        {
+          "text_start": 51,
+          "text_end": 53,
+          "kind": "text",
+          "source": {
+            "start_byte": 146,
+            "end_byte": 148,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 19
+          }
+        },
+        {
+          "text_start": 53,
+          "text_end": 55,
+          "kind": "link",
+          "source": {
+            "start_byte": 149,
+            "end_byte": 151,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 22
+          }
+        },
+        {
+          "text_start": 55,
+          "text_end": 57,
+          "kind": "text",
+          "source": {
+            "start_byte": 170,
+            "end_byte": 172,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 43
+          }
+        },
+        {
+          "text_start": 57,
+          "text_end": 65,
+          "kind": "link",
+          "source": {
+            "start_byte": 173,
+            "end_byte": 181,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 46
+          }
+        },
+        {
+          "text_start": 65,
+          "text_end": 67,
+          "kind": "text",
+          "source": {
+            "start_byte": 205,
+            "end_byte": 207,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 78
+          }
+        },
+        {
+          "text_start": 67,
+          "text_end": 71,
+          "kind": "link",
+          "source": {
+            "start_byte": 208,
+            "end_byte": 212,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 81
+          }
+        },
+        {
+          "text_start": 71,
+          "text_end": 76,
+          "kind": "text",
+          "source": {
+            "start_byte": 228,
+            "end_byte": 233,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 101
+          }
+        },
+        {
+          "text_start": 76,
+          "text_end": 80,
+          "kind": "link",
+          "source": {
+            "start_byte": 234,
+            "end_byte": 238,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 107
+          }
+        },
+        {
+          "text_start": 80,
+          "text_end": 81,
+          "kind": "text",
+          "source": {
+            "start_byte": 247,
+            "end_byte": 248,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 120
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 9,
+        "end_byte": 248,
+        "start_line": 3,
+        "end_line": 4,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "A reference link, a collapsed one, a shortcut one and an image alt text.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 2,
+          "kind": "text",
+          "source": {
+            "start_byte": 250,
+            "end_byte": 252,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 2,
+          "text_end": 16,
+          "kind": "link",
+          "source": {
+            "start_byte": 253,
+            "end_byte": 267,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 4
+          }
+        },
+        {
+          "text_start": 16,
+          "text_end": 20,
+          "kind": "text",
+          "source": {
+            "start_byte": 273,
+            "end_byte": 277,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 24
+          }
+        },
+        {
+          "text_start": 20,
+          "text_end": 29,
+          "kind": "link",
+          "source": {
+            "start_byte": 278,
+            "end_byte": 287,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 29
+          }
+        },
+        {
+          "text_start": 29,
+          "text_end": 37,
+          "kind": "text",
+          "source": {
+            "start_byte": 290,
+            "end_byte": 298,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 41
+          }
+        },
+        {
+          "text_start": 37,
+          "text_end": 45,
+          "kind": "link",
+          "source": {
+            "start_byte": 299,
+            "end_byte": 307,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 50
+          }
+        },
+        {
+          "text_start": 45,
+          "text_end": 63,
+          "kind": "text",
+          "source": {
+            "start_byte": 308,
+            "end_byte": 326,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 59
+          }
+        },
+        {
+          "text_start": 63,
+          "text_end": 71,
+          "kind": "link",
+          "source": {
+            "start_byte": 328,
+            "end_byte": 336,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 79
+          }
+        },
+        {
+          "text_start": 71,
+          "text_end": 72,
+          "kind": "text",
+          "source": {
+            "start_byte": 350,
+            "end_byte": 351,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 101
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 250,
+        "end_byte": 351,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "https://autolink.example/a and bare https://bare.example/b and www.bare.example plus me@example.com.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 26,
+          "kind": "link",
+          "source": {
+            "start_byte": 354,
+            "end_byte": 380,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 2
+          }
+        },
+        {
+          "text_start": 26,
+          "text_end": 36,
+          "kind": "text",
+          "source": {
+            "start_byte": 381,
+            "end_byte": 391,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 29
+          }
+        },
+        {
+          "text_start": 36,
+          "text_end": 58,
+          "kind": "link",
+          "source": {
+            "start_byte": 391,
+            "end_byte": 413,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 39
+          }
+        },
+        {
+          "text_start": 58,
+          "text_end": 63,
+          "kind": "text",
+          "source": {
+            "start_byte": 413,
+            "end_byte": 418,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 61
+          }
+        },
+        {
+          "text_start": 63,
+          "text_end": 79,
+          "kind": "link",
+          "source": {
+            "start_byte": 418,
+            "end_byte": 434,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 66
+          }
+        },
+        {
+          "text_start": 79,
+          "text_end": 85,
+          "kind": "text",
+          "source": {
+            "start_byte": 434,
+            "end_byte": 440,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 82
+          }
+        },
+        {
+          "text_start": 85,
+          "text_end": 99,
+          "kind": "link",
+          "source": {
+            "start_byte": 441,
+            "end_byte": 455,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 89
+          }
+        },
+        {
+          "text_start": 99,
+          "text_end": 100,
+          "kind": "text",
+          "source": {
+            "start_byte": 456,
+            "end_byte": 457,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 104
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 353,
+        "end_byte": 457,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Raw html anchor and  and no href.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 4,
+          "kind": "text",
+          "source": {
+            "start_byte": 459,
+            "end_byte": 463,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 4,
+          "text_end": 15,
+          "kind": "text",
+          "source": {
+            "start_byte": 484,
+            "end_byte": 495,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 26
+          }
+        },
+        {
+          "text_start": 15,
+          "text_end": 20,
+          "kind": "text",
+          "source": {
+            "start_byte": 499,
+            "end_byte": 504,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 41
+          }
+        },
+        {
+          "text_start": 20,
+          "text_end": 25,
+          "kind": "text",
+          "source": {
+            "start_byte": 534,
+            "end_byte": 539,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 76
+          }
+        },
+        {
+          "text_start": 25,
+          "text_end": 32,
+          "kind": "text",
+          "source": {
+            "start_byte": 559,
+            "end_byte": 566,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 101
+          }
+        },
+        {
+          "text_start": 32,
+          "text_end": 33,
+          "kind": "text",
+          "source": {
+            "start_byte": 570,
+            "end_byte": 571,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 112
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 459,
+        "end_byte": 571,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Wiki Some Page and shown and #Here, footnote.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 5,
+          "kind": "text",
+          "source": {
+            "start_byte": 654,
+            "end_byte": 659,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 5,
+          "text_end": 14,
+          "kind": "link",
+          "source": {
+            "start_byte": 661,
+            "end_byte": 670,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 8
+          }
+        },
+        {
+          "text_start": 14,
+          "text_end": 19,
+          "kind": "text",
+          "source": {
+            "start_byte": 672,
+            "end_byte": 677,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 19
+          }
+        },
+        {
+          "text_start": 19,
+          "text_end": 24,
+          "kind": "link",
+          "source": {
+            "start_byte": 693,
+            "end_byte": 698,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 40
+          }
+        },
+        {
+          "text_start": 24,
+          "text_end": 29,
+          "kind": "text",
+          "source": {
+            "start_byte": 700,
+            "end_byte": 705,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 47
+          }
+        },
+        {
+          "text_start": 29,
+          "text_end": 34,
+          "kind": "link",
+          "source": {
+            "start_byte": 707,
+            "end_byte": 712,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 54
+          }
+        },
+        {
+          "text_start": 34,
+          "text_end": 44,
+          "kind": "text",
+          "source": {
+            "start_byte": 714,
+            "end_byte": 724,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 61
+          }
+        },
+        {
+          "text_start": 44,
+          "text_end": 45,
+          "kind": "text",
+          "source": {
+            "start_byte": 728,
+            "end_byte": 729,
+            "start_line": 17,
+            "end_line": 17,
+            "col": 75
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 654,
+        "end_byte": 729,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "This guide replaces the old one. The new one is fine. Is it obsolete.md? See docs/deprecated.md.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 20,
+          "kind": "text",
+          "source": {
+            "start_byte": 731,
+            "end_byte": 751,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 20,
+          "text_end": 31,
+          "kind": "link",
+          "source": {
+            "start_byte": 752,
+            "end_byte": 763,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 22
+          }
+        },
+        {
+          "text_start": 31,
+          "text_end": 37,
+          "kind": "text",
+          "source": {
+            "start_byte": 772,
+            "end_byte": 778,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 42
+          }
+        },
+        {
+          "text_start": 37,
+          "text_end": 44,
+          "kind": "link",
+          "source": {
+            "start_byte": 779,
+            "end_byte": 786,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 49
+          }
+        },
+        {
+          "text_start": 44,
+          "text_end": 60,
+          "kind": "text",
+          "source": {
+            "start_byte": 795,
+            "end_byte": 811,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 65
+          }
+        },
+        {
+          "text_start": 60,
+          "text_end": 71,
+          "kind": "link",
+          "source": {
+            "start_byte": 812,
+            "end_byte": 823,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 82
+          }
+        },
+        {
+          "text_start": 71,
+          "text_end": 96,
+          "kind": "text",
+          "source": {
+            "start_byte": 830,
+            "end_byte": 855,
+            "start_line": 19,
+            "end_line": 19,
+            "col": 100
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 731,
+        "end_byte": 855,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Mentions: src/app/main.go, Makefile, go.mod, parse_packet_v2(), CanFrame.decode, Pkg::run, make test, npm run build, go, see here, https://code.example/c, main.go:42:7 and a b/c. Prose mentions docs/design.md, (README.md), tcp/ip, and/or, Node.js, snake_case_file.py and e.g. this.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 10,
+          "kind": "text",
+          "source": {
+            "start_byte": 857,
+            "end_byte": 867,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 10,
+          "text_end": 25,
+          "kind": "code",
+          "source": {
+            "start_byte": 868,
+            "end_byte": 883,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 12
+          }
+        },
+        {
+          "text_start": 25,
+          "text_end": 27,
+          "kind": "text",
+          "source": {
+            "start_byte": 884,
+            "end_byte": 886,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 28
+          }
+        },
+        {
+          "text_start": 27,
+          "text_end": 35,
+          "kind": "code",
+          "source": {
+            "start_byte": 887,
+            "end_byte": 895,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 31
+          }
+        },
+        {
+          "text_start": 35,
+          "text_end": 37,
+          "kind": "text",
+          "source": {
+            "start_byte": 896,
+            "end_byte": 898,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 40
+          }
+        },
+        {
+          "text_start": 37,
+          "text_end": 43,
+          "kind": "code",
+          "source": {
+            "start_byte": 899,
+            "end_byte": 905,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 43
+          }
+        },
+        {
+          "text_start": 43,
+          "text_end": 45,
+          "kind": "text",
+          "source": {
+            "start_byte": 906,
+            "end_byte": 908,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 50
+          }
+        },
+        {
+          "text_start": 45,
+          "text_end": 62,
+          "kind": "code",
+          "source": {
+            "start_byte": 909,
+            "end_byte": 926,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 53
+          }
+        },
+        {
+          "text_start": 62,
+          "text_end": 64,
+          "kind": "text",
+          "source": {
+            "start_byte": 927,
+            "end_byte": 929,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 71
+          }
+        },
+        {
+          "text_start": 64,
+          "text_end": 79,
+          "kind": "code",
+          "source": {
+            "start_byte": 930,
+            "end_byte": 945,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 74
+          }
+        },
+        {
+          "text_start": 79,
+          "text_end": 81,
+          "kind": "text",
+          "source": {
+            "start_byte": 946,
+            "end_byte": 948,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 90
+          }
+        },
+        {
+          "text_start": 81,
+          "text_end": 89,
+          "kind": "code",
+          "source": {
+            "start_byte": 949,
+            "end_byte": 957,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 93
+          }
+        },
+        {
+          "text_start": 89,
+          "text_end": 90,
+          "kind": "text",
+          "source": {
+            "start_byte": 958,
+            "end_byte": 959,
+            "start_line": 21,
+            "end_line": 21,
+            "col": 102
+          }
+        },
+        {
+          "text_start": 91,
+          "text_end": 100,
+          "kind": "code",
+          "source": {
+            "start_byte": 961,
+            "end_byte": 970,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 2
+          }
+        },
+        {
+          "text_start": 100,
+          "text_end": 102,
+          "kind": "text",
+          "source": {
+            "start_byte": 971,
+            "end_byte": 973,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 12
+          }
+        },
+        {
+          "text_start": 102,
+          "text_end": 115,
+          "kind": "code",
+          "source": {
+            "start_byte": 974,
+            "end_byte": 987,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 15
+          }
+        },
+        {
+          "text_start": 115,
+          "text_end": 117,
+          "kind": "text",
+          "source": {
+            "start_byte": 988,
+            "end_byte": 990,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 29
+          }
+        },
+        {
+          "text_start": 117,
+          "text_end": 119,
+          "kind": "code",
+          "source": {
+            "start_byte": 991,
+            "end_byte": 993,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 32
+          }
+        },
+        {
+          "text_start": 119,
+          "text_end": 121,
+          "kind": "text",
+          "source": {
+            "start_byte": 994,
+            "end_byte": 996,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 35
+          }
+        },
+        {
+          "text_start": 121,
+          "text_end": 129,
+          "kind": "code",
+          "source": {
+            "start_byte": 997,
+            "end_byte": 1005,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 38
+          }
+        },
+        {
+          "text_start": 129,
+          "text_end": 131,
+          "kind": "text",
+          "source": {
+            "start_byte": 1006,
+            "end_byte": 1008,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 47
+          }
+        },
+        {
+          "text_start": 131,
+          "text_end": 153,
+          "kind": "code",
+          "source": {
+            "start_byte": 1009,
+            "end_byte": 1031,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 50
+          }
+        },
+        {
+          "text_start": 153,
+          "text_end": 155,
+          "kind": "text",
+          "source": {
+            "start_byte": 1032,
+            "end_byte": 1034,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 73
+          }
+        },
+        {
+          "text_start": 155,
+          "text_end": 167,
+          "kind": "code",
+          "source": {
+            "start_byte": 1035,
+            "end_byte": 1047,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 76
+          }
+        },
+        {
+          "text_start": 167,
+          "text_end": 172,
+          "kind": "text",
+          "source": {
+            "start_byte": 1048,
+            "end_byte": 1053,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 89
+          }
+        },
+        {
+          "text_start": 172,
+          "text_end": 177,
+          "kind": "code",
+          "source": {
+            "start_byte": 1054,
+            "end_byte": 1059,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 95
+          }
+        },
+        {
+          "text_start": 177,
+          "text_end": 178,
+          "kind": "text",
+          "source": {
+            "start_byte": 1060,
+            "end_byte": 1061,
+            "start_line": 22,
+            "end_line": 22,
+            "col": 101
+          }
+        },
+        {
+          "text_start": 179,
+          "text_end": 281,
+          "kind": "text",
+          "source": {
+            "start_byte": 1062,
+            "end_byte": 1164,
+            "start_line": 23,
+            "end_line": 23,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 857,
+        "end_byte": 1164,
+        "start_line": 21,
+        "end_line": 23,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Footnote text with link.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 19,
+          "kind": "text",
+          "source": {
+            "start_byte": 1396,
+            "end_byte": 1415,
+            "start_line": 46,
+            "end_line": 46,
+            "col": 7
+          }
+        },
+        {
+          "text_start": 19,
+          "text_end": 23,
+          "kind": "link",
+          "source": {
+            "start_byte": 1416,
+            "end_byte": 1420,
+            "start_line": 46,
+            "end_line": 46,
+            "col": 27
+          }
+        },
+        {
+          "text_start": 23,
+          "text_end": 24,
+          "kind": "text",
+          "source": {
+            "start_byte": 1428,
+            "end_byte": 1429,
+            "start_line": 46,
+            "end_line": 46,
+            "col": 39
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 1396,
+        "end_byte": 1429,
+        "start_line": 46,
+        "end_line": 46,
+        "col": 7
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

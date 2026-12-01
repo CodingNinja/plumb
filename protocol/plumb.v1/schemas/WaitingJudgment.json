@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WaitingJudgment.json",
+  "title": "WaitingJudgment",
+  "description": "Judgments whose document is not in the index (for example it was moved or the repository was re-added): they wait in the ledger and re-attach when the document is found again (APP_DESIGN 9.1.2). Settings › Annotations: \"Judgments waiting for their document\".",
+  "type": "object",
+  "properties": {
+    "doc_path": {
+      "type": "string",
+      "description": "The document's path when the judgments were made.",
+      "minLength": 1
+    },
+    "kinds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The kinds of judgment waiting, as AnnotationCounts names them (finding_states, doc_overrides, verifications, ...)."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many judgments wait for this document."
+    },
+    "since": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Since when the document has been missing (UTC)."
+    }
+  },
+  "required": [
+    "doc_path",
+    "kinds",
+    "count",
+    "since"
+  ]
+}

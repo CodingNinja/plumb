@@ -1,0 +1,77 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "health.card_spoken %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        }
+      },
+      "comment": "VoiceOver for a document card: the card's sentence, then its health phrase."
+    },
+    "health.count.need_a_look %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld needs a look"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld need a look"
+                }
+              }
+            }
+          }
+        }
+      },
+      "comment": "The count form of the shared vocabulary."
+    },
+    "health.tooltip %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@. %2$@"
+          }
+        }
+      },
+      "comment": "Tooltip: the phrase, then what it means and what to do."
+    },
+    "health.with_kind %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      },
+      "comment": "Developer register: the phrase, then the kind (for example a conflict)."
+    },
+    "health.words %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "explanation": {
+    "kind": "same_topic",
+    "members": [
+      {
+        "doc": "docs/dashboard.md",
+        "path": "docs/dashboard.md",
+        "authority": 49,
+        "rank": 1,
+        "role": "member"
+      },
+      {
+        "doc": "docs/operator-guide.md",
+        "path": "docs/operator-guide.md",
+        "authority": 49,
+        "rank": 2,
+        "role": "member"
+      }
+    ],
+    "authority_gap": 0,
+    "contested": false,
+    "source_of_truth_min_authority": 60,
+    "source_of_truth_min_gap": 15,
+    "members_not_listed": 0,
+    "why": "no document leads: docs/dashboard.md has authority 49 against 49 for docs/operator-guide.md"
+  },
+  "kind": "same_topic",
+  "label": "Same topic around docs/dashboard.md"
+}

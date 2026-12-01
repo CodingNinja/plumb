@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeContextResult.json",
+  "title": "KnowledgeContextResult",
+  "description": "Result of knowledge.getContext (MCP tool get_context): the memory capsule of one subsystem (APP_DESIGN 12.4).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "capsule_id": {
+      "type": "string",
+      "description": "The capsule's id: subsystem key at snapshot."
+    },
+    "capsule_hash": {
+      "type": "string",
+      "description": "Hash over the capsule's inputs and budget: the same hash means the same capsule."
+    },
+    "subsystem": {
+      "type": "string",
+      "description": "The subsystem key the capsule describes."
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time",
+      "description": "The capsule's header time."
+    },
+    "token_estimate": {
+      "type": "integer",
+      "description": "Estimated tokens of content.",
+      "minimum": 0
+    },
+    "format": {
+      "$ref": "KnowledgeCapsuleFormat.json"
+    },
+    "content": {
+      "type": "string",
+      "description": "The capsule, in the format asked for."
+    },
+    "omitted": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeOmittedSection.json"
+      },
+      "description": "Sections cut to fit the budget."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "capsule_id",
+    "capsule_hash",
+    "subsystem",
+    "as_of",
+    "token_estimate",
+    "format",
+    "content",
+    "omitted",
+    "_meta"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeReportKnockOn.json",
+  "title": "ChangeReportKnockOn",
+  "description": "Something elsewhere that this change may have made out of date.",
+  "type": "object",
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "What may now be wrong, in one sentence.",
+      "minLength": 1
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The other document, when the item is about one."
+    },
+    "certainty": {
+      "$ref": "ChangeCertainty.json"
+    }
+  },
+  "required": [
+    "text",
+    "certainty"
+  ]
+}

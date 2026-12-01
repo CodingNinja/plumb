@@ -1,0 +1,51 @@
+{
+  "freshness": {
+    "score": 82,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "c056e39",
+      "date": "2026-05-30",
+      "age_days": 154.2
+    },
+    "signals": [
+      {
+        "id": "missing",
+        "points": 15,
+        "detail": "1 referenced item no longer exists",
+        "items": [
+          "parse_packet_v1()"
+        ]
+      },
+      {
+        "id": "age",
+        "points": 2.7,
+        "detail": "154 days; other half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "evidence_broken",
+      "reason": "1 missing direct reference"
+    }
+  },
+  "path": "docs/can-gateway.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "evidence_broken",
+    "reason": "1 missing direct reference",
+    "missing": [
+      {
+        "kind": "symbol",
+        "label": "parse_packet_v1()",
+        "source": "reference",
+        "path": "docs/can-gateway.md",
+        "line": 10
+      }
+    ]
+  }
+}

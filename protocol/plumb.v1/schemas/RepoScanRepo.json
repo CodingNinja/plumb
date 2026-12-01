@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoScanRepo.json",
+  "title": "RepoScanRepo",
+  "description": "One repository found by a scan, with what Plumb would read from it.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Absolute path of the repository's top folder."
+    },
+    "name": {
+      "type": "string",
+      "description": "The name Plumb would show, taken from the folder."
+    },
+    "doc_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents (Markdown and similar) Plumb would read."
+    },
+    "source_file_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Source code files Plumb would read."
+    },
+    "branch": {
+      "type": "string",
+      "description": "The branch checked out; empty when the folder has no git."
+    },
+    "worktrees": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Extra working copies of the same repository that Plumb would also see; 0 when there are none."
+    },
+    "has_git": {
+      "type": "boolean",
+      "description": "False for a plain folder with no git history; Plumb can still read its documents but not their history."
+    },
+    "already_added": {
+      "type": "boolean",
+      "description": "True when Plumb already watches this repository."
+    },
+    "network_volume": {
+      "type": "boolean",
+      "description": "True when the folder is on a network drive, where reading is slower and may be interrupted."
+    },
+    "icloud_warning": {
+      "type": "boolean",
+      "description": "True when the folder is in iCloud Drive, where files may be stored online only and not be readable."
+    }
+  },
+  "required": [
+    "path",
+    "name",
+    "doc_count",
+    "source_file_count",
+    "has_git",
+    "already_added",
+    "worktrees",
+    "network_volume",
+    "icloud_warning"
+  ]
+}

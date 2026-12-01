@@ -1,0 +1,1128 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "curator.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Plumb's Guesses"
+          }
+        }
+      }
+    },
+    "curator.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb links documents, code and systems by guessing. The AI checked the guesses Plumb wasn't sure of. Nothing changes until you accept."
+          }
+        }
+      }
+    },
+    "curator.intro.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each answer you accept is kept in a small file in the repository (.plumb/curation.json), so everyone who shares the repository gets the fix. Plumb uses it from the next time it reads the repository."
+          }
+        }
+      }
+    },
+    "curator.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "curator.close.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close this window. Suggestions you haven't checked stay here for later."
+          }
+        }
+      }
+    },
+    "curator.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the AI's suggestions…"
+          }
+        }
+      }
+    },
+    "curator.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking guesses isn't available yet"
+          }
+        }
+      }
+    },
+    "curator.unavailable.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Plumb service running now can't list the AI's suggestions. This comes in a later update of Plumb."
+          }
+        }
+      }
+    },
+    "curator.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to check"
+          }
+        }
+      }
+    },
+    "curator.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI has no suggestions for this repository right now. When Plumb isn't sure about something, the AI looks at it and its suggestion appears here."
+          }
+        }
+      }
+    },
+    "curator.done.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All checked"
+          }
+        }
+      }
+    },
+    "curator.done.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb uses your answers from the next time it reads this repository. Changed your mind? Choose Edit › Undo."
+          }
+        }
+      }
+    },
+    "curator.waiting %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI is still looking at %lld guesses"
+          }
+        }
+      }
+    },
+    "curator.waiting.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Their suggestions appear here when the AI is done. You can check the others now."
+          }
+        }
+      }
+    },
+    "curator.noSelection": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a suggestion in the list to see what the AI found."
+          }
+        }
+      }
+    },
+    "curator.toCheck %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld to check"
+          }
+        }
+      }
+    },
+    "curator.accepted %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld accepted"
+          }
+        }
+      }
+    },
+    "curator.notThisCount %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld turned down"
+          }
+        }
+      }
+    },
+    "curator.counts.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How many suggestions are left, and what you decided since you opened this window."
+          }
+        }
+      }
+    },
+    "curator.group %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "curator.acceptAll": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept All"
+          }
+        }
+      }
+    },
+    "curator.acceptAll.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept every suggestion in this group that has quoted evidence. Plumb asks first and says what will change; one Undo reverses it."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.none.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing in this group can be accepted in one go: the AI isn't sure, or a suggestion would remove something. Check them one by one."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.question %lld %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept %1$lld suggestions for %2$@?"
+          }
+        }
+      }
+    },
+    "curator.acceptAll.message %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb will use the AI's answer for these %lld, and keep them in the repository's corrections file."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.leavesNotSure %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld the AI isn't sure about stay here for you."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.leavesRemoving %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld that would remove something stay here for you to look at one by one."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.undo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can undo this in one step."
+          }
+        }
+      }
+    },
+    "curator.acceptAll.confirm %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept %lld"
+          }
+        }
+      }
+    },
+    "curator.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "curator.row.notSure": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI not sure"
+          }
+        }
+      }
+    },
+    "curator.row.removes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removes something"
+          }
+        }
+      }
+    },
+    "curator.card.showsNow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb shows now"
+          }
+        }
+      }
+    },
+    "curator.card.showsNow.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb shows for this today, before any change."
+          }
+        }
+      }
+    },
+    "curator.card.aiSuggests": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI suggests"
+          }
+        }
+      }
+    },
+    "curator.card.aiSuggests.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI's answer, and how sure it is. It only counts with words quoted from your files."
+          }
+        }
+      }
+    },
+    "curator.card.why": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why"
+          }
+        }
+      }
+    },
+    "curator.card.evidence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What it found"
+          }
+        }
+      }
+    },
+    "curator.card.evidence.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The exact words the AI quoted, and where they are. Plumb checked that each quote is really there."
+          }
+        }
+      }
+    },
+    "curator.card.noEvidence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI quoted nothing that settles it."
+          }
+        }
+      }
+    },
+    "curator.card.removes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This takes something away"
+          }
+        }
+      }
+    },
+    "curator.card.removes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepting removes what Plumb shows now and puts nothing in its place. Make sure that's right; Accept All never takes these."
+          }
+        }
+      }
+    },
+    "curator.verdict.change %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It should be %@."
+          }
+        }
+      }
+    },
+    "curator.verdict.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing should be shown here."
+          }
+        }
+      }
+    },
+    "curator.verdict.confirm %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's guess is right: %@."
+          }
+        }
+      }
+    },
+    "curator.verdict.notSure": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI isn't sure either, so Plumb keeps saying \"Not sure\". If you know the answer, use Edit."
+          }
+        }
+      }
+    },
+    "curator.sure.very": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Very sure"
+          }
+        }
+      }
+    },
+    "curator.sure.fairly": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fairly sure"
+          }
+        }
+      }
+    },
+    "curator.sure.somewhat": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Somewhat sure"
+          }
+        }
+      }
+    },
+    "curator.sure.not": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not very sure"
+          }
+        }
+      }
+    },
+    "curator.sure.help %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI rated its own answer %lld out of 100. The quotes below are what the answer rests on."
+          }
+        }
+      }
+    },
+    "curator.madeBy.onDevice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by the AI on this Mac"
+          }
+        }
+      }
+    },
+    "curator.madeBy.provider %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by %@"
+          }
+        }
+      }
+    },
+    "curator.madeBy.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by an AI"
+          }
+        }
+      }
+    },
+    "curator.madeBy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which AI made this suggestion. If you accept it, the correction records that you approved the AI's answer."
+          }
+        }
+      }
+    },
+    "curator.place.line %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, line %2$lld"
+          }
+        }
+      }
+    },
+    "curator.place.section %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, section %2$lld"
+          }
+        }
+      }
+    },
+    "curator.place.docSection %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the document, section %lld"
+          }
+        }
+      }
+    },
+    "curator.place.doc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the document"
+          }
+        }
+      }
+    },
+    "curator.accept": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept"
+          }
+        }
+      }
+    },
+    "curator.accept.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the AI's answer. Plumb keeps it in the repository's corrections file and shows it from the next time it reads the repository. Shortcut: Return."
+          }
+        }
+      }
+    },
+    "curator.accept.noAnswer.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There's no answer to accept: the AI isn't sure, or it quoted nothing. Use Edit to give the answer yourself, or Not This to put it away."
+          }
+        }
+      }
+    },
+    "curator.accept.removes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the AI's answer, which removes what Plumb shows now. Shortcut: Return."
+          }
+        }
+      }
+    },
+    "curator.notThis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not This"
+          }
+        }
+      }
+    },
+    "curator.notThis.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI is wrong. Plumb keeps what it shows now and puts this suggestion away. Shortcut: Delete."
+          }
+        }
+      }
+    },
+    "curator.edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit…"
+          }
+        }
+      }
+    },
+    "curator.edit.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Give the right answer yourself. Shortcut: Command-E."
+          }
+        }
+      }
+    },
+    "curator.working": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving…"
+          }
+        }
+      }
+    },
+    "curator.editSheet.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Give the right answer"
+          }
+        }
+      }
+    },
+    "curator.editSheet.prompt %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ for %2$@"
+          }
+        }
+      }
+    },
+    "curator.editSheet.field": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The right answer"
+          }
+        }
+      }
+    },
+    "curator.editSheet.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing belongs here"
+          }
+        }
+      }
+    },
+    "curator.editSheet.nothing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb shows nothing for this, instead of a guess."
+          }
+        }
+      }
+    },
+    "curator.editSheet.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept"
+          }
+        }
+      }
+    },
+    "curator.editSheet.save.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your answer in the repository's corrections file. Plumb uses it from the next time it reads the repository."
+          }
+        }
+      }
+    },
+    "curator.undo.accept": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept Suggestion"
+          }
+        }
+      }
+    },
+    "curator.undo.notThis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not This"
+          }
+        }
+      }
+    },
+    "curator.undo.bulk %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept %lld Suggestions"
+          }
+        }
+      }
+    },
+    "curator.kind.system.summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary"
+          }
+        }
+      }
+    },
+    "curator.kind.system.source_of_truth": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main document"
+          }
+        }
+      }
+    },
+    "curator.kind.doc.system": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which system a document belongs to"
+          }
+        }
+      }
+    },
+    "curator.kind.code.system": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which system a code file belongs to"
+          }
+        }
+      }
+    },
+    "curator.kind.doc.kind": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind of document"
+          }
+        }
+      }
+    },
+    "curator.kind.doc.competing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that cover the same thing"
+          }
+        }
+      }
+    },
+    "curator.kind.doc.status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whether a document is current"
+          }
+        }
+      }
+    },
+    "curator.kind.doc.change": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When a document last changed"
+          }
+        }
+      }
+    },
+    "curator.kind.claim.target": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What a document points at in the code"
+          }
+        }
+      }
+    },
+    "curator.kind.finding.subject": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What a thing to check is about"
+          }
+        }
+      }
+    },
+    "curator.kind.knowledge.owner": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where a decision or idea belongs"
+          }
+        }
+      }
+    },
+    "curator.kind.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other guesses"
+          }
+        }
+      }
+    },
+    "curator.fix.button": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix Everything"
+          }
+        }
+      }
+    },
+    "curator.fix.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept every suggestion the AI backed with quoted evidence, in one step. You see what will change first, and one Undo reverses it all."
+          }
+        }
+      }
+    },
+    "curator.fix.none.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here has an answer to accept yet. Guesses the AI isn't sure about stay for you."
+          }
+        }
+      }
+    },
+    "curator.fix.question %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix %lld guesses?"
+          }
+        }
+      }
+    },
+    "curator.fix.corrected %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld guesses will be corrected with the AI's answers and kept in the repository's corrections file."
+          }
+        }
+      }
+    },
+    "curator.fix.notSure %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld the AI isn't sure about stay as \"not sure\" for you."
+          }
+        }
+      }
+    },
+    "curator.fix.removing %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld that would remove something stay here for you to look at one by one."
+          }
+        }
+      }
+    },
+    "curator.fix.rewrites %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld document rewrites will be proposed for you to review together. No document is changed until you accept them."
+          }
+        }
+      }
+    },
+    "curator.fix.undo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can undo all of this in one step."
+          }
+        }
+      }
+    },
+    "curator.fix.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix Everything"
+          }
+        }
+      }
+    },
+    "curator.fix.proposed %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld document rewrites are ready to review as one set."
+          }
+        }
+      }
+    },
+    "curator.undo.fix %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix Everything"
+          }
+        }
+      }
+    }
+  }
+}

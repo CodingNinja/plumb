@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoRemoveResult.json",
+  "title": "RepoRemoveResult",
+  "description": "repos.remove: the repository is no longer registered and Plumb's data for it is deleted. The folder itself is never touched.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The repository."
+    },
+    "deleted_bytes": {
+      "type": "integer",
+      "description": "About how much of Plumb's data was deleted."
+    }
+  },
+  "required": [
+    "repo_id"
+  ]
+}

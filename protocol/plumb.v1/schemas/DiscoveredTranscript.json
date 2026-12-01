@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DiscoveredTranscript.json",
+  "title": "DiscoveredTranscript",
+  "description": "A Claude Code session file on this Mac for the repository.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Absolute path of the session file.",
+      "minLength": 1
+    },
+    "modified_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last modified (UTC)."
+    },
+    "size": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size in bytes."
+    },
+    "imported": {
+      "type": "boolean",
+      "description": "Already imported (same content)."
+    }
+  },
+  "required": [
+    "path",
+    "modified_at",
+    "size",
+    "imported"
+  ]
+}

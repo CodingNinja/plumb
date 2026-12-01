@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionReceipt.json",
+  "title": "SessionReceipt",
+  "description": "An agent session receipt (APP_DESIGN 4.5.3).",
+  "type": "object",
+  "properties": {
+    "session_id": {"type": "string", "minLength": 1, "description": "The session."},
+    "agent": {"type": "string", "minLength": 1, "description": "Agent name."},
+    "branch": {"type": "string", "description": "Branch."},
+    "worktree": {"type": "string", "description": "Worktree path, repository-relative."},
+    "started_at": {"type": "string", "format": "date-time", "description": "Start (UTC)."},
+    "ended_at": {"type": "string", "format": "date-time", "description": "End (UTC); absent while live."},
+    "commits": {"type": "integer", "minimum": 0, "description": "Commits in the session."},
+    "docs_added": {"type": "integer", "minimum": 0, "description": "+ docs."},
+    "docs_changed": {"type": "integer", "minimum": 0, "description": "~ docs."},
+    "docs_read": {"type": "integer", "minimum": 0, "description": "Docs read."},
+    "stale_read_count": {"type": "integer", "minimum": 0, "description": "Docs read that were stale."},
+    "entries": {"type": "array", "items": {"$ref": "ReceiptEntry.json"}, "maxItems": 200, "description": "NEW, CHG and DEL entries."},
+    "stale_reads": {"type": "array", "items": {"$ref": "StaleRead.json"}, "maxItems": 50, "description": "Stale reads."},
+    "could_not_verify": {"type": "array", "items": {"type": "string"}, "maxItems": 50, "description": "Couldn't verify items from report_session."},
+    "gate": {"$ref": "SessionGate.json"}
+  },
+  "required": ["session_id", "agent", "started_at", "commits", "docs_added", "docs_changed", "docs_read", "stale_read_count", "entries", "stale_reads", "could_not_verify"]
+}

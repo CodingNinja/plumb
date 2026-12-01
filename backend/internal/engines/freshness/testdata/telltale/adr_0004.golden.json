@@ -1,0 +1,15 @@
+{
+  "score": null,
+  "band": "unknown",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "0d4a110",
+    "date": "2026-01-05",
+    "age_days": 300
+  },
+  "reason": "no dependencies and no links",
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

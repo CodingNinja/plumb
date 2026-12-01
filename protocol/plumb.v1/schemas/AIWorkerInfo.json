@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIWorkerInfo.json",
+  "title": "AIWorkerInfo",
+  "description": "A registered worker.",
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "string",
+      "description": "Provider name."
+    },
+    "model": {
+      "type": "string",
+      "description": "Model id."
+    },
+    "generation": {
+      "type": "string",
+      "description": "Model generation, for example fm-26.4."
+    },
+    "on_device": {
+      "type": "boolean",
+      "description": "True when it runs on this Mac."
+    },
+    "conditions": {
+      "$ref": "AIConditions.json",
+      "description": "Its last reported conditions."
+    }
+  },
+  "required": [
+    "provider",
+    "model",
+    "generation",
+    "on_device",
+    "conditions"
+  ]
+}

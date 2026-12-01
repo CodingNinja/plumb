@@ -1,0 +1,30 @@
+{
+  "explanation": {
+    "kind": "near_duplicate",
+    "members": [
+      {
+        "doc": "TRIM_ARCHITECTURE.md",
+        "path": "TRIM_ARCHITECTURE.md",
+        "authority": 80,
+        "rank": 1,
+        "role": "canonical"
+      },
+      {
+        "doc": "TRIM_PLAN_V2.md",
+        "path": "TRIM_PLAN_V2.md",
+        "authority": 49,
+        "rank": 2,
+        "role": "duplicate"
+      }
+    ],
+    "canonical": "TRIM_ARCHITECTURE.md",
+    "authority_gap": 31,
+    "contested": false,
+    "source_of_truth_min_authority": 60,
+    "source_of_truth_min_gap": 15,
+    "members_not_listed": 0,
+    "why": "TRIM_ARCHITECTURE.md has authority 80, at least 60, and leads TRIM_PLAN_V2.md by 31, at least 15: it is the source of truth"
+  },
+  "kind": "near_duplicate",
+  "label": "Near duplicates around TRIM_ARCHITECTURE.md"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ModeLimit.json",
+  "title": "ModeLimit",
+  "description": "Which reader modes the document allows.",
+  "type": "string",
+  "enum": ["full", "source_only"],
+  "x-enum-descriptions": {
+    "full": "Rendered, Source and Changes since verified.",
+    "source_only": "Source only (over 2 MB)."
+  }
+}

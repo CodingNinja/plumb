@@ -1,0 +1,10 @@
+---
+description: Swift conventions
+globs: Sources/**/*.swift, Tests/**/*.swift
+alwaysApply: false
+---
+
+# Swift
+
+- Use Observation instead of Combine for new view models.
+- Never force unwrap optionals.

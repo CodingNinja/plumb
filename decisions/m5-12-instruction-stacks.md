@@ -1,0 +1,9 @@
+# m5-12: instruction stacks, directive origin
+
+- **Directories.** A stack is computed for each directory where some instruction file's scope begins (the literal directory prefix of one of its globs, "" for the root) and kept only when it differs from the nearest kept ancestor's. Any other directory uses the stack of its longest kept prefix (`instructions.Lookup`). Hundreds of directories therefore cost one stack per scope start, not one per directory.
+- **Scope.** A file applies at directory D when a glob's literal prefix is D or an ancestor of D (so `src/**/*.ts` applies under `src/`, `**/*.ts` everywhere). A file with no scope (a Cursor rule with neither globs nor alwaysApply) is attached by hand and is in no automatic stack. Command and subagent files are not stack members.
+- **Order.** Tool layer order from AgentConventions.json (lowest precedence first), then shallower scope, then path. The user-global Claude layer is not read (opt-in, outside the repo).
+- **Imports.** Followed only for tools whose entry has `imports: true`, up to 5 hops; an imported document joins the stack right after its importer and its tokens count. An import is broken when link_resolutions does not resolve it (status ok / ok_not_checked_out with a target file).
+- **Tokens.** ceil(bytes / 3.6).
+- **Origin.** One blame per instruction file per run (never per line or commit) at the snapshot tip; agent when the blamed commit has an L1 agent_kind or a Co-Authored-By trailer naming a known agent, human otherwise, unknown when there is no Blamer, the file is not clean, the line is uncommitted or blame fails. origin_time is the commit's author time. Directives are content-addressed, so the origin recorded is the one of the last snapshot that wrote the content.
+- **INSTRUCTS edges** are the adapter's records, written as relationships with rule instructions.stack@1 (layer L1) with a location evidence row, for every instruction file on every run.

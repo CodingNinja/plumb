@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationsStatusResult.json",
+  "title": "AnnotationsStatusResult",
+  "description": "annotations.status: where a repository's judgments live, what the shared annotations file holds, and which judgments wait for their document (Settings › Annotations).",
+  "type": "object",
+  "properties": {
+    "ledger_path": {
+      "type": "string",
+      "description": "Absolute path of the ledger file on this Mac.",
+      "minLength": 1
+    },
+    "ledger_bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size of the ledger file in bytes (all repositories)."
+    },
+    "counts": {
+      "$ref": "AnnotationCounts.json",
+      "description": "This repository's judgments in the ledger, by kind."
+    },
+    "repo_file": {
+      "$ref": "AnnotationsRepoFile.json",
+      "description": "The shared annotations file in the repository."
+    },
+    "shared": {
+      "type": "boolean",
+      "description": "The person agreed to share this repository's annotations in the repository (consent share_annotations); export asks for it first."
+    },
+    "waiting": {
+      "type": "array",
+      "items": {
+        "$ref": "WaitingJudgment.json"
+      },
+      "description": "Judgments waiting for their document, one row per document; empty when every judgment is attached."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the ledger state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "ledger_path",
+    "ledger_bytes",
+    "counts",
+    "repo_file",
+    "shared",
+    "waiting",
+    "_meta"
+  ]
+}

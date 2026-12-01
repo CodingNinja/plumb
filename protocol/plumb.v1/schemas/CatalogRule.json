@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CatalogRule.json",
+  "title": "CatalogRule",
+  "description": "One check Plumb runs: what it looks for, in plain words, how urgent its findings are by default and how it knows. A finding names its check by rule_id and rule_version, so a client can find the entry behind a finding.",
+  "type": "object",
+  "properties": {
+    "rule_id": {"type": "string", "minLength": 1, "description": "The rule's name, the same as a finding's rule_id (for example integrity.broken_link). Not for display."},
+    "rule_version": {"type": "integer", "minimum": 1, "description": "The rule's version, the same as a finding's rule_version. A rule that changes its meaning gets a new version."},
+    "label": {"type": "string", "minLength": 1, "description": "The check's short name in plain words, ready to show (for example \"Link to a missing file\")."},
+    "description": {"type": "string", "minLength": 1, "description": "One plain sentence saying what the check looks for, as a condition (for example \"A link points to a file that does not exist.\")."},
+    "category": {"$ref": "FindingCategory.json", "description": "The kind of problem it finds; clients group a pack's checks by it."},
+    "default_severity": {"$ref": "Severity.json", "description": "How urgent its findings are before Plumb adjusts for the document (some checks raise it for instruction files)."},
+    "basis": {"$ref": "Basis.json", "description": "How the check knows: observed (read directly from the files) or inferred (worked out by a stated rule)."},
+    "languages": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Language codes of the documents the check reads (for example en); absent when it reads every language."}
+  },
+  "required": ["rule_id", "rule_version", "label", "description", "category", "default_severity", "basis"]
+}

@@ -1,0 +1,1 @@
+{"items":[{"rank":1,"target_kind":"file","path":"api/openapi.yaml","tier":"direct","basis":"observed","changed_hunks":[],"block_ids":[],"derivation":{"basis":"observed","rule_id":"reference.mention","rule_version":1,"inputs":["docs/reference/api.md"]}}],"_meta":{"snapshot_id":"snap_9776797959db_1","generation":1,"indexed_at":"2026-10-23T08:58:00Z","stale":false}}

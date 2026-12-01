@@ -1,0 +1,337 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "toolbar.back": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "toolbar.back.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go back to the previous document (⌘[)"
+          }
+        }
+      }
+    },
+    "toolbar.forward": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forward"
+          }
+        }
+      }
+    },
+    "toolbar.forward.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go forward to the next document (⌘])"
+          }
+        }
+      }
+    },
+    "window.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document"
+          }
+        }
+      }
+    },
+    "toolbar.mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading mode"
+          }
+        }
+      }
+    },
+    "toolbar.implementation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show implementation"
+          }
+        }
+      }
+    },
+    "toolbar.implementation.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the code behind this section (⌃⌘J)"
+          }
+        }
+      }
+    },
+    "toolbar.open": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "toolbar.open.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open the file in your editor (⌘E)"
+          }
+        }
+      }
+    },
+    "toolbar.verify": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify…"
+          }
+        }
+      }
+    },
+    "toolbar.verify.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify this document against the code (⇧⌘V)"
+          }
+        }
+      }
+    },
+    "toolbar.inspector": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspector"
+          }
+        }
+      }
+    },
+    "toolbar.inspector.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show or hide the inspector (⌥⌘I)"
+          }
+        }
+      }
+    },
+    "sheet.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "mode.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "menu.reader": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reader"
+          }
+        }
+      }
+    },
+    "route.unknownRepository.named": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb doesn't know a repository called “%@”. It may have been removed."
+          }
+        }
+      }
+    },
+    "route.unknownRepository": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't find the repository this document belongs to. It may have been removed."
+          }
+        }
+      }
+    },
+    "route.noDocument": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This link doesn't point to a document."
+          }
+        }
+      }
+    },
+    "route.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't open this document right now. Check that Plumb is running, then try again."
+          }
+        }
+      }
+    },
+    "mode.tryAgain": {
+      "comment": "mode.tryAgain",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "verify.blocked.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify isn’t available right now"
+          }
+        }
+      }
+    },
+    "verify.blocked.notWatched": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can only verify documents inside a repository it watches. Open this document from a watched repository, then choose Verify again."
+          }
+        }
+      }
+    },
+    "verify.blocked.reading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is still reading this document. Wait for it to finish, then choose Verify again."
+          }
+        }
+      }
+    },
+    "verify.blocked.past": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You’re looking at an earlier version of this document, and Verify only applies to the current one. Open the current version, then choose Verify again."
+          }
+        }
+      }
+    },
+    "verify.blocked.deleted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document has been deleted from the repository, so there is nothing to verify."
+          }
+        }
+      }
+    },
+    "verify.blocked.tooLarge": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document is too large for Plumb to read in full, so it can’t be verified."
+          }
+        }
+      }
+    },
+    "verify.blocked.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is empty, so there is nothing to verify."
+          }
+        }
+      }
+    },
+    "verify.blocked.problem": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t open this document, so it can’t be verified. Close this, then use Try Again in the window."
+          }
+        }
+      }
+    }
+  }
+}

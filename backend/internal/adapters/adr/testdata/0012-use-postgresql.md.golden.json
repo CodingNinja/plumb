@@ -1,0 +1,457 @@
+{
+  "minhash_sha256": "33c98c605c988793ba77227c6294d20314ba27ce9afedc07d464d5d660e27909",
+  "output": {
+    "content": {
+      "byte_size": 800,
+      "line_count": 43,
+      "word_count": 93,
+      "title": "Use PostgreSQL for the primary store",
+      "title_source": "h1",
+      "first_paragraph": "Which database should hold the primary data? We need transactions and JSON columns.",
+      "frontmatter": {
+        "format": "yaml",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 71,
+          "start_line": 1,
+          "end_line": 5,
+          "col": 1
+        },
+        "fields": [
+          {
+            "key": "status",
+            "value": {
+              "kind": "string",
+              "text": "accepted",
+              "items": [],
+              "fields": []
+            },
+            "line": 2
+          },
+          {
+            "key": "date",
+            "value": {
+              "kind": "datetime",
+              "text": "2023-11-02",
+              "items": [],
+              "fields": []
+            },
+            "line": 3
+          },
+          {
+            "key": "decision-makers",
+            "value": {
+              "kind": "string",
+              "text": "Dana, Lee",
+              "items": [],
+              "fields": []
+            },
+            "line": 4
+          }
+        ]
+      },
+      "frontmatter_error": "",
+      "normalized_sha256": "b1ce509b0cdc9285c1464506b00c95096a5dd9a4cd8c9d27825b77303b7955d6",
+      "minhash": [],
+      "simhash": 14941734179929028650,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 4
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0.07142857142857142
+        },
+        {
+          "name": "headings",
+          "value": 9
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 11
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0.07142857142857142,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Use PostgreSQL for the primary store",
+        "anchor": "use-postgresql-for-the-primary-store",
+        "path": "Use PostgreSQL for the primary store",
+        "range": {
+          "start_byte": 72,
+          "end_byte": 799,
+          "start_line": 7,
+          "end_line": 43,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 72,
+          "end_byte": 110,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 1
+        },
+        "word_count": 6,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "Context and Problem Statement",
+        "anchor": "context-and-problem-statement",
+        "path": "Use PostgreSQL for the primary store › Context and Problem Statement",
+        "range": {
+          "start_byte": 112,
+          "end_byte": 229,
+          "start_line": 9,
+          "end_line": 11,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 112,
+          "end_byte": 144,
+          "start_line": 9,
+          "end_line": 9,
+          "col": 1
+        },
+        "word_count": 17,
+        "body_sha256": "5d0891890b463e5be1d868047944f739bd6adc26a4936433b343ad247ce7932f",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 3,
+        "parent": 1,
+        "level": 2,
+        "heading": "Considered Options",
+        "anchor": "considered-options",
+        "path": "Use PostgreSQL for the primary store › Considered Options",
+        "range": {
+          "start_byte": 231,
+          "end_byte": 284,
+          "start_line": 13,
+          "end_line": 17,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 231,
+          "end_byte": 252,
+          "start_line": 13,
+          "end_line": 13,
+          "col": 1
+        },
+        "word_count": 5,
+        "body_sha256": "d629f4a49f7eade32792a5a21c8107426cb75abfb3306a6fe31110773deb9413",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 4,
+        "parent": 1,
+        "level": 2,
+        "heading": "Decision Outcome",
+        "anchor": "decision-outcome",
+        "path": "Use PostgreSQL for the primary store › Decision Outcome",
+        "range": {
+          "start_byte": 286,
+          "end_byte": 515,
+          "start_line": 19,
+          "end_line": 26,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 286,
+          "end_byte": 305,
+          "start_line": 19,
+          "end_line": 19,
+          "col": 1
+        },
+        "word_count": 13,
+        "body_sha256": "c3c9e9fd1a42d3a0539aabc245da2c706c4d8b8bfa378adb9f6d57d7c0078bae",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 5,
+        "parent": 4,
+        "level": 3,
+        "heading": "Consequences",
+        "anchor": "consequences",
+        "path": "Use PostgreSQL for the primary store › Decision Outcome › Consequences",
+        "range": {
+          "start_byte": 393,
+          "end_byte": 515,
+          "start_line": 23,
+          "end_line": 26,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 393,
+          "end_byte": 409,
+          "start_line": 23,
+          "end_line": 23,
+          "col": 1
+        },
+        "word_count": 16,
+        "body_sha256": "ef3e2998b631618725153dac10056650469726683a3f7c9d97046d5e2583ae3e",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 6,
+        "parent": 1,
+        "level": 2,
+        "heading": "Pros and Cons of the Options",
+        "anchor": "pros-and-cons-of-the-options",
+        "path": "Use PostgreSQL for the primary store › Pros and Cons of the Options",
+        "range": {
+          "start_byte": 517,
+          "end_byte": 799,
+          "start_line": 28,
+          "end_line": 43,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 517,
+          "end_byte": 548,
+          "start_line": 28,
+          "end_line": 28,
+          "col": 1
+        },
+        "word_count": 6,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 7,
+        "parent": 6,
+        "level": 3,
+        "heading": "PostgreSQL",
+        "anchor": "postgresql",
+        "path": "Use PostgreSQL for the primary store › Pros and Cons of the Options › PostgreSQL",
+        "range": {
+          "start_byte": 550,
+          "end_byte": 669,
+          "start_line": 30,
+          "end_line": 34,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 550,
+          "end_byte": 564,
+          "start_line": 30,
+          "end_line": 30,
+          "col": 1
+        },
+        "word_count": 14,
+        "body_sha256": "2ba3eb03b1b378bf5700c3fbf8c806d8352b61ba47b8e8aca1f041aa7159c648",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 8,
+        "parent": 6,
+        "level": 3,
+        "heading": "MySQL",
+        "anchor": "mysql",
+        "path": "Use PostgreSQL for the primary store › Pros and Cons of the Options › MySQL",
+        "range": {
+          "start_byte": 671,
+          "end_byte": 745,
+          "start_line": 36,
+          "end_line": 39,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 671,
+          "end_byte": 680,
+          "start_line": 36,
+          "end_line": 36,
+          "col": 1
+        },
+        "word_count": 10,
+        "body_sha256": "3ed939ba001ac55f9fb3b94fa251862894839a633f557e618b5ea091a01aa79d",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 9,
+        "parent": 6,
+        "level": 3,
+        "heading": "MongoDB",
+        "anchor": "mongodb",
+        "path": "Use PostgreSQL for the primary store › Pros and Cons of the Options › MongoDB",
+        "range": {
+          "start_byte": 747,
+          "end_byte": 799,
+          "start_line": 41,
+          "end_line": 43,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 747,
+          "end_byte": 758,
+          "start_line": 41,
+          "end_line": 41,
+          "col": 1
+        },
+        "word_count": 6,
+        "body_sha256": "1760097fb8008a95c9daa2204a6f64eb599b5cc270d0e0e093705fbe7ba796d6",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [
+      {
+        "key": "adr:0012",
+        "title": "Use PostgreSQL for the primary store",
+        "question": "Which database should hold the primary data? We need transactions and JSON columns.",
+        "status": "accepted",
+        "decided_at": "2023-11-02T00:00:00Z",
+        "decided_commit": "",
+        "source_kind": "adr",
+        "source_anchor": "use-postgresql-for-the-primary-store",
+        "source_range": {
+          "start_byte": 72,
+          "end_byte": 799,
+          "start_line": 7,
+          "end_line": 43,
+          "col": 1
+        },
+        "context": "Which database should hold the primary data? We need transactions and JSON columns.",
+        "decision_text": "Chosen option: \"PostgreSQL\", because it supports both transactions and JSON columns.",
+        "consequences": "* Good, because one engine covers both needs.\n* Bad, because the team has little operational experience.",
+        "rationale_quote": "it supports both transactions and JSON columns.",
+        "superseded_by_key": "",
+        "options": [
+          {
+            "ordinal": 1,
+            "title": "PostgreSQL",
+            "outcome": "chosen",
+            "pros": "mature transactions\nJSONB columns",
+            "cons": "tuning needs expertise",
+            "reason": "it supports both transactions and JSON columns.",
+            "subject_tokens": []
+          },
+          {
+            "ordinal": 2,
+            "title": "MySQL",
+            "outcome": "rejected",
+            "pros": "widely known",
+            "cons": "weaker JSON support",
+            "reason": "",
+            "subject_tokens": []
+          },
+          {
+            "ordinal": 3,
+            "title": "MongoDB",
+            "outcome": "rejected",
+            "pros": "",
+            "cons": "transactions are limited",
+            "reason": "",
+            "subject_tokens": []
+          }
+        ],
+        "extractor": "adr.decision@1",
+        "basis": "observed"
+      }
+    ],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  }
+}

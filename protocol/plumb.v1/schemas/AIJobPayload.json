@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobPayload.json",
+  "title": "AIJobPayload",
+  "description": "The task's own input fields.",
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "description": "answer.cite: ask, explain_area or briefing."
+    },
+    "question": {
+      "type": "string",
+      "description": "answer.cite: the question asked."
+    },
+    "candidates": {
+      "type": "integer",
+      "description": "duplicate.adjudicate: how many candidates (roles 0..n-1).",
+      "minimum": 0
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LineRange.json",
+  "title": "LineRange",
+  "description": "A 1-based inclusive line range.",
+  "type": "object",
+  "properties": {
+    "start": {"type": "integer", "minimum": 1, "description": "First line."},
+    "end": {"type": "integer", "minimum": 1, "description": "Last line, inclusive."}
+  },
+  "required": ["start", "end"]
+}

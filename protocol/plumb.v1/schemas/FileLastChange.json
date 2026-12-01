@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FileLastChange.json",
+  "title": "FileLastChange",
+  "description": "The last change that touched a file: who, when and why, as its commit says.",
+  "type": "object",
+  "properties": {
+    "commit": {"type": "string", "minLength": 1, "description": "Commit id."},
+    "short": {"type": "string", "minLength": 1, "description": "Short id."},
+    "at": {"type": "string", "format": "date-time", "description": "Commit time (UTC)."},
+    "actor": {"$ref": "ActorInfo.json", "description": "Who made the change: a person or an agent."},
+    "subject": {"type": "string", "description": "The commit's first line."}
+  },
+  "required": ["commit", "short", "at", "actor", "subject"]
+}

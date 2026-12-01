@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingsSettledSnapshot.json",
+  "title": "FindingsSettledSnapshot",
+  "description": "Which snapshots are being checked now.",
+  "type": "object",
+  "properties": {
+    "settling": {"type": "array", "items": {"$ref": "FindingsSettling.json"}, "description": "Snapshots whose checks are running; empty when every result is settled. Their findings are the previous result until a findings.settled event arrives."}
+  },
+  "required": ["settling"]
+}

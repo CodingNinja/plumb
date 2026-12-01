@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ScopeIndexResult.json",
+  "title": "ScopeIndexResult",
+  "description": "scopes.index: the scope is queued for indexing at once.",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Progress arrives on index.progress."
+    }
+  },
+  "required": [
+    "job_id"
+  ]
+}

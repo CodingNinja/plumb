@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayOverview.json",
+  "title": "TodayOverview",
+  "description": "Overview modules shown when the queue is empty.",
+  "type": "object",
+  "properties": {
+    "sources_of_truth": {"type": "array", "items": {"$ref": "OverviewSource.json"}, "maxItems": 20, "description": "Sources of truth by area."},
+    "knowledge_changes": {"type": "array", "items": {"$ref": "KnowledgeChange.json"}, "maxItems": 20, "description": "Knowledge changes in the last 7 days."},
+    "systems": {"type": "array", "items": {"$ref": "SystemCoverage.json"}, "maxItems": 50, "description": "Systems coverage and freshness."}
+  },
+  "required": ["sources_of_truth", "knowledge_changes", "systems"]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderBlockData.json",
+  "title": "RenderBlockData",
+  "description": "Data of a render block: the variant is chosen by the sibling kind member.",
+  "x-union": {
+    "tag": "kind",
+    "variants": [
+      {"tag": "heading", "schema": {"$ref": "RenderHeading.json"}},
+      {"tag": "paragraph", "schema": {"$ref": "RenderParagraph.json"}},
+      {"tag": "blockquote", "schema": {"$ref": "RenderBlockquote.json"}},
+      {"tag": "list", "schema": {"$ref": "RenderList.json"}},
+      {"tag": "callout", "schema": {"$ref": "RenderCallout.json"}},
+      {"tag": "code", "schema": {"$ref": "RenderCode.json"}},
+      {"tag": "mermaid", "schema": {"$ref": "RenderMermaid.json"}},
+      {"tag": "math", "schema": {"$ref": "RenderMath.json"}},
+      {"tag": "table", "schema": {"$ref": "RenderTable.json"}},
+      {"tag": "thematic_break", "schema": {"$ref": "RenderEmpty.json"}},
+      {"tag": "details", "schema": {"$ref": "RenderDetails.json"}},
+      {"tag": "html_raw", "schema": {"$ref": "RenderHtmlRaw.json"}},
+      {"tag": "footnote_definition", "schema": {"$ref": "RenderFootnoteDefinition.json"}}
+    ]
+  },
+  "oneOf": [{"$ref": "RenderHeading.json"}, {"$ref": "RenderParagraph.json"}, {"$ref": "RenderBlockquote.json"}, {"$ref": "RenderList.json"}, {"$ref": "RenderCallout.json"}, {"$ref": "RenderCode.json"}, {"$ref": "RenderMermaid.json"}, {"$ref": "RenderMath.json"}, {"$ref": "RenderTable.json"}, {"$ref": "RenderEmpty.json"}, {"$ref": "RenderDetails.json"}, {"$ref": "RenderHtmlRaw.json"}, {"$ref": "RenderFootnoteDefinition.json"}]
+}

@@ -1,0 +1,1337 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "reader.banner.superseded": {
+      "comment": "Banner: superseded, no successor known.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A newer version replaces this document. You're reading the old one."
+          }
+        }
+      }
+    },
+    "reader.banner.superseded.by %@": {
+      "comment": "Banner: successor title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ replaces this document. You're reading the old one."
+          }
+        }
+      }
+    },
+    "reader.banner.superseded.bySince %@ %@": {
+      "comment": "Banner: successor title, date.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ replaced this document on %2$@. You're reading the old one."
+          }
+        }
+      }
+    },
+    "reader.banner.historical": {
+      "comment": "Banner: historical.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This records how things were, not how they are."
+          }
+        }
+      }
+    },
+    "reader.banner.historical.since %@": {
+      "comment": "Banner: historical, date.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This records how things were on %@, not how they are."
+          }
+        }
+      }
+    },
+    "reader.banner.workingNotes": {
+      "comment": "Banner: working notes.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These are working notes: ideas to check, not guidance."
+          }
+        }
+      }
+    },
+    "reader.banner.proposal": {
+      "comment": "Banner: proposal.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This describes how it is meant to work."
+          }
+        }
+      }
+    },
+    "reader.banner.deleted": {
+      "comment": "Banner: deleted, no commit known.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document was deleted. You're reading its last version."
+          }
+        }
+      }
+    },
+    "reader.banner.deleted.in %@": {
+      "comment": "Banner: deleted in commit.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document was deleted in commit %@. You're reading its last version."
+          }
+        }
+      }
+    },
+    "reader.banner.otherBranch": {
+      "comment": "Banner: other branch, name unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exists only on another branch"
+          }
+        }
+      }
+    },
+    "reader.banner.otherBranch.on %@": {
+      "comment": "Banner: other branch.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exists only on %@"
+          }
+        }
+      }
+    },
+    "reader.banner.openCurrent": {
+      "comment": "Banner action.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Current Version"
+          }
+        }
+      }
+    },
+    "reader.banner.compare": {
+      "comment": "Banner action.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compare"
+          }
+        }
+      }
+    },
+    "reader.banner.showReferences": {
+      "comment": "Banner action.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show What Linked Here"
+          }
+        }
+      }
+    },
+    "reader.meta.word %@": {
+      "comment": "Meta line: one word.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ word"
+          }
+        }
+      }
+    },
+    "reader.meta.words %@": {
+      "comment": "Meta line: words.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ words"
+          }
+        }
+      }
+    },
+    "reader.meta.minutes %@": {
+      "comment": "Meta line: reading minutes.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.draft": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draft"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.active": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.needsReview": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs review"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.completed": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.superseded": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superseded"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.archived": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archived"
+          }
+        }
+      }
+    },
+    "reader.lifecycle.historical": {
+      "comment": "Lifecycle pill.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historical"
+          }
+        }
+      }
+    },
+    "reader.seal.verified %@ %@": {
+      "comment": "Seal: verified by the user.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified %1$@ · %2$@ · by you"
+          }
+        }
+      }
+    },
+    "reader.seal.verifiedBy %@ %@ %@": {
+      "comment": "Seal: verified by someone else.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified %1$@ · %2$@ · by %3$@"
+          }
+        }
+      }
+    },
+    "reader.seal.never": {
+      "comment": "Seal: no verification.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never verified"
+          }
+        }
+      }
+    },
+    "reader.frontmatter.show.one": {
+      "comment": "Disclosure.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show frontmatter (1 key)"
+          }
+        }
+      }
+    },
+    "reader.frontmatter.show %lld": {
+      "comment": "Disclosure.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show frontmatter (%lld keys)"
+          }
+        }
+      }
+    },
+    "reader.frontmatter.hide.one": {
+      "comment": "Disclosure.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide frontmatter (1 key)"
+          }
+        }
+      }
+    },
+    "reader.frontmatter.hide %lld": {
+      "comment": "Disclosure.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide frontmatter (%lld keys)"
+          }
+        }
+      }
+    },
+    "reader.frontmatter.error %lld": {
+      "comment": "Frontmatter problem.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frontmatter couldn't be parsed (line %lld)."
+          }
+        }
+      }
+    },
+    "reader.frontmatter.a11y": {
+      "comment": "Properties strip label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Properties"
+          }
+        }
+      }
+    },
+    "reader.state.idle": {
+      "comment": "Nothing open.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a document to read."
+          }
+        }
+      }
+    },
+    "reader.state.loading": {
+      "comment": "Static caption while the document loads.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "reader.state.empty": {
+      "comment": "Empty file, creator unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty file"
+          }
+        }
+      }
+    },
+    "reader.state.empty.created %@ %@": {
+      "comment": "Empty file with creator and age.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty file · created by %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "reader.state.error.locate": {
+      "comment": "Error action.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Editor"
+          }
+        }
+      }
+    },
+    "reader.state.source.line %lld": {
+      "comment": "Source line a11y.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Line %lld"
+          }
+        }
+      }
+    },
+    "reader.state.source.loading": {
+      "comment": "Source loading caption.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading source…"
+          }
+        }
+      }
+    },
+    "reader.state.footnote.more": {
+      "comment": "Source paging caption.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More of the source loads as you scroll."
+          }
+        }
+      }
+    },
+    "reader.intent.readme": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "README"
+          }
+        }
+      }
+    },
+    "reader.intent.architecture": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Architecture"
+          }
+        }
+      }
+    },
+    "reader.intent.design_proposal": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Design proposal"
+          }
+        }
+      }
+    },
+    "reader.intent.decision": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decision"
+          }
+        }
+      }
+    },
+    "reader.intent.specification": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specification"
+          }
+        }
+      }
+    },
+    "reader.intent.api_reference": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API reference"
+          }
+        }
+      }
+    },
+    "reader.intent.guide_setup": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guide"
+          }
+        }
+      }
+    },
+    "reader.intent.plan": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plan"
+          }
+        }
+      }
+    },
+    "reader.intent.todo": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To-do"
+          }
+        }
+      }
+    },
+    "reader.intent.investigation": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Investigation"
+          }
+        }
+      }
+    },
+    "reader.intent.session_notes": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session notes"
+          }
+        }
+      }
+    },
+    "reader.intent.changelog": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changelog"
+          }
+        }
+      }
+    },
+    "reader.intent.meeting_notes": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meeting notes"
+          }
+        }
+      }
+    },
+    "reader.intent.test_docs": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test documentation"
+          }
+        }
+      }
+    },
+    "reader.intent.research": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Research"
+          }
+        }
+      }
+    },
+    "reader.intent.policy": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Policy"
+          }
+        }
+      }
+    },
+    "reader.intent.generated_reference": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generated reference"
+          }
+        }
+      }
+    },
+    "reader.intent.lfs_pointer": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git LFS pointer"
+          }
+        }
+      }
+    },
+    "reader.intent.other": {
+      "comment": "Intent name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document"
+          }
+        }
+      }
+    },
+    "reader.sentence.atRisk.help": {
+      "comment": "Tooltip and VoiceOver hint of the at-risk sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something these statements rely on, such as code, has changed since Plumb last checked them. Open the list to read each one beside what changed, then update the text or say it still holds."
+          }
+        }
+      }
+    },
+    "reader.sentence.atRisk.many": {
+      "comment": "Sentence in the header: several statements may be wrong.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld statements here may no longer be true"
+          }
+        }
+      }
+    },
+    "reader.sentence.atRisk.one": {
+      "comment": "Sentence in the header: one statement may be wrong.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 statement here may no longer be true"
+          }
+        }
+      }
+    },
+    "reader.sentence.checking": {
+      "comment": "Sentence: Plumb is comparing the page now.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        }
+      }
+    },
+    "reader.sentence.checking.help": {
+      "comment": "Tooltip of the checking sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is comparing this with what it is based on. The answer appears here when it's done."
+          }
+        }
+      }
+    },
+    "reader.sentence.justNow": {
+      "comment": "When it was checked, under a minute ago.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "just now"
+          }
+        }
+      }
+    },
+    "reader.sentence.mayBe": {
+      "comment": "Sentence: some of what it is based on changed. The argument is why.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May be out of date: %@"
+          }
+        }
+      }
+    },
+    "reader.sentence.mayBe.behind": {
+      "comment": "Reason when the check is behind the code.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the code changed after Plumb's last check"
+          }
+        }
+      }
+    },
+    "reader.sentence.mayBe.help": {
+      "comment": "Tooltip of the may-be-out-of-date sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some of what it is based on has changed since Plumb last checked. Open it to see what changed."
+          }
+        }
+      }
+    },
+    "reader.sentence.mayBe.why": {
+      "comment": "Default reason when Plumb gives none.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "something it is based on has changed"
+          }
+        }
+      }
+    },
+    "reader.sentence.needsLook": {
+      "comment": "Sentence: a person should decide. The argument is why.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs a look: %@"
+          }
+        }
+      }
+    },
+    "reader.sentence.needsLook.help": {
+      "comment": "Tooltip of the needs-a-look sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something here may no longer be true, and a person should decide. Open it to see what, then update it or say it still holds."
+          }
+        }
+      }
+    },
+    "reader.sentence.needsLook.why": {
+      "comment": "Default reason when Plumb gives none.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "something it points to has changed or is missing"
+          }
+        }
+      }
+    },
+    "reader.sentence.notChecked": {
+      "comment": "Sentence: Plumb has not compared the page.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked yet"
+          }
+        }
+      }
+    },
+    "reader.sentence.notChecked.help": {
+      "comment": "Tooltip of the not-checked sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn't compared this with what it is based on yet, so it can't say whether it is up to date. Nothing to do; Plumb will check it."
+          }
+        }
+      }
+    },
+    "reader.sentence.opensList": {
+      "comment": "VoiceOver hint added to the at-risk sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the list of statements, each beside what changed."
+          }
+        }
+      }
+    },
+    "reader.sentence.record": {
+      "comment": "Sentence: the page is a record of the past.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kept as a record: Plumb doesn't check it for being out of date"
+          }
+        }
+      }
+    },
+    "reader.sentence.record.help": {
+      "comment": "Tooltip of the kept-as-a-record sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kept as a record of the past, so Plumb never marks it out of date. Nothing to do."
+          }
+        }
+      }
+    },
+    "reader.sentence.unavailable": {
+      "comment": "Sentence: the statements could not be loaded.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read this page's checks just now"
+          }
+        }
+      }
+    },
+    "reader.sentence.unavailable.help": {
+      "comment": "Tooltip of the unavailable sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't load what it knows about this page's statements, so it can't say whether it is up to date. Open the page again to try once more."
+          }
+        }
+      }
+    },
+    "reader.sentence.upToDate": {
+      "comment": "Sentence: fine. The argument is when it was checked, such as 3 days ago.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to date: checked %@"
+          }
+        }
+      }
+    },
+    "reader.sentence.upToDate.help": {
+      "comment": "Tooltip of the up-to-date sentence.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What it is based on hasn't changed since Plumb last checked. Nothing to do."
+          }
+        }
+      }
+    },
+    "reader.statements.a11y.row": {
+      "comment": "VoiceOver label of a row.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statement %lld of %lld"
+          }
+        }
+      }
+    },
+    "reader.statements.changed": {
+      "comment": "Label over the mini-diff.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What changed"
+          }
+        }
+      }
+    },
+    "reader.statements.decide": {
+      "comment": "Label over the answer buttons.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After you've looked"
+          }
+        }
+      }
+    },
+    "reader.statements.done": {
+      "comment": "Closes the list.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "reader.statements.failed": {
+      "comment": "Row when the statement failed to load.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read this statement."
+          }
+        }
+      }
+    },
+    "reader.statements.intro": {
+      "comment": "Top of the statements list.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found these statements resting on something that has changed since it last checked. Read each beside what changed, then update the text or say it still holds."
+          }
+        }
+      }
+    },
+    "reader.statements.loading": {
+      "comment": "Row while the statement loads.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the statement…"
+          }
+        }
+      }
+    },
+    "reader.statements.none": {
+      "comment": "Shown when every statement was dealt with.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing left to look at here."
+          }
+        }
+      }
+    },
+    "reader.statements.relies": {
+      "comment": "Label over the evidence chips.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It relies on"
+          }
+        }
+      }
+    },
+    "reader.statements.retry": {
+      "comment": "Button on a failed row.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "reader.statements.showInText": {
+      "comment": "Button: scroll to the statement.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Text"
+          }
+        }
+      }
+    },
+    "reader.statements.showInText.help": {
+      "comment": "Tooltip.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrolls to this statement in the page and marks it."
+          }
+        }
+      }
+    },
+    "reader.statements.why": {
+      "comment": "Label in a statement row.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why it may be wrong"
+          }
+        }
+      }
+    },
+    "reader.statements.why.changed": {
+      "comment": "Plain reason: the evidence changed.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something this statement relies on has changed since Plumb last checked it, so it may no longer be true."
+          }
+        }
+      }
+    },
+    "reader.statements.why.contradicted": {
+      "comment": "Plain reason: the evidence disagrees.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The code or evidence now says something different from this statement."
+          }
+        }
+      }
+    },
+    "reader.statements.answer.older": {
+      "comment": "Answer button: the statement was true of an older version of the code.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "True of an older version"
+          }
+        }
+      }
+    },
+    "reader.meta.folder %@": {
+      "comment": "Meta line, reader wording: the folder the document is in, in words.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the “%@” folder"
+          }
+        }
+      }
+    },
+    "reader.meta.folder.top": {
+      "comment": "Meta line, reader wording: the document is in the project's top folder.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At the top of the project"
+          }
+        }
+      }
+    },
+    "reader.meta.help %@": {
+      "comment": "Tooltip of the reader-wording meta line: the raw path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full path: %@"
+          }
+        }
+      }
+    },
+    "reader.meta.help.branch %@ %@": {
+      "comment": "Tooltip of the reader-wording meta line: the raw path and the branch.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full path: %1$@ · branch %2$@"
+          }
+        }
+      }
+    },
+    "reader.banner.deleted.help %@": {
+      "comment": "Tooltip of the deleted banner, reader wording: the commit id.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted in commit %@."
+          }
+        }
+      }
+    },
+    "reader.banner.otherBranch.plain": {
+      "comment": "Banner, reader wording: the document exists only on another branch.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exists only in another version of this project"
+          }
+        }
+      }
+    },
+    "reader.banner.otherBranch.help %@": {
+      "comment": "Tooltip of the other-branch banner, reader wording: the branch name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only on the branch “%@”."
+          }
+        }
+      }
+    },
+    "reader.seal.opensFindings.plain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the Things to check tab in the inspector."
+          }
+        }
+      }
+    },
+    "reader.banner.openCurrent.help": {
+      "comment": "reader.banner.openCurrent.help",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the document that replaces this one (⌘↓)."
+          }
+        }
+      }
+    },
+    "reader.state.error.title": {
+      "comment": "reader.state.error.title",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't Open This Document"
+          }
+        }
+      }
+    },
+    "reader.state.error.retry": {
+      "comment": "reader.state.error.retry",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "reader.disclosure.expanded": {
+      "comment": "reader.disclosure.expanded",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "expanded"
+          }
+        }
+      }
+    },
+    "reader.disclosure.collapsed": {
+      "comment": "reader.disclosure.collapsed",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "collapsed"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

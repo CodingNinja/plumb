@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FrontmatterFormat.json",
+  "title": "FrontmatterFormat",
+  "description": "Frontmatter syntax.",
+  "type": "string",
+  "enum": ["yaml", "toml"],
+  "x-enum-descriptions": {
+    "yaml": "YAML between --- lines.",
+    "toml": "TOML between +++ lines."
+  }
+}

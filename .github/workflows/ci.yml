@@ -1,0 +1,23 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+jobs:
+  test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bootstrap
+        run: make bootstrap
+      - name: Package, Mac and iOS tests
+        run: make test
+      - name: Lint
+        run: make lint
+      - name: Hook latency spike
+        run: make spike-hook
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: logs
+          path: .build/logs

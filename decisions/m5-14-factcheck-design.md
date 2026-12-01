@@ -1,0 +1,5 @@
+# m5-14: factcheck design
+
+- command_mismatch reads link_resolutions with status missing_command (the resolver already judged scripts, make and just targets and the repo's package manager) for docs of intent agent_instructions, guide_setup, readme. Wrong package manager is told apart by comparing the mention's tool with the package_manager fact; its fact (e.g. pnpm-lock.yaml) is a second evidence row.
+- toolchain_mismatch scans the original bytes (bounded: 1 MiB per doc, 2 KiB per line, 20 claims per doc) with a small regex lexicon for Node, Go, Swift, Python versus facts node.version/engines.node, go.version/go.toolchain, swift.tools, python.version/python.requires. Claims come from bytes, not from m5-07 claims, so the engine does not depend on the claims engine. Facts with operators (>=, ^, ~) are compared as bounds; ranges with several bounds or non-numeric values (lts/*) are not compared (no finding). Several facts for one tool: a mismatch only if the claim agrees with none. Lines with historical words (previously, used to, deprecated...) are skipped.
+- Severity: high for agent_instructions (the findings engine adds +1, giving critical), medium otherwise.

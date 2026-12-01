@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexPhase.json",
+  "title": "IndexPhase",
+  "description": "Index pipeline phase (APP_DESIGN 8.6).",
+  "type": "string",
+  "enum": ["identify", "load", "parse", "persist", "derive", "publish", "enrich"],
+  "x-enum-descriptions": {
+    "identify": "S1 Identify.",
+    "load": "S3 Load.",
+    "parse": "S4 Parse.",
+    "persist": "S5 Persist.",
+    "derive": "S6 Derive.",
+    "publish": "S7 Publish.",
+    "enrich": "S8 Enrich."
+  }
+}

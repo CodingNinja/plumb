@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionsReviewResult.json",
+  "title": "SessionsReviewResult",
+  "description": "Result of sessions.review: the transcript turn by turn, with the reads and what the agent had read at each turn.",
+  "type": "object",
+  "properties": {
+    "header": {
+      "$ref": "TranscriptHeader.json"
+    },
+    "turns": {
+      "type": "array",
+      "items": {
+        "$ref": "TranscriptTurn.json"
+      },
+      "description": "Every turn, in order."
+    },
+    "context_at": {
+      "type": "array",
+      "items": {
+        "$ref": "TranscriptContextAt.json"
+      },
+      "description": "One row per turn that changed what the agent had read, in turn order."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "header",
+    "turns",
+    "context_at",
+    "_meta"
+  ]
+}

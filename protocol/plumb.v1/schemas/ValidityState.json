@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ValidityState.json",
+  "title": "ValidityState",
+  "description": "Verification state (APP_DESIGN 5.4.5, 10.6).",
+  "type": "string",
+  "enum": ["verified_current", "drifted", "evidence_broken", "suspected_inaccurate", "unknown"],
+  "x-enum-descriptions": {
+    "verified_current": "Verified and the lockfile is intact.",
+    "drifted": "Verified; locked dependencies changed since.",
+    "evidence_broken": "A referenced file or symbol is missing; overrides any verification.",
+    "suspected_inaccurate": "A contradiction or claim check flags the text (hypothesis when the signal is AI).",
+    "unknown": "Never verified."
+  }
+}

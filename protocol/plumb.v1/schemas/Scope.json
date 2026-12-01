@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Scope.json",
+  "title": "Scope",
+  "description": "A repository and the reality inside it that a request reads: default branch, a branch, a worktree, a commit or the working tree.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "kind": {"$ref": "ScopeKind.json"},
+    "name": {"type": "string", "description": "Branch, worktree or tag name; absent for default and working_tree."},
+    "commit": {"type": "string", "description": "Commit id for kind commit; on results, the commit the scope resolved to."}
+  },
+  "required": ["repo_id", "kind"]
+}

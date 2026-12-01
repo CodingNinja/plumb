@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingState.json",
+  "title": "FindingState",
+  "description": "A finding's displayed state (APP_DESIGN 4.11.1): the ledger states plus resolved and suppressed.",
+  "type": "string",
+  "enum": ["confirmed", "suspected", "historical", "intentional_exception", "dismissed", "verified_correct", "resolved", "suppressed"],
+  "x-enum-descriptions": {
+    "confirmed": "Real problem to fix.",
+    "suspected": "Might be a problem.",
+    "historical": "Intentionally describes the past.",
+    "intentional_exception": "Deliberate exception.",
+    "dismissed": "Noise.",
+    "verified_correct": "A human checked it (Fine as is on the companion).",
+    "resolved": "The condition no longer holds (system only).",
+    "suppressed": "Covered by an explicit scope rule."
+  }
+}

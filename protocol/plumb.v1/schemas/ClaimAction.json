@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClaimAction.json",
+  "title": "ClaimAction",
+  "description": "An evidence-card action.",
+  "type": "string",
+  "enum": ["still_true", "wrong_now", "describes_past"],
+  "x-enum-descriptions": {
+    "still_true": "V Still true.",
+    "wrong_now": "C It's wrong now.",
+    "describes_past": "H Describes v1."
+  }
+}

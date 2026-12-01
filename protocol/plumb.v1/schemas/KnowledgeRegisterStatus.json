@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRegisterStatus.json",
+  "title": "KnowledgeRegisterStatus",
+  "description": "The status an agent gives a decision it registers; a person still reviews it.",
+  "type": "string",
+  "enum": [
+    "proposed",
+    "accepted"
+  ],
+  "x-enum-descriptions": {
+    "proposed": "Proposed, not yet decided.",
+    "accepted": "The agent believes it was decided."
+  }
+}

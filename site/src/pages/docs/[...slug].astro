@@ -1,0 +1,45 @@
+---
+// One documentation page (/docs/<slug>): a file from the repository's docs/ folder, rendered in place. The list of
+// pages sits at the side (below the page on narrow screens); the foot says which file it is, with links to read it
+// on GitHub or suggest a change there.
+import Page from "../../layouts/Page.astro";
+import Section from "../../components/page/Section.astro";
+import "../../components/docs/docs.css";
+import { docs as c } from "../../copy/docs.ts";
+import { allDocs, grouped } from "../../lib/docs.ts";
+import { blobUrl, editUrl } from "../../lib/github.ts";
+
+export function getStaticPaths() {
+  return allDocs.map((d) => ({ params: { slug: d.slug }, props: { slug: d.slug } }));
+}
+
+const doc = allDocs.find((d) => d.slug === Astro.props.slug)!;
+const { Content } = doc;
+const [sourceBefore, sourceAfter] = c.page.source.split("{path}");
+---
+<Page title={`${doc.title} · ${c.meta.title}`} description={doc.summary || c.meta.description}>
+  <Section ground="reader" labelledby="doc-title" class="pl-paper docs-page">
+    <div class="docs-layout">
+      <nav class="docs-nav" aria-label={c.navLabel}>
+        <a class="docs-nav__home" href="/docs">{c.allDocs}</a>
+        {grouped.map((g) => (
+          <>
+            <p class="docs-nav__group" id={`nav-${g.id}`}>{g.title}</p>
+            <ul aria-labelledby={`nav-${g.id}`}>
+              {g.docs.map((d) => <li><a href={`/docs/${d.slug}`} aria-current={d.slug === doc.slug ? "page" : undefined}>{d.title}</a></li>)}
+            </ul>
+          </>
+        ))}
+      </nav>
+      <article>
+        <a class="docs-back" href="/docs">{c.page.back}</a>
+        <h1 id="doc-title" class="t-web-h1 page-title docs-title">{doc.title}</h1>
+        <div class="pl-prose docs-prose"><Content /></div>
+        <footer class="docs-source">
+          <p>{sourceBefore}<code>{doc.path}</code>{sourceAfter}</p>
+          <p class="site-actions"><a href={blobUrl(doc.path)}>{c.page.view}</a><a href={editUrl(doc.path)}>{c.page.edit}</a></p>
+        </footer>
+      </article>
+    </div>
+  </Section>
+</Page>

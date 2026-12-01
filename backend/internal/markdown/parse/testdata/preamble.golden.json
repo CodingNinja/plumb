@@ -1,0 +1,160 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 81,
+  "line_count": 6,
+  "word_count": 15,
+  "frontmatter": null,
+  "frontmatter_error": "",
+  "title": "preamble",
+  "title_source": "filename",
+  "first_paragraph": "Just a note without any heading.",
+  "sections": [
+    {
+      "ordinal": 0,
+      "parent": -1,
+      "level": 0,
+      "heading": "",
+      "anchor": "",
+      "path": "",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 80,
+        "start_line": 1,
+        "end_line": 6,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 0,
+        "end_byte": 0,
+        "start_line": 0,
+        "end_line": 0,
+        "col": 0
+      },
+      "word_count": 15,
+      "body_sha256": "70978ed92144d0ae7f2e2a77bb90710aa14fc9640aecf287aa524024dc9b80e5",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [],
+  "links": [],
+  "code_blocks": [],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "paragraph",
+      "section_ordinal": 0,
+      "text": "Just a note without any heading.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 32,
+          "kind": "text",
+          "source": {
+            "start_byte": 0,
+            "end_byte": 32,
+            "start_line": 1,
+            "end_line": 1,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 0,
+        "end_byte": 32,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 0,
+      "text": "It has two paragraphs and a list:",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 33,
+          "kind": "text",
+          "source": {
+            "start_byte": 34,
+            "end_byte": 67,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 34,
+        "end_byte": 67,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 0,
+      "text": "one",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 3,
+          "kind": "text",
+          "source": {
+            "start_byte": 71,
+            "end_byte": 74,
+            "start_line": 5,
+            "end_line": 5,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 71,
+        "end_byte": 74,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 3
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 0,
+      "text": "two",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 3,
+          "kind": "text",
+          "source": {
+            "start_byte": 77,
+            "end_byte": 80,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 77,
+        "end_byte": 80,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 3
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

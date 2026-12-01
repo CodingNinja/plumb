@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeWhy.json",
+  "title": "KnowledgeWhy",
+  "description": "Why a knowledge.search hit matched.",
+  "type": "object",
+  "properties": {
+    "terms": {"type": "array", "items": {"type": "string"}, "maxItems": 64, "description": "Query terms that matched."},
+    "priors": {"type": "array", "items": {"type": "string"}, "maxItems": 16, "description": "Ranking priors that applied: picked (opened before for a query that starts the same way)."},
+    "match": {"type": "string", "maxLength": 200, "description": "How it matched, briefly and in plain words, for example \"heading: initials\" or \"text: all words\"."}
+  },
+  "required": ["terms", "priors"]
+}

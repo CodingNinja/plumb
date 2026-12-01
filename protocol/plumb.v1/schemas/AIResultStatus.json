@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIResultStatus.json",
+  "title": "AIResultStatus",
+  "description": "How a job ended.",
+  "type": "string",
+  "enum": [
+    "ok",
+    "refused",
+    "failed",
+    "context_overflow",
+    "guardrail",
+    "unavailable",
+    "skipped"
+  ],
+  "x-enum-descriptions": {
+    "ok": "The model answered and the answer passed the checks.",
+    "refused": "The model declined.",
+    "failed": "The answer failed the checks or the model failed; nothing is shown.",
+    "context_overflow": "The input did not fit the model, even split.",
+    "guardrail": "The model's safety rules stopped it.",
+    "unavailable": "The model was not available.",
+    "skipped": "The job was not run."
+  }
+}

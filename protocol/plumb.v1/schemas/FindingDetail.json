@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingDetail.json",
+  "title": "FindingDetail",
+  "description": "Everything about one finding: evidence, AI line, provenance, derivation, suggestion, fix prompt, peeks and next states.",
+  "type": "object",
+  "properties": {
+    "finding": {"$ref": "FindingRow.json"},
+    "description": {"type": "string", "description": "Template description; AI findings begin 'Possibly'."},
+    "evidence": {"type": "array", "items": {"$ref": "EvidenceLine.json"}, "minItems": 1, "maxItems": 50, "description": "All evidence lines (at least one: no finding without evidence) with their chips."},
+    "hypothesis": {"$ref": "HypothesisLine.json", "description": "The AI line, as a hypothesis."},
+    "provenance": {"$ref": "FindingProvenance.json"},
+    "derivation": {"$ref": "Derivation.json", "description": "For the Why? popover."},
+    "suggestion": {"$ref": "Suggestion.json"},
+    "fix_prompt": {"type": "string", "description": "Deterministic prompt to paste into an agent; empty when the rule has none."},
+    "peeks": {"type": "array", "items": {"$ref": "PeekExcerpt.json"}, "maxItems": 4, "description": "Excerpts for Peek."},
+    "next_states": {"type": "array", "items": {"$ref": "FindingJudgment.json"}, "description": "States a human may set now."},
+    "evidence_hash": {"type": "string", "minLength": 1, "description": "Fingerprint of the evidence; send it back as expected_evidence_hash."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["finding", "description", "evidence", "provenance", "derivation", "fix_prompt", "peeks", "next_states", "evidence_hash", "_meta"]
+}

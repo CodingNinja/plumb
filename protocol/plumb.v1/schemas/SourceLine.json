@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SourceLine.json",
+  "title": "SourceLine",
+  "description": "One line of the raw file.",
+  "type": "object",
+  "properties": {
+    "number": {"type": "integer", "minimum": 1, "description": "Line number."},
+    "start_offset": {"type": "integer", "minimum": 0, "description": "UTF-8 byte offset of the line's first byte."},
+    "text": {"type": "string", "description": "The line without its newline."}
+  },
+  "required": ["number", "start_offset", "text"]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerificationStamp.json",
+  "title": "VerificationStamp",
+  "description": "A human verification: commit, date, who.",
+  "type": "object",
+  "properties": {
+    "commit": {"type": "string", "minLength": 1, "description": "The verified commit."},
+    "verified_at": {"type": "string", "format": "date-time", "description": "When (UTC)."},
+    "by": {"$ref": "ActorInfo.json"}
+  },
+  "required": ["commit", "verified_at", "by"]
+}

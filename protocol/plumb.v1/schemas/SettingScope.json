@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingScope.json",
+  "title": "SettingScope",
+  "description": "What a setting applies to.",
+  "type": "string",
+  "enum": [
+    "service",
+    "repo"
+  ],
+  "x-enum-descriptions": {
+    "service": "The whole service: check interval, log level.",
+    "repo": "One repository; each has its own value."
+  }
+}

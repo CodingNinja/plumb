@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderFootnoteDefinition.json",
+  "title": "RenderFootnoteDefinition",
+  "description": "A footnote definition.",
+  "type": "object",
+  "properties": {
+    "label": {"type": "string", "minLength": 1, "description": "The label, for example 1 or note."},
+    "children": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "description": "Its blocks."}
+  },
+  "required": ["label", "children"]
+}

@@ -1,0 +1,5 @@
+{"note":"a method outside the bound op set answers method not found"}
+{"send":{"jsonrpc":"2.0","id":"1","method":"session.hello","params":{"client":{"name":"conformance","version":"1.0","platform":"test","build":"1"},"auth":{"kind":"peer"},"want":{"ops_version":"plumb.v1.0","features":["demo"]},"capabilities":["open_in_editor","render_mermaid","native_notifications"]}}}
+{"recv":{"jsonrpc":"2.0","id":"1","result":{"session_id":"ses_test","server":{"version":"test","build":"test+demo","protocol":"plumb.v1.6"},"principal":{"subject_id":"user:local","kind":"user","display":"tester","org_id":"local","scopes":[]},"account":{"subject_id":"user:local","display":"tester","org":{"id":"local","name":"Personal","plan":"unlimited"},"features":{},"limits":{},"billing_state":"none"},"limits":{"max_frame":1048576,"max_inflight":32,"max_subscriptions":64,"rate_per_second":-1},"features":["demo"],"ops":["system.ping","account.get","subscribe","unsubscribe"]}}}
+{"send":{"jsonrpc":"2.0","id":"2","method":"documents.nope","params":{}}}
+{"recv":{"jsonrpc":"2.0","id":"2","error":{"code":-32601,"message":"method not found: documents.nope"}}}

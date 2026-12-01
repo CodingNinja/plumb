@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WhatIfChange.json",
+  "title": "WhatIfChange",
+  "description": "The change to try. Nothing is changed on disk.",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "minLength": 1, "maxLength": 1000, "description": "The file's repository-relative path."},
+    "action": {"$ref": "WhatIfAction.json"},
+    "new_path": {"type": "string", "minLength": 1, "maxLength": 1000, "description": "Where the file moves to; required for rename, ignored otherwise."}
+  },
+  "required": ["path", "action"]
+}

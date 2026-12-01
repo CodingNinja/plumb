@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDecisionDoc.json",
+  "title": "KnowledgeDecisionDoc",
+  "description": "One decision document: a file under a decisions/ directory at any depth, or one the adr adapter recognises. A document listing, not a DecisionStore decision.",
+  "type": "object",
+  "properties": {
+    "doc_id": {"type": "string", "minLength": 1, "description": "Opaque document id; pass it as get_document doc."},
+    "path": {"type": "string", "minLength": 1, "description": "Repository-relative path."},
+    "title": {"type": "string", "description": "Title: the first heading, else the file name."},
+    "date": {"type": "string", "minLength": 10, "maxLength": 10, "description": "Decision date, YYYY-MM-DD, when one was found."},
+    "date_from": {"$ref": "KnowledgeDateSource.json", "description": "Where date came from; present with date."},
+    "status": {"type": "string", "minLength": 1, "description": "Status as written, lower-cased (for example accepted), when one was found."},
+    "status_from": {"$ref": "KnowledgeStatusSource.json", "description": "Where status came from; present with status."}
+  },
+  "required": ["doc_id", "path", "title"]
+}

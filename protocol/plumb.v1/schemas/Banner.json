@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Banner.json",
+  "title": "Banner",
+  "description": "A banner above the reader.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "BannerKind.json"},
+    "successor": {"$ref": "DocRef.json", "description": "For superseded."},
+    "since": {"type": "string", "format": "date-time", "description": "Since when (UTC)."},
+    "commit": {"type": "string", "description": "For deleted: the deleting commit."},
+    "branch": {"type": "string", "description": "For other_branch."}
+  },
+  "required": ["kind"]
+}

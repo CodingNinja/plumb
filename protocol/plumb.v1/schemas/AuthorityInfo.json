@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AuthorityInfo.json",
+  "title": "AuthorityInfo",
+  "description": "A document's authority label with its basis and the why lines of its popover (APP_DESIGN 5.4.6).",
+  "type": "object",
+  "properties": {
+    "label": {"$ref": "AuthorityLabel.json"},
+    "basis": {"$ref": "Basis.json"},
+    "contested": {"type": "boolean", "description": "True when no clear source of truth exists among the candidates."},
+    "why": {"type": "array", "items": {"$ref": "EvidenceLine.json"}, "maxItems": 20, "description": "Why lines, for example '+30 frontmatter'."}
+  },
+  "required": ["label", "basis", "contested", "why"]
+}

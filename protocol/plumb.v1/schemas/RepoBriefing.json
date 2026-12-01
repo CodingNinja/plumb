@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefing.json",
+  "title": "RepoBriefing",
+  "description": "repos.briefing: the first look at a repository: what it is, what is out of date, what to read first.",
+  "type": "object",
+  "properties": {
+    "state": {
+      "$ref": "RepoBriefingState.json"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the briefing was worked out."
+    },
+    "snapshot": {
+      "type": "string",
+      "description": "The version of the repository it describes."
+    },
+    "docs_found": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents found so far."
+    },
+    "aha": {
+      "$ref": "RepoBriefingAha.json",
+      "description": "Absent when there is nothing surprising to say."
+    },
+    "purpose": {
+      "$ref": "RepoBriefingPurpose.json",
+      "description": "Absent when the repository does not say."
+    },
+    "strata": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoBriefingStratum.json"
+      },
+      "description": "Documents grouped by purpose, largest first."
+    },
+    "systems": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoBriefingSystem.json"
+      },
+      "description": "Parts of the repository with documents and code."
+    },
+    "read_first": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoBriefingReadFirst.json"
+      },
+      "description": "Documents to read first, in order."
+    },
+    "decisions": {
+      "$ref": "RepoBriefingDecisions.json"
+    },
+    "active_work": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoBriefingLine.json"
+      },
+      "description": "What is being worked on now."
+    },
+    "thin_spots": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoBriefingLine.json"
+      },
+      "description": "Parts of the code with little or no documentation."
+    },
+    "abandoned": {
+      "$ref": "RepoBriefingAbandoned.json"
+    },
+    "entry_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Files where a newcomer would start, as paths."
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Plain sentences about anything missing or uncertain, such as a part that could not be read."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "state",
+    "as_of",
+    "snapshot",
+    "docs_found",
+    "strata",
+    "systems",
+    "read_first",
+    "decisions",
+    "active_work",
+    "thin_spots",
+    "abandoned",
+    "entry_points",
+    "notes",
+    "_meta"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeSource.json",
+  "title": "KnowledgeSource",
+  "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Repository-relative path of the source file."
+    },
+    "line": {
+      "type": "integer",
+      "description": "1-based line in that file.",
+      "minimum": 1
+    },
+    "commit": {
+      "type": "string",
+      "description": "Commit the knowledge was recorded in."
+    },
+    "date": {
+      "type": "string",
+      "description": "When it was decided or recorded (UTC).",
+      "format": "date-time"
+    }
+  },
+  "required": []
+}

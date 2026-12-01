@@ -1,0 +1,248 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 153,
+      "line_count": 13,
+      "word_count": 14,
+      "title": "Changelog",
+      "title_source": "h1",
+      "first_paragraph": "",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "5f57c30a90fb7f481bf3ad68433cc78fe1e100f6ff9ccc877e2d6545549ce8f5",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 2
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 3
+        },
+        {
+          "name": "hex_literals",
+          "value": 2
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 2
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 1
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 2
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Changelog",
+        "anchor": "changelog",
+        "path": "Changelog",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 152,
+          "start_line": 1,
+          "end_line": 13,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 11,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 1,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "[1.2.0] - 2026-01-02",
+        "anchor": "120---2026-01-02",
+        "path": "Changelog › [1.2.0] - 2026-01-02",
+        "range": {
+          "start_byte": 13,
+          "end_byte": 53,
+          "start_line": 3,
+          "end_line": 5,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 13,
+          "end_byte": 36,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 1
+        },
+        "word_count": 4,
+        "body_sha256": "4772ee927a454286436628efa1576fe9ec9bffbcd47de6ea98ce7b192023044b",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 3,
+        "parent": 1,
+        "level": 2,
+        "heading": "[1.1.0] - 2025-12-01",
+        "anchor": "110---2025-12-01",
+        "path": "Changelog › [1.1.0] - 2025-12-01",
+        "range": {
+          "start_byte": 55,
+          "end_byte": 152,
+          "start_line": 7,
+          "end_line": 13,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 55,
+          "end_byte": 78,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 1
+        },
+        "word_count": 9,
+        "body_sha256": "63663631805e26fbe5f6dfac56da93ae57a2690af8bc1fe5bf65b6eadc1e2f8d",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [
+      {
+        "section_ordinal": 3,
+        "text": "0x00",
+        "masked_text": "<hex>",
+        "value_signature": "0x00",
+        "checkable_tokens": [
+          {
+            "kind": "hex",
+            "value": "0x00"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 137,
+          "end_byte": 141,
+          "start_line": 13,
+          "end_line": 13,
+          "col": 3
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      {
+        "section_ordinal": 3,
+        "text": "0x4D5A",
+        "masked_text": "<hex>",
+        "value_signature": "0x4D5A",
+        "checkable_tokens": [
+          {
+            "kind": "hex",
+            "value": "0x4D5A"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 144,
+          "end_byte": 150,
+          "start_line": 13,
+          "end_line": 13,
+          "col": 10
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      }
+    ],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "rule:checkable-sentence",
+        "version": 1
+      }
+    ]
+  },
+  "minhash_sha256": "0f262ad8630664bc21a39771fc0ab99573734f8d1e9d6748052bafccc5700763"
+}

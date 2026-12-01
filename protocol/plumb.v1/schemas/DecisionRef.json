@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionRef.json",
+  "title": "DecisionRef",
+  "description": "A decision a document records.",
+  "type": "object",
+  "properties": {
+    "decision_id": {"type": "string", "minLength": 1, "description": "Decision id."},
+    "title": {"type": "string", "minLength": 1, "description": "Title."}
+  },
+  "required": ["decision_id", "title"]
+}

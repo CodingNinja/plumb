@@ -1,0 +1,56 @@
+---
+// Download (plan fp-61): the current version and a download link, built from src/lib/release.json. Before the first
+// release, or while the newest one is not signed for updates yet, it says so and points to early access.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import Notice from "../components/page/Notice.astro";
+import Button from "../components/ui/Button.astro";
+import { download as c } from "../copy/download.ts";
+import { blobUrl } from "../lib/github.ts";
+import { releases, latest, notesList, osInWords, sizeInWords } from "../lib/release.ts";
+
+const r = latest(releases);
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? "");
+const values = r && {
+  version: r.version,
+  size: sizeInWords(r.length),
+  os: osInWords(r.minimumSystemVersion),
+  date: r.date ? new Date(`${r.date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "",
+};
+---
+<Page title={c.meta.title} description={c.meta.description}>
+  <Section ground="window" labelledby="download-title" class="download">
+    {r && values ? (
+      <>
+        <h1 id="download-title" class="t-web-display page-title download__title">{c.title}</h1>
+        <p class="download__lead">{fill(c.ready.lead, values)}</p>
+        <div class="site-actions download__actions">
+          <Button variant="prominent" href={r.url} title={fill(c.ready.buttonHelp, values)}>{c.ready.button}</Button>
+        </div>
+        <p class="download__facts">
+          {fill(c.ready.requirement, values)} {fill(c.ready.size, values)}{values.date ? ` ${fill(c.ready.released, values)}` : ""}
+        </p>
+        <p class="download__facts">{c.ready.updates}</p>
+        <h2 class="t-web-h2 page-title download__notes-title">{c.ready.notesTitle}</h2>
+        <ul class="download__notes">
+          {notesList(r.releaseNotes).map((n) => <li>{n}</li>)}
+        </ul>
+        <p class="download__facts">{c.privacy.before}<a href={c.privacy.href}>{c.privacy.link}</a></p>
+      </>
+    ) : (
+      <Notice headingLevel={1} title={c.notReady.title} message={c.notReady.body} actions={[c.notReady.action, { label: c.notReady.source.label, href: blobUrl(c.notReady.source.path, c.notReady.source.hash) }]} lead />
+    )}
+  </Section>
+</Page>
+
+<style>
+  .download__title { max-width: 12em; }
+  .download__lead { margin-top: var(--ds-space-xl); max-width: 30em; font: 400 24px/34px var(--font-sans); color: var(--ds-label-secondary); }
+  .download__actions { margin-top: var(--ds-space-xxl); }
+  .download__facts { margin-top: var(--ds-space-l); max-width: 36em; font: 400 17px/27px var(--font-sans); color: var(--ds-label-secondary); }
+  .download__notes-title { margin-top: var(--web-space-block); }
+  .download__notes { margin: var(--ds-space-l) 0 0; padding-left: 1.2em; max-width: 36em; font: 400 17px/27px var(--font-sans); }
+  @media (max-width: 734px) {
+    .download__lead { font: 400 18px/28px var(--font-sans); }
+  }
+</style>

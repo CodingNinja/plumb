@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemTick.json",
+  "title": "SystemTick",
+  "description": "The data of a system.tick.v1 event.",
+  "type": "object",
+  "properties": {
+    "tick": {"type": "integer", "minimum": 0, "description": "The tick number, one more than the previous."},
+    "at": {"type": "string", "format": "date-time", "description": "When the tick fired (UTC, from the injected clock)."}
+  },
+  "required": ["tick", "at"]
+}

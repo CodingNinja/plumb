@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/OverlayKind.json",
+  "title": "OverlayKind",
+  "description": "What a reader overlay marks.",
+  "type": "string",
+  "enum": ["claim", "finding", "reference"],
+  "x-enum-descriptions": {
+    "claim": "A claim pin.",
+    "finding": "A finding pin.",
+    "reference": "A living reference."
+  }
+}

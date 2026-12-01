@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderAnchor.json",
+  "title": "RenderAnchor",
+  "description": "An anchor and the block that carries it.",
+  "type": "object",
+  "properties": {
+    "slug": {"type": "string", "minLength": 1, "description": "The anchor slug (GitHub slugger rules, duplicates -1, -2)."},
+    "block_id": {"type": "string", "minLength": 1, "description": "The block it lands on."},
+    "source": {"$ref": "AnchorSource.json"}
+  },
+  "required": ["slug", "block_id", "source"]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/JudgmentTarget.json",
+  "title": "JudgmentTarget",
+  "description": "What a judgment changed.",
+  "type": "string",
+  "enum": ["finding", "today_item", "document", "claim", "refutation", "verification", "watch"],
+  "x-enum-descriptions": {
+    "finding": "A finding state.",
+    "today_item": "A Today item.",
+    "document": "A document annotation.",
+    "claim": "A claim.",
+    "refutation": "A refutation.",
+    "verification": "A verification.",
+    "watch": "A decision watch."
+  }
+}

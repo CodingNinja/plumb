@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RequestMeta.json",
+  "title": "RequestMeta",
+  "description": "Request metadata every request may carry in params._meta (AM1 5.4).",
+  "type": "object",
+  "properties": {
+    "org_id": {"type": "string", "description": "Target org; absent means the principal's default org."},
+    "repo_id": {"type": "string", "description": "Target repository, for ops that act on one."},
+    "deadline_ms": {"type": "integer", "minimum": 0, "description": "Milliseconds the caller will wait; 0 or absent means the server default."},
+    "idempotency_key": {"type": "string", "maxLength": 128, "description": "Required by every write op; the server keeps keys for 24 h and returns the first result for a repeat."},
+    "trace_id": {"type": "string", "maxLength": 128, "description": "Caller-chosen id that ties logs across processes."}
+  }
+}

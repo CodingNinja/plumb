@@ -1,0 +1,724 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "error.not_found.doc": {
+      "comment": "Error: the document is not in the index.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document isn't in the index."
+          }
+        }
+      }
+    },
+    "error.not_found": {
+      "comment": "Error: not found.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't find that. It may have been removed."
+          }
+        }
+      }
+    },
+    "error.forbidden": {
+      "comment": "Error: access refused.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You don't have access to this document."
+          }
+        }
+      }
+    },
+    "error.conflict": {
+      "comment": "Error: conflict.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something changed at the same time. Try again."
+          }
+        }
+      }
+    },
+    "error.stale_snapshot": {
+      "comment": "Error: the document changed while loading.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document changed while it was loading. Reopen it to see the latest version."
+          }
+        }
+      }
+    },
+    "error.blob_unavailable": {
+      "comment": "Error: text not available.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The text of this document isn't available yet. Try again in a moment."
+          }
+        }
+      }
+    },
+    "error.repo_missing": {
+      "comment": "Error: repository unavailable.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This repository is no longer available."
+          }
+        }
+      }
+    },
+    "error.invalid_params": {
+      "comment": "Error: request refused.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document can't be shown in this mode."
+          }
+        }
+      }
+    },
+    "error.rate_limited": {
+      "comment": "Error: too many requests.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is busy right now. It will try again shortly."
+          }
+        }
+      }
+    },
+    "error.deadline_exceeded": {
+      "comment": "Error: timed out.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading this document took too long. Try again."
+          }
+        }
+      }
+    },
+    "error.unavailable": {
+      "comment": "Error: plumbd unavailable.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't reach its background service. It will keep trying."
+          }
+        }
+      }
+    },
+    "error.connection_lost": {
+      "comment": "Error: connection lost.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb lost its connection to its background service. It is reconnecting."
+          }
+        }
+      }
+    },
+    "error.stopped": {
+      "comment": "Error: plumbd stopped.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb isn't connected to its background service."
+          }
+        }
+      }
+    },
+    "error.protocol": {
+      "comment": "Error: unexpected answer.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb got an answer it doesn't understand. Update Plumb, then try again."
+          }
+        }
+      }
+    },
+    "error.render": {
+      "comment": "Error: the document could not be built.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't show this document. Try Source view."
+          }
+        }
+      }
+    },
+    "error.cancelled": {
+      "comment": "Error: cancelled.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening this document was interrupted. Try again."
+          }
+        }
+      }
+    },
+    "error.unknown": {
+      "comment": "Error: unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong reading this document."
+          }
+        }
+      }
+    },
+    "reader.problem.unreadable": {
+      "comment": "Reader error: file unreadable. %1$@ is the path, %2$@ the short commit of the last indexed version.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read %1$@. Showing the last version it saved (%2$@)."
+          }
+        }
+      }
+    },
+    "reader.problem.unreadable.noversion": {
+      "comment": "Reader error: file unreadable with no earlier version. %@ is the path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read %@."
+          }
+        }
+      }
+    },
+    "reader.problem.blob_unavailable": {
+      "comment": "Reader error: text not stored. %1$@ is the path, %2$@ the short commit.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn't loaded the text of %1$@ yet. Showing the last version it saved (%2$@)."
+          }
+        }
+      }
+    },
+    "reader.problem.blob_unavailable.noversion": {
+      "comment": "Reader error: text not stored. %@ is the path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn't loaded the text of %@ yet. Try again in a moment."
+          }
+        }
+      }
+    },
+    "reader.problem.encoding": {
+      "comment": "Reader error: not UTF-8. %1$@ is the path, %2$@ the short commit.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ isn't plain text Plumb can read. Showing the last version it saved (%2$@)."
+          }
+        }
+      }
+    },
+    "reader.problem.encoding.noversion": {
+      "comment": "Reader error: not UTF-8. %@ is the path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ isn't plain text Plumb can read."
+          }
+        }
+      }
+    },
+    "reader.problem.deleted": {
+      "comment": "Reader state: deleted since the last index. %@ is the path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ was deleted. Showing its last version."
+          }
+        }
+      }
+    },
+    "reader.note.tooLarge": {
+      "comment": "Reader note: file over 2 MB, source only.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is over 2 MB, so Plumb shows its source and loads it as you scroll."
+          }
+        }
+      }
+    },
+    "reader.footnote.aiOff": {
+      "comment": "Reader footnote: AI is off.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI is off. Only checks that don't need AI are shown."
+          }
+        }
+      }
+    },
+    "reader.mode.rendered": {
+      "comment": "Reader mode name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rendered"
+          }
+        }
+      }
+    },
+    "reader.mode.source": {
+      "comment": "Reader mode name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        }
+      }
+    },
+    "reader.mode.changesSinceVerified": {
+      "comment": "Reader mode name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes since verified"
+          }
+        }
+      }
+    },
+    "reader.style.technical": {
+      "comment": "Reader type style name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technical"
+          }
+        }
+      }
+    },
+    "reader.style.editorial": {
+      "comment": "Reader type style name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editorial"
+          }
+        }
+      }
+    },
+    "reader.textSize.value": {
+      "comment": "VoiceOver value for the reader text size. %lld is points.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld points"
+          }
+        }
+      }
+    },
+    "peek.notAvailable": {
+      "comment": "Peek: the code or document text cannot be read here.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available in this clone."
+          }
+        }
+      }
+    },
+    "action.still_true": {
+      "comment": "Claim and finding action: the statement is still correct.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still true"
+          }
+        }
+      }
+    },
+    "action.wrong_now": {
+      "comment": "Claim and finding action: the statement is wrong now.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's wrong now"
+          }
+        }
+      }
+    },
+    "action.describes_past": {
+      "comment": "Claim and finding action: the statement describes an earlier version.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describes an earlier version"
+          }
+        }
+      }
+    },
+    "seal.byYou": {
+      "comment": "Seal: verified by the person using the app.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "by you"
+          }
+        }
+      }
+    },
+    "seal.byName": {
+      "comment": "Seal: verified by someone else; the name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "by %@"
+          }
+        }
+      }
+    },
+    "seal.you": {
+      "comment": "Name shown for the person's own judgments.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "you"
+          }
+        }
+      }
+    },
+    "seal.format": {
+      "comment": "Seal in the header: date, short commit, who verified.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified %@ · %@ · %@"
+          }
+        }
+      }
+    },
+    "intent.refute.reasonRequired": {
+      "comment": "Error: the refutation sheet has no reason.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a reason before recording this as refuted."
+          }
+        }
+      }
+    },
+    "intent.claim.noFinding": {
+      "comment": "Error: a claim action needs a finding and the claim has none.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This claim has nothing to judge yet."
+          }
+        }
+      }
+    },
+    "error.finding_changed": {
+      "comment": "Error: the finding changed since its card was read.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finding changed. Review again."
+          }
+        }
+      }
+    },
+    "error.verify.head_moved": {
+      "comment": "Error: the head commit moved since the Verify sheet was opened.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The repository moved on. Open Verify again."
+          }
+        }
+      }
+    },
+    "error.refutation.exists": {
+      "comment": "Error: the claim was refuted before.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This claim is already recorded as refuted."
+          }
+        }
+      }
+    },
+    "error.indexing": {
+      "comment": "Not ready: the repository's first index has not reached this yet.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still indexing this repository. This appears when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.title": {
+      "comment": "Indexing state: the first line.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still indexing this repository."
+          }
+        }
+      }
+    },
+    "indexing.count": {
+      "comment": "Indexing state: files indexed so far of the total (both numbers already formatted).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ of %2$@ files"
+          }
+        }
+      }
+    },
+    "indexing.appears.links": {
+      "comment": "Indexing state, Links tab: what appears when indexing is done.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Links appear when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.appears.history": {
+      "comment": "Indexing state, History tab.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History appears when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.appears.findings": {
+      "comment": "Indexing state, Findings tab.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings appear when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.appears.lock": {
+      "comment": "Indexing state, Lock tab.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verification appears when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.appears.document": {
+      "comment": "Indexing state, the reader page of a document not indexed yet.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document opens when it’s done."
+          }
+        }
+      }
+    },
+    "indexing.appears.findings.plain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things to check appear when it’s done."
+          }
+        }
+      }
+    },
+    "error.finding_changed.plain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This changed since you opened it. Review it again."
+          }
+        }
+      }
+    },
+    "error.undo.expired": {
+      "comment": "error.undo.expired",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's too late to undo that."
+          }
+        }
+      }
+    },
+    "error.undo.failed": {
+      "comment": "error.undo.failed",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't undo that. Try again."
+          }
+        }
+      }
+    },
+    "undo.action.finding": {
+      "comment": "undo.action.finding",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Judgment"
+          }
+        }
+      }
+    },
+    "undo.action.verification": {
+      "comment": "undo.action.verification",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify"
+          }
+        }
+      }
+    },
+    "undo.action.refutation": {
+      "comment": "undo.action.refutation",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record as Refuted"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

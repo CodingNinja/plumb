@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobRowState.json",
+  "title": "AIJobRowState",
+  "description": "Where an AI job is: waiting its turn or being worked on.",
+  "type": "string",
+  "enum": [
+    "queued",
+    "running"
+  ],
+  "x-enum-descriptions": {
+    "queued": "Waiting its turn.",
+    "running": "The model is working on it."
+  }
+}

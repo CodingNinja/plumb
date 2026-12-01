@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexStatsResult.json",
+  "title": "IndexStatsResult",
+  "description": "index.stats: how much Plumb has read from one repository and how it stands (plumb index status). The counts cover everything saved for the repository.",
+  "type": "object",
+  "properties": {
+    "snapshots": {"type": "integer", "minimum": 0, "description": "How many states of the repository Plumb holds: its branches, copies you work in and the checked-out files."},
+    "documents": {"type": "integer", "minimum": 0, "description": "How many documents Plumb has read."},
+    "claims": {"type": "integer", "minimum": 0, "description": "How many facts Plumb found stated in those documents."},
+    "findings": {"type": "integer", "minimum": 0, "description": "How many problems and questions Plumb has raised, open or settled."},
+    "size_bytes": {"type": "integer", "minimum": 0, "description": "Size on disk of what Plumb saved for this repository, in bytes."},
+    "schema_version": {"type": "integer", "minimum": 0, "description": "The version of the saved results' layout; a newer Plumb may need to rebuild them."},
+    "last_reconciled_at": {"type": "string", "format": "date-time", "description": "When Plumb last finished checking the repository against its files (UTC); absent when it never has."},
+    "as_of": {"type": "string", "format": "date-time", "description": "The moment the time-based findings were worked out for, snapped to the start of the local day (UTC); absent before the first run."},
+    "ledger_hash": {"type": "string", "description": "A short fingerprint of the ledger (the judgments and decisions you made), so two copies can be compared; empty when there are none."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["snapshots", "documents", "claims", "findings", "size_bytes", "schema_version", "ledger_hash", "_meta"]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemGraphNode.json",
+  "title": "SystemGraphNode",
+  "description": "A system on the map: the same key and title as its row in systems.list, and how many connections it has.",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The system's key (the key of its row in systems.list)."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Its title."
+    },
+    "kind": {
+      "type": "string",
+      "description": "An open string: module, directory or other."
+    },
+    "parent_key": {
+      "type": "string",
+      "description": "The parent system's key; absent for a top-level system."
+    },
+    "connections_out": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Connections that start at this system (among those in edges)."
+    },
+    "connections_in": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Connections that point at this system (among those in edges)."
+    }
+  },
+  "required": ["key", "title", "connections_out", "connections_in"]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChecksIncomplete.json",
+  "title": "ChecksIncomplete",
+  "description": "A repository whose latest check of the snapshot Today reads could not run every check (an engine failed, or one it depends on did): its findings and Today queue may be missing items, so Today must not say nothing needs the user. Cleared by the next check that runs them all.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository, for Try Again (repos.reconcile)."},
+    "repo_name": {"type": "string", "minLength": 1, "description": "Its name."},
+    "snapshot": {"type": "string", "minLength": 1, "description": "The snapshot not fully checked, as the user knows it: a branch name (main) or a worktree folder name."},
+    "engines": {"type": "array", "items": {"type": "string"}, "description": "The checks that did not run (engine names, for Activity and support; not shown as Today copy)."},
+    "reason": {"type": "string", "minLength": 1, "description": "One plain sentence for Activity: why the check is incomplete."}
+  },
+  "required": ["repo_id", "repo_name", "snapshot", "engines", "reason"]
+}

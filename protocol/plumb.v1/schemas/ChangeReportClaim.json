@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeReportClaim.json",
+  "title": "ChangeReportClaim",
+  "description": "A fact whose value changed between the two versions.",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "What the fact is about, in words (for example broadcast rate).",
+      "minLength": 1
+    },
+    "old": {
+      "type": "string",
+      "description": "Value before."
+    },
+    "new": {
+      "type": "string",
+      "description": "Value after."
+    },
+    "section": {
+      "type": "string",
+      "description": "Heading of the section it sits in, when there is one."
+    }
+  },
+  "required": [
+    "key",
+    "old",
+    "new"
+  ]
+}

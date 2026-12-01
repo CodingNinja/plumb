@@ -1,0 +1,77 @@
+{
+  "score": 36,
+  "band": "stale",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "a83f21d",
+    "date": "2026-10-23",
+    "age_days": 21
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 27.4,
+      "detail": "8 of 11 dependencies changed (weighted drift 0.68)",
+      "top": [
+        {
+          "path": "src/engine_controller.cpp",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+212 −98"
+        },
+        {
+          "path": "src/trim_actuator.cpp",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+90 −40"
+        },
+        {
+          "path": "src/trim_limits.cpp",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+30 −10"
+        }
+      ],
+      "evidence": [
+        1182,
+        1183
+      ]
+    },
+    {
+      "id": "missing",
+      "points": 30,
+      "detail": "2 referenced items no longer exist",
+      "items": [
+        "parse_packet_v1()",
+        "src/legacy/gateway.cpp"
+      ],
+      "evidence": [
+        1190,
+        1191
+      ]
+    },
+    {
+      "id": "links",
+      "points": 3,
+      "detail": "1 broken internal link"
+    },
+    {
+      "id": "related",
+      "points": 2.5,
+      "detail": "PROTOCOL_REFERENCE.md changed 40% of its sections"
+    },
+    {
+      "id": "age",
+      "points": 0.94,
+      "detail": "21 days; architecture half-life 180 d; damped by churn"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ],
+  "validity": {
+    "state": "evidence_broken",
+    "reason": "2 missing direct references"
+  }
+}

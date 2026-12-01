@@ -1,0 +1,501 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "agents.sessions.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No agent has worked here yet"
+          }
+        }
+      }
+    },
+    "agents.sessions.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When an AI agent works in this repository, each visit is listed here with what it read and changed. Plumb's helper keeps the record; nothing is written to your files."
+          }
+        }
+      }
+    },
+    "agents.sessions.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessions can't be shown"
+          }
+        }
+      }
+    },
+    "agents.sessions.unavailable.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Plumb helper that is running is older than this app and doesn't keep session records. Quit and reopen Plumb to update it."
+          }
+        }
+      }
+    },
+    "agents.sessions.live": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working now"
+          }
+        }
+      }
+    },
+    "agents.sessions.live.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This agent is working in the repository right now. Its summary fills in when it finishes."
+          }
+        }
+      }
+    },
+    "agents.sessions.branch %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "on %@"
+          }
+        }
+      }
+    },
+    "agents.sessions.lens.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each time an AI agent worked in this repository: what it read, which documents it created, changed or deleted, and what Plumb could not check."
+          }
+        }
+      }
+    },
+    "agents.sessions.lens.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each time an AI agent works here, it is listed with the documents it touched and whether it left any out of date."
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.hooked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by the agent"
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.mcp": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seen using Plumb"
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.inferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's guess"
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.hooked.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This agent's own hooks told Plumb when it started, what it touched and when it stopped, so this record is exact."
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.mcp.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb saw this agent ask it questions, but the agent isn't set up to report what it does, so changes it made may be missing. To get exact records, install Plumb's hooks for this agent in Settings."
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.inferred.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb thinks an AI agent did this work, from signs in the repository. It is a best guess, so check it before relying on it."
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.inferred.reason.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb thinks an AI agent did this work because %@ It is a best guess, so check it before relying on it."
+          }
+        }
+      }
+    },
+    "agents.sessions.detection.other.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb noticed this session in a way this version doesn't describe."
+          }
+        }
+      }
+    },
+    "agents.sessions.confidence %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%% sure"
+          }
+        }
+      }
+    },
+    "agents.sessions.confidence.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How sure Plumb is that an AI agent did this work. Below 100% means Plumb is guessing from signs, not from the agent itself."
+          }
+        }
+      }
+    },
+    "agents.sessions.docs.created %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created %lld documents"
+          }
+        }
+      }
+    },
+    "agents.sessions.docs.updated %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changed %lld documents"
+          }
+        }
+      }
+    },
+    "agents.sessions.docs.deleted %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld documents"
+          }
+        }
+      }
+    },
+    "agents.sessions.docs.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created, changed or deleted no documents."
+          }
+        }
+      }
+    },
+    "agents.sessions.artifacts %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of the new documents look like throwaway notes"
+          }
+        }
+      }
+    },
+    "agents.sessions.artifacts.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents often leave summary or analysis files behind (names like _SUMMARY or IMPLEMENTATION_). They are listed so you can keep or delete them."
+          }
+        }
+      }
+    },
+    "agents.sessions.readFindings %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read %lld documents that have open problems"
+          }
+        }
+      }
+    },
+    "agents.sessions.readFindings.row %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%lld open)"
+          }
+        }
+      }
+    },
+    "agents.sessions.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "and %lld more"
+          }
+        }
+      }
+    },
+    "agents.sessions.consulted.yes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asked Plumb for background before working"
+          }
+        }
+      }
+    },
+    "agents.sessions.consulted.no": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did not ask Plumb what was already decided"
+          }
+        }
+      }
+    },
+    "agents.sessions.consulted.yes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent used Plumb to look up context or earlier decisions, so it was less likely to contradict them."
+          }
+        }
+      }
+    },
+    "agents.sessions.consulted.no.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent worked without asking Plumb for the documents and decisions that apply. Its changes are more likely to clash with them, so check them."
+          }
+        }
+      }
+    },
+    "agents.sessions.submissions %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed %lld changes for you to review"
+          }
+        }
+      }
+    },
+    "agents.sessions.couldNotVerify.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb could not verify"
+          }
+        }
+      }
+    },
+    "agents.sessions.couldNotVerify.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things the agent said it did, or that Plumb expected, that Plumb could not confirm. Look at these yourself."
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents check"
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.pass": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents are up to date"
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.warn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents may need updating"
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.notChecked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents were not checked"
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.pass.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When this session ended, Plumb found no document that its changes left out of date."
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.warn.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When this session ended, Plumb found documents its changes may have left out of date. Open them and update or confirm them."
+          }
+        }
+      }
+    },
+    "agents.sessions.gate.notChecked.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb did not check the documents when this session ended, so nothing here says they are up to date. Turn the check on in Settings, or look at the changed documents yourself."
+          }
+        }
+      }
+    },
+    "agents.sessions.review.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Session…"
+          }
+        }
+      }
+    },
+    "agents.sessions.review.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this session's transcript turn by turn, to see what the agent believed and why it made its changes."
+          }
+        }
+      }
+    },
+    "agents.sessions.review.unavailable.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Session… will open this session's transcript turn by turn, to see what the agent believed and why. It isn't available in this window yet."
+          }
+        }
+      }
+    }
+  }
+}

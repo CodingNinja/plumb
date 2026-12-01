@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexRunState.json",
+  "title": "IndexRunState",
+  "description": "Whether a repository is indexing, and if not why.",
+  "type": "string",
+  "enum": ["idle", "indexing", "paused", "failed", "offline", "needs_upgrade", "newer_version"],
+  "x-enum-descriptions": {
+    "idle": "Up to date.",
+    "indexing": "A run is under way.",
+    "paused": "Watching is paused; the index is not following changes.",
+    "failed": "The last run stopped; reason says why in plain words.",
+    "offline": "The repository's folder cannot be reached; reason says why.",
+    "needs_upgrade": "The saved results were made by another version of Plumb. They stay readable but are out of date; repos.upgradeIndex rebuilds them. reason says so in plain words (and, after a rebuild that did not finish, that the old results are back).",
+    "newer_version": "The saved results were made by a newer version of Plumb. Nothing runs and nothing is offered but updating Plumb; reason says so."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentGitCheck.json",
+  "title": "AgentGitCheck",
+  "description": "What the agent reported writing compared with what its commits changed (HEAD before to HEAD after). Present for an ended session whose two HEADs are known.",
+  "type": "object",
+  "properties": {
+    "checked": {
+      "type": "boolean",
+      "description": "True when git was compared; false when it could not be (repository missing, commit gone)."
+    },
+    "said_not_committed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Files the agent reported writing that no commit of the session changed: left uncommitted, committed later, or undone."
+    },
+    "committed_not_said": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "Files the session's commits changed that the agent never reported writing: changed by another tool or by hand."
+    }
+  },
+  "required": [
+    "checked",
+    "said_not_committed",
+    "committed_not_said"
+  ]
+}

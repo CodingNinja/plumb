@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIRequestResult.json",
+  "title": "AIRequestResult",
+  "description": "Result of ai.request: what the daemon did with the request. A queued job's answer is read with ai.results.get when it is done.",
+  "type": "object",
+  "properties": {
+    "ai": {
+      "$ref": "AIAvailability.json",
+      "description": "Whether AI answers can appear."
+    },
+    "route": {
+      "$ref": "AIRoute.json",
+      "description": "cache (answered at once), queued, or skipped (see skip_reason)."
+    },
+    "skip_reason": {
+      "type": "string",
+      "description": "Why nothing was queued: ai_off, no_worker, or no_input (the subject has no text Plumb can read here)."
+    },
+    "job_id": {
+      "type": "string",
+      "description": "The queued job, when route is queued."
+    },
+    "result": {
+      "$ref": "AISubjectResult.json",
+      "description": "The cached hypothesis, when route is cache."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the repository the input was built from."
+    }
+  },
+  "required": [
+    "ai",
+    "route",
+    "_meta"
+  ]
+}

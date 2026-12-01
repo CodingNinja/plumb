@@ -1,0 +1,64 @@
+{
+  "score": 62,
+  "band": "drifting",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "a2c4e60",
+    "date": "2026-08-18",
+    "age_days": 75
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 16.3,
+      "detail": "4 of 7 dependencies changed (weighted drift 0.41)",
+      "top": [
+        {
+          "path": "src/trim/trim_control.cpp",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+140 −60"
+        },
+        {
+          "path": "src/trim/trim_control.h",
+          "tier": "direct",
+          "drift": 1,
+          "lines": "+30 −12"
+        },
+        {
+          "path": "src/can",
+          "tier": "structural",
+          "drift": 0.6,
+          "lines": "+8 −4"
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "points": 15,
+      "detail": "1 referenced item no longer exists",
+      "items": [
+        "src/trim/trim_pid.cpp"
+      ]
+    },
+    {
+      "id": "links",
+      "points": 2,
+      "detail": "1 broken anchor"
+    },
+    {
+      "id": "related",
+      "points": 2.5,
+      "detail": "TRIM_CONTROL.md changed 40% of its sections"
+    },
+    {
+      "id": "age",
+      "points": 2.4,
+      "detail": "75 days; architecture half-life 180 d; damped by churn"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

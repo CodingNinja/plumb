@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FilePageDocument.json",
+  "title": "FilePageDocument",
+  "description": "One document that links to or mentions a file, with the sentence that does it.",
+  "type": "object",
+  "properties": {
+    "doc": {"$ref": "DocRef.json", "description": "The document."},
+    "kind": {"$ref": "ConnectionKind.json", "description": "A written link, or a mention of the path."},
+    "status": {"$ref": "LinkStatus.json", "description": "How the link resolved."},
+    "label": {"type": "string", "description": "Link text, else the raw source."},
+    "line": {"type": "integer", "minimum": 1, "description": "Line of the link in the document."},
+    "sentence": {"type": "string", "maxLength": 400, "description": "The document's own line holding the link; absent when the document could not be read."}
+  },
+  "required": ["doc", "kind", "status"]
+}

@@ -1,0 +1,38 @@
+---
+// The questions as details elements: they open and close without script (BRIEF 8.4).
+import { how } from "../../copy/how.ts";
+---
+<div class="faq">
+  {how.faq.items.map((item) => (
+    <details class="faq__item">
+      <summary class="faq__q">{item.q}</summary>
+      <p class="faq__a t-web-body site-secondary">{item.a}</p>
+    </details>
+  ))}
+</div>
+
+<style>
+  .faq { max-width: 44rem; border-top: 1px solid var(--ds-separator); }
+  .faq__item { border-bottom: 1px solid var(--ds-separator); }
+  .faq__q {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--ds-space-m);
+    min-height: 44px; padding-block: var(--ds-space-l); cursor: pointer; list-style: none;
+    font: 600 21px/28px var(--font-serif); color: var(--ds-label-primary); border-radius: var(--ds-radius-s);
+  }
+  .faq__q::-webkit-details-marker { display: none; }
+  .faq__q::after {
+    content: ""; flex: none; width: 8px; height: 8px; margin-inline-end: 4px;
+    border-right: 2px solid var(--ds-label-secondary); border-bottom: 2px solid var(--ds-label-secondary);
+    transform: rotate(45deg); transition: transform var(--ds-duration-quick);
+  }
+  .faq__item[open] > .faq__q::after { transform: rotate(-135deg); }
+  .faq__q:hover::after { border-color: var(--ds-label-primary); }
+  .faq__a { margin: 0 0 var(--ds-space-l); max-width: var(--ds-reader-measure); }
+  @media (prefers-reduced-motion: reduce) { .faq__q::after { transition: none; } }
+  @media (max-width: 734px) { .faq__q { font-size: 19px; line-height: 26px; padding-block: var(--ds-space-m); } }
+  /* On paper every answer is shown: a printed question can't be opened. */
+  @media print {
+    .faq__q::after { display: none; }
+    .faq__item::details-content { content-visibility: visible; display: block; }
+  }
+</style>

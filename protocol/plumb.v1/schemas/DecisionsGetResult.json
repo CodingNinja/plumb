@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionsGetResult.json",
+  "title": "DecisionsGetResult",
+  "description": "One decision with its options and what it replaced or was replaced by (APP_DESIGN 4.5.6).",
+  "type": "object",
+  "properties": {
+    "decision": {"$ref": "DecisionRow.json", "description": "The decision."},
+    "options": {"type": "array", "items": {"$ref": "DecisionOptionRow.json"}, "maxItems": 100, "description": "The options it weighed, in the order written."},
+    "assumptions": {"type": "array", "items": {"$ref": "DecisionAssumption.json"}, "maxItems": 100, "description": "What it assumed."},
+    "supersedes": {"type": "array", "items": {"$ref": "KnowledgeRef.json"}, "maxItems": 50, "description": "Decisions it replaced."},
+    "replaced_by": {"type": "array", "items": {"$ref": "KnowledgeRef.json"}, "maxItems": 10, "description": "The decisions that replaced it, nearest first: the chain of what replaced what, at most 10 long."},
+    "tripwires": {"type": "array", "items": {"$ref": "DecisionTripwire.json"}, "maxItems": 20, "description": "The tripwires a person set in the ledger for this decision, with where each matched; empty when none was set. Superseded by watches, which also holds the suggested ones; kept for older clients."},
+    "watches": {"type": "array", "items": {"$ref": "DecisionWatch.json"}, "maxItems": 20, "description": "What Plumb watches for to tell whether this decision still holds: the watches Plumb suggested (on unless a person switched them off) and those a person added, suggested first. Empty when the decision has none (or in demo mode)."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["decision", "options", "assumptions", "supersedes", "replaced_by", "tripwires", "watches", "_meta"]
+}

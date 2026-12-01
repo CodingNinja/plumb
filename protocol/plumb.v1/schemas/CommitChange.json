@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CommitChange.json",
+  "title": "CommitChange",
+  "description": "What a commit did to the document.",
+  "type": "string",
+  "enum": ["added", "modified", "renamed", "deleted"],
+  "x-enum-descriptions": {
+    "added": "Added.",
+    "modified": "Modified.",
+    "renamed": "Renamed.",
+    "deleted": "Deleted."
+  }
+}

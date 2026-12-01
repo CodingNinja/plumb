@@ -1,0 +1,262 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 68,
+      "line_count": 4,
+      "word_count": 10,
+      "title": "Copilot",
+      "title_source": "h1",
+      "first_paragraph": "",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "e680168204714f3ad30a52978db819708f452d7e615a21e85638d4c99e2e50b9",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 2
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Copilot",
+        "anchor": "copilot",
+        "path": "Copilot",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 67,
+          "start_line": 1,
+          "end_line": 4,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 9,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 10,
+        "body_sha256": "ad797d87407fc9f492be356dd8f1021c4c9300f5bde0a0fbb83705a9a0d153da",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [
+      {
+        "section_ordinal": 1,
+        "text": "Do not use any.",
+        "masked_text": "do not use <id>",
+        "value_signature": "any",
+        "checkable_tokens": [
+          {
+            "kind": "identifier",
+            "value": "any"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 50,
+          "end_byte": 67,
+          "start_line": 4,
+          "end_line": 4,
+          "col": 3
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      }
+    ],
+    "directives": [
+      {
+        "section_ordinal": 1,
+        "text": "Always use TypeScript strict mode.",
+        "normalised_text": "always use typescript strict mode",
+        "modality": "must",
+        "subject": "typescript strict mode",
+        "subject_tokens": [],
+        "scope_glob": "**",
+        "agents": [
+          "copilot"
+        ],
+        "is_absolute": true,
+        "range": {
+          "start_byte": 13,
+          "end_byte": 47,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      },
+      {
+        "section_ordinal": 1,
+        "text": "Do not use any.",
+        "normalised_text": "do not use any",
+        "modality": "must_not",
+        "subject": "any",
+        "subject_tokens": [],
+        "scope_glob": "**",
+        "agents": [
+          "copilot"
+        ],
+        "is_absolute": false,
+        "range": {
+          "start_byte": 50,
+          "end_byte": 67,
+          "start_line": 4,
+          "end_line": 4,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      }
+    ],
+    "decisions": [],
+    "ideas": [],
+    "facts": [
+      {
+        "key": "instructions.scope",
+        "value": "**",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.agent",
+        "value": "copilot",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.layer:copilot",
+        "value": "repo-wide",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.role:copilot",
+        "value": "instructions",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.stack:copilot",
+        "value": "repo-wide>path-specific",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "edges": [
+      {
+        "src": {
+          "kind": "doc",
+          "id": "."
+        },
+        "type": "INSTRUCTS",
+        "dst": {
+          "kind": "file",
+          "id": "**"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "instructions.scope@1"
+      }
+    ],
+    "intent_hints": [
+      {
+        "intent": "agent_instructions",
+        "weight": 6,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "instructions.directive",
+        "version": 2
+      },
+      {
+        "name": "rule:checkable-sentence",
+        "version": 1
+      }
+    ]
+  },
+  "minhash_sha256": "d577d5362872a36e6382a0148737e39b40191fd84f67bc05c4bebf8d677a7eb2"
+}

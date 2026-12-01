@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeOverlapDoc.json",
+  "title": "KnowledgeOverlapDoc",
+  "description": "An existing document that covers what a new one would.",
+  "type": "object",
+  "properties": {
+    "doc": {
+      "$ref": "KnowledgeDocRef.json"
+    },
+    "overlap": {
+      "type": "number",
+      "description": "Share of the new document's words it covers, 0 to 1.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "label": {
+      "$ref": "AuthorityLabel.json"
+    },
+    "why": {
+      "type": "string",
+      "description": "What overlaps, in plain words."
+    }
+  },
+  "required": [
+    "doc",
+    "overlap",
+    "label",
+    "why"
+  ]
+}

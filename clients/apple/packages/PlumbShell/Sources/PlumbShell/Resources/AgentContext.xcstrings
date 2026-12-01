@@ -1,0 +1,1365 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "agentContext.absolute.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This rule has no exceptions and no end date. An AI agent will follow it everywhere, forever."
+          }
+        }
+      }
+    },
+    "agentContext.absolute.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No exceptions and no end date."
+          }
+        }
+      }
+    },
+    "agentContext.absolute.spoken": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No exceptions and no end date"
+          }
+        }
+      }
+    },
+    "agentContext.action.copyFiles": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy file list"
+          }
+        }
+      }
+    },
+    "agentContext.action.copyRule": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy rule"
+          }
+        }
+      }
+    },
+    "agentContext.action.whyNo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why did it say no…"
+          }
+        }
+      }
+    },
+    "agentContext.action.whyNo.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste an agent's refusal to find where it comes from"
+          }
+        }
+      }
+    },
+    "agentContext.agent.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All agents"
+          }
+        }
+      }
+    },
+    "agentContext.agent.claude": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code"
+          }
+        }
+      }
+    },
+    "agentContext.agent.cline": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cline"
+          }
+        }
+      }
+    },
+    "agentContext.agent.codex": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex"
+          }
+        }
+      }
+    },
+    "agentContext.agent.copilot": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copilot"
+          }
+        }
+      }
+    },
+    "agentContext.agent.cursor": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor"
+          }
+        }
+      }
+    },
+    "agentContext.agent.gemini": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini"
+          }
+        }
+      }
+    },
+    "agentContext.agent.windsurf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windsurf"
+          }
+        }
+      }
+    },
+    "agentContext.appliesTo.everywhere": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whole repository"
+          }
+        }
+      }
+    },
+    "agentContext.detail.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "agentContext.detail.agents": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read by"
+          }
+        }
+      }
+    },
+    "agentContext.detail.appliesTo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applies to"
+          }
+        }
+      }
+    },
+    "agentContext.detail.readsInOrder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads these files, in order"
+          }
+        }
+      }
+    },
+    "agentContext.detail.rule": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found by"
+          }
+        }
+      }
+    },
+    "agentContext.detail.where": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where"
+          }
+        }
+      }
+    },
+    "agentContext.detail.writtenBy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by"
+          }
+        }
+      }
+    },
+    "agentContext.directives.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules match this filter."
+          }
+        }
+      }
+    },
+    "agentContext.empty.copyStarter": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy a starter AGENTS.md"
+          }
+        }
+      }
+    },
+    "agentContext.empty.copyStarter.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies a short AGENTS.md to the clipboard. Plumb does not create any file."
+          }
+        }
+      }
+    },
+    "agentContext.empty.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb looks for CLAUDE.md, AGENTS.md, .cursor/rules, .github/copilot-instructions.md, GEMINI.md and others."
+          }
+        }
+      }
+    },
+    "agentContext.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No instruction files for AI agents found"
+          }
+        }
+      }
+    },
+    "agentContext.filter.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "agentContext.filter.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show rules"
+          }
+        }
+      }
+    },
+    "agentContext.filter.must": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Must"
+          }
+        }
+      }
+    },
+    "agentContext.filter.mustNot": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Must not"
+          }
+        }
+      }
+    },
+    "agentContext.filter.prefer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prefer"
+          }
+        }
+      }
+    },
+    "agentContext.folder.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For folder"
+          }
+        }
+      }
+    },
+    "agentContext.folder.root": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository root"
+          }
+        }
+      }
+    },
+    "agentContext.import.broken": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found"
+          }
+        }
+      }
+    },
+    "agentContext.imports %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld import"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld imports"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agentContext.imports.broken %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld broken"
+          }
+        }
+      }
+    },
+    "agentContext.inherited %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read from %@"
+          }
+        }
+      }
+    },
+    "agentContext.list.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What AI agents read"
+          }
+        }
+      }
+    },
+    "agentContext.modality.avoid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avoid"
+          }
+        }
+      }
+    },
+    "agentContext.modality.info": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "agentContext.modality.must": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Must"
+          }
+        }
+      }
+    },
+    "agentContext.modality.mustNot": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Must not"
+          }
+        }
+      }
+    },
+    "agentContext.modality.prefer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prefer"
+          }
+        }
+      }
+    },
+    "agentContext.modality.should": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Should"
+          }
+        }
+      }
+    },
+    "agentContext.noneSelected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an agent, a file that needs a look, or a rule to see the details"
+          }
+        }
+      }
+    },
+    "agentContext.origin.agent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by an AI agent"
+          }
+        }
+      }
+    },
+    "agentContext.origin.human": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by a person"
+          }
+        }
+      }
+    },
+    "agentContext.origin.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author not known"
+          }
+        }
+      }
+    },
+    "agentContext.possible.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb thinks this might be a problem but hasn't confirmed it. Open it to decide."
+          }
+        }
+      }
+    },
+    "agentContext.problems.count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld needs a look"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld need a look"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agentContext.problems.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing in these files needs a look."
+          }
+        }
+      }
+    },
+    "agentContext.problems.noneChecked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing Plumb has checked needs a look. The possible ones are below."
+          }
+        }
+      }
+    },
+    "agentContext.problemsBadge.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some of these files need a look. Select one below to see why."
+          }
+        }
+      }
+    },
+    "agentContext.reading.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn't finished reading this repository, so it can't tell yet which agent instruction files you have. They appear here when it finishes."
+          }
+        }
+      }
+    },
+    "agentContext.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search instructions and rules"
+          }
+        }
+      }
+    },
+    "agentContext.section.directives": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules"
+          }
+        }
+      }
+    },
+    "agentContext.section.loads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What each agent reads"
+          }
+        }
+      }
+    },
+    "agentContext.section.possible": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Possible"
+          }
+        }
+      }
+    },
+    "agentContext.section.problems": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs a look"
+          }
+        }
+      }
+    },
+    "agentContext.starter.text": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "# AGENTS.md\n\nInstructions for AI coding agents working in this repository.\n\n## Build and test\n\n- Run the tests before every commit.\n\n## Style\n\n- Keep changes small and focused.\n- Do not add dependencies without asking.\n"
+          }
+        }
+      }
+    },
+    "agentContext.tokens %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "≈ %lld token"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "≈ %lld tokens"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agentContext.tokens.estimate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An estimate from the file sizes."
+          }
+        }
+      }
+    },
+    "agents.action.copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "agents.action.copied.announce": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied for an AI agent"
+          }
+        }
+      }
+    },
+    "agents.action.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy for an AI Agent"
+          }
+        }
+      }
+    },
+    "agents.action.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies what each AI agent reads here and the rules in those files, as plain text you can paste into any AI assistant."
+          }
+        }
+      }
+    },
+    "agents.brief.applies %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "applies to: %@"
+          }
+        }
+      }
+    },
+    "agents.brief.from %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "from %@"
+          }
+        }
+      }
+    },
+    "agents.brief.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "…and %lld more rule. Open Plumb to see it."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "…and %lld more rules. Open Plumb to see them."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agents.brief.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No instruction files were found."
+          }
+        }
+      }
+    },
+    "agents.brief.reads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "## Files each agent reads, in order"
+          }
+        }
+      }
+    },
+    "agents.brief.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "## Rules in those files"
+          }
+        }
+      }
+    },
+    "agents.brief.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "# What AI agents read in this repository"
+          }
+        }
+      }
+    },
+    "agents.intro.reads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When an AI agent works here, this is what it reads."
+          }
+        }
+      }
+    },
+    "agents.intro.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These are the instructions in those files: what an AI agent must do, must not do and should prefer."
+          }
+        }
+      }
+    },
+    "agents.intro.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each time an AI agent works here, it will be listed with the documents it touched."
+          }
+        }
+      }
+    },
+    "agents.lens.reads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What they read"
+          }
+        }
+      }
+    },
+    "agents.lens.reads.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The instruction files each AI agent reads in this folder, and any that need a look."
+          }
+        }
+      }
+    },
+    "agents.lens.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules"
+          }
+        }
+      }
+    },
+    "agents.lens.rules.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What those files tell an AI agent it must do, must not do or should prefer."
+          }
+        }
+      }
+    },
+    "agents.lens.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessions"
+          }
+        }
+      }
+    },
+    "agents.lens.sessions.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each time an AI agent worked in this repository, and what it touched. Nothing to show yet."
+          }
+        }
+      }
+    },
+    "agents.rules.empty.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found instruction files, but no lines in them that read as rules, such as “always run the tests” or “never edit generated files”."
+          }
+        }
+      }
+    },
+    "agents.rules.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules found"
+          }
+        }
+      }
+    },
+    "agents.search.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        }
+      }
+    },
+    "agents.sessions.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can’t list sessions on this screen. Open Agents in a repository’s window to see each time an AI assistant worked there and what it touched."
+          }
+        }
+      }
+    },
+    "agents.sessions.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search sessions by assistant, branch or day"
+          }
+        }
+      }
+    },
+    "agents.sessions.nomatch.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No sessions match"
+          }
+        }
+      }
+    },
+    "agents.sessions.nomatch.message %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing matches “%@”. Try an assistant’s name, a branch or a day, or clear the search to see every session."
+          }
+        }
+      }
+    },
+    "agents.sessions.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessions can’t be shown here"
+          }
+        }
+      }
+    },
+    "agents.subtitle.join %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        }
+      }
+    },
+    "agents.subtitle.possible %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld possible"
+          }
+        }
+      }
+    },
+    "agents.subtitle.reading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still reading this repository"
+          }
+        }
+      }
+    },
+    "agents.subtitle.reads %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Instruction files for %lld AI agent"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Instruction files for %lld AI agents"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agents.subtitle.reads.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No instruction files found"
+          }
+        }
+      }
+    },
+    "agents.subtitle.rules %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rule"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "agents.subtitle.rules.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules found"
+          }
+        }
+      }
+    },
+    "agents.subtitle.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to show yet"
+          }
+        }
+      }
+    },
+    "agents.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents"
+          }
+        }
+      }
+    },
+    "agents.drill.plural.reads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agents and problems"
+          }
+        }
+      }
+    },
+    "agents.drill.plural.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rules"
+          }
+        }
+      }
+    },
+    "agents.drill.plural.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sessions"
+          }
+        }
+      }
+    },
+    "agents.drill.singular.reads": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent"
+          }
+        }
+      }
+    },
+    "agents.drill.singular.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rule"
+          }
+        }
+      }
+    },
+    "agents.drill.singular.sessions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "session"
+          }
+        }
+      }
+    },
+    "agents.drill.session.title %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ session %2$@"
+          }
+        }
+      }
+    },
+    "agents.drill.session.live": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working now"
+          }
+        }
+      }
+    },
+    "agents.drill.session.live.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI agent is working in this repository right now. Open it to see what it has done so far."
+          }
+        }
+      }
+    },
+    "agents.drill.session.done %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished at %@"
+          }
+        }
+      }
+    },
+    "agents.drill.session.done.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This session has ended. Open it to see what the agent read and changed."
+          }
+        }
+      }
+    },
+    "agents.drill.load.fine": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to fix"
+          }
+        }
+      }
+    },
+    "agents.drill.load.fine.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The files this agent reads have no problems that need a look."
+          }
+        }
+      }
+    },
+    "agents.drill.load.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some files this agent reads have problems. Open it to see which, and what to do."
+          }
+        }
+      }
+    },
+    "agents.drill.rule.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How firm this rule is. Open it to see where it comes from."
+          }
+        }
+      }
+    },
+    "agents.drill.problem.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A problem in an agent file. Open it to see what is wrong and what you can do."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

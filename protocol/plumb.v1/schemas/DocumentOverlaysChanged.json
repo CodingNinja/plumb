@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentOverlaysChanged.json",
+  "title": "DocumentOverlaysChanged",
+  "description": "The document's overlays changed: refetch documents.overlays.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "content_oid": {"type": "string", "minLength": 1, "description": "The content they apply to."}
+  },
+  "required": ["doc_uid", "content_oid"]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingKind.json",
+  "title": "SettingKind",
+  "description": "A setting's value type; it says which member of SettingData holds the value.",
+  "type": "string",
+  "enum": [
+    "bool",
+    "int",
+    "enum",
+    "string_list",
+    "time"
+  ],
+  "x-enum-descriptions": {
+    "bool": "SettingData.bool (absent is false).",
+    "int": "SettingData.int (absent is 0).",
+    "enum": "SettingData.string, one of SettingKey.values.",
+    "string_list": "SettingData.strings (absent is empty).",
+    "time": "SettingData.string, a time of day as HH:MM on the 24-hour clock (for example 09:00)."
+  }
+}

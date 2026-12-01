@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIActivityRow.json",
+  "title": "AIActivityRow",
+  "description": "One router decision (Settings, Intelligence, Router activity).",
+  "type": "object",
+  "properties": {
+    "at": {
+      "type": "string",
+      "description": "When (UTC).",
+      "format": "date-time"
+    },
+    "repo_id": {
+      "type": "string",
+      "description": "The repository."
+    },
+    "task": {
+      "$ref": "AITask.json",
+      "description": "The task."
+    },
+    "tier": {
+      "$ref": "AITier.json",
+      "description": "Its tier."
+    },
+    "route": {
+      "type": "string",
+      "description": "apple.foundation-models, replay, cache, queued or skipped:<reason>."
+    },
+    "model_generation": {
+      "type": "string",
+      "description": "Model generation."
+    },
+    "outcome": {
+      "type": "string",
+      "description": "ok, queued, skipped or a result status."
+    },
+    "duration_ms": {
+      "type": "integer",
+      "description": "Model time.",
+      "minimum": 0
+    },
+    "bytes_sent": {
+      "type": "integer",
+      "description": "Bytes sent off this Mac: always 0 in v1.",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "at",
+    "task",
+    "tier",
+    "route",
+    "outcome",
+    "bytes_sent"
+  ]
+}

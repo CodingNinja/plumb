@@ -1,0 +1,6 @@
+---
+description: Always on
+alwaysApply: true
+---
+
+- Always write tests first.

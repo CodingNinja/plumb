@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LedgerConflict.json",
+  "title": "LedgerConflict",
+  "description": "A judgment that both the file and this Mac's ledger hold, differently.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "description": "The kind of judgment, as AnnotationCounts names them (finding_states, suppressions, doc_overrides, verifications, tripwires, refutations, ...).",
+      "minLength": 1
+    },
+    "doc_path": {
+      "type": "string",
+      "description": "The document it is about; empty for a judgment on no one document (a scope rule)."
+    },
+    "kept": {
+      "$ref": "LedgerConflictKept.json",
+      "description": "Which one was kept."
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why, in a sentence, for example \"This Mac's judgment is newer (2 Nov).\"",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "kind",
+    "doc_path",
+    "kept",
+    "reason"
+  ]
+}

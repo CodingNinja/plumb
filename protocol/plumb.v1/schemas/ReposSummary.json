@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReposSummary.json",
+  "title": "ReposSummary",
+  "description": "Sidebar counts, index footer and menu-bar stats for a scope; also the snapshot of topic repos.summary.",
+  "type": "object",
+  "properties": {
+    "scope": {"$ref": "Scope.json"},
+    "counts": {"$ref": "SidebarCounts.json"},
+    "index": {"$ref": "IndexFooter.json"},
+    "menu_bar": {"$ref": "MenuBarStats.json"},
+    "last_indexed_at": {"type": "string", "format": "date-time", "description": "When the last index finished (UTC)."},
+    "watching_paused": {"type": "boolean", "description": "True when watching is paused for this repository."},
+    "companion_connected": {"type": "boolean", "description": "True while a companion device is connected."},
+    "companion_name": {"type": "string", "description": "The connected device's name ('iPad')."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["scope", "counts", "index", "menu_bar", "watching_paused", "companion_connected", "_meta"]
+}

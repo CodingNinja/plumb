@@ -1,0 +1,242 @@
+{
+  "language": "dart",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.dart::Handler",
+      "name": "Handler",
+      "qualified_name": "Handler",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 19,
+        "end_byte": 58,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "signature": "typedef Handler = void Function(Frame)",
+      "signature_hash": "fcd23b8277d5a086a4eaa7b3363daaf104facba5d14f4140fced016ac2b41329",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::maxFrames",
+      "name": "maxFrames",
+      "qualified_name": "maxFrames",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 60,
+        "end_byte": 80,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "signature": "const maxFrames = 8",
+      "signature_hash": "1256afb4af03f4f9f154240315b8d5b7bd087845d45764f9c6450ceb806e2da4",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 97,
+        "end_byte": 370,
+        "start_line": 8,
+        "end_line": 21,
+        "col": 1
+      },
+      "signature": "class Decoder extends Base",
+      "signature_hash": "a4cfd08336b82297be851ef2e96c918c4b556a1c175a43dd37542514326a0af8",
+      "body_hash": "89691799dcedf83ae93efaeda280f41d22bd401571b024829c65a16dc93bff97",
+      "doc_comment": "A decoder.",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder.Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder.Decoder",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 147,
+        "end_byte": 167,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 3
+      },
+      "signature": "Decoder(this.depth)",
+      "signature_hash": "32a0f08367a8f50648fba03a370b74ae5a9684cbef38db7bb5695a3a57677313",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder.Decoder.named",
+      "name": "Decoder.named",
+      "qualified_name": "Decoder.Decoder.named",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 170,
+        "end_byte": 198,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 3
+      },
+      "signature": "Decoder.named() : depth = 0",
+      "signature_hash": "b5772c05ea2861864e70d3eee3b8b4f922ee99900c5cadd3b50254d021b2e39d",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 223,
+        "end_byte": 322,
+        "start_line": 14,
+        "end_line": 17,
+        "col": 3
+      },
+      "signature": "Frame? decode(List<int> bytes, {bool strict = false})",
+      "signature_hash": "b2c13cb9405b73888fed3174632f2d5953174ea7bf791b1d04748121f6b4c1e4",
+      "body_hash": "44520473808b682d28f3fc8c4d693aff2d3665a95d077c7f8541ee9597fe6b1a",
+      "doc_comment": "Decodes bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder.size",
+      "name": "size",
+      "qualified_name": "Decoder.size",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 326,
+        "end_byte": 348,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 3
+      },
+      "signature": "int get size",
+      "signature_hash": "d24f7c8c10e0f4ebae5aef48bed4f5edbea3133876026037632c84b6ff628f62",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Decoder._hidden",
+      "name": "_hidden",
+      "qualified_name": "Decoder._hidden",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 351,
+        "end_byte": 368,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 3
+      },
+      "signature": "void _hidden()",
+      "signature_hash": "f26f584986ea0644bbf6e54439caf4d81bb22f50e7d2aebb81efa5212235f585",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.dart::Loggable",
+      "name": "Loggable",
+      "qualified_name": "Loggable",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 372,
+        "end_byte": 412,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 1
+      },
+      "signature": "mixin Loggable",
+      "signature_hash": "f46168313367356738482b38e2cbe734eb3cf70d3c8b95ce89408420b24258e7",
+      "body_hash": "c1f1100219dcf157124068ffc4509ee15bea754f3e37fc78a940c33c0bbac477",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 414,
+        "end_byte": 438,
+        "start_line": 25,
+        "end_line": 25,
+        "col": 1
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "e2416b5b7a4dc6e8682fa0155db8171e76257d8090d97614309a6680a5abf380",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.dart::main",
+      "name": "main",
+      "qualified_name": "main",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 440,
+        "end_byte": 501,
+        "start_line": 27,
+        "end_line": 29,
+        "col": 1
+      },
+      "signature": "Future<void> main(List<String> args) async",
+      "signature_hash": "3f3041aea0cf738d9da1160f7499f0e69b5d9951cf21c3513d1a33e80cfa49a5",
+      "body_hash": "99be241e7cc82cd5b157fccf0aeadc2434a77dd81127e6a9008f6b50207c044a",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A decoder.",
+      "range": {
+        "start_byte": 82,
+        "end_byte": 96,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 202,
+        "end_byte": 220,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 3
+      },
+      "documents": "Decoder.decode"
+    }
+  ]
+}

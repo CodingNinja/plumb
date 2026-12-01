@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Lifecycle.json",
+  "title": "Lifecycle",
+  "description": "A document's final lifecycle (APP_DESIGN 9.2 lifecycle_final).",
+  "type": "string",
+  "enum": ["draft", "active", "needs_review", "completed", "superseded", "archived", "historical", "unknown"],
+  "x-enum-descriptions": {
+    "draft": "Agent-created recently, unlinked, no human commit.",
+    "active": "In use.",
+    "needs_review": "Stale or drifted; needs a look.",
+    "completed": "Completed (plans).",
+    "superseded": "Replaced by another document.",
+    "archived": "Archived.",
+    "historical": "Describes the past.",
+    "unknown": "Not computed: the lifecycle engine has not run."
+  }
+}

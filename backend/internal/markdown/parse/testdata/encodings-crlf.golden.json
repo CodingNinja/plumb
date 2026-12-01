@@ -1,0 +1,327 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "crlf",
+  "parse_status": "complete",
+  "byte_size": 174,
+  "line_count": 14,
+  "word_count": 16,
+  "frontmatter": null,
+  "frontmatter_error": "",
+  "title": "Café Encodings",
+  "title_source": "h1",
+  "first_paragraph": "Préface with accents — and an em dash.",
+  "sections": [
+    {
+      "ordinal": 1,
+      "parent": -1,
+      "level": 1,
+      "heading": "Café Encodings",
+      "anchor": "café-encodings",
+      "path": "Café Encodings",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 172,
+        "start_line": 1,
+        "end_line": 14,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 0,
+        "end_byte": 17,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "word_count": 9,
+      "body_sha256": "7cec513fc80c4468d4cebe445c1fa3e8dd6cb19e67cbf8da9b975934fb395abd",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    },
+    {
+      "ordinal": 2,
+      "parent": 1,
+      "level": 2,
+      "heading": "Section Ünïcode",
+      "anchor": "uni",
+      "path": "Café Encodings › Section Ünïcode",
+      "range": {
+        "start_byte": 66,
+        "end_byte": 172,
+        "start_line": 5,
+        "end_line": 14,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 66,
+        "end_byte": 93,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "word_count": 7,
+      "body_sha256": "86b4bb272bc300acd9a7a59f72c84d7f82b137ca8381ec6f3ac87ebd83537ce0",
+      "simhash": 0,
+      "tasks": {
+        "total": 2,
+        "checked": 1
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "slug": "café-encodings",
+      "source": "heading",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 0,
+        "end_byte": 17,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "slug": "uni",
+      "source": "custom_id",
+      "section_ordinal": 2,
+      "range": {
+        "start_byte": 66,
+        "end_byte": 93,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      }
+    }
+  ],
+  "links": [],
+  "code_blocks": [
+    {
+      "section_ordinal": 2,
+      "info": "text",
+      "language": "text",
+      "fenced": true,
+      "is_mermaid": false,
+      "text": "naïve code",
+      "range": {
+        "start_byte": 127,
+        "end_byte": 152,
+        "start_line": 10,
+        "end_line": 12,
+        "col": 1
+      },
+      "content_range": {
+        "start_byte": 136,
+        "end_byte": 147,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 1
+      }
+    }
+  ],
+  "math": [
+    {
+      "section_ordinal": 2,
+      "syntax": "dollar",
+      "display": false,
+      "tex": "x",
+      "range": {
+        "start_byte": 163,
+        "end_byte": 166,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 8
+      }
+    }
+  ],
+  "text_blocks": [
+    {
+      "kind": "heading",
+      "section_ordinal": 1,
+      "text": "Café Encodings",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 15,
+          "kind": "text",
+          "source": {
+            "start_byte": 2,
+            "end_byte": 17,
+            "start_line": 1,
+            "end_line": 1,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 0,
+        "end_byte": 17,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Préface with accents — and an em dash.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 41,
+          "kind": "text",
+          "source": {
+            "start_byte": 21,
+            "end_byte": 62,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 21,
+        "end_byte": 62,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      }
+    },
+    {
+      "kind": "heading",
+      "section_ordinal": 2,
+      "text": "Section Ünïcode",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 17,
+          "kind": "text",
+          "source": {
+            "start_byte": 69,
+            "end_byte": 86,
+            "start_line": 5,
+            "end_line": 5,
+            "col": 4
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 66,
+        "end_byte": 93,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 2,
+      "text": "tâche",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 6,
+          "kind": "text",
+          "source": {
+            "start_byte": 103,
+            "end_byte": 109,
+            "start_line": 7,
+            "end_line": 7,
+            "col": 7
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 99,
+        "end_byte": 109,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 3
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 2,
+      "text": "任务",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 6,
+          "kind": "text",
+          "source": {
+            "start_byte": 117,
+            "end_byte": 123,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 7
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 113,
+        "end_byte": 123,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 3
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 2,
+      "text": "Inline $x$ math.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 7,
+          "kind": "text",
+          "source": {
+            "start_byte": 156,
+            "end_byte": 163,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 7,
+          "text_end": 10,
+          "kind": "code",
+          "source": {
+            "start_byte": 163,
+            "end_byte": 166,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 8
+          }
+        },
+        {
+          "text_start": 10,
+          "text_end": 16,
+          "kind": "text",
+          "source": {
+            "start_byte": 166,
+            "end_byte": 172,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 11
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 156,
+        "end_byte": 172,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

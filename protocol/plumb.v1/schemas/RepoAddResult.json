@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoAddResult.json",
+  "title": "RepoAddResult",
+  "description": "repos.add: the repository is registered and Plumb has started reading it.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The repository."
+    },
+    "root_path": {
+      "type": "string",
+      "description": "The folder Plumb registered: the repository's top folder when the path was inside one."
+    },
+    "already_added": {
+      "type": "boolean",
+      "description": "True when this folder was registered before; nothing changed."
+    }
+  },
+  "required": [
+    "repo_id",
+    "root_path",
+    "already_added"
+  ]
+}

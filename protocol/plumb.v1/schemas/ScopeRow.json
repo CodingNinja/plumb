@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ScopeRow.json",
+  "title": "ScopeRow",
+  "description": "A branch, worktree or tag in the scope pill menu.",
+  "type": "object",
+  "properties": {
+    "scope": {"$ref": "Scope.json"},
+    "label": {"type": "string", "minLength": 1, "description": "Display label."},
+    "agent": {"type": "string", "description": "Agent badge, when an agent owns the branch or worktree."},
+    "not_in_main": {"$ref": "NotInMain.json", "description": "Deltas against the default branch; absent for the default branch and tags."},
+    "state": {"$ref": "ScopeRowState.json", "description": "Set when the row is not a normal scope: \"merged\" is a merged, clean worktree the index skips; it has no content of its own to open. \"not_indexed\" is left out by the repository's settings. Absent otherwise."},
+    "indexable": {"type": "boolean", "description": "State not_indexed: the settings allow indexing it on demand (scopes.index, \"Index now\")."},
+    "head_commit": {"type": "string", "description": "Its head commit."},
+    "updated_at": {"type": "string", "format": "date-time", "description": "Last commit time (UTC)."}
+  },
+  "required": ["scope", "label"]
+}

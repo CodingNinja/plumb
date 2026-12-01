@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PremiseStrength.json",
+  "title": "PremiseStrength",
+  "description": "How firmly the source states a premise.",
+  "type": "string",
+  "enum": [
+    "stated",
+    "hedged",
+    "inferred"
+  ],
+  "x-enum-descriptions": {
+    "stated": "The source states it as fact.",
+    "hedged": "The source hedges it (\"probably\", \"nearest relative\", [INFERRED]).",
+    "inferred": "No source states it: the agent worked it out itself."
+  }
+}

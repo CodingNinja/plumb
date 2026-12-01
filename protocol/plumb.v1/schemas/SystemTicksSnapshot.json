@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemTicksSnapshot.json",
+  "title": "SystemTicksSnapshot",
+  "description": "Snapshot of the system.ticks topic.",
+  "type": "object",
+  "properties": {
+    "tick": {"type": "integer", "minimum": 0, "description": "The number of ticks so far."}
+  },
+  "required": ["tick"]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReadProblemKind.json",
+  "title": "ReadProblemKind",
+  "description": "Why the content could not be read as indexed.",
+  "type": "string",
+  "enum": ["unreadable", "blob_unavailable", "deleted", "encoding"],
+  "x-enum-descriptions": {
+    "unreadable": "The file cannot be read.",
+    "blob_unavailable": "The blob is not available.",
+    "deleted": "Deleted since the index; shown from the last commit.",
+    "encoding": "Not valid UTF-8."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LockEntry.json",
+  "title": "LockEntry",
+  "description": "One entry of the verification lockfile.",
+  "type": "object",
+  "properties": {
+    "dependency_id": {"type": "string", "minLength": 1, "description": "Stable id of the dependency."},
+    "kind": {"$ref": "DependencyKind.json"},
+    "label": {"type": "string", "minLength": 1, "description": "Path, symbol or literal as shown."},
+    "path": {"type": "string", "description": "File path."},
+    "symbol": {"type": "string", "description": "Symbol."},
+    "literal": {"type": "string", "description": "Literal."},
+    "hash": {"type": "string", "description": "Locked blob hash (file)."},
+    "signature_hash": {"type": "string", "description": "Locked signature hash (symbol)."},
+    "body_hash": {"type": "string", "description": "Locked body hash (symbol)."},
+    "tier": {"$ref": "RelationshipTier.json"},
+    "diverged": {"type": "boolean", "description": "True when the current value no longer matches."},
+    "current_hash": {"type": "string", "description": "Current hash, when diverged."}
+  },
+  "required": ["dependency_id", "kind", "label", "tier", "diverged"]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DiffOp.json",
+  "title": "DiffOp",
+  "description": "One line of a diff hunk.",
+  "type": "string",
+  "enum": ["context", "added", "removed"],
+  "x-enum-descriptions": {
+    "context": "Unchanged.",
+    "added": "Added.",
+    "removed": "Removed."
+  }
+}

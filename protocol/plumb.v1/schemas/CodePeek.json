@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CodePeek.json",
+  "title": "CodePeek",
+  "description": "Current lines of a code path or symbol, with hunks changed since the document was verified.",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "minLength": 1, "description": "File path."},
+    "symbol": {"type": "string", "description": "Symbol."},
+    "content_oid": {"type": "string", "description": "Blob id of the lines shown."},
+    "lines": {"$ref": "CodeLines.json"},
+    "changed_hunks": {"type": "array", "items": {"$ref": "DiffHunk.json"}, "maxItems": 20, "description": "Hunks changed since verified."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["path", "lines", "changed_hunks", "_meta"]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemsGraphResult.json",
+  "title": "SystemsGraphResult",
+  "description": "The systems of a scope and the connections between them, for the Systems map.",
+  "type": "object",
+  "properties": {
+    "systems": {"type": "array", "items": {"$ref": "SystemGraphNode.json"}, "maxItems": 5000, "description": "Every system of the scope, by key."},
+    "edges": {"type": "array", "items": {"$ref": "SystemGraphEdge.json"}, "maxItems": 1000, "description": "The connections, strongest first. Empty when state is not_computed or no_connections."},
+    "state": {
+      "type": "string",
+      "description": "An open string: ready (edges lists the connections found), not_computed (the connections have not been worked out for this scope yet; they are worked out while indexing) or no_connections (they were worked out and none were found)."
+    },
+    "state_text": {
+      "type": "string",
+      "description": "The state in a plain sentence for the person using the app, with what to expect or do next."
+    },
+    "more_edges": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Weaker connections left out because there were more than the limit; 0 when none."
+    },
+    "computed_at": {
+      "type": "integer",
+      "description": "When the connections were worked out, in milliseconds since the epoch; absent when not computed."
+    },
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["systems", "edges", "state", "state_text", "more_edges", "_meta"]
+}

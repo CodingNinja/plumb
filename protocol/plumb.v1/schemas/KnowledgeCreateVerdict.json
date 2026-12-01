@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeCreateVerdict.json",
+  "title": "KnowledgeCreateVerdict",
+  "description": "What before_create_doc advises.",
+  "type": "string",
+  "enum": [
+    "update_existing",
+    "ok_new"
+  ],
+  "x-enum-descriptions": {
+    "update_existing": "A document already covers this: update it instead of creating a new one.",
+    "ok_new": "No document covers this yet: creating one is fine."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemRow.json",
+  "title": "SystemRow",
+  "description": "One row of the Systems list: a subsystem Plumb found in the repository, with the facts the list shows (APP_DESIGN 4.5.4).",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "The system's key within the snapshot (its root path slug).",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "description": "Title.",
+      "minLength": 1
+    },
+    "title_basis": {
+      "type": "string",
+      "description": "Where the title came from, an open string: manifest, path, heading, ai_hypothesis or user."
+    },
+    "kind": {
+      "type": "string",
+      "description": "An open string: module, directory or other."
+    },
+    "status": {
+      "type": "string",
+      "description": "An open string: implemented, planned or removed."
+    },
+    "coverage": {
+      "type": "string",
+      "description": "An open string: documented, thin or missing."
+    },
+    "root_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 200,
+      "description": "Repository-relative root paths."
+    },
+    "source_files": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Source files under the roots."
+    },
+    "source_lines": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Source lines under the roots."
+    },
+    "parent_key": {
+      "type": "string",
+      "description": "The parent system's key; absent for a top-level system."
+    },
+    "canonical_doc_uid": {
+      "type": "string",
+      "description": "The system's canonical document; absent when there is none."
+    },
+    "derivation_rule": {
+      "type": "string",
+      "description": "The rule that found it (why is this a system?)."
+    },
+    "derivation_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "description": "The reasons, as display strings."
+    },
+    "documents": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents that belong to it (members of kind doc, at most the first 1,000 read)."
+    },
+    "source_of_truth_doc_uid": {
+      "type": "string",
+      "description": "Its source-of-truth document; absent when there is none."
+    },
+    "source_of_truth_path": {
+      "type": "string",
+      "description": "That document's path in the scope."
+    },
+    "source_of_truth_state": {
+      "type": "string",
+      "description": "An open string: verified (a person verified it), inferred (ranked highest by authority), competing (two or more documents compete) or none."
+    },
+    "competing": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents competing to be its source of truth (0 when the source is clear)."
+    },
+    "decision_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Decisions recorded for this system (counted while indexing, by the system their document or file belongs to). 0 or absent when none were found or the count has not been worked out yet."
+    },
+    "summary": {
+      "type": "string",
+      "description": "The system's one-line summary: the first sentence of its source-of-truth document's opening paragraph. Absent when it has none."
+    },
+    "summary_doc_uid": {
+      "type": "string",
+      "description": "The document the summary is quoted from; absent when there is no summary."
+    },
+    "freshness": {
+      "type": "string",
+      "description": "Freshness band of the system, an open string (fresh, drifting, stale, unknown, exempt): its source of truth's, else the worst of its direct documents."
+    },
+    "open_findings": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Open findings of every severity (not suppressed or closed, and not of a check the user turned off) in the system: the number the Findings list shows for it."
+    },
+    "changed_7d": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Its documents last changed in the 7 days before the index run."
+    }
+  },
+  "required": [
+    "key",
+    "title",
+    "title_basis",
+    "kind",
+    "status",
+    "coverage",
+    "root_paths",
+    "source_files",
+    "source_lines"
+  ]
+}

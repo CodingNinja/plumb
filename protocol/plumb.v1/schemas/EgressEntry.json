@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EgressEntry.json",
+  "title": "EgressEntry",
+  "description": "One time something was sent from this Mac to the internet. Plumb lists them all so the person can see exactly what left.",
+  "type": "object",
+  "properties": {
+    "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was sent (UTC)."
+    },
+    "kind": {
+      "$ref": "EgressKind.json",
+      "description": "What it was for."
+    },
+    "destination": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The website it went to, for example example.com (never a full address with a query)."
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How much was sent, in bytes."
+    },
+    "consented": {
+      "type": "boolean",
+      "description": "True when the person had turned the matching switch in Settings › Privacy on at the time; false would be a bug the app should say plainly."
+    }
+  },
+  "required": [
+    "at",
+    "kind",
+    "destination",
+    "bytes",
+    "consented"
+  ]
+}

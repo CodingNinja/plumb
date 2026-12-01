@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/StaleRead.json",
+  "title": "StaleRead",
+  "description": "A document the agent read while it had open findings (from the Read hook).",
+  "type": "object",
+  "properties": {
+    "doc": {"$ref": "DocRef.json"},
+    "reason": {"type": "string", "minLength": 1, "description": "Why it was stale, for example 'refs deleted file'."},
+    "minutes_before_coding": {"type": "integer", "minimum": 1, "description": "Minutes between the read and the first code edit."},
+    "finding_id": {"type": "string", "description": "The open finding."}
+  },
+  "required": ["doc", "reason"]
+}

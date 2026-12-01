@@ -1,0 +1,884 @@
+{
+ "label": "after",
+ "load_after": "{ 29.39 57.17 70.06 }",
+ "cores": "10",
+ "pages": [
+  {
+   "page": "today",
+   "pid": 47174,
+   "trace": "/Users/davidmann/www/markdown-doc-app/.worktrees/pf-10b/.build/perf/app/after-today.trace",
+   "hangs": [
+    {
+     "start_ms": 44863.4,
+     "ms": 324.6,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 45190.5,
+     "ms": 133.0,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 45325.1,
+     "ms": 183.8,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 45611.3,
+     "ms": 215.5,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 45826.8,
+     "ms": 109.5,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 45937.8,
+     "ms": 1789.1,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 47749.6,
+     "ms": 163.5,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 48622.1,
+     "ms": 131.3,
+     "type": "Brief Unresponsiveness"
+    }
+   ],
+   "hangs_over_100ms": 8,
+   "longest_hang_ms": 1789.1,
+   "signposts": {
+    "decode": {
+     "count": 12,
+     "p50_ms": 0.28,
+     "max_ms": 2.61,
+     "first_start_ms": 38243.2,
+     "on_main": 0
+    },
+    "page": {
+     "count": 1,
+     "p50_ms": 5712.45,
+     "max_ms": 5712.45,
+     "first_start_ms": 39816.1,
+     "on_main": 1
+    },
+    "request": {
+     "count": 17,
+     "p50_ms": 68.54,
+     "max_ms": 3956.45,
+     "first_start_ms": 38238.8,
+     "on_main": 0
+    }
+   },
+   "hang_profile": {
+    "samples": 206,
+    "app_frames": [
+     [
+      "static PlumbApp.$main() [Plumb.debug.dylib]",
+      200
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point [Plumb.debug.dylib]",
+      200
+     ],
+     [
+      "UC::DriverCore::continueProcessing() [UpdateCycle]",
+      116
+     ],
+     [
+      "-[NSISEngine withBehaviors:performModifications:] [CoreAutoLayout]",
+      34
+     ],
+     [
+      "ShellCommands.item(_:alternate:title:) [Plumb.debug.dylib]",
+      9
+     ],
+     [
+      "ShellCommands.body.getter [Plumb.debug.dylib]",
+      8
+     ],
+     [
+      "protocol witness for Commands.body.getter in conformance ShellCommands [Plumb.debug.dylib]",
+      8
+     ],
+     [
+      "0x248552828 [DesignLibrary]",
+      8
+     ],
+     [
+      "closure #1 in closure #5 in ShellCommands.body.getter [Plumb.debug.dylib]",
+      7
+     ],
+     [
+      "thunk for @escaping @callee_guaranteed (@unowned Int, @guaranteed SidebarDestination) -> (@out _ConditionalContent<<<opaque return type of View.keyboardShortcut(_:)>>.0, <<opaque return type of View.help<A>(_:)>>.0>?) [Plumb.debug.dylib]",
+      7
+     ],
+     [
+      "static ShellCommandRegistry.entry(_:) [Plumb.debug.dylib]",
+      5
+     ],
+     [
+      "static PageNames.string(of:register:lens:) [Plumb.debug.dylib]",
+      5
+     ],
+     [
+      "ShellWindowRoot.body.getter [Plumb.debug.dylib]",
+      5
+     ],
+     [
+      "protocol witness for View.body.getter in conformance ShellWindowRoot [Plumb.debug.dylib]",
+      5
+     ],
+     [
+      "closure #7 in ShellCommands.body.getter [Plumb.debug.dylib]",
+      3
+     ],
+     [
+      "__swift_instantiateConcreteTypeFromMangledNameV2 [Plumb.debug.dylib]",
+      3
+     ],
+     [
+      "-[CUICatalog namedVectorGlyphWithName:scaleFactor:deviceIdiom:layoutDirection:glyphContinuousSize:glyphContinuousWeight:glyphPointSize:appearanceName:locale:] [CoreUI]",
+      3
+     ],
+     [
+      "-[CUICatalog namedVectorGlyphWithName:scaleFactor:deviceIdiom:layoutDirection:glyphSize:glyphWeight:glyphPointSize:appearanceName:] [CoreUI]",
+      3
+     ],
+     [
+      "0x2485534d8 [DesignLibrary]",
+      3
+     ],
+     [
+      "0x24855492c [DesignLibrary]",
+      3
+     ],
+     [
+      "AXSSAccessibilityDescriptionForSymbolName [AccessibilitySharedSupport]",
+      3
+     ],
+     [
+      "closure #6 in ShellCommands.body.getter [Plumb.debug.dylib]",
+      2
+     ],
+     [
+      "static ProfileDefaults.profile(in:) [Plumb.debug.dylib]",
+      2
+     ],
+     [
+      "static ProfileDefaults.wordRegister(in:) [Plumb.debug.dylib]",
+      2
+     ],
+     [
+      "SidebarModel.syncRegister() [Plumb.debug.dylib]",
+      2
+     ]
+    ],
+    "all_frames": [
+     [
+      "_CFRunLoopRunSpecificWithOptions",
+      202
+     ],
+     [
+      "RunCurrentEventLoopInMode",
+      202
+     ],
+     [
+      "ReceiveNextEventCommon",
+      202
+     ],
+     [
+      "_BlockUntilNextEventMatchingListInMode",
+      201
+     ],
+     [
+      "_DPSBlockUntilNextEventMatchingListInMode",
+      201
+     ],
+     [
+      "_DPSNextEvent",
+      200
+     ],
+     [
+      "-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]",
+      200
+     ],
+     [
+      "-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]",
+      200
+     ],
+     [
+      "-[NSApplication run]",
+      200
+     ],
+     [
+      "NSApplicationMain",
+      200
+     ],
+     [
+      "specialized runApp(_:)",
+      200
+     ],
+     [
+      "runApp<A>(_:)",
+      200
+     ],
+     [
+      "static App.main()",
+      200
+     ],
+     [
+      "static PlumbApp.$main()",
+      200
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point",
+      200
+     ],
+     [
+      "start",
+      200
+     ],
+     [
+      "<deduplicated_symbol>",
+      158
+     ],
+     [
+      "CA::Transaction::commit()",
+      116
+     ],
+     [
+      "CA::Transaction::flush_as_runloop_observer(bool)",
+      116
+     ],
+     [
+      "stepTransactionFlush",
+      116
+     ],
+     [
+      "UC::DriverCore::continueProcessing()",
+      116
+     ],
+     [
+      "CA::Transaction::run_commit_handlers(CATransactionPhase)",
+      110
+     ],
+     [
+      "NSDisplayCycleObserverInvoke",
+      108
+     ],
+     [
+      "NSDisplayCycleFlush",
+      108
+     ],
+     [
+      "__CFRunLoopRun",
+      107
+     ]
+    ]
+   }
+  },
+  {
+   "page": "system",
+   "pid": 86359,
+   "trace": "/Users/davidmann/www/markdown-doc-app/.worktrees/pf-10b/.build/perf/app/after-system.trace",
+   "hangs": [
+    {
+     "start_ms": 25960.9,
+     "ms": 101.8,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 26062.7,
+     "ms": 182.5,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 26552.5,
+     "ms": 277.9,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 26830.4,
+     "ms": 114.0,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 27050.5,
+     "ms": 2493.6,
+     "type": "Severe Hang"
+    },
+    {
+     "start_ms": 29598.6,
+     "ms": 155.2,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 30254.9,
+     "ms": 503.4,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 30758.8,
+     "ms": 837.2,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 31603.4,
+     "ms": 1508.3,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 33113.6,
+     "ms": 317.0,
+     "type": "Microhang"
+    }
+   ],
+   "hangs_over_100ms": 10,
+   "longest_hang_ms": 2493.6,
+   "signposts": {
+    "decode": {
+     "count": 21,
+     "p50_ms": 0.09,
+     "max_ms": 39.54,
+     "first_start_ms": 23829.8,
+     "on_main": 0
+    },
+    "page": {
+     "count": 1,
+     "p50_ms": 3602.44,
+     "max_ms": 3602.44,
+     "first_start_ms": 23084.1,
+     "on_main": 1
+    },
+    "request": {
+     "count": 22,
+     "p50_ms": 202.99,
+     "max_ms": 3654.52,
+     "first_start_ms": 23804.4,
+     "on_main": 0
+    }
+   },
+   "hang_profile": {
+    "samples": 1201,
+    "app_frames": [
+     [
+      "static PlumbApp.$main() [Plumb.debug.dylib]",
+      1094
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point [Plumb.debug.dylib]",
+      1093
+     ],
+     [
+      "UC::DriverCore::continueProcessing() [UpdateCycle]",
+      532
+     ],
+     [
+      "-[NSISEngine withBehaviors:performModifications:] [CoreAutoLayout]",
+      107
+     ],
+     [
+      "thunk for @callee_guaranteed () -> (@out DrillAnchors) [Plumb.debug.dylib]",
+      66
+     ],
+     [
+      "static DrillAnchorsKey.reduce(value:nextValue:) [Plumb.debug.dylib]",
+      66
+     ],
+     [
+      "protocol witness for static PreferenceKey.reduce(value:nextValue:) in conformance DrillAnchorsKey [Plumb.debug.dylib]",
+      64
+     ],
+     [
+      "-[CUICatalog namedVectorGlyphWithName:scaleFactor:deviceIdiom:layoutDirection:glyphContinuousSize:glyphContinuousWeight:glyphPointSize:appearanceName:locale:] [CoreUI]",
+      52
+     ],
+     [
+      "ShellCommands.body.getter [Plumb.debug.dylib]",
+      35
+     ],
+     [
+      "protocol witness for Commands.body.getter in conformance ShellCommands [Plumb.debug.dylib]",
+      35
+     ],
+     [
+      "-[CUICatalog _resolvedRenditionKeyFromThemeRef:withBaseKey:scaleFactor:deviceIdiom:deviceSubtype:displayGamut:layoutDirection:sizeClassHorizontal:sizeClassVertical:memoryClass:graphicsClass:graphicsFallBackOrder:deviceSubtypeFallBackOrder:locale:adjustRenditionKeyWithBlock:] [CoreUI]",
+      34
+     ],
+     [
+      "Collection.map<A, B>(_:) [Plumb.debug.dylib]",
+      33
+     ],
+     [
+      "0x2485534d8 [DesignLibrary]",
+      32
+     ],
+     [
+      "0x24855492c [DesignLibrary]",
+      31
+     ],
+     [
+      "SystemsViewState.update(_:) [Plumb.debug.dylib]",
+      30
+     ],
+     [
+      "SystemsViewState.rebuildAllCards() [Plumb.debug.dylib]",
+      29
+     ],
+     [
+      "SystemCardContent.init(entry:decisions:) [Plumb.debug.dylib]",
+      28
+     ],
+     [
+      "ShellCommands.item(_:alternate:title:) [Plumb.debug.dylib]",
+      26
+     ],
+     [
+      "static SystemsGalleryText.string(_:) [Plumb.debug.dylib]",
+      26
+     ],
+     [
+      "-[CUINamedVectorGlyph initWithName:scaleFactor:deviceIdiom:pointSize:fromCatalog:usingRenditionKey:themeRef:locale:] [CoreUI]",
+      21
+     ],
+     [
+      "ListHeaderLayout.arrange(_:_:) [Plumb.debug.dylib]",
+      21
+     ],
+     [
+      "-[CUIStructuredThemeStore renditionWithKey:usingKeySignature:] [CoreUI]",
+      20
+     ],
+     [
+      "-[CUINamedVectorGlyph _lookupCatalogImageForIdiom:locale:] [CoreUI]",
+      20
+     ],
+     [
+      "ListHeaderLayout.sizeThatFits(proposal:subviews:cache:) [Plumb.debug.dylib]",
+      19
+     ],
+     [
+      "protocol witness for Layout.sizeThatFits(proposal:subviews:cache:) in conformance ListHeaderLayout [Plumb.debug.dylib]",
+      19
+     ]
+    ],
+    "all_frames": [
+     [
+      "_CFRunLoopRunSpecificWithOptions",
+      1114
+     ],
+     [
+      "RunCurrentEventLoopInMode",
+      1112
+     ],
+     [
+      "ReceiveNextEventCommon",
+      1110
+     ],
+     [
+      "_BlockUntilNextEventMatchingListInMode",
+      1108
+     ],
+     [
+      "_DPSBlockUntilNextEventMatchingListInMode",
+      1108
+     ],
+     [
+      "_DPSNextEvent",
+      1107
+     ],
+     [
+      "-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]",
+      1107
+     ],
+     [
+      "-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]",
+      1107
+     ],
+     [
+      "-[NSApplication run]",
+      1107
+     ],
+     [
+      "<deduplicated_symbol>",
+      1106
+     ],
+     [
+      "NSApplicationMain",
+      1103
+     ],
+     [
+      "specialized runApp(_:)",
+      1103
+     ],
+     [
+      "runApp<A>(_:)",
+      1101
+     ],
+     [
+      "static App.main()",
+      1099
+     ],
+     [
+      "static PlumbApp.$main()",
+      1094
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point",
+      1093
+     ],
+     [
+      "start",
+      1093
+     ],
+     [
+      "AG::Graph::UpdateStack::update()",
+      845
+     ],
+     [
+      "specialized implicit closure #1 in closure #1 in closure #1 in Attribute.init<A>(_:)",
+      711
+     ],
+     [
+      "AG::Graph::update_attribute(AG::data::ptr<AG::Node>, unsigned int)",
+      621
+     ],
+     [
+      "__CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__",
+      587
+     ],
+     [
+      "__CFRunLoopDoObservers",
+      587
+     ],
+     [
+      "ViewGraphRootValueUpdater._updateViewGraph<A>(body:)",
+      572
+     ],
+     [
+      "specialized static NSRunLoop.flushObservers()",
+      561
+     ],
+     [
+      "@objc closure #1 in static NSRunLoop.addObserver(_:)",
+      561
+     ]
+    ]
+   }
+  },
+  {
+   "page": "document",
+   "pid": 24234,
+   "trace": "/Users/davidmann/www/markdown-doc-app/.worktrees/pf-10b/.build/perf/app/after-document.trace",
+   "hangs": [
+    {
+     "start_ms": 21141.1,
+     "ms": 145.0,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 21399.2,
+     "ms": 403.2,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 21833.5,
+     "ms": 403.6,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 22336.3,
+     "ms": 220.1,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 22556.4,
+     "ms": 132.6,
+     "type": "Brief Unresponsiveness"
+    },
+    {
+     "start_ms": 22699.3,
+     "ms": 474.6,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 23173.9,
+     "ms": 1668.8,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 25058.4,
+     "ms": 363.1,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 25665.9,
+     "ms": 763.0,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 26964.4,
+     "ms": 494.2,
+     "type": "Microhang"
+    },
+    {
+     "start_ms": 27618.6,
+     "ms": 932.4,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 28551.1,
+     "ms": 1265.0,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 29816.1,
+     "ms": 1125.0,
+     "type": "Hang"
+    },
+    {
+     "start_ms": 32358.4,
+     "ms": 492.2,
+     "type": "Microhang"
+    }
+   ],
+   "hangs_over_100ms": 14,
+   "longest_hang_ms": 1668.8,
+   "signposts": {
+    "decode": {
+     "count": 32,
+     "p50_ms": 0.13,
+     "max_ms": 58.03,
+     "first_start_ms": 19247.5,
+     "on_main": 0
+    },
+    "page": {
+     "count": 1,
+     "p50_ms": 3311.49,
+     "max_ms": 3311.49,
+     "first_start_ms": 18562.4,
+     "on_main": 1
+    },
+    "request": {
+     "count": 33,
+     "p50_ms": 66.27,
+     "max_ms": 3329.08,
+     "first_start_ms": 19236.8,
+     "on_main": 0
+    }
+   },
+   "hang_profile": {
+    "samples": 1837,
+    "app_frames": [
+     [
+      "static PlumbApp.$main() [Plumb.debug.dylib]",
+      1705
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point [Plumb.debug.dylib]",
+      1702
+     ],
+     [
+      "UC::DriverCore::continueProcessing() [UpdateCycle]",
+      899
+     ],
+     [
+      "-[NSISEngine withBehaviors:performModifications:] [CoreAutoLayout]",
+      358
+     ],
+     [
+      "Collection.map<A, B>(_:) [Plumb.debug.dylib]",
+      67
+     ],
+     [
+      "ListHeaderLayout.arrange(_:_:) [Plumb.debug.dylib]",
+      59
+     ],
+     [
+      "ShellCommands.body.getter [Plumb.debug.dylib]",
+      57
+     ],
+     [
+      "protocol witness for Commands.body.getter in conformance ShellCommands [Plumb.debug.dylib]",
+      57
+     ],
+     [
+      "ListHeaderLayout.sizeThatFits(proposal:subviews:cache:) [Plumb.debug.dylib]",
+      56
+     ],
+     [
+      "protocol witness for Layout.sizeThatFits(proposal:subviews:cache:) in conformance ListHeaderLayout [Plumb.debug.dylib]",
+      56
+     ],
+     [
+      "ShellCommands.item(_:alternate:title:) [Plumb.debug.dylib]",
+      47
+     ],
+     [
+      "-[CUICatalog namedVectorGlyphWithName:scaleFactor:deviceIdiom:layoutDirection:glyphContinuousSize:glyphContinuousWeight:glyphPointSize:appearanceName:locale:] [CoreUI]",
+      47
+     ],
+     [
+      "0x2485534d8 [DesignLibrary]",
+      43
+     ],
+     [
+      "0x24855492c [DesignLibrary]",
+      43
+     ],
+     [
+      "-[CUINamedVectorGlyph _performWithLockedRenditions:] [CoreUI]",
+      41
+     ],
+     [
+      "DocumentsDestination.body.getter [Plumb.debug.dylib]",
+      38
+     ],
+     [
+      "protocol witness for View.body.getter in conformance DocumentsDestination [Plumb.debug.dylib]",
+      38
+     ],
+     [
+      "ListHeaderLayout.arrangeOnOneLine(_:_:_:_:) [Plumb.debug.dylib]",
+      36
+     ],
+     [
+      "-[CUICatalog _resolvedRenditionKeyFromThemeRef:withBaseKey:scaleFactor:deviceIdiom:deviceSubtype:displayGamut:layoutDirection:sizeClassHorizontal:sizeClassVertical:memoryClass:graphicsClass:graphicsFallBackOrder:deviceSubtypeFallBackOrder:locale:adjustRenditionKeyWithBlock:] [CoreUI]",
+      30
+     ],
+     [
+      "closure #1 in closure #5 in ShellCommands.body.getter [Plumb.debug.dylib]",
+      28
+     ],
+     [
+      "thunk for @escaping @callee_guaranteed (@unowned Int, @guaranteed SidebarDestination) -> (@out _ConditionalContent<<<opaque return type of View.keyboardShortcut(_:)>>.0, <<opaque return type of View.help<A>(_:)>>.0>?) [Plumb.debug.dylib]",
+      28
+     ],
+     [
+      "closure #1 in DocumentsDestination.lensItems.getter [Plumb.debug.dylib]",
+      26
+     ],
+     [
+      "partial apply for closure #1 in DocumentsDestination.lensItems.getter [Plumb.debug.dylib]",
+      26
+     ],
+     [
+      "DocumentsDestination.lensItems.getter [Plumb.debug.dylib]",
+      26
+     ],
+     [
+      "+[CUIVectorGlyphLayer createLayerGroupWithLayerNames:delegate:] [CoreUI]",
+      21
+     ]
+    ],
+    "all_frames": [
+     [
+      "-[NSApplication run]",
+      1720
+     ],
+     [
+      "NSApplicationMain",
+      1719
+     ],
+     [
+      "specialized runApp(_:)",
+      1715
+     ],
+     [
+      "runApp<A>(_:)",
+      1710
+     ],
+     [
+      "static App.main()",
+      1708
+     ],
+     [
+      "static PlumbApp.$main()",
+      1705
+     ],
+     [
+      "__debug_main_executable_dylib_entry_point",
+      1702
+     ],
+     [
+      "start",
+      1699
+     ],
+     [
+      "_CFRunLoopRunSpecificWithOptions",
+      1427
+     ],
+     [
+      "ReceiveNextEventCommon",
+      1425
+     ],
+     [
+      "RunCurrentEventLoopInMode",
+      1424
+     ],
+     [
+      "_BlockUntilNextEventMatchingListInMode",
+      1422
+     ],
+     [
+      "_DPSBlockUntilNextEventMatchingListInMode",
+      1422
+     ],
+     [
+      "_DPSNextEvent",
+      1422
+     ],
+     [
+      "-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]",
+      1421
+     ],
+     [
+      "-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]",
+      1420
+     ],
+     [
+      "__CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__",
+      1365
+     ],
+     [
+      "__CFRunLoopDoObservers",
+      1364
+     ],
+     [
+      "<deduplicated_symbol>",
+      1333
+     ],
+     [
+      "AG::Graph::UpdateStack::update()",
+      1282
+     ],
+     [
+      "AG::Graph::update_attribute(AG::data::ptr<AG::Node>, unsigned int)",
+      1020
+     ],
+     [
+      "UC::DriverCore::continueProcessing()",
+      899
+     ],
+     [
+      "stepTransactionFlush",
+      899
+     ],
+     [
+      "CA::Transaction::commit()",
+      878
+     ],
+     [
+      "CA::Transaction::flush_as_runloop_observer(bool)",
+      878
+     ]
+    ]
+   }
+  }
+ ]
+}

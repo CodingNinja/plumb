@@ -1,0 +1,5 @@
+#include "Base.xcconfig"
+ONLY_ACTIVE_ARCH = YES
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+// Library validation can stop an ad-hoc test host from loading embedded frameworks (V44); Debug only.
+ENABLE_HARDENED_RUNTIME = NO

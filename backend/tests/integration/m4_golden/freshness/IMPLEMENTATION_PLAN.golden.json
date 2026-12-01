@@ -1,0 +1,28 @@
+{
+  "freshness": {
+    "score": null,
+    "band": "unknown",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "49ca6a2",
+      "date": "2026-09-10",
+      "age_days": 51.1
+    },
+    "reason": "no dependencies and no links",
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "IMPLEMENTATION_PLAN.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

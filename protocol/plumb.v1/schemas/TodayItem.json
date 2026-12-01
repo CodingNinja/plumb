@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayItem.json",
+  "title": "TodayItem",
+  "description": "One Today card: layer 1 (title, subject, strongest evidence, keys), layer 2 (evidence, AI line, provenance, suggestion) and layer 3 peeks.",
+  "type": "object",
+  "properties": {
+    "item_id": {"type": "string", "minLength": 1, "description": "Opaque item id."},
+    "kind": {"$ref": "TodayItemKind.json"},
+    "repo_id": {"type": "string", "minLength": 1, "description": "Repository."},
+    "repo_name": {"type": "string", "minLength": 1, "description": "Repository name (repo chip)."},
+    "title": {"type": "string", "minLength": 1, "description": "Claim or title."},
+    "subject": {"$ref": "DocRef.json", "description": "The document the item is about."},
+    "subject_text": {"type": "string", "description": "Subject line when it is not one document, for example 'CLAUDE.md:14 vs .cursor/rules/arch.mdc:6'."},
+    "severity": {"$ref": "Severity.json"},
+    "label": {"type": "string", "description": "State label, for example Suspected."},
+    "strongest_evidence": {"$ref": "EvidenceLine.json", "description": "Layer 1: the single strongest line (observed beats inferred beats hypothesis)."},
+    "evidence": {"type": "array", "items": {"$ref": "EvidenceLine.json"}, "maxItems": 20, "description": "Layer 2: every evidence line."},
+    "hypothesis": {"$ref": "HypothesisLine.json", "description": "Layer 2: the AI line, hidden when AI is off."},
+    "suggestion": {"$ref": "Suggestion.json"},
+    "actor": {"$ref": "ActorInfo.json", "description": "Who caused the item."},
+    "created_at": {"type": "string", "format": "date-time", "description": "When the item appeared (age)."},
+    "unread": {"type": "boolean", "description": "True until the user has seen it."},
+    "reach": {"type": "integer", "minimum": 1, "maximum": 100, "description": "How much depends on the item's document, 1 to 100 (1: nothing links to it), computed by the daemon during derive from documents linking to it, links from a root document and agent instruction files. Absent when unknown: the client then ranks without it."},
+    "quick_actions": {"type": "array", "items": {"$ref": "TodayAction.json"}, "maxItems": 16, "description": "Actions this card allows, in key order."},
+    "ai_pending": {"type": "boolean", "description": "True while an AI line is being generated ('○ Thinking…')."},
+    "finding_id": {"type": "string", "description": "The finding behind the item."},
+    "receipt": {"$ref": "SessionReceipt.json", "description": "For kind session_receipt."},
+    "phone": {"$ref": "PhoneRequest.json", "description": "For kinds flagged_from_phone and confirm_from_phone."},
+    "peeks": {"type": "array", "items": {"$ref": "PeekExcerpt.json"}, "maxItems": 4, "description": "Layer 3: side-by-side excerpts."}
+  },
+  "required": ["item_id", "kind", "repo_id", "repo_name", "title", "evidence", "created_at", "unread", "quick_actions", "ai_pending", "peeks"]
+}

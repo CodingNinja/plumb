@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderBlockKind.json",
+  "title": "RenderBlockKind",
+  "description": "Kind of a render block; selects its data.",
+  "type": "string",
+  "enum": ["heading", "paragraph", "blockquote", "list", "callout", "code", "mermaid", "math", "table", "thematic_break", "details", "html_raw", "footnote_definition"],
+  "x-enum-descriptions": {
+    "heading": "RenderHeading.",
+    "paragraph": "RenderParagraph.",
+    "blockquote": "RenderBlockquote.",
+    "list": "RenderList.",
+    "callout": "RenderCallout.",
+    "code": "RenderCode.",
+    "mermaid": "RenderMermaid.",
+    "math": "RenderMath (display).",
+    "table": "RenderTable.",
+    "thematic_break": "RenderEmpty.",
+    "details": "RenderDetails.",
+    "html_raw": "RenderHtmlRaw.",
+    "footnote_definition": "RenderFootnoteDefinition."
+  }
+}

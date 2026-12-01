@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AccountOrg.json",
+  "title": "AccountOrg",
+  "description": "The org (team) an account belongs to.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "Opaque org id; locally local."},
+    "name": {"type": "string", "description": "Team name; locally Personal."},
+    "plan": {"type": "string", "description": "Plan name; locally unlimited."}
+  },
+  "required": ["id", "name", "plan"]
+}

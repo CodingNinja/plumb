@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ExportLineOp.json",
+  "title": "ExportLineOp",
+  "description": "What a line of the annotations export preview does to the file.",
+  "type": "string",
+  "enum": [
+    "add",
+    "remove",
+    "same"
+  ],
+  "x-enum-descriptions": {
+    "add": "The export adds this line.",
+    "remove": "The export removes this line.",
+    "same": "The line stays as it is."
+  }
+}

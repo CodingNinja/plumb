@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeOptionOutcome.json",
+  "title": "KnowledgeOptionOutcome",
+  "description": "What became of an option an agent weighed.",
+  "type": "string",
+  "enum": [
+    "chosen",
+    "rejected",
+    "deferred"
+  ],
+  "x-enum-descriptions": {
+    "chosen": "It was chosen.",
+    "rejected": "It was turned down.",
+    "deferred": "It was set aside for later."
+  }
+}

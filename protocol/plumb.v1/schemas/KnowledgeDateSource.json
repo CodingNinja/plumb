@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDateSource.json",
+  "title": "KnowledgeDateSource",
+  "description": "Where a decision document's or an idea's date came from. Open: a client shows a value it does not know generically.",
+  "type": "string",
+  "enum": ["frontmatter", "heading", "first_seen"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "frontmatter": "A date member in the YAML front matter.",
+    "heading": "A date in the title or a heading.",
+    "first_seen": "When the file first appeared in the repository history."
+  }
+}

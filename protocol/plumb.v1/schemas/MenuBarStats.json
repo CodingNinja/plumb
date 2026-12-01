@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/MenuBarStats.json",
+  "title": "MenuBarStats",
+  "description": "Stats line of the menu bar extra for the focused repository (APP_DESIGN 4.10).",
+  "type": "object",
+  "properties": {
+    "documents": {"type": "integer", "minimum": 0, "description": "Documents."},
+    "awaiting_review": {"type": "integer", "minimum": 0, "description": "Documents awaiting review."},
+    "broken_refs": {"type": "integer", "minimum": 0, "description": "Broken references."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["documents", "awaiting_review", "broken_refs"]
+}

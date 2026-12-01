@@ -1,0 +1,409 @@
+{
+  "language": "cpp",
+  "extractor": "ts:cpp@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.cpp::trim::kMaxTrim",
+      "name": "kMaxTrim",
+      "qualified_name": "trim::kMaxTrim",
+      "kind": "const",
+      "container": "trim",
+      "range": {
+        "start_byte": 59,
+        "end_byte": 87,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "constexpr int kMaxTrim",
+      "signature_hash": "6c8bfb2716eeffb805418187a6d3ca35d8bc144259d58aa6cdcb8d378154943a",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "The largest trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine",
+      "name": "Engine",
+      "qualified_name": "trim::Engine",
+      "kind": "class",
+      "container": "trim",
+      "range": {
+        "start_byte": 108,
+        "end_byte": 424,
+        "start_line": 9,
+        "end_line": 25,
+        "col": 1
+      },
+      "signature": "class Engine : public Base",
+      "signature_hash": "1772630c4c50056ce029cd324bf65380d1925aba141733772128f1264f5e162e",
+      "body_hash": "d0aefe8ceedf93408fe0a7ded0587c0463112d83a90644f24c7edd315a579a8d",
+      "doc_comment": "A trim engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::Engine",
+      "name": "Engine",
+      "qualified_name": "trim::Engine::Engine",
+      "kind": "method",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 174,
+        "end_byte": 201,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 5
+      },
+      "signature": "explicit Engine(int level)",
+      "signature_hash": "51b8717560185096ded652005249cfbd538193cf026143c2de6d5296918bc5eb",
+      "body_hash": "",
+      "doc_comment": "Makes an engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::apply#9aab0e43",
+      "name": "apply",
+      "qualified_name": "trim::Engine::apply",
+      "kind": "method",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 241,
+        "end_byte": 269,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 5
+      },
+      "signature": "int apply(int amount) const",
+      "signature_hash": "9aab0e43f8cbce6547060e927dc20d78d9203da8a24f0dce0ce817b58a13bef1",
+      "body_hash": "",
+      "doc_comment": "Applies a trim by amount.",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::apply#34ca105a",
+      "name": "apply",
+      "qualified_name": "trim::Engine::apply",
+      "kind": "method",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 305,
+        "end_byte": 359,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 5
+      },
+      "signature": "int apply(const std::string& name) const",
+      "signature_hash": "34ca105aa3cd8e9756d2bd736a013091deeba811051f175b9cd52e4ddbc72801",
+      "body_hash": "44a1d2edf9e4dbfb6cf5697f921aa5104f0a5af5a53a8bed6c6ff5e8b76a95ae",
+      "doc_comment": "Applies a named trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::level",
+      "name": "level",
+      "qualified_name": "trim::Engine::level",
+      "kind": "field",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 365,
+        "end_byte": 375,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 5
+      },
+      "signature": "int level",
+      "signature_hash": "bfcbc5575b56c611bf3f3c943c8f0b79269a4f902fd2e59cb04189e85724a821",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::reset",
+      "name": "reset",
+      "qualified_name": "trim::Engine::reset",
+      "kind": "method",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 390,
+        "end_byte": 403,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 5
+      },
+      "signature": "void reset()",
+      "signature_hash": "26bf00b5f107014d5ec49d9ee66ec9725e2dd4c532b8051ad042e52e5d493a7a",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.cpp::trim::Engine::cache_",
+      "name": "cache_",
+      "qualified_name": "trim::Engine::cache_",
+      "kind": "field",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 408,
+        "end_byte": 422,
+        "start_line": 24,
+        "end_line": 24,
+        "col": 5
+      },
+      "signature": "int cache_[8]",
+      "signature_hash": "d961e2222ec968329b4243b58a9ba2b9b9c352b8726d94cb8a024cdb89795717",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.cpp::trim::Point",
+      "name": "Point",
+      "qualified_name": "trim::Point",
+      "kind": "struct",
+      "container": "trim",
+      "range": {
+        "start_byte": 427,
+        "end_byte": 471,
+        "start_line": 27,
+        "end_line": 30,
+        "col": 1
+      },
+      "signature": "struct Point",
+      "signature_hash": "e368b95d8219535f8cdac40d314348f3545ee9779bdd4e39e539160b2c5d08ce",
+      "body_hash": "6813307b9ea9082798ddcc5a80cf7367798a9ea4c2c422a7d15046280215bc06",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Point::x",
+      "name": "x",
+      "qualified_name": "trim::Point::x",
+      "kind": "field",
+      "container": "trim::Point",
+      "range": {
+        "start_byte": 446,
+        "end_byte": 455,
+        "start_line": 28,
+        "end_line": 28,
+        "col": 5
+      },
+      "signature": "double x",
+      "signature_hash": "0c65765b418fdccbb082ae162c8477669eefdb646f7d5df0c9f482015677e743",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Point::y",
+      "name": "y",
+      "qualified_name": "trim::Point::y",
+      "kind": "field",
+      "container": "trim::Point",
+      "range": {
+        "start_byte": 460,
+        "end_byte": 469,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 5
+      },
+      "signature": "double y",
+      "signature_hash": "028419925c84cdb61e1d91b9c3c49c05cd9f255324f7cba5179a8bb8fad2c761",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Mode",
+      "name": "Mode",
+      "qualified_name": "trim::Mode",
+      "kind": "enum",
+      "container": "trim",
+      "range": {
+        "start_byte": 474,
+        "end_byte": 504,
+        "start_line": 32,
+        "end_line": 32,
+        "col": 1
+      },
+      "signature": "enum class Mode",
+      "signature_hash": "fd13e495da3632baadd124b42f83949357adb204e2b0d982bfc512d257a249fb",
+      "body_hash": "7ab3ed9cb692990a440991638303bc0547e42a3f930c25eda26acc666a8fbbd6",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Level",
+      "name": "Level",
+      "qualified_name": "trim::Level",
+      "kind": "type",
+      "container": "trim",
+      "range": {
+        "start_byte": 507,
+        "end_byte": 525,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 1
+      },
+      "signature": "using Level",
+      "signature_hash": "4c5ea6f8a18b5a0b1a7e1c10f2c3d19e7da79749b1b37537be13e11128cc8b69",
+      "body_hash": "6da88c34ba124c41f977db66a4fc5c1a951708d285c81bb0d47c3206f4c27ca8",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::identity",
+      "name": "identity",
+      "qualified_name": "trim::identity",
+      "kind": "function",
+      "container": "trim",
+      "range": {
+        "start_byte": 549,
+        "end_byte": 590,
+        "start_line": 37,
+        "end_line": 39,
+        "col": 1
+      },
+      "signature": "T identity(T value)",
+      "signature_hash": "7692954204071c27c021df0826e11b9b55b9936f7c575bf3ccd448af34f1f1d0",
+      "body_hash": "5f8a38b36894254f24b8e254f05edea9f3cf0b9c87718c28114c350f03e14b19",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.cpp::trim::Engine::apply#280be7f0",
+      "name": "apply",
+      "qualified_name": "trim::Engine::apply",
+      "kind": "method",
+      "container": "trim::Engine",
+      "range": {
+        "start_byte": 642,
+        "end_byte": 714,
+        "start_line": 44,
+        "end_line": 46,
+        "col": 1
+      },
+      "signature": "int trim::Engine::apply(int amount) const",
+      "signature_hash": "280be7f073af3c11d44b4337a4fd6d12b53ccacf746facae1d811f3998ca7e9c",
+      "body_hash": "272d9b02a03958fbe1f1e274d64178d234de2fd4513a583a21c96491969ba756",
+      "doc_comment": "Out-of-line definition.",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::hidden",
+      "name": "hidden",
+      "qualified_name": "hidden",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 728,
+        "end_byte": 744,
+        "start_line": 49,
+        "end_line": 49,
+        "col": 1
+      },
+      "signature": "void hidden()",
+      "signature_hash": "39bc30c70a5f30e7163c2014e324d7bfb80d348eb3e103d560845c38033b6074",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "The largest trim.",
+      "range": {
+        "start_byte": 37,
+        "end_byte": 58,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "trim::kMaxTrim"
+    },
+    {
+      "kind": "doc",
+      "text": "A trim engine.",
+      "range": {
+        "start_byte": 89,
+        "end_byte": 107,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": "trim::Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "Makes an engine.",
+      "range": {
+        "start_byte": 149,
+        "end_byte": 169,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 5
+      },
+      "documents": "trim::Engine::Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a trim by amount.",
+      "range": {
+        "start_byte": 207,
+        "end_byte": 236,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 5
+      },
+      "documents": "trim::Engine::apply"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a named trim.",
+      "range": {
+        "start_byte": 275,
+        "end_byte": 300,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 5
+      },
+      "documents": "trim::Engine::apply"
+    },
+    {
+      "kind": "line",
+      "text": "namespace trim",
+      "range": {
+        "start_byte": 595,
+        "end_byte": 612,
+        "start_line": 41,
+        "end_line": 41,
+        "col": 4
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Out-of-line definition.",
+      "range": {
+        "start_byte": 614,
+        "end_byte": 641,
+        "start_line": 43,
+        "end_line": 43,
+        "col": 1
+      },
+      "documents": "trim::Engine::apply"
+    },
+    {
+      "kind": "line",
+      "text": "namespace",
+      "range": {
+        "start_byte": 748,
+        "end_byte": 760,
+        "start_line": 50,
+        "end_line": 50,
+        "col": 4
+      },
+      "documents": ""
+    }
+  ]
+}

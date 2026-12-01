@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HelloWant.json",
+  "title": "HelloWant",
+  "description": "What the client wants from the session.",
+  "type": "object",
+  "properties": {
+    "ops_version": {"type": "string", "minLength": 1, "description": "The protocol version the client was generated from, for example plumb.v1.0."},
+    "features": {"type": "array", "items": {"type": "string"}, "description": "Feature keys the client would like enabled."}
+  },
+  "required": ["ops_version", "features"]
+}

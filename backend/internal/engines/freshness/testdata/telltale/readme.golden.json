@@ -1,0 +1,34 @@
+{
+  "score": 96,
+  "band": "fresh",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "7e4d3e0",
+    "date": "2026-10-02",
+    "age_days": 30
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 3.2,
+      "detail": "1 of 3 dependencies changed (weighted drift 0.08)",
+      "top": [
+        {
+          "path": "Package.swift",
+          "tier": "direct",
+          "drift": 0.2,
+          "lines": "+2 −2"
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "points": 0.73,
+      "detail": "30 days; readme half-life 180 d; damped by churn"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

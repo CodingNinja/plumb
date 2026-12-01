@@ -1,0 +1,414 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "link.missingFile": {
+      "comment": "Tooltip and notice for a link to a file that is not in the repository; the argument is the path as written.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Broken link: no file at %@."
+          }
+        }
+      }
+    },
+    "link.missingFile.plain": {
+      "comment": "Same, when the path is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Broken link: there is no such file."
+          }
+        }
+      }
+    },
+    "link.missingAnchor.opensTop": {
+      "comment": "Tooltip of a link whose section is gone; the document opens at the top. The argument is the section name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens at the top: the document no longer has a section called %@."
+          }
+        }
+      }
+    },
+    "link.missingAnchor": {
+      "comment": "Link to a section that does not exist; the argument is the section name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document has no section called %@."
+          }
+        }
+      }
+    },
+    "link.missingAnchor.plain": {
+      "comment": "Same, when the section name is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document has no such section."
+          }
+        }
+      }
+    },
+    "link.missingSymbol": {
+      "comment": "Code mention that matches nothing; the argument is the name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No code named %@ was found."
+          }
+        }
+      }
+    },
+    "link.missingSymbol.plain": {
+      "comment": "Same, when the name is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No such code was found."
+          }
+        }
+      }
+    },
+    "link.missingCommand": {
+      "comment": "Command mention that matches nothing; the argument is the command.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No script or build target named %@ was found."
+          }
+        }
+      }
+    },
+    "link.missingCommand.plain": {
+      "comment": "Same, when the command is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No such script or build target was found."
+          }
+        }
+      }
+    },
+    "link.renamed": {
+      "comment": "Link to a file that has been renamed; the argument is the new path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file was renamed to %@."
+          }
+        }
+      }
+    },
+    "link.renamed.plain": {
+      "comment": "Same, when the new path is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file was renamed."
+          }
+        }
+      }
+    },
+    "link.caseMismatch": {
+      "comment": "Link whose capitalisation does not match the file; the argument is the real path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The capital letters differ from the file's name: %@."
+          }
+        }
+      }
+    },
+    "link.caseMismatch.plain": {
+      "comment": "Same, when the real path is unknown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The capital letters differ from the file's name."
+          }
+        }
+      }
+    },
+    "link.ambiguous": {
+      "comment": "Wikilink with several candidates.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More than one file matches this link."
+          }
+        }
+      }
+    },
+    "link.broken": {
+      "comment": "Fallback for a broken link of an unknown kind.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This link does not lead anywhere."
+          }
+        }
+      }
+    },
+    "link.outsideRepo": {
+      "comment": "Link whose path climbs out of the repository root.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This link points outside the repository."
+          }
+        }
+      }
+    },
+    "menu.openLink": {
+      "comment": "Context menu item on a link in the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Link"
+          }
+        }
+      }
+    },
+    "menu.openLinkInNewWindow": {
+      "comment": "Context menu item on a link to a document.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Link in New Window"
+          }
+        }
+      }
+    },
+    "menu.copyLink": {
+      "comment": "Context menu item on a link in the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Link"
+          }
+        }
+      }
+    },
+    "menu.openLinkInNewTab": {
+      "comment": "Context menu item on a link to a document.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Link in New Tab"
+          }
+        }
+      }
+    },
+    "link.noHost": {
+      "comment": "Notice at a link when the reader has nothing to open links with (never a silent click).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This link can’t open in this window. Try opening the document in a new window."
+          }
+        }
+      }
+    },
+    "link.file.openedInEditor": {
+      "comment": "Notice after a click on a link to a code file: arguments are the file name and the editor app.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened %@ in %@. Plumb can’t show code files on their own page yet."
+          }
+        }
+      }
+    },
+    "link.file.openedInEditor.plain": {
+      "comment": "Notice after a click on a link to a code file when the editor's name is unknown; the argument is the file name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened %@ in your editor. Plumb can’t show code files on their own page yet."
+          }
+        }
+      }
+    },
+    "link.file.notOnDisk": {
+      "comment": "Notice when a linked file is not on disk; the argument is the file path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ isn’t in the folder on this Mac, so it can’t open. It may be on another branch."
+          }
+        }
+      }
+    },
+    "link.file.noFolder": {
+      "comment": "Notice when the repository has no local folder; the argument is the file path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb doesn’t know where this repository is on this Mac, so %@ can’t open."
+          }
+        }
+      }
+    },
+    "link.file.editorFailed": {
+      "comment": "Notice when the editor refused to open the file; the argument is the file name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ couldn’t open in your editor. Choose an editor in Settings > General."
+          }
+        }
+      }
+    },
+    "probable.label": {
+      "comment": "VoiceOver label of a link to a missing file that has a likely match; the argument is the likely file's path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link not found. Probably %@. Actions available."
+          }
+        }
+      }
+    },
+    "probable.notFound": {
+      "comment": "Heading of the probable-link popover; the argument is the link target as written.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found: %@"
+          }
+        }
+      }
+    },
+    "probable.probably": {
+      "comment": "Line naming the likely file in the probable-link popover; the argument is its path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probably %@"
+          }
+        }
+      }
+    },
+    "probable.open": {
+      "comment": "Button that opens the likely file.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "probable.none": {
+      "comment": "Button that closes the probable-link popover without opening anything.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None of these"
+          }
+        }
+      }
+    },
+    "probable.others": {
+      "comment": "Heading over the other files the link may mean.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other possibilities"
+          }
+        }
+      }
+    },
+    "probable.action.open": {
+      "comment": "VoiceOver action that opens the likely file; the argument is its path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open %@"
+          }
+        }
+      }
+    },
+    "probable.action.choices": {
+      "comment": "VoiceOver action that shows the likely file and the other possibilities.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show choices"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

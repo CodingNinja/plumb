@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingProvenance.json",
+  "title": "FindingProvenance",
+  "description": "Where a finding came from.",
+  "type": "object",
+  "properties": {
+    "created_by": {"$ref": "ActorInfo.json", "description": "Who caused the condition."},
+    "commit": {"type": "string", "description": "Commit that introduced it."},
+    "session_id": {"type": "string", "description": "Agent session that introduced it."},
+    "branch": {"type": "string", "description": "Branch."}
+  }
+}

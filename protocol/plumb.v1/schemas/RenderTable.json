@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderTable.json",
+  "title": "RenderTable",
+  "description": "A GFM table.",
+  "type": "object",
+  "properties": {
+    "alignments": {"type": "array", "items": {"$ref": "TableAlignment.json"}, "description": "One per column."},
+    "header": {"type": "array", "items": {"$ref": "RenderTableCell.json"}, "description": "Header cells."},
+    "rows": {"type": "array", "items": {"$ref": "RenderTableRow.json"}, "description": "Body rows."}
+  },
+  "required": ["alignments", "header", "rows"]
+}

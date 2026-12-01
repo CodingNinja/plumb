@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDecision.json",
+  "title": "KnowledgeDecision",
+  "description": "One decision of the repository's decision store (APP_DESIGN 12.2.1 find_decisions), keyed adr:0007-style.",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "Decision key, stable across rebuilds (adr:0007, doc:<uid>#<anchor>, commit:<oid>).",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "description": "Title as written."
+    },
+    "status": {
+      "type": "string",
+      "description": "proposed, accepted, rejected, deferred, superseded, reverted or unknown.",
+      "minLength": 1
+    },
+    "decided_at": {
+      "type": "string",
+      "description": "When it was decided (UTC); absent when the source gives no date.",
+      "format": "date-time"
+    },
+    "basis": {
+      "$ref": "Basis.json",
+      "description": "How Plumb knows it: observed (an ADR or a decision section) or inferred (a pattern); never an AI verdict."
+    },
+    "statement": {
+      "type": "string",
+      "description": "What was decided, in the source's words (untrusted text)."
+    },
+    "rationale_quote": {
+      "type": "string",
+      "description": "Why, quoted from the source (untrusted text)."
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeDecisionOption.json"
+      },
+      "description": "The options weighed; absent when omit_options is true or none were recorded."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeSource.json"
+      },
+      "description": "Where the decision is written down."
+    },
+    "subsystem": {
+      "type": "string",
+      "description": "Subsystem key it belongs to, when known."
+    },
+    "superseded_by": {
+      "type": "string",
+      "description": "Key of the decision that replaced it."
+    }
+  },
+  "required": [
+    "key",
+    "title",
+    "status",
+    "basis",
+    "sources"
+  ]
+}

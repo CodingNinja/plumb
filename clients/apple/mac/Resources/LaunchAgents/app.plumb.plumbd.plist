@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  The per-user LaunchAgent for plumbd (AM1 §3, V58), registered by the Mac app with
+  SMAppService.agent(plistName: "app.plumb.plumbd.plist"). This file is the Release form.
+  scripts/build-plumbd.sh copies it to Plumb.app/Contents/Library/LaunchAgents/ and, in Debug only,
+  gives the label the worktree id and points plumbd at the worktree's own data directory (APP_DESIGN §8.9).
+
+  ProcessType is Interactive on purpose: the app talks to plumbd over a Unix socket, not XPC, and Adaptive only
+  leaves the Background class on XPC activity, so reads could run at background priority. Indexing lowers its own
+  threads inside plumbd (internal/core/qos). Measurements: design/perf/pf-12-process-type.md.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>app.plumb.plumbd</string>
+    <key>BundleProgram</key>
+    <string>Contents/Helpers/plumbd</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>plumbd</string>
+        <string>-mode</string>
+        <string>standalone</string>
+    </array>
+    <key>AssociatedBundleIdentifiers</key>
+    <array>
+        <string>app.plumb.mac</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ProcessType</key>
+    <string>Interactive</string>
+</dict>
+</plist>

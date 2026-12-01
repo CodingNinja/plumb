@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeChange.json",
+  "title": "KnowledgeChange",
+  "description": "One row of WHAT CHANGED IN KNOWLEDGE.",
+  "type": "object",
+  "properties": {
+    "at": {"type": "string", "format": "date-time", "description": "When (UTC)."},
+    "doc": {"$ref": "DocRef.json"},
+    "text": {"type": "string", "minLength": 1, "description": "What changed."},
+    "basis": {"$ref": "Basis.json"}
+  },
+  "required": ["at", "doc", "text", "basis"]
+}

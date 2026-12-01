@@ -1,0 +1,16 @@
+{
+ "repo": "fish-mfd",
+ "reviewed_by": "Claude, a plain read of the repository (no Plumb output), 2026-11-29",
+ "found": [
+  {
+   "path": "docs/plans/marathon-brief.md",
+   "kind": "link to a file that is missing from disk and from git",
+   "problem": "marathon-brief.md mentions docs/specs/mvp-scope.md, which is not on disk or in git."
+  },
+  {
+   "path": "CLAUDE.md",
+   "kind": "agent-written instructions nobody reviewed",
+   "problem": "Agent instructions were added without a person reading them."
+  }
+ ]
+}

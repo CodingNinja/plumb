@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "source": "APP_DESIGN section 4.5.10 (discovery) and 10.8 (stacks)",
+  "tools": [
+    {
+      "id": "claude-code",
+      "stack": ["user-global", "root", "nested", "local"],
+      "files": [
+        {"glob": "**/CLAUDE.md", "role": "instructions", "layer": "tree", "scope": "dir", "imports": true, "verify": true},
+        {"glob": "CLAUDE.local.md", "role": "instructions", "layer": "local", "scope": "root", "imports": true, "verify": true},
+        {"glob": ".claude/commands/*.md", "role": "command", "layer": "root", "scope": "root", "verify": true},
+        {"glob": ".claude/agents/*.md", "role": "subagent", "layer": "root", "scope": "root", "verify": true}
+      ]
+    },
+    {
+      "id": "codex",
+      "stack": ["root", "nested"],
+      "files": [
+        {"glob": "**/AGENTS.md", "role": "instructions", "layer": "tree", "scope": "dir", "verify": true}
+      ]
+    },
+    {
+      "id": "cursor",
+      "stack": ["matching-rules", "legacy-file"],
+      "files": [
+        {"glob": ".cursor/rules/**/*.mdc", "role": "rule", "layer": "matching-rules", "scope": "frontmatter", "globs_key": "globs", "always_key": "alwaysApply", "verify": true},
+        {"glob": ".cursorrules", "role": "instructions", "layer": "legacy-file", "scope": "root", "verify": true}
+      ]
+    },
+    {
+      "id": "copilot",
+      "stack": ["repo-wide", "path-specific"],
+      "files": [
+        {"glob": ".github/copilot-instructions.md", "role": "instructions", "layer": "repo-wide", "scope": "root", "verify": true},
+        {"glob": ".github/instructions/**/*.instructions.md", "role": "rule", "layer": "path-specific", "scope": "frontmatter", "globs_key": "applyTo", "verify": true}
+      ]
+    },
+    {
+      "id": "gemini",
+      "stack": ["root"],
+      "files": [
+        {"glob": "GEMINI.md", "role": "instructions", "layer": "root", "scope": "root", "verify": true}
+      ]
+    },
+    {
+      "id": "windsurf",
+      "stack": ["root"],
+      "files": [
+        {"glob": ".windsurfrules", "role": "instructions", "layer": "root", "scope": "root", "verify": true}
+      ]
+    },
+    {
+      "id": "cline",
+      "stack": ["root"],
+      "files": [
+        {"glob": ".clinerules", "role": "instructions", "layer": "root", "scope": "root", "verify": true}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodaySummary.json",
+  "title": "TodaySummary",
+  "description": "Today's header: headline, chips, counts, banners, AI availability; also the snapshot of topic today.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "description": "The repository, or absent for all repositories."},
+    "headline": {"$ref": "TodayHeadline.json"},
+    "since_away": {"$ref": "SinceAway.json", "description": "Set after more than 3 days absent."},
+    "chips": {"$ref": "TodayChips.json"},
+    "needs_you_count": {"type": "integer", "minimum": 0, "description": "Items in NEEDS YOU."},
+    "later_count": {"type": "integer", "minimum": 0, "description": "Items held by the attention budget (LATER)."},
+    "resolved_week": {"$ref": "ResolvedCount.json"},
+    "quiet_start": {"type": "array", "items": {"$ref": "QuietStart.json"}, "description": "Quiet-start banners, one per repository in quiet start."},
+    "ai": {"$ref": "AIAvailability.json"},
+    "overview": {"$ref": "TodayOverview.json", "description": "Set when the queue is empty."},
+    "checks_incomplete": {"type": "array", "items": {"$ref": "ChecksIncomplete.json"}, "description": "Repositories whose latest check of Today's snapshot did not finish: the queue may be missing items, so the headline must not say nothing needs the user. Absent when every check ran."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."},
+    "settling": {"type": "boolean", "description": "True while the checks of the snapshot Today shows are running: the numbers are the previous result and will be replaced together when the checks finish, so show \"Checking...\" rather than moving numbers. Absent when settled."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["headline", "chips", "needs_you_count", "later_count", "resolved_week", "quiet_start", "ai", "_meta"]
+}

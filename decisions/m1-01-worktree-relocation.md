@@ -1,0 +1,5 @@
+### m1-01-worktree-relocation · 2026-11-13 · M1 · Cache hits rewrite worktree links directly
+Context: The cache copies a whole tree with `cp -cR`, but linked worktrees store absolute gitdir paths. While the original tree still existed, `git worktree repair <path>` (git 2.40.1) followed the copy's stale .git file back to the original, and left the copy's main repository pointing at the original worktree. The cache test caught this.
+Decision: `<out>/.entropy` records every worktree and file:// remote with paths relative to <out>. After a cache copy, the generator rewrites both links (<wt>/.git and <common>/worktrees/<id>/gitdir) and re-points each remote with `git remote set-url`. The tree hash and the absolute-path audit ignore git's own bookkeeping (.git internals, the worktree .git file, remote URLs), and nothing else in <out> may contain the absolute path.
+Why: A cache hit must equal a cold run in every observable way, including `git worktree list` from the new location.
+Revisit if: git gains relative worktree links on this machine (worktree.useRelativePaths, git 2.48 and later).

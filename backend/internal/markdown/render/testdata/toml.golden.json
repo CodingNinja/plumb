@@ -1,0 +1,83 @@
+{
+  "doc_uid": "doc_1",
+  "content_oid": "oid_1",
+  "renderer_version": "md-1",
+  "frontmatter": {
+    "format": "toml",
+    "range": {
+      "start_line": 1,
+      "start_column": 1,
+      "end_line": 4,
+      "end_column": 4,
+      "start_offset": 0,
+      "end_offset": 39
+    },
+    "properties": [
+      {
+        "key": "title",
+        "value": "TOML front",
+        "range": {
+          "start_line": 2,
+          "start_column": 1,
+          "end_line": 2,
+          "end_column": 21,
+          "start_offset": 4,
+          "end_offset": 24
+        }
+      },
+      {
+        "key": "weight",
+        "value": "3",
+        "range": {
+          "start_line": 3,
+          "start_column": 1,
+          "end_line": 3,
+          "end_column": 11,
+          "start_offset": 25,
+          "end_offset": 35
+        }
+      }
+    ]
+  },
+  "anchors": [],
+  "blocks": [
+    {
+      "id": "b0464e01cdf369efb",
+      "kind": "paragraph",
+      "range": {
+        "start_line": 6,
+        "start_column": 1,
+        "end_line": 6,
+        "end_column": 11,
+        "start_offset": 41,
+        "end_offset": 51
+      },
+      "section_path": [],
+      "data": {
+        "inlines": [
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 6,
+              "start_column": 1,
+              "end_line": 6,
+              "end_column": 11,
+              "start_offset": 41,
+              "end_offset": 51
+            },
+            "data": {
+              "text": "Body text."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "total_blocks": 1,
+  "_meta": {
+    "snapshot_id": "snap_1",
+    "generation": 1,
+    "indexed_at": "2026-11-25T00:00:00Z",
+    "stale": false
+  }
+}

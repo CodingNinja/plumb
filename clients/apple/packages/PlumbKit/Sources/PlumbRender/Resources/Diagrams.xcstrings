@@ -1,0 +1,414 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "diagram.zoom": {
+      "comment": "Name of the button on a rendered Mermaid diagram that opens it larger, in a sheet.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom diagram"
+          }
+        }
+      }
+    },
+    "diagram.rendering": {
+      "comment": "VoiceOver label of a Mermaid diagram that is still being drawn.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drawing diagram"
+          }
+        }
+      }
+    },
+    "diagram.label": {
+      "comment": "VoiceOver label of a rendered Mermaid diagram.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagram"
+          }
+        }
+      }
+    },
+    "diagram.drawing": {
+      "comment": "Shown in the empty well of a diagram that is still being drawn, after a short wait, beside a small spinner.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drawing diagram…"
+          }
+        }
+      }
+    },
+    "diagram.failure.invalid": {
+      "comment": "Caption under the source of a Mermaid diagram whose own text is wrong. The tool's message is the tooltip.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This diagram has a mistake, so it can't be drawn. Its code is shown above as written."
+          }
+        }
+      }
+    },
+    "diagram.failure.renderer": {
+      "comment": "Caption under the source of a Mermaid diagram when the drawing step failed, not the diagram.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't draw this diagram just now. Its code is shown above. Try again."
+          }
+        }
+      }
+    },
+    "diagram.failure.detail %@": {
+      "comment": "Second line of the tooltip of a failed diagram. The argument is the raw message, verbatim.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the diagram tool said: %@"
+          }
+        }
+      }
+    },
+    "diagram.retry": {
+      "comment": "Button and menu item that draws a failed diagram again.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "diagram.retry.tooltip": {
+      "comment": "Tooltip of the Try Again button on a failed diagram.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draw this diagram again"
+          }
+        }
+      }
+    },
+    "diagram.copyImage": {
+      "comment": "Menu item on a diagram: copies the picture (a vector PDF and a PNG).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Image"
+          }
+        }
+      }
+    },
+    "diagram.copySource": {
+      "comment": "Menu item on a diagram: copies its Mermaid text.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Diagram Source"
+          }
+        }
+      }
+    },
+    "diagram.copyDetails": {
+      "comment": "Menu item on a failed diagram: copies the diagram tool's message.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Details"
+          }
+        }
+      }
+    },
+    "diagram.savePDF": {
+      "comment": "Menu item on a diagram: saves the picture as a PDF file.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as PDF…"
+          }
+        }
+      }
+    },
+    "diagram.savePDF.name": {
+      "comment": "Default file name (without extension) when saving a diagram as PDF.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagram"
+          }
+        }
+      }
+    },
+    "diagram.hint": {
+      "comment": "VoiceOver hint of a drawn diagram.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press Return to open it larger."
+          }
+        }
+      }
+    },
+    "diagram.label.kind %@": {
+      "comment": "VoiceOver label of a diagram with no readable text in it. The argument is its kind, such as Flowchart.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    },
+    "diagram.label.kindNames %@ %@": {
+      "comment": "VoiceOver label of a diagram. 1: kind (Flowchart). 2: the words written in it, separated by commas.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "diagram.label.kindMore %@ %@ %lld": {
+      "comment": "VoiceOver label of a diagram with many words in it. 1: kind. 2: the first words. 3: how many more there are.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@, and %3$lld more"
+          }
+        }
+      }
+    },
+    "diagram.kind.generic": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.flowchart": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flowchart"
+          }
+        }
+      }
+    },
+    "diagram.kind.sequence": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequence diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.class": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Class diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.state": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "State diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.er": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entity relationship diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.gantt": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gantt chart"
+          }
+        }
+      }
+    },
+    "diagram.kind.pie": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pie chart"
+          }
+        }
+      }
+    },
+    "diagram.kind.journey": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "User journey"
+          }
+        }
+      }
+    },
+    "diagram.kind.git": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git graph"
+          }
+        }
+      }
+    },
+    "diagram.kind.mindmap": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mind map"
+          }
+        }
+      }
+    },
+    "diagram.kind.timeline": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timeline"
+          }
+        }
+      }
+    },
+    "diagram.kind.quadrant": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadrant chart"
+          }
+        }
+      }
+    },
+    "diagram.kind.chart": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chart"
+          }
+        }
+      }
+    },
+    "diagram.kind.sankey": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sankey diagram"
+          }
+        }
+      }
+    },
+    "diagram.kind.block": {
+      "comment": "Plain name of a Mermaid diagram kind, used in the VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Block diagram"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TranscriptSummary.json",
+  "title": "TranscriptSummary",
+  "description": "One imported transcript in sessions.transcripts.",
+  "type": "object",
+  "properties": {
+    "transcript_id": {
+      "type": "string",
+      "description": "The transcript.",
+      "minLength": 1
+    },
+    "agent": {
+      "type": "string",
+      "description": "Agent name, for example Claude Code.",
+      "minLength": 1
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "First turn (UTC)."
+    },
+    "ended_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last turn (UTC)."
+    },
+    "turns": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Turns."
+    },
+    "branch": {
+      "type": "string",
+      "description": "Branch the session ran on; absent when the file does not say."
+    },
+    "session_id": {
+      "type": "string",
+      "description": "The agent's own session id, matching AgentSessionReceipt.session_id when Plumb saw the session; absent when the file does not say."
+    }
+  },
+  "required": [
+    "transcript_id",
+    "agent",
+    "started_at",
+    "ended_at",
+    "turns"
+  ]
+}

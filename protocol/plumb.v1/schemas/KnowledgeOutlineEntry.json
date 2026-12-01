@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeOutlineEntry.json",
+  "title": "KnowledgeOutlineEntry",
+  "description": "One heading of a document outline.",
+  "type": "object",
+  "properties": {
+    "anchor": {"type": "string", "minLength": 1, "description": "Section anchor; pass it as get_document section."},
+    "title": {"type": "string", "description": "Heading text."},
+    "line": {"type": "integer", "minimum": 1, "description": "1-based line of the heading."}
+  },
+  "required": ["anchor", "title", "line"]
+}

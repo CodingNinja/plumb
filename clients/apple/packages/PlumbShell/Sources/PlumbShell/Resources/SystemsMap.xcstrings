@@ -1,0 +1,640 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "systems.map.a11y %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Systems map with %lld system"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Systems map with %lld systems"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.a11y.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the arrow keys or Tab to move between systems, and Return to open one."
+          }
+        }
+      }
+    },
+    "systems.map.alone.heading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected to other systems"
+          }
+        }
+      }
+    },
+    "systems.map.canvas.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click a system or a line to see what it connects to. Arrows point to the system being referred to. Double-click a system to open it. Pinch or use the buttons below to zoom."
+          }
+        }
+      }
+    },
+    "systems.map.fit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fit to Window"
+          }
+        }
+      }
+    },
+    "systems.map.fit.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show every system in the window (⌘0)"
+          }
+        }
+      }
+    },
+    "systems.map.list.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld more"
+          }
+        }
+      }
+    },
+    "systems.map.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the map…"
+          }
+        }
+      }
+    },
+    "systems.map.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld weaker connection isn't drawn."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld weaker connections aren't drawn."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.node.alone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected to other systems."
+          }
+        }
+      }
+    },
+    "systems.map.node.connections %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld connection"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld connections"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.node.connections.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connections"
+          }
+        }
+      }
+    },
+    "systems.map.node.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens this system's page."
+          }
+        }
+      }
+    },
+    "systems.map.node.referredBy %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents of %@ refer to it."
+          }
+        }
+      }
+    },
+    "systems.map.node.refersTo %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its documents refer to %@."
+          }
+        }
+      }
+    },
+    "systems.map.node.showConnections": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Connections"
+          }
+        }
+      }
+    },
+    "systems.map.none.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document of one system points at another system's documents or files yet."
+          }
+        }
+      }
+    },
+    "systems.map.none.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connections found"
+          }
+        }
+      }
+    },
+    "systems.map.notReady.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "systems.map.notReady.action.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask Plumb whether the map is ready now."
+          }
+        }
+      }
+    },
+    "systems.map.notReady.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb works out how your systems connect while it reads your repository. Check again in a little while."
+          }
+        }
+      }
+    },
+    "systems.map.notReady.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map isn't ready yet"
+          }
+        }
+      }
+    },
+    "systems.map.panel.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "systems.map.panel.close.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close this panel (Esc)"
+          }
+        }
+      }
+    },
+    "systems.map.panel.connection.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the documents behind this connection."
+          }
+        }
+      }
+    },
+    "systems.map.panel.connections.heading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections"
+          }
+        }
+      }
+    },
+    "systems.map.panel.connections.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "And %lld more connection."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "And %lld more connections."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.panel.count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Based on %lld link between their documents."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Based on %lld links between their documents."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.panel.evidence.heading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it comes from"
+          }
+        }
+      }
+    },
+    "systems.map.panel.evidence.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open the document that holds this link."
+          }
+        }
+      }
+    },
+    "systems.map.panel.evidence.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "And %lld more link."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "And %lld more links."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.map.panel.evidence.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb has no document to show for this connection."
+          }
+        }
+      }
+    },
+    "systems.map.panel.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No other system is connected to this one yet: nothing in its documents points at another system, and nothing elsewhere points here."
+          }
+        }
+      }
+    },
+    "systems.map.panel.open %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open %@"
+          }
+        }
+      }
+    },
+    "systems.map.panel.open.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this system's page."
+          }
+        }
+      }
+    },
+    "systems.map.zoomIn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom In"
+          }
+        }
+      }
+    },
+    "systems.map.zoomIn.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom in (⌘+). You can also pinch on the trackpad."
+          }
+        }
+      }
+    },
+    "systems.map.zoomOut": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom Out"
+          }
+        }
+      }
+    },
+    "systems.map.zoomOut.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom out (⌘−)"
+          }
+        }
+      }
+    },
+    "systems.plain.map.a11y %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Map of project areas, with %lld project area"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Map of project areas, with %lld project areas"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.plain.map.a11y.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the arrow keys or Tab to move between project areas, and Return to open one."
+          }
+        }
+      }
+    },
+    "systems.plain.map.alone.heading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected to other project areas"
+          }
+        }
+      }
+    },
+    "systems.plain.map.canvas.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click a project area or a line to see what it connects to. Arrows point to the project area being referred to. Double-click a project area to open it. Pinch or use the buttons below to zoom."
+          }
+        }
+      }
+    },
+    "systems.plain.map.fit.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show every project area in the window (⌘0)"
+          }
+        }
+      }
+    },
+    "systems.plain.map.node.alone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected to other project areas."
+          }
+        }
+      }
+    },
+    "systems.plain.map.node.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens this project area's page."
+          }
+        }
+      }
+    },
+    "systems.plain.map.none.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document of one project area points at another project area's documents or files yet."
+          }
+        }
+      }
+    },
+    "systems.plain.map.notReady.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb works out how your project areas connect while it reads your repository. Check again in a little while."
+          }
+        }
+      }
+    },
+    "systems.plain.map.panel.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No other project area is connected to this one yet: nothing in its documents points at another project area, and nothing elsewhere points here."
+          }
+        }
+      }
+    },
+    "systems.plain.map.panel.open.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this project area's page."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

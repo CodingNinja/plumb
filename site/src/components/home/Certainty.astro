@@ -1,0 +1,44 @@
+---
+// Certainty (BRIEF 8.2): three rows, each led by a short line drawn in its own stroke (solid in the secondary label
+// colour, dotted in the tertiary, dashed in the hypothesis colour with the sparkle), then the label and sentence.
+// The strokes are the same ones the app draws, so the reader learns them here once.
+import Section from "../page/Section.astro";
+import Mark from "../ui/Mark.astro";
+import { home } from "../../copy/home.ts";
+
+const c = home.certainty;
+---
+<Section ground="window" labelledby="certainty-title">
+  <div class="page-split page-split--top">
+    <div class="page-split__words">
+      <h2 id="certainty-title" class="t-web-h2 page-title">{c.title}</h2>
+      <p class="t-web-lead page-lead">{c.body}</p>
+      <p class="t-web-small page-note">{c.note}</p>
+    </div>
+    <ul class="page-split__visual certainty__rows">
+      {c.rows.map((r) => (
+        <li class={`certainty__row certainty__row--${r.stroke}`}>
+          <span class="certainty__stroke" aria-hidden="true"></span>
+          <p class="t-web-h3 certainty__label">{r.stroke === "dashed" && <Mark name="suggested" size={16} />}{r.label}</p>
+          <p class="t-web-body certainty__body">{r.body}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Section>
+
+<style>
+  .certainty__rows { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--ds-space-xxxl); }
+  .certainty__row { display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--ds-space-xl); align-items: baseline; }
+  .certainty__stroke { grid-row: 1; align-self: center; height: 0; border-top: 3px solid var(--ds-label-secondary); }
+  .certainty__row--dotted .certainty__stroke { border-top-style: dotted; border-top-color: var(--ds-label-tertiary); }
+  .certainty__row--dashed .certainty__stroke { border-top-style: dashed; border-top-color: var(--ds-hypothesis); }
+  .certainty__label { grid-column: 2; display: flex; align-items: center; gap: var(--ds-space-s); color: var(--ds-label-primary); font-size: 28px; line-height: 36px; }
+  .certainty__label :global(.pl-mark) { width: 20px; height: 20px; }
+  .certainty__body { grid-column: 2; margin-top: var(--ds-space-xs); color: var(--ds-label-secondary); }
+  @media (prefers-contrast: more) { .certainty__stroke { border-top-width: 4px; } }
+  @media (max-width: 734px) {
+    .certainty__row { grid-template-columns: 48px minmax(0, 1fr); column-gap: var(--ds-space-m); }
+    .certainty__label { font-size: 21px; line-height: 28px; }
+  }
+</style>

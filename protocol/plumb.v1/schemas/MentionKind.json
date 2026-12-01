@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/MentionKind.json",
+  "title": "MentionKind",
+  "description": "What a mention names (APP_DESIGN 10.3).",
+  "type": "string",
+  "enum": ["path", "symbol", "command"],
+  "x-enum-descriptions": {
+    "path": "A repository path.",
+    "symbol": "A code symbol.",
+    "command": "A command (npm test, make lint, …)."
+  }
+}

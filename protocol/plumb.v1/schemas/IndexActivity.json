@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexActivity.json",
+  "title": "IndexActivity",
+  "description": "What the index footer shows.",
+  "type": "string",
+  "enum": ["idle", "indexing", "paused"],
+  "x-enum-descriptions": {
+    "idle": "Nothing; the footer is hidden.",
+    "indexing": "Indexing done of total.",
+    "paused": "Watching is paused."
+  }
+}

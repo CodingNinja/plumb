@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReposTopicParams.json",
+  "title": "ReposTopicParams",
+  "description": "Params for topic repos (none).",
+  "type": "object",
+  "properties": {}
+}

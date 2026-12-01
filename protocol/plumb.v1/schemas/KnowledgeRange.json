@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRange.json",
+  "title": "KnowledgeRange",
+  "description": "Matched characters of a text: start inclusive, end exclusive, counted in Unicode scalar values (code points) from the text's start.",
+  "type": "object",
+  "properties": {
+    "start": {"type": "integer", "minimum": 0, "description": "First matched code point."},
+    "end": {"type": "integer", "minimum": 0, "description": "The code point after the last matched one."}
+  },
+  "required": ["start", "end"]
+}

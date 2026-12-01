@@ -1,0 +1,185 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 119,
+  "line_count": 10,
+  "word_count": 7,
+  "frontmatter": {
+    "format": "yaml",
+    "range": {
+      "start_byte": 0,
+      "end_byte": 79,
+      "start_line": 1,
+      "end_line": 6,
+      "col": 1
+    },
+    "fields": [
+      {
+        "key": "title",
+        "value": {
+          "kind": "string",
+          "text": "Frontmatter Title",
+          "items": [],
+          "fields": []
+        },
+        "line": 2
+      },
+      {
+        "key": "status",
+        "value": {
+          "kind": "string",
+          "text": "draft",
+          "items": [],
+          "fields": []
+        },
+        "line": 3
+      },
+      {
+        "key": "tags",
+        "value": {
+          "kind": "list",
+          "text": "",
+          "items": [
+            {
+              "kind": "string",
+              "text": "a",
+              "items": [],
+              "fields": []
+            },
+            {
+              "kind": "string",
+              "text": "b",
+              "items": [],
+              "fields": []
+            }
+          ],
+          "fields": []
+        },
+        "line": 4
+      },
+      {
+        "key": "custom_key",
+        "value": {
+          "kind": "string",
+          "text": "kept",
+          "items": [],
+          "fields": []
+        },
+        "line": 5
+      }
+    ]
+  },
+  "frontmatter_error": "",
+  "title": "Frontmatter Title",
+  "title_source": "frontmatter",
+  "first_paragraph": "Body text.",
+  "sections": [
+    {
+      "ordinal": 1,
+      "parent": -1,
+      "level": 1,
+      "heading": "Heading Is Not The Title",
+      "anchor": "heading-is-not-the-title",
+      "path": "Heading Is Not The Title",
+      "range": {
+        "start_byte": 80,
+        "end_byte": 118,
+        "start_line": 8,
+        "end_line": 10,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 80,
+        "end_byte": 106,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "word_count": 7,
+      "body_sha256": "4319bbb0a28e6761cdf1b618cbd54d368d4eaf35a98c3f3802f4820dff1448a5",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "slug": "heading-is-not-the-title",
+      "source": "heading",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 80,
+        "end_byte": 106,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      }
+    }
+  ],
+  "links": [],
+  "code_blocks": [],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "heading",
+      "section_ordinal": 1,
+      "text": "Heading Is Not The Title",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 24,
+          "kind": "text",
+          "source": {
+            "start_byte": 82,
+            "end_byte": 106,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 80,
+        "end_byte": 106,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Body text.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 10,
+          "kind": "text",
+          "source": {
+            "start_byte": 108,
+            "end_byte": 118,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 108,
+        "end_byte": 118,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

@@ -1,0 +1,11 @@
+*.xcodeproj
+.build/
+fixtures/
+clients/apple/Config/Signing.local.xcconfig
+design/Diffs/
+design/Renders/
+DerivedData/
+.worktrees/
+.DS_Store
+.swiftpm/
+backups/

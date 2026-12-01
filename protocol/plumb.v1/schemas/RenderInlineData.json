@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderInlineData.json",
+  "title": "RenderInlineData",
+  "description": "Data of an inline: the variant is chosen by the sibling kind member.",
+  "x-union": {
+    "tag": "kind",
+    "variants": [
+      {"tag": "text", "schema": {"$ref": "RenderText.json"}},
+      {"tag": "emphasis", "schema": {"$ref": "RenderSpan.json"}},
+      {"tag": "strong", "schema": {"$ref": "RenderSpan.json"}},
+      {"tag": "strikethrough", "schema": {"$ref": "RenderSpan.json"}},
+      {"tag": "code", "schema": {"$ref": "RenderInlineCode.json"}},
+      {"tag": "link", "schema": {"$ref": "RenderLink.json"}},
+      {"tag": "image", "schema": {"$ref": "RenderImage.json"}},
+      {"tag": "wikilink", "schema": {"$ref": "RenderWikilink.json"}},
+      {"tag": "mention", "schema": {"$ref": "RenderMention.json"}},
+      {"tag": "footnote_ref", "schema": {"$ref": "RenderFootnoteRef.json"}},
+      {"tag": "math", "schema": {"$ref": "RenderMath.json"}},
+      {"tag": "html_inline", "schema": {"$ref": "RenderHtmlInline.json"}},
+      {"tag": "soft_break", "schema": {"$ref": "RenderEmpty.json"}},
+      {"tag": "hard_break", "schema": {"$ref": "RenderEmpty.json"}},
+      {"tag": "html_raw", "schema": {"$ref": "RenderHtmlRaw.json"}}
+    ]
+  },
+  "oneOf": [{"$ref": "RenderText.json"}, {"$ref": "RenderSpan.json"}, {"$ref": "RenderInlineCode.json"}, {"$ref": "RenderLink.json"}, {"$ref": "RenderImage.json"}, {"$ref": "RenderWikilink.json"}, {"$ref": "RenderMention.json"}, {"$ref": "RenderFootnoteRef.json"}, {"$ref": "RenderMath.json"}, {"$ref": "RenderHtmlInline.json"}, {"$ref": "RenderEmpty.json"}, {"$ref": "RenderHtmlRaw.json"}]
+}

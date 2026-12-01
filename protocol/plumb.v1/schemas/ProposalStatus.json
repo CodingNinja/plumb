@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalStatus.json",
+  "title": "ProposalStatus",
+  "description": "Where a proposal is in review (ledger proposals.status, APP_DESIGN 12.6).",
+  "type": "string",
+  "enum": [
+    "pending",
+    "applied",
+    "accepted",
+    "rejected",
+    "deferred",
+    "outdated",
+    "observed_in_git",
+    "expired",
+    "undone"
+  ],
+  "x-enum-descriptions": {
+    "pending": "Waiting for a person to review it.",
+    "applied": "A person applied the change to the working tree.",
+    "accepted": "A person accepted it.",
+    "rejected": "A person turned it down, with a reason agents are shown later.",
+    "deferred": "A person set it aside for later.",
+    "outdated": "The file changed since the agent wrote the change, and the change no longer fits.",
+    "observed_in_git": "The file already holds the proposed content.",
+    "expired": "Nobody reviewed it within 30 days.",
+    "undone": "A person applied the change, then took it back: the file is as it was before."
+  }
+}

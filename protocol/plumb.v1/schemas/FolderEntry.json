@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FolderEntry.json",
+  "title": "FolderEntry",
+  "description": "One direct child of a folder: a subfolder or a file of any kind (document, code, asset, configuration).",
+  "type": "object",
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "description": "The child's own name (last path segment)."},
+    "path": {"type": "string", "minLength": 1, "description": "The child's repository-relative path."},
+    "is_folder": {"type": "boolean", "description": "True for a subfolder."},
+    "kind": {"type": "string", "description": "A subfolder is \"folder\"; a file's role: knowledge, source, config, manifest, test, asset or other (open string)."},
+    "is_document": {"type": "boolean", "description": "True when the file is a document (it opens in the reader)."},
+    "doc_uid": {"type": "string", "description": "The document's uid, for a document."},
+    "title": {"type": "string", "description": "The document's title, for a document."},
+    "language": {"type": "string", "description": "The file's language, when it is code."},
+    "size_bytes": {"type": "integer", "minimum": 0, "description": "The file's size; absent for a folder or when unknown."}
+  },
+  "required": ["name", "path", "is_folder", "kind", "is_document"]
+}

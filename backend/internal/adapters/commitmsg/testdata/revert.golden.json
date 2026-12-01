@@ -1,0 +1,73 @@
+{
+  "content": {
+    "byte_size": 115,
+    "line_count": 5,
+    "word_count": 12,
+    "title": "Revert \"Add the trim planner\"",
+    "title_source": "adapter",
+    "first_paragraph": "",
+    "frontmatter": null,
+    "frontmatter_error": "",
+    "normalized_sha256": "",
+    "minhash": [],
+    "simhash": 0,
+    "tasks_total": 0,
+    "tasks_checked": 0,
+    "has_mermaid": false,
+    "has_math": false,
+    "structure_features": [],
+    "hedge_density": 0,
+    "source_encoding": "utf-8",
+    "line_endings": "lf",
+    "doc_language": "",
+    "generated_reason": "",
+    "is_lfs_pointer": false,
+    "parse_status": "complete"
+  },
+  "sections": [],
+  "links": [],
+  "symbols": [],
+  "entities": [],
+  "claims": [],
+  "directives": [],
+  "decisions": [],
+  "ideas": [],
+  "facts": [
+    {
+      "key": "revert.subject",
+      "value": "Add the trim planner",
+      "line": 1,
+      "rule_id": "rule:commit-revert@1"
+    },
+    {
+      "key": "revert.commit",
+      "value": "0123456789abcdef0123456789abcdef01234567",
+      "line": 3,
+      "rule_id": "rule:commit-revert@1"
+    }
+  ],
+  "edges": [
+    {
+      "src": {
+        "kind": "commit",
+        "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "type": "DERIVED_FROM",
+      "dst": {
+        "kind": "commit",
+        "id": "0123456789abcdef0123456789abcdef01234567"
+      },
+      "tier": "direct",
+      "confidence": 1,
+      "rule_id": "rule:commit-revert@1"
+    }
+  ],
+  "intent_hints": [],
+  "source_parse": null,
+  "extractors": [
+    {
+      "name": "rule:commit-revert",
+      "version": 1
+    }
+  ]
+}

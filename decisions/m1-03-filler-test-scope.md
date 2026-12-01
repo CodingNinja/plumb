@@ -1,0 +1,5 @@
+### m1-03-filler-test-scope · 2026-11-13 · M1 · TelltaleBaseTests.fillerDocs checks filler docs only
+Context: fillerDocs generated the full `small` profile and required every .md to have no broken link, no orphan and no hedge word. The doc scenarios plant exactly those defects (4 broken links, 3 orphans and an island, hedged session notes), so the test failed once m1-03 filled `small`. The PO approved editing that one test (ask, 2026-11-13T07:36Z).
+Decision: The three checks (links resolve inside the filler set, inbound links, no hedge or code fence) apply to docs the fill policy creates, identified by the generator's own data: the hub `TelltaleDocs.hubPath` and the folders `docs/<area>/` for `TelltaleWords.areas`. No exclusion list of planted paths. Filler docs also must now link only to other filler docs. No threshold changed; the 148-doc and 420-commit assertions are untouched.
+Why: The filler promise ("plants nothing") belongs to filler docs; planted docs are verified by the doc-scenario tests.
+Revisit if: filler docs move out of docs/<area>/.

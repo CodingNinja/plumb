@@ -1,0 +1,314 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "state.loading.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "state.reading.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still reading this repository"
+          }
+        }
+      }
+    },
+    "state.reading.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb finds appears here as it reads your files. You don't need to do anything."
+          }
+        }
+      }
+    },
+    "state.reading.count %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ of %2$@ files read"
+          }
+        }
+      }
+    },
+    "state.reading.counting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counting the files…"
+          }
+        }
+      }
+    },
+    "state.offline.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb isn't connected"
+          }
+        }
+      }
+    },
+    "state.offline.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The helper that reads your documents isn't answering, so this page can't update. Your documents aren't affected."
+          }
+        }
+      }
+    },
+    "state.offline.reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect Now"
+          }
+        }
+      }
+    },
+    "state.offline.reconnect.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try to reach Plumb's helper again"
+          }
+        }
+      }
+    },
+    "state.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't load this page"
+          }
+        }
+      }
+    },
+    "state.failed.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "state.failed.retry.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask Plumb to load this page again"
+          }
+        }
+      }
+    },
+    "state.filtered.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing matches"
+          }
+        }
+      }
+    },
+    "state.filtered.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing fits the filters you set."
+          }
+        }
+      }
+    },
+    "state.filtered.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Filters"
+          }
+        }
+      }
+    },
+    "state.filtered.clear.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove the filters to show everything again"
+          }
+        }
+      }
+    },
+    "state.rebuild.needs.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This project was read by an older version of Plumb."
+          }
+        }
+      }
+    },
+    "state.rebuild.needs.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rebuild it to see current results. Your answers and notes are kept."
+          }
+        }
+      }
+    },
+    "state.rebuild.newer.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This project was made by a newer version of Plumb."
+          }
+        }
+      }
+    },
+    "state.rebuild.newer.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Plumb to open it. Nothing has been changed."
+          }
+        }
+      }
+    },
+    "state.rebuild.button": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rebuild Now…"
+          }
+        }
+      }
+    },
+    "state.rebuild.button.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads this project again and builds fresh results. Plumb keeps a copy of the old ones, and your answers and notes are not touched."
+          }
+        }
+      }
+    },
+    "state.rebuild.starting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starting the rebuild…"
+          }
+        }
+      }
+    },
+    "state.rebuild.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't start the rebuild. Nothing was changed. Try again in a moment."
+          }
+        }
+      }
+    },
+    "state.rebuild.confirm.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rebuild this project's results?"
+          }
+        }
+      }
+    },
+    "state.rebuild.confirm.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb reads the whole project again, which can take a few minutes for a large one. You can keep working meanwhile. Plumb keeps a copy of the old results, and if the rebuild doesn't finish it puts them back. Your answers and notes are kept."
+          }
+        }
+      }
+    },
+    "state.rebuild.confirm.button": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rebuild"
+          }
+        }
+      }
+    },
+    "state.rebuild.confirm.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    }
+  }
+}

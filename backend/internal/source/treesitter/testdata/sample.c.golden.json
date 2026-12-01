@@ -1,0 +1,278 @@
+{
+  "language": "c",
+  "extractor": "ts:c@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.c::MAX_TRIM",
+      "name": "MAX_TRIM",
+      "qualified_name": "MAX_TRIM",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 45,
+        "end_byte": 65,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      },
+      "signature": "#define MAX_TRIM",
+      "signature_hash": "b9d0ebfda3aade300ecae15c0e5fce2ff0dce03cc22f43fc7d24dd2b764a1db9",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "The largest trim.",
+      "exported": null
+    },
+    {
+      "key": "sample.c::SQUARE",
+      "name": "SQUARE",
+      "qualified_name": "SQUARE",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 66,
+        "end_byte": 96,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "#define SQUARE(x)",
+      "signature_hash": "6a7df794b9ed9fbd6a5deca66f5d329e22e1b925d9ac0e77749415557950d812",
+      "body_hash": "eef582e89913279c7f2488d520c5bcbd3246f0e14d5cded70c29be27216fc80a",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::engine",
+      "name": "engine",
+      "qualified_name": "engine",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 119,
+        "end_byte": 185,
+        "start_line": 9,
+        "end_line": 12,
+        "col": 1
+      },
+      "signature": "struct engine",
+      "signature_hash": "5c828610bb0e84c0a582c2c6e93eb710f5df61f5c96fea0e4ba36fadd2797368",
+      "body_hash": "9020a83bd5022c9f5318a23c4c9c72e4d25bfb497cf94e8cdce8f9e425f36b63",
+      "doc_comment": "A trim engine.",
+      "exported": null
+    },
+    {
+      "key": "sample.c::engine::level",
+      "name": "level",
+      "qualified_name": "engine::level",
+      "kind": "field",
+      "container": "engine",
+      "range": {
+        "start_byte": 139,
+        "end_byte": 149,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 5
+      },
+      "signature": "int level",
+      "signature_hash": "bfcbc5575b56c611bf3f3c943c8f0b79269a4f902fd2e59cb04189e85724a821",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::engine::cache",
+      "name": "cache",
+      "qualified_name": "engine::cache",
+      "kind": "field",
+      "container": "engine",
+      "range": {
+        "start_byte": 170,
+        "end_byte": 183,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 5
+      },
+      "signature": "int cache[8]",
+      "signature_hash": "e0c0a944e603940a2343a7004609943c46c0685c33678a1a1a939362b140a516",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::engine_t",
+      "name": "engine_t",
+      "qualified_name": "engine_t",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 188,
+        "end_byte": 219,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      },
+      "signature": "typedef struct engine engine_t",
+      "signature_hash": "b3572b70d5ce9b9a7aa7ca01b5528160069d0664a07568c324815c4dee259e49",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::mode",
+      "name": "mode",
+      "qualified_name": "mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 221,
+        "end_byte": 255,
+        "start_line": 16,
+        "end_line": 16,
+        "col": 1
+      },
+      "signature": "enum mode",
+      "signature_hash": "4cb2b49021535791d546254eaa3dca4409e4d7b1698246fdc07b282a555cd2b0",
+      "body_hash": "b110f6093afb457c3c450ddd577d0081f942d699bf11b5a889239d86d5a56497",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.c::engine_apply",
+      "name": "engine_apply",
+      "qualified_name": "engine_apply",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 278,
+        "end_byte": 358,
+        "start_line": 19,
+        "end_line": 21,
+        "col": 1
+      },
+      "signature": "int engine_apply(struct engine *e, int amount)",
+      "signature_hash": "fff2c4366ac132e5baf81633e701495c2c4630951d8d70a67d7c0b30b3f793d1",
+      "body_hash": "ed8eb3626bfb10305bc6eb053e43960f9bd9e682d125ff8ab94639399a5be7cc",
+      "doc_comment": "Applies a trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.c::engine_reset",
+      "name": "engine_reset",
+      "qualified_name": "engine_reset",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 382,
+        "end_byte": 446,
+        "start_line": 24,
+        "end_line": 26,
+        "col": 1
+      },
+      "signature": "static void engine_reset(struct engine *e)",
+      "signature_hash": "7a63cf45c8d8e8b9496e5982a1e29e911949758a0e966d2d8597377e3df38d49",
+      "body_hash": "5f1e51fffac7df6d74f2cad74ad0892b17bc2839eb6343d13afd3d58e59cf874",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.c::engine_level",
+      "name": "engine_level",
+      "qualified_name": "engine_level",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 448,
+        "end_byte": 489,
+        "start_line": 28,
+        "end_line": 28,
+        "col": 1
+      },
+      "signature": "int engine_level(const struct engine *e)",
+      "signature_hash": "cb9a0ce1d11891efe2476f80af1490c8bcec098d5c561787631057947a8d0f0d",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.c::limit",
+      "name": "limit",
+      "qualified_name": "limit",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 491,
+        "end_byte": 518,
+        "start_line": 30,
+        "end_line": 30,
+        "col": 1
+      },
+      "signature": "static const int limit",
+      "signature_hash": "662efbf2ccd6e4c78ecd19ef46a3564be8e5a5cc026d5230e9737b9e88bd6668",
+      "body_hash": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "The largest trim.",
+      "range": {
+        "start_byte": 20,
+        "end_byte": 44,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "MAX_TRIM"
+    },
+    {
+      "kind": "doc",
+      "text": "A trim engine.",
+      "range": {
+        "start_byte": 97,
+        "end_byte": 118,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": "engine"
+    },
+    {
+      "kind": "block",
+      "text": "the level",
+      "range": {
+        "start_byte": 150,
+        "end_byte": 165,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 16
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a trim.",
+      "range": {
+        "start_byte": 258,
+        "end_byte": 277,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 1
+      },
+      "documents": "engine_apply"
+    },
+    {
+      "kind": "line",
+      "text": "Resets the engine.",
+      "range": {
+        "start_byte": 360,
+        "end_byte": 381,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 1
+      },
+      "documents": ""
+    }
+  ]
+}

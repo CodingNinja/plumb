@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgePathDoc.json",
+  "title": "KnowledgePathDoc",
+  "description": "One document about a path or symbol.",
+  "type": "object",
+  "properties": {
+    "doc": {
+      "$ref": "KnowledgeDocRef.json"
+    },
+    "tier": {
+      "$ref": "RelationshipTier.json"
+    },
+    "confidence": {
+      "type": "number",
+      "description": "Link strength, 0 to 1.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeMention.json"
+      },
+      "description": "Where it points at the target."
+    }
+  },
+  "required": [
+    "doc",
+    "tier",
+    "confidence",
+    "mentions"
+  ]
+}

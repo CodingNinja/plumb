@@ -1,0 +1,5 @@
+### m2-02-pipe-io · 2026-11-13 · M2 · Pipe reads use read(2) on a utility queue, pulled by the consumer
+Context: `FileHandle.read(upToCount:)` waits for the full count or EOF, which stalled sessions (a `cat-file` reply is shorter than 64 KB). `records` needs back-pressure, and dropping a stream must stop git.
+Decision: GitProcess reads stdout with one `read(2)` per pull (up to 64 KB) on a concurrent utility queue; `records` and session streams are `AsyncThrowingStream(unfolding:)` over a GitRecordReader actor, so git's pipe is read only when the consumer asks. Releasing the stream releases the reader, whose deinit sends SIGTERM (then SIGKILL after 2 s). stderr is drained continuously and capped at 64 KB. The fsmonitor probe runs below GitService's budget (one short process per worktree per 10 s TTL).
+Why: Bounded memory without dropping records, prompt session replies, no leaked processes.
+Revisit if: profiling shows the blocked queue threads matter (then switch to DispatchSource read sources on non-blocking fds).

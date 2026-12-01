@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LinkSuggestion.json",
+  "title": "LinkSuggestion",
+  "description": "A file an unresolved link probably means, with how sure Plumb is and why (decisions/b2-41-probable-link.md).",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "minLength": 1, "description": "The candidate file, repository-relative."},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "How likely this is the file meant, 0 to 1."},
+    "reason_kind": {"$ref": "LinkSuggestionReason.json"},
+    "reason": {"type": "string", "description": "Short plain-language reason, for example \"Nearest package.json above this document\"."},
+    "doc_uid": {"type": "string", "description": "The candidate's document uid, when it is a document."}
+  },
+  "required": ["path", "confidence", "reason_kind", "reason"]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefutationRow.json",
+  "title": "RefutationRow",
+  "description": "A refutation the person recorded: subject · predicate · object is wrong, and agents are told not to re-derive it.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "The refutation's id, for annotations.revoke.",
+      "minLength": 1
+    },
+    "subject": {
+      "type": "string",
+      "description": "Subject.",
+      "minLength": 1
+    },
+    "predicate": {
+      "type": "string",
+      "description": "Predicate.",
+      "minLength": 1
+    },
+    "object": {
+      "type": "string",
+      "description": "Object.",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "The person's reason.",
+      "minLength": 1
+    },
+    "correct_statement": {
+      "type": "string",
+      "description": "What is true instead; absent when none was given."
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was recorded (UTC)."
+    }
+  },
+  "required": [
+    "id",
+    "subject",
+    "predicate",
+    "object",
+    "reason",
+    "at"
+  ]
+}

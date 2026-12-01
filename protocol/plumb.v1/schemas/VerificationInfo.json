@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerificationInfo.json",
+  "title": "VerificationInfo",
+  "description": "The Lock tab and the Verify sheet proposal.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "lockfile": {"$ref": "Lockfile.json", "description": "Current lockfile; absent when never verified."},
+    "proposal": {"$ref": "VerifyProposal.json"},
+    "validity": {"$ref": "ValidityInfo.json"},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["doc_uid", "proposal", "validity", "_meta"]
+}

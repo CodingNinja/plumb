@@ -1,0 +1,19 @@
+---
+// One page section on its own full-width ground (BRIEF 4.1 item 4): the ground runs edge to edge, the content
+// keeps the page width. Grounds alternate down the page; a hairline separates two sections whose grounds are close.
+import "./page.css";
+
+interface Props {
+  /** The full-width ground: the page, warm paper, the content white, or the deep navy band. */
+  ground: "window" | "reader" | "content" | "navy";
+  /** The id of the section's heading. */
+  labelledby?: string;
+  /** The section's name when it has no heading of its own. */
+  label?: string;
+  class?: string;
+}
+const { ground, labelledby, label, class: cls } = Astro.props;
+---
+<section class:list={["page-ground", `page-ground--${ground}`, ground === "navy" && "site-band", cls]} aria-labelledby={labelledby} aria-label={label}>
+  <div class="site-width"><slot /></div>
+</section>

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnverifiedItem.json",
+  "title": "KnowledgeUnverifiedItem",
+  "description": "Something an agent says it did not verify (report_session).",
+  "type": "object",
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "What was not verified.",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "doc": {
+      "type": "string",
+      "description": "The document it concerns, if any.",
+      "maxLength": 1000
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why it was not verified.",
+      "maxLength": 2000
+    }
+  },
+  "required": [
+    "text"
+  ]
+}

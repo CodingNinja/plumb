@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeHighlights.json",
+  "title": "KnowledgeHighlights",
+  "description": "Which characters of a knowledge.search hit matched the query, for highlighting. Ranges are sorted and do not overlap; a text without a match has none.",
+  "type": "object",
+  "properties": {
+    "heading": {"type": "array", "items": {"$ref": "KnowledgeRange.json"}, "maxItems": 64, "description": "Ranges in the hit's heading."},
+    "title": {"type": "array", "items": {"$ref": "KnowledgeRange.json"}, "maxItems": 64, "description": "Ranges in doc.title."},
+    "path": {"type": "array", "items": {"$ref": "KnowledgeRange.json"}, "maxItems": 64, "description": "Ranges in doc.path."},
+    "snippet": {"type": "array", "items": {"$ref": "KnowledgeRange.json"}, "maxItems": 64, "description": "Ranges in the snippet."}
+  },
+  "required": ["heading", "title", "path", "snippet"]
+}

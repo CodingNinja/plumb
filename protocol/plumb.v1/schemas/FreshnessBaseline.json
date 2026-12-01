@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessBaseline.json",
+  "title": "FreshnessBaseline",
+  "description": "The freshness baseline.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "BaselineKind.json"},
+    "commit": {"type": "string", "description": "Baseline commit."},
+    "at": {"type": "string", "format": "date-time", "description": "Baseline date (UTC)."},
+    "age_days": {"type": "integer", "minimum": 0, "description": "Days from the baseline to as_of."}
+  },
+  "required": ["kind", "age_days"]
+}

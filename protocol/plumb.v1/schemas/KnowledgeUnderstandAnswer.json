@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandAnswer.json",
+  "title": "KnowledgeUnderstandAnswer",
+  "description": "The one thing the question asked for, ready to read without opening anything. Every member is a stored field of the decision or idea; nothing is generated.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "KnowledgeResultKind.json", "description": "decision or idea."},
+    "id": {"type": "string", "minLength": 1, "description": "The key, as knowledge.search returns it for that kind."},
+    "title": {"type": "string", "description": "Its title."},
+    "statement": {"type": "string", "description": "A decision's one-line statement of what was decided (else its title); an idea's summary. One line, cut at 240 characters."},
+    "status": {"type": "string", "description": "The stored status word (accepted, proposed, deferred, ...)."},
+    "holds": {"$ref": "KnowledgeUnderstandHolds.json", "description": "Decisions only: whether it still stands."},
+    "replaced_by_id": {"type": "string", "description": "When replaced: the replacing decision's key."},
+    "replaced_by_title": {"type": "string", "description": "When replaced: its title, when it is in this snapshot."},
+    "rationale": {"type": "string", "description": "A decision's recorded reason, quoted; for an idea, why it was not taken. One line, cut at 280 characters. Absent when none is recorded. Untrusted repository content."},
+    "revisit_when": {"type": "string", "description": "Ideas: when to look at it again, as written."},
+    "source_path": {"type": "string", "description": "Where it was written down."},
+    "decided_at": {"type": "string", "format": "date-time", "description": "When it was decided (UTC); absent when unknown."},
+    "basis": {"$ref": "Basis.json", "description": "How the repository came to know it."}
+  },
+  "required": ["kind", "id", "title", "statement", "status"]
+}

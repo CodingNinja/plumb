@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentRow.json",
+  "title": "DocumentRow",
+  "description": "One row of the Documents list (APP_DESIGN 4.5.8). The engine columns are absent until the engines that fill them have run.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "path": {"type": "string", "minLength": 1, "description": "Repository-relative path in the scope."},
+    "title": {"type": "string", "minLength": 1, "description": "Title."},
+    "kind": {"type": "string", "minLength": 1, "description": "File kind as an open string, for example markdown, text, notebook (S53: kinds travel as strings; render unknown ones generically)."},
+    "size_bytes": {"type": "integer", "minimum": 0, "description": "Size of the raw file."},
+    "last_changed_at": {"type": "string", "format": "date-time", "description": "Last change (UTC); absent for an uncommitted new file."},
+    "last_author": {"$ref": "ActorInfo.json", "description": "Who made the last change."},
+    "words": {"type": "integer", "minimum": 0, "description": "Word count of the document; absent when the file has not been read yet."},
+    "summary": {"type": "string", "description": "The document's first paragraph as plain text, at most 280 characters, cut at a word with an ellipsis; absent when it has none. Extracted text, not a generated summary (the AI summary is a later milestone and will be a separate field)."},
+    "generated": {"type": "boolean", "description": "True for a generated file; absent otherwise."},
+    "intent": {"$ref": "Intent.json", "description": "Classification; absent until the classification engine has run."},
+    "authority": {"$ref": "AuthorityLabel.json", "description": "Authority; absent until the authority engine has run."},
+    "freshness": {"$ref": "FreshnessBand.json", "description": "Freshness band; absent until the freshness engine has run."},
+    "validity": {"$ref": "ValidityState.json", "description": "Validity; absent until the validity engine has run."}
+  },
+  "required": ["doc_uid", "path", "title", "kind", "size_bytes"]
+}

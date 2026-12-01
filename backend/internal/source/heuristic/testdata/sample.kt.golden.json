@@ -1,0 +1,299 @@
+{
+  "language": "kotlin",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.kt::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 36,
+        "end_byte": 426,
+        "start_line": 4,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "class Decoder(private val depth: Int) : Closeable",
+      "signature_hash": "b6404c6a27a93d10043e95951d05b6eca59a52d57dd7d9a495f9e8bcb5f2dfa9",
+      "body_hash": "a1cfc466eecb893bac1e32cc8c698413cd963396c1679915d2c0902c2652779d",
+      "doc_comment": "Decodes frames.",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Decoder.name",
+      "name": "name",
+      "qualified_name": "Decoder.name",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 92,
+        "end_byte": 108,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 5
+      },
+      "signature": "val name = \"dec\"",
+      "signature_hash": "6871df9bf5e7ffffe29b1c010336a40efcd89b7045021e6a1bda5cc81ccfd99a",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Decoder.count",
+      "name": "count",
+      "qualified_name": "Decoder.count",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 113,
+        "end_byte": 134,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 5
+      },
+      "signature": "private var count = 0",
+      "signature_hash": "158168a0c53c4907b0533a2e4934faf418d9f894b45e387c3f33d44c71af845f",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.kt::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 166,
+        "end_byte": 287,
+        "start_line": 9,
+        "end_line": 14,
+        "col": 5
+      },
+      "signature": "fun decode(bytes: ByteArray): Frame?",
+      "signature_hash": "f047f29696e406eda82870e4a6f6aea0422a6bced01ecaa045c8262519b880c5",
+      "body_hash": "0322b616249117cc908c80502f294386b028e01f402dd1d703f84733f70acad7",
+      "doc_comment": "Decodes bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Decoder.size",
+      "name": "size",
+      "qualified_name": "Decoder.size",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 293,
+        "end_byte": 325,
+        "start_line": 16,
+        "end_line": 16,
+        "col": 5
+      },
+      "signature": "internal fun size(): Int",
+      "signature_hash": "661e7109aa48fdc0c8829f48cba025c0238bad3d4aba8320688be437c8e14684",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.kt::Decoder.MAX",
+      "name": "MAX",
+      "qualified_name": "Decoder.MAX",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 358,
+        "end_byte": 375,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 9
+      },
+      "signature": "const val MAX = 8",
+      "signature_hash": "53a0690c4fb1dca38307cf59bd4fe777ffc3ebec7564362486d938ae33ce1c08",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Decoder.create",
+      "name": "create",
+      "qualified_name": "Decoder.create",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 384,
+        "end_byte": 418,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 9
+      },
+      "signature": "fun create(): Decoder",
+      "signature_hash": "e03f601ff31c28d72fc60a15920861f9958dc35242d55310926460946775a975",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Source",
+      "name": "Source",
+      "qualified_name": "Source",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 428,
+        "end_byte": 466,
+        "start_line": 24,
+        "end_line": 24,
+        "col": 1
+      },
+      "signature": "interface Source",
+      "signature_hash": "d863c78c0e28fe57be0ef1c9f3254520f579bf205132eb2bfa1359626caf6e6d",
+      "body_hash": "0329e0008d70027b36b0781429e6f4cecf8a25c7bad7f2f6d00010dde902860a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 468,
+        "end_byte": 498,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 1
+      },
+      "signature": "enum class Mode",
+      "signature_hash": "fd13e495da3632baadd124b42f83949357adb204e2b0d982bfc512d257a249fb",
+      "body_hash": "3bf09e7dba70bac5d29c68e1715e5c8ef8039e12fabc92d08c3734c919009724",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Registry",
+      "name": "Registry",
+      "qualified_name": "Registry",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 500,
+        "end_byte": 551,
+        "start_line": 28,
+        "end_line": 30,
+        "col": 1
+      },
+      "signature": "object Registry",
+      "signature_hash": "ad1fc44d268e6bbd6e65bafd8bb5d01b4e503dfbd69f9b632cff7f636d3dd215",
+      "body_hash": "839d3e87ae783288af472424ca5dbaa529663d9f7adbfd41f7cef219161914c3",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Registry.register",
+      "name": "register",
+      "qualified_name": "Registry.register",
+      "kind": "method",
+      "container": "Registry",
+      "range": {
+        "start_byte": 522,
+        "end_byte": 549,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 5
+      },
+      "signature": "fun register(d: Decoder)",
+      "signature_hash": "74d96aef61b71ad796e2db9042e5931aeb24472b1679af2785d27e174deff419",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::shout",
+      "name": "shout",
+      "qualified_name": "shout",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 553,
+        "end_byte": 598,
+        "start_line": 32,
+        "end_line": 32,
+        "col": 1
+      },
+      "signature": "fun String.shout(): String",
+      "signature_hash": "29c18dc3cce591d128f91e9e427aaf13288bd5d6fa48d4681cdb40f301059d35",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::Handler",
+      "name": "Handler",
+      "qualified_name": "Handler",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 600,
+        "end_byte": 635,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 1
+      },
+      "signature": "typealias Handler = (Frame) -> Unit",
+      "signature_hash": "b24ddc44ba57c37dfb6ac8391213e847261e8bf1d59146077c0e4535815cd227",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.kt::decodesShort",
+      "name": "decodesShort",
+      "qualified_name": "decodesShort",
+      "kind": "test",
+      "container": "",
+      "range": {
+        "start_byte": 643,
+        "end_byte": 664,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 1
+      },
+      "signature": "fun decodesShort()",
+      "signature_hash": "8cf402b9c3ac482d574a089d844383cf222dacd020d3725f1d6b338e3c67642f",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Decodes frames.",
+      "range": {
+        "start_byte": 13,
+        "end_byte": 35,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 140,
+        "end_byte": 161,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 5
+      },
+      "documents": "Decoder.decode"
+    }
+  ]
+}

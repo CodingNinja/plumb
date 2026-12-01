@@ -1,0 +1,51 @@
+Document
+  Heading
+    Text [2,7)"Title"
+  Paragraph
+    RawHTML
+      Anchor full=[9,23)"<a name=\"top\">" name="top"@[18,21)"top"
+    RawHTML
+    Text [27,32)"Text "
+    RawHTML
+      Anchor full=[32,44)"<a id='two'>" id="two"@[39,42)"two"
+    Text [44,45)"x"
+    RawHTML
+    Text [49,54)" and "
+    RawHTML
+      Anchor full=[54,68)"<A NAME=three>" name="three"@[62,67)"three"
+    Text [68,69)"y"
+    RawHTML
+    Text [73,74)"."
+  Paragraph
+    RawHTML
+      Anchor full=[76,103)"<a href=\"x\" id=\"with-href\">" id="with-href"@[92,101)"with-href"
+    Text [103,107)"link"
+    RawHTML
+    Text [111,116)" and "
+    RawHTML
+    Text [127,132)"empty"
+    RawHTML
+    Text [136,141)" and "
+    RawHTML
+    Text [153,158)"plain"
+    RawHTML
+    Text [162,167)" and "
+    RawHTML
+    Text [175,179)"bare"
+    RawHTML
+    Text [183,184)"."
+  HTMLBlock
+    Anchor full=[186,209)"<a name=\"block-anchor\">" name="block-anchor"@[195,207)"block-anchor"
+  HTMLBlock
+    Anchor full=[217,232)"<a id=\"in-div\">" id="in-div"@[224,230)"in-div"
+  HTMLBlock
+  Paragraph
+    CodeSpan
+      Text [279,298)"<a name=\"code\"></a>"
+  FencedCodeBlock
+  Paragraph
+    Text [335,351)"Multi-line tag: "
+    RawHTML
+      Anchor full=[351,381)"<a\n  name=\"multi\"\n  class=\"c\">" name="multi"@[362,367)"multi"
+    Text [381,385)"text"
+    RawHTML

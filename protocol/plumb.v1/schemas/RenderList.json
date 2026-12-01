@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderList.json",
+  "title": "RenderList",
+  "description": "An ordered or unordered list.",
+  "type": "object",
+  "properties": {
+    "ordered": {"type": "boolean", "description": "True for ordered lists."},
+    "start": {"type": "integer", "minimum": 0, "description": "First number of an ordered list (may be 0); 1 for unordered lists."},
+    "tight": {"type": "boolean", "description": "True when items are not separated by blank lines."},
+    "items": {"type": "array", "items": {"$ref": "RenderListItem.json"}, "description": "The items."}
+  },
+  "required": ["ordered", "start", "tight", "items"]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WhatIfAffected.json",
+  "title": "WhatIfAffected",
+  "description": "One document the tried change would leave out of date or with a broken link.",
+  "type": "object",
+  "properties": {
+    "doc": {"$ref": "KnowledgeDocRef.json", "description": "The document."},
+    "section": {"type": "string", "description": "The section of the document that is hit, when it is one section."},
+    "why": {"type": "string", "minLength": 1, "description": "One plain sentence: what would go wrong in this document, for example its link to the file would break."},
+    "tier": {"$ref": "RelationshipTier.json", "description": "How sure Plumb is: direct (a written link), structural or semantic (a guess)."}
+  },
+  "required": ["doc", "why", "tier"]
+}

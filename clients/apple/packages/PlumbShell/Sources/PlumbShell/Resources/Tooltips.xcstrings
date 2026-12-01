@@ -1,0 +1,94 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "tooltip.activity.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished."
+          }
+        }
+      }
+    },
+    "tooltip.activity.waiting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting its turn. Plumb starts this step when the one before it is done."
+          }
+        }
+      }
+    },
+    "tooltip.activity.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This step failed. Plumb will try again, or you can open Show Activity for the reason."
+          }
+        }
+      }
+    },
+    "tooltip.activity.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working on this now."
+          }
+        }
+      }
+    },
+    "tooltip.menubar.pause": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop watching your repositories for changes until you turn it back on."
+          }
+        }
+      }
+    },
+    "tooltip.menubar.resume": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start watching your repositories for changes again."
+          }
+        }
+      }
+    },
+    "tooltip.timeline.commit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A saved change to the repository."
+          }
+        }
+      }
+    },
+    "tooltip.timeline.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something Plumb noticed that is not yet a saved change."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefusalChecked.json",
+  "title": "RefusalChecked",
+  "description": "What one refusal analysis looked at.",
+  "type": "object",
+  "properties": {
+    "instructions": {"type": "integer", "minimum": 0, "description": "Agent instruction rules compared."},
+    "instruction_files": {"type": "integer", "minimum": 0, "description": "Agent instruction files those rules came from."},
+    "premise_searched": {"type": "boolean", "description": "True when the claims of the default branch were searched for the premise the refusal rests on; false when the refusal has no premise to look for."},
+    "truncated": {"type": "boolean", "description": "True when the bounds stopped the comparison early."}
+  },
+  "required": ["instructions", "instruction_files", "premise_searched", "truncated"]
+}

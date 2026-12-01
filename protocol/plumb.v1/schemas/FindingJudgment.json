@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingJudgment.json",
+  "title": "FindingJudgment",
+  "description": "A finding state a human can set through findings.setState (resolved and suppressed are system states).",
+  "type": "string",
+  "enum": ["confirmed", "suspected", "historical", "intentional_exception", "dismissed", "verified_correct"],
+  "x-enum-descriptions": {
+    "confirmed": "C: real problem to fix.",
+    "suspected": "S: back to Suspected.",
+    "historical": "H: describes the past.",
+    "intentional_exception": "E: deliberate exception.",
+    "dismissed": "X: noise.",
+    "verified_correct": "V: verified correct."
+  }
+}

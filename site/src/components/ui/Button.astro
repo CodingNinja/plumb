@@ -1,0 +1,23 @@
+---
+// Button (Button README). One prominent button per view; everything else is secondary or plain. The label, passed
+// as the slot, is a verb that says what pressing does. With `href` it is a link; otherwise a <button>.
+import type { HTMLAttributes } from "astro/types";
+
+type Common = {
+  variant?: "prominent" | "secondary" | "plain";
+  /** 32px instead of 44px: headers and dense rows only. */
+  compact?: boolean;
+  class?: string;
+};
+type AsLink = Common & { href: string } & Omit<HTMLAttributes<"a">, "class" | "href">;
+type AsButton = Common & { href?: undefined } & Omit<HTMLAttributes<"button">, "class">;
+type Props = AsLink | AsButton;
+
+const { variant = "secondary", compact = false, class: cls, href, type, ...rest } = Astro.props as Props & { type?: "button" | "submit" | "reset" };
+const classes = ["pl-button", `pl-button--${variant}`, compact && "pl-button--compact", cls];
+---
+{href ? (
+  <a class:list={classes} href={href} {...rest}><slot /></a>
+) : (
+  <button class:list={classes} type={type ?? "button"} {...rest}><slot /></button>
+)}

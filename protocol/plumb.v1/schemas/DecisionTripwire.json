@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionTripwire.json",
+  "title": "DecisionTripwire",
+  "description": "A tripwire a person switched on for a decision: a package, import, keyword or path pattern that should not come back, and where it matched in the indexed documents (APP_DESIGN 4.5.6).",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "description": "The tripwire's id.", "minLength": 1},
+    "kind": {"type": "string", "description": "An open string: package, import, keyword or path_glob."},
+    "pattern": {"type": "string", "description": "What it watches for.", "minLength": 1},
+    "enabled": {"type": "boolean", "description": "False when the person switched it off; a disabled tripwire has no hits."},
+    "hit_count": {"type": "integer", "minimum": 0, "description": "How many files matched; 0 means none did in the documents Plumb has read."},
+    "hits": {"type": "array", "items": {"$ref": "TripwireHit.json"}, "maxItems": 5, "description": "The first matches, by path."}
+  },
+  "required": ["id", "kind", "pattern", "enabled", "hit_count", "hits"]
+}

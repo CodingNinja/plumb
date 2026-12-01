@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemClaim.json",
+  "title": "SystemClaim",
+  "description": "A claim of a system's document the code no longer supports.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {
+      "type": "string",
+      "description": "The document.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "Its path."
+    },
+    "text": {
+      "type": "string",
+      "description": "The claim, verbatim.",
+      "minLength": 1
+    },
+    "state": {
+      "type": "string",
+      "description": "drifted (the code it points at changed) or contradicted (the code says otherwise), an open string."
+    },
+    "anchor": {
+      "type": "string",
+      "description": "The heading anchor of the claim's section, to open the reader there."
+    },
+    "line": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The first line of the claim's section."
+    },
+    "evidence_path": {
+      "type": "string",
+      "description": "The code it was checked against."
+    },
+    "evidence_line": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The line there."
+    }
+  },
+  "required": [
+    "doc_uid",
+    "text",
+    "state"
+  ]
+}

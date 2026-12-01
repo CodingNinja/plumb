@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/BillingState.json",
+  "title": "BillingState",
+  "description": "Billing state of an account (AM1 6.1). v1 is always none.",
+  "type": "string",
+  "enum": ["active", "trial", "past_due", "none"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "active": "Paid and current.",
+    "trial": "In a trial period.",
+    "past_due": "Payment is overdue.",
+    "none": "No billing (the v1 local account)."
+  }
+}

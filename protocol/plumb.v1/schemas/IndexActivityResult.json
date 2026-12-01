@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexActivityResult.json",
+  "title": "IndexActivityResult",
+  "description": "Result of index.activity: the repositories asked about, in the ledger's order. It changes whenever index.progress moves (that topic's events are the cue to ask again).",
+  "type": "object",
+  "properties": {
+    "repos": {"type": "array", "items": {"$ref": "IndexActivityRepo.json"}, "description": "One entry per repository."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4); the generation sums the repositories' defaults, as repos.list does."}
+  },
+  "required": ["repos", "_meta"]
+}

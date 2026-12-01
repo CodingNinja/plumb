@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemChange.json",
+  "title": "SystemChange",
+  "description": "One recent change of a system's document.",
+  "type": "object",
+  "properties": {
+    "at": {
+      "type": "string",
+      "description": "When (UTC).",
+      "format": "date-time"
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The document.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "Its path."
+    },
+    "commit": {
+      "type": "string",
+      "description": "The commit (short)."
+    }
+  },
+  "required": [
+    "at",
+    "doc_uid"
+  ]
+}

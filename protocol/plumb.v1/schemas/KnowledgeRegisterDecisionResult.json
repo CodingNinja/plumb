@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRegisterDecisionResult.json",
+  "title": "KnowledgeRegisterDecisionResult",
+  "description": "Result of knowledge.registerDecision (MCP tool register_decision): the decision is queued for review; it counts only once a person accepts it.",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "proposal_id": {
+      "type": "string",
+      "description": "The queued proposal.",
+      "minLength": 1
+    },
+    "decision_key": {
+      "type": "string",
+      "description": "The key the decision gets once accepted.",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "description": "Always queued_for_review.",
+      "minLength": 1
+    },
+    "basis": {
+      "type": "string",
+      "description": "Always attested: an agent said it; no person has judged it yet.",
+      "minLength": 1
+    },
+    "prior_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgePriorMatch.json"
+      },
+      "description": "Rejected or deferred decisions it resembles (at most three)."
+    },
+    "refuted_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeRefutedMatch.json"
+      },
+      "description": "Refuted inferences the text restates."
+    },
+    "duplicates": {
+      "type": "array",
+      "items": {
+        "$ref": "ProposalRef.json"
+      },
+      "description": "Decisions with the same title already waiting for review."
+    },
+    "duplicate": {
+      "type": "boolean",
+      "description": "True when the idempotency_key was seen before: the first proposal is returned."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "proposal_id",
+    "decision_key",
+    "status",
+    "basis",
+    "prior_matches",
+    "refuted_matches",
+    "duplicates",
+    "_meta"
+  ]
+}

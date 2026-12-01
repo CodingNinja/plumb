@@ -1,0 +1,576 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "triage.action.archive_candidate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive candidate"
+          }
+        }
+      }
+    },
+    "triage.action.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm problem"
+          }
+        }
+      }
+    },
+    "triage.action.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss"
+          }
+        }
+      }
+    },
+    "triage.action.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "triage.action.finding_only": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only this finding"
+          }
+        }
+      }
+    },
+    "triage.action.historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark as history"
+          }
+        }
+      }
+    },
+    "triage.action.intentional": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark intentional"
+          }
+        }
+      }
+    },
+    "triage.action.intentional_docs_like_this": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark intentional in similar documents"
+          }
+        }
+      }
+    },
+    "triage.action.intentional_document": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark intentional in this document"
+          }
+        }
+      }
+    },
+    "triage.action.keep": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep"
+          }
+        }
+      }
+    },
+    "triage.action.mark_doc_historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark document as history"
+          }
+        }
+      }
+    },
+    "triage.action.mark_session_reviewed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark session reviewed"
+          }
+        }
+      }
+    },
+    "triage.action.mark_superseded_by": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark superseded by…"
+          }
+        }
+      }
+    },
+    "triage.action.mark_working_notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark working notes"
+          }
+        }
+      }
+    },
+    "triage.action.snooze": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snooze"
+          }
+        }
+      }
+    },
+    "triage.action.suspected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to possible"
+          }
+        }
+      }
+    },
+    "triage.action.verified_correct": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark verified"
+          }
+        }
+      }
+    },
+    "triage.done %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All done. %#@judged@ in %#@seconds@."
+          },
+          "substitutions": {
+            "judged": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg judged"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg judged"
+                    }
+                  }
+                }
+              }
+            },
+            "seconds": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg second"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg seconds"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "triage.notice.evidence_changed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evidence changed. Review again."
+          }
+        }
+      }
+    },
+    "triage.notice.reason_too_long %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reason is too long. Keep it under %lld characters."
+          }
+        }
+      }
+    },
+    "triage.notice.fix_prompt_copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix copied. Paste it into your AI agent."
+          }
+        }
+      }
+    },
+    "triage.offer.mark_doc_historical %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark %@ as history too?"
+          }
+        }
+      }
+    },
+    "triage.reason.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reason (optional)"
+          }
+        }
+      }
+    },
+    "triage.help.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, this is a real problem. The card stays open until the files are fixed, and AI agents are told you confirmed it."
+          }
+        }
+      }
+    },
+    "triage.help.verified_correct": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You checked it and it is right as it stands. Plumb stops flagging it until the text it relies on changes."
+          }
+        }
+      }
+    },
+    "triage.help.historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This describes the past on purpose, so it is not a mistake. The card closes and AI agents treat the text as history."
+          }
+        }
+      }
+    },
+    "triage.help.intentional": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is on purpose. The card closes, and any reason you add is shown to AI agents."
+          }
+        }
+      }
+    },
+    "triage.help.intentional_document": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything like this in the whole document is on purpose. The cards close, and AI agents are told why."
+          }
+        }
+      }
+    },
+    "triage.help.intentional_docs_like_this": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything like this in documents of the same kind is on purpose. You can undo the rule in Settings."
+          }
+        }
+      }
+    },
+    "triage.help.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not worth your time. The card is hidden and comes back only if the evidence changes materially. AI agents are told you dismissed it."
+          }
+        }
+      }
+    },
+    "triage.help.suspected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take back your judgment and reopen this as a possible problem."
+          }
+        }
+      }
+    },
+    "triage.help.fix_prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies written instructions for fixing this. Paste them into Claude Code or another AI agent."
+          }
+        }
+      }
+    },
+    "triage.help.mark_doc_historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The whole document describes the past. AI agents will treat all of it as history, not as current guidance."
+          }
+        }
+      }
+    },
+    "triage.help.mark_working_notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treat this document as scratch notes, not as guidance. AI agents give it less weight."
+          }
+        }
+      }
+    },
+    "triage.help.mark_superseded_by": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say which document replaces this one. AI agents are pointed to the newer one."
+          }
+        }
+      }
+    },
+    "triage.help.archive_candidate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb lists it as safe to archive. Nothing is moved or deleted."
+          }
+        }
+      }
+    },
+    "triage.plain.help.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, this is a real problem. The card stays open until the files are fixed, and AI assistants are told you confirmed it."
+          }
+        }
+      }
+    },
+    "triage.plain.help.historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This describes the past on purpose, so it is not a mistake. The card closes and AI assistants treat the text as history."
+          }
+        }
+      }
+    },
+    "triage.plain.help.intentional": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is on purpose. The card closes, and any reason you add is shown to AI assistants."
+          }
+        }
+      }
+    },
+    "triage.plain.help.intentional_document": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything like this in the whole document is on purpose. The cards close, and AI assistants are told why."
+          }
+        }
+      }
+    },
+    "triage.plain.help.intentional_docs_like_this": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything like this in documents of the same kind is on purpose. You can undo the rule in Settings."
+          }
+        }
+      }
+    },
+    "triage.plain.help.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not worth your time. The card is hidden and comes back only if the evidence changes materially. AI assistants are told you dismissed it."
+          }
+        }
+      }
+    },
+    "triage.plain.help.fix_prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies written instructions for fixing this. Paste them into your AI assistant."
+          }
+        }
+      }
+    },
+    "triage.plain.help.mark_doc_historical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The whole document describes the past. AI assistants will treat all of it as history, not as current guidance."
+          }
+        }
+      }
+    },
+    "triage.plain.help.mark_working_notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treat this document as scratch notes, not as guidance. AI assistants give it less weight."
+          }
+        }
+      }
+    },
+    "triage.plain.help.mark_superseded_by": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say which document replaces this one. AI assistants are pointed to the newer one."
+          }
+        }
+      }
+    },
+    "triage.plain.notice.fix_prompt_copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix copied. Paste it into your AI assistant."
+          }
+        }
+      }
+    },
+    "triage.plain.action.finding_only": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only this one"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

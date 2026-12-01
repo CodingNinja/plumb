@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SinceAway.json",
+  "title": "SinceAway",
+  "description": "The catch-up after more than 3 days away.",
+  "type": "object",
+  "properties": {
+    "days": {"type": "integer", "minimum": 1, "description": "Days away."},
+    "text": {"type": "string", "minLength": 1, "description": "One deterministic paragraph."}
+  },
+  "required": ["days", "text"]
+}

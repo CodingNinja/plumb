@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EventData.json",
+  "title": "EventData",
+  "description": "Event data: the variant is chosen by the sibling kind member.",
+  "x-union": {"tag": "kind", "from": "events.data"},
+  "oneOf": [{"$ref": "SystemTick.json"}, {"$ref": "Account.json"}, {"$ref": "RepoRow.json"}, {"$ref": "RepoRemoved.json"}, {"$ref": "ReposSummary.json"}, {"$ref": "IndexProgress.json"}, {"$ref": "IndexIdle.json"}, {"$ref": "SettingsState.json"}, {"$ref": "ProposalsChanged.json"}, {"$ref": "TodayItem.json"}, {"$ref": "TodayItemRemoved.json"}, {"$ref": "TodaySummary.json"}, {"$ref": "AgentSession.json"}, {"$ref": "NotificationPosted.json"}, {"$ref": "DocumentDetail.json"}, {"$ref": "DocumentContentChanged.json"}, {"$ref": "DocumentOverlaysChanged.json"}, {"$ref": "DocumentDeleted.json"}, {"$ref": "DocumentRow.json"}, {"$ref": "TimelineEntry.json"}, {"$ref": "FindingsSettled.json"}, {"$ref": "AIJobOffer.json"}]
+}

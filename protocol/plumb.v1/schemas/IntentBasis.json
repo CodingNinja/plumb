@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IntentBasis.json",
+  "title": "IntentBasis",
+  "description": "Where the intent classification came from.",
+  "type": "string",
+  "enum": ["frontmatter", "path", "structure", "ai_hypothesis", "user", "unknown"],
+  "x-enum-descriptions": {
+    "frontmatter": "Frontmatter type, kind or category.",
+    "path": "The path.",
+    "structure": "The document's structure.",
+    "ai_hypothesis": "An AI classification (hypothesis).",
+    "user": "A human judgment.",
+    "unknown": "No classification basis yet."
+  }
+}

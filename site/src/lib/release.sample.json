@@ -1,0 +1,12 @@
+[
+  {
+    "version": "1.0.0",
+    "build": "100",
+    "url": "https://example.test/downloads/Plumb-1.0.0.dmg",
+    "length": 48234496,
+    "edSignature": "c2FtcGxlLXNpZ25hdHVyZS1ub3QtcmVhbA==",
+    "minimumSystemVersion": "26.0",
+    "date": "2026-12-01",
+    "releaseNotes": "The first version of Plumb.\nChecks your documents against your code.\nTells you, in plain words, when one stops being true."
+  }
+]

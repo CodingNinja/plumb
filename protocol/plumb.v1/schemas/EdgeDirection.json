@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EdgeDirection.json",
+  "title": "EdgeDirection",
+  "description": "Direction of one edge.",
+  "type": "string",
+  "enum": ["in", "out"],
+  "x-enum-descriptions": {
+    "in": "Inbound.",
+    "out": "Outbound."
+  }
+}

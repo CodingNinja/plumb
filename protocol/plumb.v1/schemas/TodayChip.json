@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayChip.json",
+  "title": "TodayChip",
+  "description": "A Today filter chip.",
+  "type": "string",
+  "enum": ["sessions", "findings", "new_docs", "proposals", "conflicts"],
+  "x-enum-descriptions": {
+    "sessions": "Agent sessions.",
+    "findings": "Findings.",
+    "new_docs": "New documents.",
+    "proposals": "Proposals.",
+    "conflicts": "Conflicts."
+  }
+}

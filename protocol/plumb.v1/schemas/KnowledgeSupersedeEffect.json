@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeSupersedeEffect.json",
+  "title": "KnowledgeSupersedeEffect",
+  "description": "What accepting a supersede would change.",
+  "type": "object",
+  "properties": {
+    "inbound_links_to_old": {
+      "type": "integer",
+      "description": "Documents that link to the old one.",
+      "minimum": 0
+    },
+    "instruction_files_pointing_to_old": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Agent instruction files that link to the old document."
+    }
+  },
+  "required": [
+    "inbound_links_to_old",
+    "instruction_files_pointing_to_old"
+  ]
+}

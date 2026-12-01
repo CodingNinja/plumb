@@ -1,0 +1,96 @@
+{
+  "content": {
+    "byte_size": 366,
+    "line_count": 11,
+    "word_count": 59,
+    "title": "Move the event store to SQLite",
+    "title_source": "adapter",
+    "first_paragraph": "",
+    "frontmatter": null,
+    "frontmatter_error": "",
+    "normalized_sha256": "",
+    "minhash": [],
+    "simhash": 0,
+    "tasks_total": 0,
+    "tasks_checked": 0,
+    "has_mermaid": false,
+    "has_math": false,
+    "structure_features": [],
+    "hedge_density": 0,
+    "source_encoding": "utf-8",
+    "line_endings": "lf",
+    "doc_language": "",
+    "generated_reason": "",
+    "is_lfs_pointer": false,
+    "parse_status": "complete"
+  },
+  "sections": [],
+  "links": [],
+  "symbols": [],
+  "entities": [],
+  "claims": [],
+  "directives": [],
+  "decisions": [
+    {
+      "key": "commit:aaaaaaaaaaaa",
+      "title": "Keep one SQLite file per repository",
+      "question": "",
+      "status": "accepted",
+      "decided_at": "2026-03-04T05:06:07Z",
+      "decided_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_kind": "commit_trailer",
+      "source_anchor": "trailer:Decision",
+      "source_range": {
+        "start_byte": 232,
+        "end_byte": 277,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 0
+      },
+      "context": "Move the event store to SQLite",
+      "decision_text": "Keep one SQLite file per repository",
+      "consequences": "",
+      "rationale_quote": "",
+      "superseded_by_key": "",
+      "options": [],
+      "extractor": "rule:commit-decision-trailer@1",
+      "basis": "observed"
+    },
+    {
+      "key": "commit:aaaaaaaaaaaa-2",
+      "title": "Use WAL mode for every index database",
+      "question": "",
+      "status": "accepted",
+      "decided_at": "2026-03-04T05:06:07Z",
+      "decided_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_kind": "commit_trailer",
+      "source_anchor": "trailer:Decision",
+      "source_range": {
+        "start_byte": 278,
+        "end_byte": 327,
+        "start_line": 9,
+        "end_line": 10,
+        "col": 0
+      },
+      "context": "Move the event store to SQLite",
+      "decision_text": "Use WAL mode for every index database",
+      "consequences": "",
+      "rationale_quote": "",
+      "superseded_by_key": "",
+      "options": [],
+      "extractor": "rule:commit-decision-trailer@1",
+      "basis": "observed"
+    }
+  ],
+  "ideas": [],
+  "facts": [],
+  "edges": [],
+  "intent_hints": [],
+  "source_parse": null,
+  "extractors": [
+    {
+      "name": "rule:commit-decision-trailer",
+      "version": 1
+    }
+  ]
+}

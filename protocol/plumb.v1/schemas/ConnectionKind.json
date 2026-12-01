@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ConnectionKind.json",
+  "title": "ConnectionKind",
+  "description": "Kind of a connection (grouped in the Links tab).",
+  "type": "string",
+  "enum": ["link", "mention", "supersedes", "duplicate", "same_subsystem", "implements", "decision", "related"],
+  "x-enum-descriptions": {
+    "link": "A Markdown link.",
+    "mention": "A path, symbol or command mention.",
+    "supersedes": "Supersedes or superseded by.",
+    "duplicate": "Possible duplicate.",
+    "same_subsystem": "Same subsystem.",
+    "implements": "Implementation file or symbol.",
+    "decision": "Records or cites a decision.",
+    "related": "Other related documents."
+  }
+}

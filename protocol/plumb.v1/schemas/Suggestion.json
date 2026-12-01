@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Suggestion.json",
+  "title": "Suggestion",
+  "description": "A suggested action, never automatic, with its basis.",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "minLength": 1, "description": "For example 'merge v2 into v1'."},
+    "basis": {"$ref": "Basis.json"}
+  },
+  "required": ["text", "basis"]
+}

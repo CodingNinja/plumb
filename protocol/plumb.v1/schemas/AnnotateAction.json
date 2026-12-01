@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotateAction.json",
+  "title": "AnnotateAction",
+  "description": "A document annotation (ledger doc_overrides).",
+  "type": "string",
+  "enum": ["keep_classification", "mark_authority", "mark_superseded_by", "archive_candidate", "mark_lifecycle"],
+  "x-enum-descriptions": {
+    "keep_classification": "Keep: accept the classification.",
+    "mark_authority": "Set the authority label.",
+    "mark_superseded_by": "Mark superseded by another document.",
+    "archive_candidate": "Add to Safe to archive.",
+    "mark_lifecycle": "Set the lifecycle."
+  }
+}

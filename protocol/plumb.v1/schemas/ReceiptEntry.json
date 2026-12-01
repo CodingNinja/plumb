@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReceiptEntry.json",
+  "title": "ReceiptEntry",
+  "description": "One document in a session receipt.",
+  "type": "object",
+  "properties": {
+    "change": {"$ref": "ReceiptChange.json"},
+    "doc": {"$ref": "DocRef.json"},
+    "intent": {"$ref": "Intent.json"},
+    "lifecycle": {"$ref": "Lifecycle.json"},
+    "progress": {"$ref": "TaskProgress.json", "description": "Plan progress (Plan · 9/11 done)."},
+    "session_artifact": {"type": "boolean", "description": "True for working notes created in the session at the repo root or notes/, not linked."},
+    "facts": {"type": "array", "items": {"$ref": "ChangeFact.json"}, "maxItems": 50, "description": "Semantic and deterministic change facts."},
+    "reworded_lines": {"type": "integer", "minimum": 0, "description": "Lines reworded without a fact change."},
+    "item_id": {"type": "string", "description": "The Today item of this document, for its quick actions."}
+  },
+  "required": ["change", "doc", "session_artifact", "facts", "reworded_lines"]
+}

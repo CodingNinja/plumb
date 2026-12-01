@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DeepLink.json",
+  "title": "DeepLink",
+  "description": "Where a notification leads.",
+  "type": "object",
+  "properties": {
+    "url": {"type": "string", "minLength": 1, "description": "plumb:// deep link."},
+    "repo_id": {"type": "string", "description": "Repository."},
+    "doc_uid": {"type": "string", "description": "Document."},
+    "item_id": {"type": "string", "description": "Today item."},
+    "finding_id": {"type": "string", "description": "Finding."}
+  },
+  "required": ["url"]
+}

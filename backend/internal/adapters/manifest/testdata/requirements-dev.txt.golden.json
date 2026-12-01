@@ -1,0 +1,67 @@
+{
+  "facts": [],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "pypi:pytest",
+      "name": "pytest",
+      "value": ">=8.0",
+      "range": {
+        "start_byte": 32,
+        "end_byte": 43,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "rule_id": "manifest.requirements@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "pypi:black",
+      "name": "black",
+      "value": "==24.3.0",
+      "range": {
+        "start_byte": 44,
+        "end_byte": 92,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      },
+      "rule_id": "manifest.requirements@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "pypi:my-pkg-utils",
+      "name": "my-pkg-utils",
+      "value": "~=1.2",
+      "range": {
+        "start_byte": 93,
+        "end_byte": 124,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "rule_id": "manifest.requirements@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "pypi:requests",
+      "name": "requests",
+      "value": "",
+      "range": {
+        "start_byte": 167,
+        "end_byte": 175,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "rule_id": "manifest.requirements@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

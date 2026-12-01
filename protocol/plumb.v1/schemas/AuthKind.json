@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AuthKind.json",
+  "title": "AuthKind",
+  "description": "How the client authenticates at its door (AM1 5.1).",
+  "type": "string",
+  "enum": ["peer", "device", "token", "oidc"],
+  "x-enum-descriptions": {
+    "peer": "Unix socket peer credentials; no secret in the hello.",
+    "device": "Paired device certificate presented in mutual TLS.",
+    "token": "A plb_ API token in auth.token.",
+    "oidc": "An access token from the external identity system in auth.token."
+  }
+}

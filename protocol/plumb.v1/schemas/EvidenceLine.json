@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EvidenceLine.json",
+  "title": "EvidenceLine",
+  "description": "One line of evidence: text, its basis and weight, the chips behind it and how it was derived.",
+  "type": "object",
+  "properties": {
+    "basis": {"$ref": "Basis.json"},
+    "text": {"type": "string", "minLength": 1, "description": "Deterministic sentence, for example 'v1 references invoice_builder.ts, deleted in c41e9a0'."},
+    "weight": {"type": "number", "minimum": 0, "maximum": 1, "description": "Relative weight of this signal, used to pick the strongest line; absent when unweighted."},
+    "evidence": {"type": "array", "items": {"$ref": "EvidenceRef.json"}, "description": "Chips that support the line."},
+    "derivation": {"$ref": "Derivation.json", "description": "How the line was derived, for the Why? popover."}
+  },
+  "required": ["basis", "text", "evidence"]
+}

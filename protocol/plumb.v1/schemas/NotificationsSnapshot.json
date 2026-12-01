@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NotificationsSnapshot.json",
+  "title": "NotificationsSnapshot",
+  "description": "Notifications posted today.",
+  "type": "object",
+  "properties": {
+    "today": {"type": "array", "items": {"$ref": "NotificationPosted.json"}, "maxItems": 20, "description": "Posted today, oldest first."}
+  },
+  "required": ["today"]
+}

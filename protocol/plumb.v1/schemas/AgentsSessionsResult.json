@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentsSessionsResult.json",
+  "title": "AgentsSessionsResult",
+  "description": "Result of agents.sessions: agent sessions, live first, then the most recently ended.",
+  "type": "object",
+  "properties": {
+    "sessions": {"type": "array", "items": {"$ref": "AgentSessionReceipt.json"}, "description": "The sessions, newest start first within live and ended."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the state this result read."}
+  },
+  "required": ["sessions", "_meta"]
+}

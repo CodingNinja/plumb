@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NotificationCategory.json",
+  "title": "NotificationCategory",
+  "description": "Notification category (APP_DESIGN 4.12).",
+  "type": "string",
+  "enum": ["daily_summary", "source_of_truth_broken", "session_doc_debt", "deja_vu"],
+  "x-enum-descriptions": {
+    "daily_summary": "The daily summary.",
+    "source_of_truth_broken": "A source of truth or agent instruction file gained an observed High finding.",
+    "session_doc_debt": "An agent session ended with doc debt on authoritative documents.",
+    "deja_vu": "An agent proposed a previously rejected option."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandToken.json",
+  "title": "KnowledgeUnderstandToken",
+  "description": "One understood part of a question: what it was read as, and the words it came from.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "KnowledgeUnderstandTokenKind.json"},
+    "value": {"type": "string", "minLength": 1, "description": "What it stands for: ideas, decisions, findings or docs for a kind; the system's key for a system; open, parked, accepted, rejected, dropped, implemented, superseded, reverted or stale for a state; why or decided for a question."},
+    "label": {"type": "string", "minLength": 1, "description": "The words to show on the token: a system's title, else the value."},
+    "words": {"type": "string", "description": "The words of the question it was read from, as typed."},
+    "start": {"type": "integer", "minimum": 0, "description": "First code point of the part of the query the token replaces (the words and the small words next to them, such as about or the)."},
+    "end": {"type": "integer", "minimum": 0, "description": "The code point after the last one of that part."},
+    "settled": {"type": "boolean", "description": "False when the token is the word still being typed (the query ends in it), so a longer word could change it; the client turns only settled tokens into field tokens."}
+  },
+  "required": ["kind", "value", "label", "words", "start", "end", "settled"]
+}

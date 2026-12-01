@@ -1,0 +1,225 @@
+name: Plumb
+options:
+  bundleIdPrefix: app.plumb
+  deploymentTarget:
+    macOS: "26.0"
+    iOS: "26.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+configFiles:
+  Debug: Config/Debug.xcconfig
+  Release: Config/Release.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    # The one public domain (decisions/0007): config/public-site.json is the only file that holds it. `make gen`
+    # (config/public-domain.sh) puts it in the environment; xcodegen expands it here; Info.plist reads it as
+    # PlumbPublicDomain; HelpLinks reads that once.
+    PLUMB_PUBLIC_DOMAIN: ${PLUMB_PUBLIC_DOMAIN}
+packages:
+  PlumbKit:
+    path: packages/PlumbKit
+  PlumbClient:
+    path: packages/PlumbClient
+  PlumbShell:
+    path: packages/PlumbShell
+targets:
+  Plumb:
+    type: application
+    platform: macOS
+    sources:
+      - path: mac/Sources
+      - path: mac/Resources
+        excludes:
+          - LaunchAgents
+          - Info.plist
+    postCompileScripts:
+      # plumbd into Contents/Helpers and its LaunchAgent plist into Contents/Library/LaunchAgents, before the
+      # app is signed (AM1 §3, V58). The Go build cache makes the always-run cheap.
+      - name: Build plumbd
+        script: exec "$SRCROOT/../../scripts/build-plumbd.sh"
+        basedOnDependencyAnalysis: false
+        showEnvVars: false
+      # The command line (plumb) and the Claude Code hook (plumb-hook) next to plumbd in Contents/Helpers
+      # (APP_DESIGN 12.5, 12.7). `plumb install` links them into ~/.local/bin. Signed like plumbd: a new file,
+      # then renamed into place, no entitlements.
+      - name: Build plumb and plumb-hook
+        script: |
+          set -euo pipefail
+          helpers="$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers"
+          work="${DERIVED_FILE_DIR:-$TARGET_TEMP_DIR}/cli"
+          mkdir -p "$helpers" "$work"
+          go_bin="$(PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:/usr/local/go/bin" command -v go || true)"
+          [ -n "$go_bin" ] || { echo "error: go not found" >&2; exit 1; }
+          version="${MARKETING_VERSION:-0}+${CURRENT_PROJECT_VERSION:-0}"
+          for tool in plumb plumb-hook; do
+            slices=()
+            for arch in ${ARCHS:-arm64}; do
+              case "$arch" in arm64) goarch=arm64 ;; x86_64) goarch=amd64 ;; *) echo "error: no Go architecture for $arch" >&2; exit 1 ;; esac
+              out="$work/$tool-$goarch"
+              env -u CGO_CFLAGS -u CGO_CPPFLAGS -u CGO_CXXFLAGS -u CGO_LDFLAGS -u GOFLAGS \
+                GOTOOLCHAIN=auto GOOS=darwin GOARCH="$goarch" CC=/usr/bin/clang CXX=/usr/bin/clang++ \
+                MACOSX_DEPLOYMENT_TARGET="${MACOSX_DEPLOYMENT_TARGET:-26.0}" \
+                "$go_bin" -C "$SRCROOT/../../backend" build -trimpath -ldflags "-X main.version=$version" -o "$out" "./cmd/$tool"
+              slices+=("$out")
+            done
+            if [ "${#slices[@]}" -eq 1 ]; then cp -f "${slices[0]}" "$work/$tool.new"; else lipo -create -output "$work/$tool.new" "${slices[@]}"; fi
+            if [ -f "$helpers/$tool" ] && cmp -s "$work/$tool.new" "$work/$tool.built"; then rm -f "$work/$tool.new"; continue; fi
+            cp -f "$work/$tool.new" "$helpers/.$tool.tmp"
+            identity="${EXPANDED_CODE_SIGN_IDENTITY:-}"; [ -n "$identity" ] || identity="-"
+            flags=(--force --sign "$identity" --identifier "app.plumb.$tool")
+            [ "${ENABLE_HARDENED_RUNTIME:-NO}" = "YES" ] && flags+=(--options runtime)
+            if [ "${CONFIGURATION:-Debug}" = "Release" ]; then flags+=(--timestamp); else flags+=(--timestamp=none); fi
+            codesign "${flags[@]}" "$helpers/.$tool.tmp"
+            mv -f "$helpers/.$tool.tmp" "$helpers/$tool"
+            mv -f "$work/$tool.new" "$work/$tool.built"
+          done
+        basedOnDependencyAnalysis: false
+        showEnvVars: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.mac
+        PRODUCT_NAME: Plumb
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: mac/Resources/Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Plumb
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.developer-tools
+        INFOPLIST_KEY_LSMinimumSystemVersion: "26.0"
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Plumb connects to your iPhone or iPad over your local network so the companion app can read your repository knowledge.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        CODE_SIGN_STYLE: Automatic
+      configs:
+        # Debug builds are a different app to macOS (decisions/uit-01-debug-bundle-id.md): XCUIApplication.launch()
+        # terminates every running app with the target's bundle id, and the id also keys UserDefaults, saved window
+        # state, Background Task Management and LaunchServices. The installed Plumb (Release) keeps app.plumb.mac.
+        Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: app.plumb.mac.dev
+          CODE_SIGN_ENTITLEMENTS: Config/Plumb-Debug.entitlements
+        Release:
+          CODE_SIGN_ENTITLEMENTS: Config/Plumb-Release.entitlements
+    dependencies:
+      - package: PlumbKit
+        product: PlumbCore
+      - package: PlumbKit
+        product: PlumbDesign
+      - package: PlumbKit
+        product: PlumbRender
+      - package: PlumbKit
+        product: PlumbIntelligence
+      - package: PlumbClient
+        product: PlumbClient
+      - package: PlumbShell
+        product: PlumbShell
+  PlumbTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: mac/Tests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.mac.tests
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    dependencies:
+      - target: Plumb
+  PlumbMacUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: uitests/MacUITests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.mac.uitests
+    dependencies:
+      - target: Plumb
+  PlumbCompanion:
+    type: application
+    platform: iOS
+    sources:
+      - path: ios/Sources
+      - path: ios/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.companion
+        PRODUCT_NAME: PlumbCompanion
+        PRODUCT_MODULE_NAME: PlumbCompanionApp
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Plumb
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Plumb finds your Mac on your local network to read your repository knowledge.
+        INFOPLIST_KEY_NSCameraUsageDescription: Plumb uses the camera only to scan the pairing code shown on your Mac.
+        INFOPLIST_KEY_NSFaceIDUsageDescription: Plumb uses Face ID to unlock the app when you turn on App Lock.
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        TARGETED_DEVICE_FAMILY: "1,2"
+    dependencies:
+      - package: PlumbKit
+        product: PlumbCore
+      - package: PlumbKit
+        product: PlumbDesign
+      - package: PlumbKit
+        product: PlumbCompanion
+  PlumbCompanionTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ios/Tests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.companion.tests
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    dependencies:
+      - target: PlumbCompanion
+  PlumbCompanionUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: uitests/iOSUITests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.plumb.companion.uitests
+    dependencies:
+      - target: PlumbCompanion
+schemes:
+  Plumb:
+    build:
+      targets:
+        Plumb: all
+    test:
+      config: Debug
+      targets:
+        - PlumbTests
+  PlumbCompanion:
+    build:
+      targets:
+        PlumbCompanion: all
+    test:
+      config: Debug
+      targets:
+        - PlumbCompanionTests
+  PlumbMacUITests:
+    build:
+      targets:
+        Plumb: all
+    test:
+      config: Debug
+      targets:
+        - PlumbMacUITests
+  PlumbCompanionUITests:
+    build:
+      targets:
+        PlumbCompanion: all
+    test:
+      config: Debug
+      targets:
+        - PlumbCompanionUITests

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionsSetWatchResult.json",
+  "title": "DecisionsSetWatchResult",
+  "description": "Result of decisions.setWatch: the judgment (for judgments.undo) and the watch as it now stands. Its hits are filled in by the next index pass, so a watch just switched on shows none yet.",
+  "type": "object",
+  "properties": {
+    "judgment": {"$ref": "JudgmentResult.json", "description": "The judgment written."},
+    "watch": {"$ref": "DecisionWatch.json", "description": "The watch, on or off, as the person left it."}
+  },
+  "required": ["judgment", "watch"]
+}

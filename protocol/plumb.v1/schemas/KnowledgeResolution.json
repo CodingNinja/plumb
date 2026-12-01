@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeResolution.json",
+  "title": "KnowledgeResolution",
+  "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+  "type": "string",
+  "enum": ["repo_path", "roots", "arg", "cwd", "only"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "repo_path": "From the call's repo_path argument, or an absolute path argument.",
+    "roots": "From the MCP client's roots.",
+    "arg": "From the bridge's --repo launch argument.",
+    "cwd": "From the bridge's working directory.",
+    "only": "The only repository registered, with nothing else to go on."
+  }
+}

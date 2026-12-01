@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/StackEntry.json",
+  "title": "StackEntry",
+  "description": "One instruction file of a stack.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "description": "The document.", "minLength": 1},
+    "path": {"type": "string", "description": "Repository-relative path.", "minLength": 1},
+    "tokens_est": {"type": "integer", "minimum": 0, "description": "Estimated size in tokens."},
+    "imports": {"type": "array", "items": {"type": "string"}, "description": "Files it imports."},
+    "broken_imports": {"type": "array", "items": {"type": "string"}, "description": "Imports that could not be found."}
+  },
+  "required": ["doc_uid", "path", "tokens_est", "imports", "broken_imports"]
+}

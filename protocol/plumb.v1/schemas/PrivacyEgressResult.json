@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PrivacyEgressResult.json",
+  "title": "PrivacyEgressResult",
+  "description": "privacy.egress: what has left this Mac, newest first. With every privacy switch off the list is empty and bytes_sent_week is 0.",
+  "type": "object",
+  "properties": {
+    "bytes_sent_week": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Bytes sent in the last 7 days."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "EgressEntry.json"
+      },
+      "description": "The sends, newest first, within the days asked."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of what this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "bytes_sent_week",
+    "entries",
+    "_meta"
+  ]
+}

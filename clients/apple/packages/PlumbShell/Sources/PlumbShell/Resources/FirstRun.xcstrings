@@ -1,0 +1,347 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "firstrun.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Understand %@"
+          }
+        }
+      }
+    },
+    "firstrun.thisRepository": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "this repository"
+          }
+        }
+      }
+    },
+    "firstrun.found %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found %lld documents… still reading."
+          }
+        }
+      }
+    },
+    "firstrun.done %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found %lld documents. Here is what stood out."
+          }
+        }
+      }
+    },
+    "firstrun.unreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb could not read this repository just now. Open the Briefing tab and choose Try Again."
+          }
+        }
+      }
+    },
+    "firstrun.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        }
+      }
+    },
+    "firstrun.dismiss.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hides this card. The same briefing stays on this page, under the Briefing tab."
+          }
+        }
+      }
+    },
+    "firstrun.offer.attention": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See What Needs Attention"
+          }
+        }
+      }
+    },
+    "firstrun.offer.attention.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens Today, where Plumb lists documents that look out of date and asks what you want to do with each."
+          }
+        }
+      }
+    },
+    "firstrun.offer.export": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Briefing as a File…"
+          }
+        }
+      }
+    },
+    "firstrun.offer.export.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saves this briefing as a Markdown file you can keep, share or give to an AI assistant."
+          }
+        }
+      }
+    },
+    "firstrun.export.thisRepository": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This repository"
+          }
+        }
+      }
+    },
+    "firstrun.export.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Briefing: %@"
+          }
+        }
+      }
+    },
+    "firstrun.export.byline %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by Plumb on %@"
+          }
+        }
+      }
+    },
+    "firstrun.export.found %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found %lld documents."
+          }
+        }
+      }
+    },
+    "firstrun.export.purpose": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What this project is"
+          }
+        }
+      }
+    },
+    "firstrun.export.kinds": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the documents are for"
+          }
+        }
+      }
+    },
+    "firstrun.export.systems": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parts of the project"
+          }
+        }
+      }
+    },
+    "firstrun.export.systemCounts %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents, %lld code files"
+          }
+        }
+      }
+    },
+    "firstrun.export.readFirst": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read these first"
+          }
+        }
+      }
+    },
+    "firstrun.export.decisions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decisions on record"
+          }
+        }
+      }
+    },
+    "firstrun.export.decisionCount %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld decisions are written down."
+          }
+        }
+      }
+    },
+    "firstrun.export.activeWork": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Being worked on now"
+          }
+        }
+      }
+    },
+    "firstrun.export.thinSpots": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Little or no documentation"
+          }
+        }
+      }
+    },
+    "firstrun.export.abandoned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looks abandoned"
+          }
+        }
+      }
+    },
+    "firstrun.export.abandonedCount %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents look abandoned. A few of them:"
+          }
+        }
+      }
+    },
+    "firstrun.export.entryPoints": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to start in the code"
+          }
+        }
+      }
+    },
+    "firstrun.export.notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good to know"
+          }
+        }
+      }
+    },
+    "firstrun.export.panelTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Briefing"
+          }
+        }
+      }
+    },
+    "firstrun.export.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The briefing could not be saved."
+          }
+        }
+      }
+    },
+    "firstrun.export.failed.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb could not read the briefing or write the file. Check that Plumb is running, then try File > Export Briefing as Markdown again."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

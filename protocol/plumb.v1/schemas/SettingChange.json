@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingChange.json",
+  "title": "SettingChange",
+  "description": "One change of settings.update.",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The setting's key, for example index.worktrees."
+    },
+    "value": {
+      "$ref": "SettingData.json",
+      "description": "The new value; absent resets the key to its default."
+    }
+  },
+  "required": [
+    "key"
+  ]
+}

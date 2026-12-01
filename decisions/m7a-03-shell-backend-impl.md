@@ -1,0 +1,13 @@
+# m7a-03: PlumbClientShellBackend, paging, fixtures and demo daemon
+
+**Context.** m7a-01 fixed the `ShellBackend` contract; this task implements it over `PlumbClient`, adds the connection model and the two test doubles.
+
+**Decisions.**
+- *Paging merges.* List ops (repos.list, scopes.list, today.list, findings.list) send `limit` (caller's, else 50) and follow `next_cursor` to the end, returning one merged result (rows concatenated, `next_cursor` nil, `_meta` of the last page, other fields of the first). A repeated cursor throws a protocol-fault `ShellError` instead of looping. Callers who want one page cannot get it through `ShellBackend`; none does today.
+- *Gap announced as reset.* `PlumbClient` yields a second `.snapshot` after a seq gap without a `.reset`; the backend inserts `.reset(gap)` before any snapshot that follows a delivered snapshot with no reset in between, so the contract "reset, then fresh snapshot" holds for gaps too.
+- *Standard socket.* No standard path existed in PlumbClient: `$PLUMB_DATA_DIR/run/plumb.sock` (the Makefile sets it per worktree), else `~/Library/Application Support/Plumb/run/plumb.sock` (APP_DESIGN 8.3).
+- *Fixture backend.* Reads match `index.json` by method and structurally equal params minus `_meta` and nulls (canonical sorted JSON compare); no match throws `FixtureError.missing` and is listed in `missingFixtures`. The export has no write answers, so writes are recorded and answered by a stub the test sets (`stubJudgment` ...); an unstubbed write fails. Scripts replay one event per `eventInterval` on an injected `Clock` (`ManualClock` steps time). A script applies only when its snapshot matches the topic params (today: same repo); otherwise today and repos.summary fall back to the matching read answer with no events, anything else fails. `notifications/week.jsonl` is a different format (not a subscription script) and is not replayed.
+- *Demo daemon.* `ShellDemoDaemon` is an actor in PlumbShellTestSupport that does not import Testing (the library target cannot rely on it); the skip trait (`.enabled(if: ShellDemoDaemon.isAvailable)`) lives in the test target. `terminateDaemon()` / `restartDaemon()` let a test SIGTERM the process and bring a new one up on the same socket while the backend's client reconnects.
+- *Copy.* `ShellError.copy` (ShellCore) already gives one sentence per plumb_code, so Connection.xcstrings holds only the connection-state sentences for the footer and menu bar.
+
+**Revisit if** a model needs a single page (add `reposListPage`-style ops), or the daemon starts resetting on gaps itself (drop the synthetic reset).

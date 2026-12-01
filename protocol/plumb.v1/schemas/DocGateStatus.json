@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocGateStatus.json",
+  "title": "DocGateStatus",
+  "description": "Result of the documentation gate: did the session leave documents its changes affect out of date? Warn-only; it never blocks.",
+  "type": "string",
+  "enum": [
+    "pass",
+    "warn",
+    "not_checked"
+  ],
+  "x-enum-descriptions": {
+    "pass": "Every document the changes affect was updated, or none needed it.",
+    "warn": "Some documents the changes affect were not updated: docs lists them with why.",
+    "not_checked": "The gate could not run (the index is not ready, the repository is not indexed, or the session is still going); message says which."
+  }
+}

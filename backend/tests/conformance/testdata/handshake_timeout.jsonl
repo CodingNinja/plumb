@@ -1,0 +1,3 @@
+{"note":"AM1 5.3: no session.hello within 5 s closes with 4408"}
+{"silence_ms":4999}
+{"close":4408,"at_ms":5000}

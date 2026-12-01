@@ -1,0 +1,15 @@
+{
+  "openapi": "3.1.0",
+  "info": {"title": "Pet store", "version": "1"},
+  "paths": {
+    "/pets": {
+      "parameters": [],
+      "get": {"operationId": "listPets", "responses": {}},
+      "post": {"summary": "no operation id", "responses": {}}
+    },
+    "/pets/{id}": {
+      "delete": {"operationId": "deletePet"}
+    }
+  },
+  "components": {"schemas": {"Pet": {"type": "object"}, "Error": {"type": "object"}}}
+}

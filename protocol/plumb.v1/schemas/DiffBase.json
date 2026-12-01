@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DiffBase.json",
+  "title": "DiffBase",
+  "description": "Base of Changes since verified.",
+  "type": "string",
+  "enum": ["verified", "previous_commit"],
+  "x-enum-descriptions": {
+    "verified": "The verification lockfile baseline.",
+    "previous_commit": "The previous commit that changed the document."
+  }
+}

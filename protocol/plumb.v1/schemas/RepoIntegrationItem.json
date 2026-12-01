@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoIntegrationItem.json",
+  "title": "RepoIntegrationItem",
+  "description": "One connection between Plumb and this repository.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Opaque id; repos.removeIntegration takes it."
+    },
+    "kind": {
+      "$ref": "RepoIntegrationKind.json"
+    },
+    "title": {
+      "type": "string",
+      "description": "What it is, in plain words."
+    },
+    "where": {
+      "type": "string",
+      "description": "The file or place it lives in."
+    },
+    "status": {
+      "type": "string",
+      "description": "Whether it is working, in a sentence."
+    },
+    "installed_by_plumb": {
+      "type": "boolean",
+      "description": "True when Plumb put it there; false when someone else did."
+    },
+    "removable": {
+      "type": "boolean",
+      "description": "True when Plumb can take it out safely."
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "title",
+    "where",
+    "status",
+    "installed_by_plumb",
+    "removable"
+  ]
+}

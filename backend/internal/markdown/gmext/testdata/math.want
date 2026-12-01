@@ -1,0 +1,42 @@
+Document
+  Paragraph
+    Text [0,7)"Inline "
+    InlineMath full=[7,12)"$x^2$" inner=[8,11)"x^2"
+    Text [12,17)" and "
+    InlineMath full=[17,22)"$a+b$" inner=[18,21)"a+b"
+    Text [22,27)" and "
+    InlineMath full=[27,39)"$\\alpha\\$ x$" inner=[28,38)"\\alpha\\$ x"
+    Text [39,45)" done."
+  Paragraph
+    Text [47,102)"Money is $5 and $10, shell: echo $HOME and $PATH, cost "
+    Text [102,105)"$5." soft
+    Text [106,112)"Price "
+    InlineMath full=[112,116)"$20$" inner=[113,115)"20"
+    Text [116,163)" is math and $a$5 not math and $ a$ no and $a $"
+    Text [163,167)" no."
+  Paragraph
+    Text [169,174)"Code "
+    CodeSpan
+      Text [175,178)"$x$"
+    Text [179,184)" and "
+    CodeSpan
+      Text [186,190)"$y$ "
+    Text [192,197)" stay"
+    Text [197,203)" code."
+  MathBlock fenced=false closed=true full=[205,219)"$$\nE = mc^2\n$$" inner=[208,216)"E = mc^2"
+  MathBlock fenced=false closed=true full=[221,232)"$$ a + b $$" inner=[223,230)" a + b "
+  Paragraph
+    Text [234,249)"$$$ not math $$"
+    Text [249,250)"$"
+  MathBlock fenced=true closed=true full=[252,278)"```math\n\\int_0^1 x\\,dx\n```" inner=[260,274)"\\int_0^1 x\\,dx"
+  MathBlock fenced=true closed=true full=[280,297)"~~~math\ntilde\n~~~" inner=[288,293)"tilde"
+  FencedCodeBlock
+  CodeBlock
+  Blockquote
+    MathBlock fenced=false closed=true full=[363,379)"$$\n> quoted\n> $$" inner=[368,374)"quoted"
+  List
+    ListItem
+      TextBlock
+        Text [383,387)"item"
+      MathBlock fenced=true closed=true full=[390,412)"```math\n  nested\n  ```" inner=[400,406)"nested"
+  MathBlock fenced=false closed=false full=[414,425)"$$\nunclosed" inner=[417,425)"unclosed"

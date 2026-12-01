@@ -1,0 +1,248 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "connect.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect %@ to Plumb"
+          }
+        }
+      }
+    },
+    "connect.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "connect.add": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "connect.add.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds Plumb to the file shown above. Nothing else in the file changes."
+          }
+        }
+      }
+    },
+    "connect.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "connect.success %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is connected to Plumb."
+          }
+        }
+      }
+    },
+    "connect.restart %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit and reopen %@ so it picks up the change."
+          }
+        }
+      }
+    },
+    "connect.backup %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file as it was is saved next to it as %@."
+          }
+        }
+      }
+    },
+    "connect.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't write the file."
+          }
+        }
+      }
+    },
+    "connect.failed.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was changed. Check that you can edit the file, or use Copy and add the line yourself."
+          }
+        }
+      }
+    },
+    "connect.already %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is already connected to Plumb. Nothing to change."
+          }
+        }
+      }
+    },
+    "connect.problem %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read %@, so it hasn't touched it."
+          }
+        }
+      }
+    },
+    "connect.problem.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix or remove the file, or use Copy and add the line yourself."
+          }
+        }
+      }
+    },
+    "connect.what %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb will add these lines to %@. Everything else in the file stays as it is."
+          }
+        }
+      }
+    },
+    "connect.diff.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lines Plumb will add for %@"
+          }
+        }
+      }
+    },
+    "connect.safety.existing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before anything is written, Plumb saves a copy of the file as it is now next to it."
+          }
+        }
+      }
+    },
+    "connect.safety.new": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file doesn't exist yet, so Plumb will create it."
+          }
+        }
+      }
+    },
+    "connect.button": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect…"
+          }
+        }
+      }
+    },
+    "connect.button.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows what will change, then connects Plumb to this assistant when you press Add."
+          }
+        }
+      }
+    },
+    "connect.button.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect %@ to Plumb"
+          }
+        }
+      }
+    },
+    "connect.connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        }
+      }
+    },
+    "connect.connected.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is already in this assistant's settings."
+          }
+        }
+      }
+    }
+  }
+}

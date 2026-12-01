@@ -1,0 +1,3004 @@
+{
+  "format": 1,
+  "area": "reader",
+  "calls": [
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/claude-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/claude-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/claude-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/claude-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/claude-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/claude-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/claude-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/claude-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/claude-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_660bae9f7524",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/claude-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/readme-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/readme-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/readme-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/readme-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/readme-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/readme-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/readme-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/readme-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/readme-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_216fd0ed4102",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/readme-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/setup-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/setup-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/setup-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/setup-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/setup-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/setup-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/setup-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/setup-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/setup-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_aaff0353d4c9",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/setup-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/trim-control-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/trim-control-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/trim-control-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/trim-control-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/trim-control-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/trim-control-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/trim-control-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/trim-control-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/trim-control-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_45cb449585e1",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/trim-control-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/demo-empty-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-empty-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/demo-empty-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/demo-empty-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-empty-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-empty-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/demo-empty-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/demo-empty-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/demo-empty-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_5ba1f5eaf883",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/demo-empty-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p00.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "cursor": "400",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p01.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "cursor": "800",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p02.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "cursor": "1200",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p03.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "cursor": "1600",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p04.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "cursor": "2000",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-long-doc-md-p05.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/demo-long-doc-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "cursor": "2000",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/demo-long-doc-md-p01.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "cursor": "4000",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/demo-long-doc-md-p02.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-long-doc-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-long-doc-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_e79b3c6e30ca",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/demo-long-doc-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/demo-reader-elements-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/demo-reader-elements-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-reader-elements-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/demo-reader-elements-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_ecd22d444b33",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/demo-reader-elements-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/design-gateway-flow-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/design-gateway-flow-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/design-gateway-flow-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/design-gateway-flow-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_1a9dc485bd03",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/design-gateway-flow-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-architecture-final-v2-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-architecture-final-v2-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-architecture-final-v2-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-architecture-final-v2-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_7f0b18f75ccf",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-architecture-final-v2-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-architecture-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-architecture-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-architecture-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-architecture-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_d0a6da3d92ef",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-architecture-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-can-rates-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-can-rates-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-can-rates-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-can-rates-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_f02784215f2b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-can-rates-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-decisions-0007-use-redis-for-rate-limiting-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-decisions-0007-use-redis-for-rate-limiting-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-decisions-0007-use-redis-for-rate-limiting-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-decisions-0007-use-redis-for-rate-limiting-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_f75837bdc191",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-decisions-0007-use-redis-for-rate-limiting-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-field-notes-bench-session-3-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-field-notes-bench-session-3-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-field-notes-bench-session-3-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-field-notes-bench-session-3-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_d3a32b8afc40",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-field-notes-bench-session-3-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-flashing-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-flashing-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-flashing-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-flashing-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_19a08b8a4c0a",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-flashing-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-hardware-support-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-hardware-support-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-hardware-support-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-hardware-support-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_b5721bd037c4",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-hardware-support-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-legacy-telemetry-overview-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-legacy-telemetry-overview-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-legacy-telemetry-overview-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-legacy-telemetry-overview-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_eeece8784743",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-legacy-telemetry-overview-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-reference-api-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-reference-api-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-reference-api-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-reference-api-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-telemetry-pipeline-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-telemetry-pipeline-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-telemetry-pipeline-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-telemetry-pipeline-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_5135e1ae134b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-telemetry-pipeline-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/docs-vendor-evaluation-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/docs-vendor-evaluation-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-vendor-evaluation-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/docs-vendor-evaluation-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_66ba5d930136",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/docs-vendor-evaluation-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/reports-capture-summary-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/reports-capture-summary-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/reports-capture-summary-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/reports-capture-summary-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_fbde0045242f",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/reports-capture-summary-md.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/src-trim-readme-md.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.render/src-trim-readme-md-p00.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.source/src-trim-readme-md-p00.json"
+    },
+    {
+      "method": "documents.overlays",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.overlays/src-trim-readme-md.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "verified",
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/src-trim-readme-md-verified.json"
+    },
+    {
+      "method": "documents.sectionDiff",
+      "params": {
+        "base": "previous_commit",
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.sectionDiff/src-trim-readme-md-previous-commit.json"
+    },
+    {
+      "method": "documents.connections",
+      "params": {
+        "direction": "both",
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.connections/src-trim-readme-md.json"
+    },
+    {
+      "method": "documents.history",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.history/src-trim-readme-md.json"
+    },
+    {
+      "method": "documents.verification",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.verification/src-trim-readme-md.json"
+    },
+    {
+      "method": "documents.implementation",
+      "params": {
+        "doc_uid": "d_56003e85a6f0",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.implementation/src-trim-readme-md.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_0464993b9ff7"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_0464993b9ff7.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_badfef0910a0"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_badfef0910a0.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_adb06440bcfa"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_adb06440bcfa.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_ac879cf582a7"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_ac879cf582a7.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_d26030a0334d"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_d26030a0334d.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_fcf161d29bf3"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_fcf161d29bf3.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_8facf0c5e5b6"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_8facf0c5e5b6.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_40c0f1e7efc2"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_40c0f1e7efc2.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_86fd7f3632b6"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_86fd7f3632b6.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_1050f7840f55"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_1050f7840f55.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_5d5222dd4581"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_5d5222dd4581.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_a88cd72e6259"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_a88cd72e6259.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_be8171481287"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_be8171481287.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_80d39117d4ef"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_80d39117d4ef.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_3a75d1cd4cbf"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_3a75d1cd4cbf.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_41af8a5d2f05"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_41af8a5d2f05.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_836da583102d"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_836da583102d.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_1a1f51d2cf8e"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_1a1f51d2cf8e.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_2a22fb55319f"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_2a22fb55319f.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_1ee0a3fd031f"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_1ee0a3fd031f.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_24fa8890a566"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_24fa8890a566.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_a81f9ed913e1"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_a81f9ed913e1.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_75f9bafd40f0"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_75f9bafd40f0.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_da6594fb1000"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_da6594fb1000.json"
+    },
+    {
+      "method": "claims.get",
+      "params": {
+        "claim_id": "c_1c43870e3efc"
+      },
+      "outcome": "result",
+      "file": "claims.get/c_1c43870e3efc.json"
+    },
+    {
+      "method": "code.peek",
+      "params": {
+        "path": "Sources/EngineTrim/TrimGovernor.swift",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "code.peek/sources-enginetrim-trimgovernor-swift.json"
+    },
+    {
+      "method": "code.peek",
+      "params": {
+        "path": "src/trim/trim_rate.h",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "code.peek/src-trim-trim-rate-h.json"
+    },
+    {
+      "method": "code.peek",
+      "params": {
+        "line_range": {
+          "end": 6,
+          "start": 1
+        },
+        "path": "Sources/EngineTrim/TrimLimits.swift",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "result",
+      "file": "code.peek/sources-enginetrim-trimlimits-swift-lines.json"
+    },
+    {
+      "method": "code.peek",
+      "params": {
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        },
+        "symbol": "kRateHz"
+      },
+      "outcome": "result",
+      "file": "code.peek/kratehz.json"
+    },
+    {
+      "method": "code.peek",
+      "params": {
+        "path": "src/gateway/engine_gateway.cpp",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "error",
+      "file": "code.peek/src-gateway-engine-gateway-cpp.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_000000000000",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "error",
+      "file": "documents.get/not-found.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_580c49a9dca3",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "error",
+      "file": "documents.render/source-only.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_6fac83976725",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_9776797959db"
+        }
+      },
+      "outcome": "error",
+      "file": "documents.render/blob-unavailable.json"
+    },
+    {
+      "method": "documents.get",
+      "params": {
+        "doc_uid": "d_1be8e6694c5b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_c11923f4a508"
+        }
+      },
+      "outcome": "result",
+      "file": "documents.get/repo-missing-stale.json"
+    },
+    {
+      "method": "documents.render",
+      "params": {
+        "doc_uid": "d_1be8e6694c5b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_c11923f4a508"
+        }
+      },
+      "outcome": "error",
+      "file": "documents.render/repo-missing.json"
+    },
+    {
+      "method": "documents.source",
+      "params": {
+        "doc_uid": "d_1be8e6694c5b",
+        "scope": {
+          "kind": "default",
+          "repo_id": "r_c11923f4a508"
+        }
+      },
+      "outcome": "error",
+      "file": "documents.source/repo-missing.json"
+    }
+  ]
+}

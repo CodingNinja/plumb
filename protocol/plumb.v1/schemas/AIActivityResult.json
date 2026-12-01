@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIActivityResult.json",
+  "title": "AIActivityResult",
+  "description": "Result of ai.activity.",
+  "type": "object",
+  "properties": {
+    "queued": {
+      "type": "integer",
+      "description": "Jobs waiting.",
+      "minimum": 0
+    },
+    "running": {
+      "type": "integer",
+      "description": "Jobs a worker holds.",
+      "minimum": 0
+    },
+    "waiting_reason": {
+      "$ref": "AIWaitReason.json",
+      "description": "Why the queued jobs are not running; absent while they run or nothing is queued."
+    },
+    "workers": {
+      "type": "array",
+      "items": {
+        "$ref": "AIWorkerInfo.json"
+      },
+      "description": "Registered workers."
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "$ref": "AIActivityRow.json"
+      },
+      "description": "Newest decisions first."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the repository."
+    }
+  },
+  "required": [
+    "queued",
+    "running",
+    "workers",
+    "rows",
+    "_meta"
+  ]
+}

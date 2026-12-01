@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PremiseSource.json",
+  "title": "PremiseSource",
+  "description": "Where a premise entered the session: the lines the agent read.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Document, repository-relative.",
+      "minLength": 1
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The document, when Plumb indexes it; open it in the reader with this."
+    },
+    "line_start": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "First line of the matching text."
+    },
+    "line_end": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Last line of the matching text."
+    },
+    "rev": {
+      "type": "string",
+      "description": "Commit of the version the agent read; absent when unknown."
+    },
+    "current_rev": {
+      "type": "string",
+      "description": "Commit of the version now."
+    },
+    "out_of_date": {
+      "type": "boolean",
+      "description": "The document has changed since the agent read it."
+    },
+    "quote": {
+      "type": "string",
+      "description": "The lines it read, secrets replaced, at most 1 KB.",
+      "maxLength": 1024
+    }
+  },
+  "required": [
+    "path",
+    "line_start",
+    "line_end",
+    "out_of_date",
+    "quote"
+  ]
+}

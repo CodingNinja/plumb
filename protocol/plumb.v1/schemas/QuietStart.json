@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/QuietStart.json",
+  "title": "QuietStart",
+  "description": "Quiet start of a repository (APP_DESIGN 4.5.3): days 1-7 after it was added.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "repo_name": {"type": "string", "minLength": 1, "description": "Its name, for the banner."},
+    "day": {"type": "integer", "minimum": 1, "description": "Day of quiet start, 1-7."},
+    "days": {"type": "integer", "minimum": 1, "description": "Length of quiet start (7)."},
+    "held_count": {"type": "integer", "minimum": 0, "description": "Findings waiting in Findings."},
+    "ended": {"type": "boolean", "description": "True on the one day the transition line shows ('Quiet start is over')."},
+    "daily_limit": {"type": "integer", "minimum": 0, "description": "Items a day that arrive in Today after quiet start (5)."}
+  },
+  "required": ["repo_id", "repo_name", "day", "days", "held_count", "daily_limit"]
+}

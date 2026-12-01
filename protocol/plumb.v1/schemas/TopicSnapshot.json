@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TopicSnapshot.json",
+  "title": "TopicSnapshot",
+  "description": "Topic snapshot: the variant is chosen by the sibling topic member.",
+  "x-union": {"tag": "topic", "from": "topics.snapshot"},
+  "oneOf": [{"$ref": "SystemTicksSnapshot.json"}, {"$ref": "Account.json"}, {"$ref": "ReposListResult.json"}, {"$ref": "ReposSummary.json"}, {"$ref": "IndexProgressSnapshot.json"}, {"$ref": "SettingsSnapshot.json"}, {"$ref": "ProposalsSnapshot.json"}, {"$ref": "TodaySummary.json"}, {"$ref": "AgentsActivitySnapshot.json"}, {"$ref": "NotificationsSnapshot.json"}, {"$ref": "DocumentDetail.json"}, {"$ref": "DocumentsListResult.json"}, {"$ref": "TimelineListResult.json"}, {"$ref": "FindingsSettledSnapshot.json"}, {"$ref": "AIJobsSnapshot.json"}]
+}

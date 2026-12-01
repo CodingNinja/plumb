@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryDeepenTo.json",
+  "title": "HistoryDeepenTo",
+  "description": "How far back history.deepen reads: one step further, back to a date, or all the way.",
+  "type": "string",
+  "enum": ["step", "date", "all"],
+  "x-enum-descriptions": {
+    "step": "The next wider window (6 months, 1 year, 2 years, then all).",
+    "date": "Back to the date in value (the nearest window that reaches it).",
+    "all": "All of the repository's history."
+  }
+}

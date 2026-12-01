@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandHolds.json",
+  "title": "KnowledgeUnderstandHolds",
+  "description": "Whether a decision still stands. Open.",
+  "type": "string",
+  "enum": ["in_force", "assumption_changed", "replaced", "reverted", "rejected", "parked", "not_decided", "unknown"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "in_force": "Accepted, and nothing recorded has replaced it.",
+    "assumption_changed": "Accepted, but something it relied on has changed since.",
+    "replaced": "Superseded by a later decision (replaced_by names it when known).",
+    "reverted": "Taken back.",
+    "rejected": "The option was turned down.",
+    "parked": "Put off for later.",
+    "not_decided": "Proposed, not decided yet.",
+    "unknown": "The repository does not say."
+  }
+}

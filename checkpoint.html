@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumb version 1: checkpoint while paused</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1d1c1a; --muted: #6b6860; --line: #dedbd2; --card: #ffffff;
+    --accent: #0f6e63; --accent-soft: #e2f1ee; --warn: #9a5b00; --warn-soft: #fbefd9; --cut: #8a2f2f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151614; --ink: #ecebe6; --muted: #a3a098; --line: #33342f; --card: #1d1e1b;
+      --accent: #5cc5b6; --accent-soft: #17332f; --warn: #e5b566; --warn-soft: #3a2e17; --cut: #e08a8a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 15px; margin: 0 0 6px; }
+  p { margin: 0 0 10px; }
+  .sub { color: var(--muted); margin-bottom: 20px; }
+  .ask { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 820px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  ul { margin: 0; padding-left: 18px; } li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  td.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  code { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); margin-right: 4px; white-space: nowrap; }
+  .tag.warn { background: var(--warn-soft); color: var(--warn); }
+  .cutover td { background: var(--accent-soft); font-weight: 600; color: var(--accent); text-align: center; }
+  .small { font-size: 13px; color: var(--muted); }
+  /* progress bars: the number beside each bar is the real count */
+  .bar { display: inline-block; width: 120px; height: 8px; border-radius: 4px; background: var(--line); vertical-align: middle; margin-right: 8px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  /* architecture diagram */
+  .arch { display: grid; gap: 8px; }
+  .row { display: grid; gap: 8px; }
+  .r3 { grid-template-columns: repeat(3, 1fr); } .r4 { grid-template-columns: repeat(4, 1fr); } .r2 { grid-template-columns: 2fr 1fr; }
+  @media (max-width: 820px) { .r3, .r4, .r2 { grid-template-columns: 1fr; } }
+  .box { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; }
+  .box b { display: block; font-size: 13px; }
+  .box span { font-size: 12px; color: var(--muted); }
+  .box.core { border-color: var(--accent); background: var(--accent-soft); }
+  .box.disk { border-style: dashed; }
+  .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Plumb version 1: checkpoint while paused</h1>
+<p class="sub">28 November 2026, evening. Product, architecture, progress and open decisions on one page. Full documents:
+<code>design/APP_DESIGN.md</code> (the spec), <code>design/amendments/AM1-go-core.md</code> (the Go core, overrides the spec),
+<code>design/plans/finish-plan-2026-11-28.md</code>, <code>decisions/</code>, <code>PROGRESS.md</code>. Latest handovers:
+<code>handoffs/lead-handover-2026-11-28-fp.md</code> and <code>-annt.md</code>.</p>
+
+<div class="ask">
+<b>Where it stands:</b> work is <b>paused at your request</b> (<code>swairm tell --pause</code> is set; no round or agent
+is running). Every feature from the original plan files is built; the finish plan that closes the gaps is 41 of 190
+tickets in. <b>What I need from you:</b> the decisions in section 4 (each has a default, so "defaults are fine" is a
+complete answer), and a word when to resume.
+</div>
+
+<h2>1. Product brief</h2>
+<div class="grid2">
+  <div class="card">
+    <h3>What it is</h3>
+    <p>Plumb is a native Mac app that keeps a repository's knowledge true. It reads the documents in your local git
+    repositories and works out what each one is, which is the source of truth, what it claims and on what evidence,
+    what was decided and rejected, and what has drifted out of date. It shows that to you (Today, Reader, Systems,
+    Decisions, Timeline) and serves it to your AI coding agents (MCP tools, a command line, hooks), so they read the
+    right document before they act.</p>
+    <h3>Who it is for</h3>
+    <p>The design target is "Jordan", a developer who builds with AI agents and whose repository fills with plans,
+    specs and decisions faster than anyone can keep track of. Many users will not be technical, so every screen
+    speaks plainly (<code>design/ideas.user-profiles.md</code>).</p>
+    <h3>The job</h3>
+    <p>"Tell me which documents I can trust, what changed and what needs me, and make sure my agents read the same
+    truth I do. Never upload anything, and never write to my repository on its own."</p>
+  </div>
+  <div class="card">
+    <h3>What is built and on master</h3>
+    <ul>
+      <li>The Go core (<code>plumbd</code>): git reading, watching, indexing, the knowledge engines, search, the AI queue.</li>
+      <li>The Mac app: Today briefing, Reader, Systems, Decisions and Ideas with Mail-style drill-in, findings and triage.</li>
+      <li>Agent side: MCP bridge, <code>plumb</code> command line, hooks, agent sessions with receipts, Session review.</li>
+      <li>Annotations and ledger export and import (your judgments travel with the repository), notifications with caps.</li>
+      <li>On-device AI, now running whenever the model is ready (battery and active use included).</li>
+      <li>Website draft (Astro), True Axis icon, design system.</li>
+    </ul>
+    <h3 style="margin-top:10px">What is not there yet</h3>
+    <ul>
+      <li><b>Nothing has been checked end to end on screen.</b> About 8 of 46 UI audit rows are green.</li>
+      <li>Missing v1 features: Undo of Apply on proposals, the secret scanner, Add Repository for many at once, the
+      first-run "Understand this repository" briefing, the Repository page, the full Timeline, four Settings panes.</li>
+      <li>The release itself: notarised download, updates, Help page, performance pass.</li>
+      <li>Plumb is not yet used on its own repository (phase 1 of the finish plan).</li>
+    </ul>
+  </div>
+</div>
+<p class="small" style="margin-top:10px">Privacy is a product promise, not a setting: no uploads, no telemetry, no
+account. Hosted service, accounts and payments are long-term only; v1 keeps the seams (sign-in, permissions, plan)
+and hardcodes one local owner.</p>
+
+<h2>2. Architecture</h2>
+<p>One Go daemon per user, <code>plumbd</code>, is the only writer. Every client speaks one protocol,
+<code>plumb.v1</code> (JSON-RPC 2.0 over a local WebSocket), so Windows, Linux, web and Android clients can come later
+without touching the core. Swift is used only for the Apple user interface.</p>
+<div class="arch">
+  <div class="lbl">Clients (all speak plumb.v1)</div>
+  <div class="row r4">
+    <div class="box"><b>Mac app</b><span>SwiftUI and AppKit; Today, Reader, Systems, Decisions, Agents, Settings; a client through <code>PlumbClient</code></span></div>
+    <div class="box"><b>Agents: MCP bridge and hook</b><span>read tools (search, authoritative doc, prior decisions, impact) and guarded write tools; hook reports agent activity in under 30 ms</span></div>
+    <div class="box"><b>Command line</b><span><code>plumb</code>: check, review-session, annotations and ledger export and import</span></div>
+    <div class="box"><b>iPhone and iPad companion</b><span>scaffold only; deferred by you until after v1.0</span></div>
+  </div>
+  <div class="lbl">Core (Go, in plumbd)</div>
+  <div class="row r2">
+    <div class="box core"><b>Service</b><span>one knowledge service behind the protocol; live topics (activity, notifications, proposals); identity seams with a local single-owner implementation</span></div>
+    <div class="box core"><b>AI queue</b><span>on-device model; jobs run when the model is ready and say why they wait</span></div>
+  </div>
+  <div class="row r2">
+    <div class="box core"><b>Engines</b><span>layer 1 reads only file content (cacheable per file version); layer 2 adds your judgments and the date. Same inputs always give the same findings</span></div>
+    <div class="box"><b>Indexer</b><span>documents from the tip of each branch first, history streamed in later; a worktree inherits its base's results and recomputes only what changed</span></div>
+  </div>
+  <div class="lbl">Below the core</div>
+  <div class="row r4">
+    <div class="box"><b>Git</b><span>git command line only; never fetches, never writes config or the repository</span></div>
+    <div class="box"><b>Watch</b><span>file events per repository, reconciled against git on launch, wake and every 10 min</span></div>
+    <div class="box"><b>Markdown and adapters</b><span>reads docs, decision records, plans and handoffs into one model</span></div>
+    <div class="box"><b>Stores</b><span>four SQLite files with full-text search; content-addressed, so derived data can always be rebuilt</span></div>
+  </div>
+  <div class="lbl">On disk</div>
+  <div class="row r3">
+    <div class="box disk"><b>In your repository (only if you export)</b><span><code>.plumb/annotations.json</code>, written with a preview and your consent. Plumb writes nothing else there.</span></div>
+    <div class="box disk"><b>Plumb's data folder</b><span>index, derived results and the ledger of your judgments (the ledger is the one thing that cannot be rebuilt, hence export).</span></div>
+    <div class="box disk"><b>Logs</b><span><code>~/Library/Logs/Plumb/plumbd.log</code>, the first place to look when the installed app misbehaves.</span></div>
+  </div>
+</div>
+
+<div class="grid2" style="margin-top:16px">
+  <div class="card">
+    <h3>Decisions recorded today</h3>
+    <ul>
+      <li><b>0004 Finish plan answers.</b> Dogfood on a separate daemon (<code>~/.plumb-dogfood-2</code>); three builders at once; the full Timeline in v1; open on the checked-out branch; Undo of Apply; build the Settings panes rather than hide them.</li>
+      <li><b>0006 Agent sessions and Session review</b> built now (done).</li>
+      <li><b>0007 Public domain</b> is <code>plumb.dmann.dev</code>, held in one setting.</li>
+      <li><b>0008 and 0009 Tests:</b> minimal high-level tests while building; the deep test pass comes after.</li>
+      <li><b>AI scheduler:</b> the "plugged in and idle" rule is off; it returns with Low Power Mode in v1.1.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>How it is built</h3>
+    <p>Swairm tickets with acceptance checks, three builders per round, on-call reviewer, architect and PM agents,
+    squash-merged to <code>master</code> one at a time. 561 tickets in all: 397 landed.</p>
+    <h3>Rules that protect your machine</h3>
+    <p>The installed <code>/Applications/Plumb.app</code> is never quit, restarted or reinstalled by an agent: your
+    other project uses it. Mac UI test runs take the screen, so they wait while you are at the Mac.</p>
+  </div>
+</div>
+
+<h2>3. Milestones</h2>
+<h3>Built from the original plan</h3>
+<table>
+  <tr><th>Milestone</th><th>What it is</th><th>State</th></tr>
+  <tr><td class="n">M0 to M3b, M6a</td><td>Bootstrap, fixture generator, Go core, engines, design system</td><td><span class="tag">done</span> acceptance recorded and tagged</td></tr>
+  <tr><td class="n">M4, M5, MP</td><td>Findings, briefing and decay statistics, product pages</td><td><span class="tag">built</span> acceptance run owed (m4-34, m5-37, mp-18)</td></tr>
+  <tr><td class="n">M6, M7a, M7b, M7c</td><td>Reader, Today, later screens and navigation</td><td><span class="tag">built</span> never run end to end on screen; screenshots not yet approved by a person</td></tr>
+  <tr><td class="n">M8, M8a, M9</td><td>Agent integration, on-device AI, data gaps</td><td><span class="tag">built</span> not yet seen on screen; M9 acceptance owed</td></tr>
+  <tr><td class="n">AN, NT, AS, SR</td><td>Annotations, notifications, agent sessions, Session review</td><td><span class="tag">done</span> 48 tickets, QA passed</td></tr>
+  <tr><td class="n">M10, M11</td><td>iPhone and iPad companion</td><td><span class="tag warn">deferred</span> by you, until after v1.0</td></tr>
+</table>
+
+<h3 style="margin-top:20px">The finish plan (everything still to do for v1)</h3>
+<table>
+  <tr><th>Phase</th><th>What it does</th><th>Done when (short)</th><th>Landed</th></tr>
+  <tr><td class="n">0</td><td><b>Safe and a true baseline</b></td><td>Hooks record only registered repositories (a privacy fix); updates never leave Plumb dead; Go and Swift test targets green; one full UI rerun records what works.</td>
+      <td class="n"><span class="bar"><i style="width:59%"></i></span>13 of 22</td></tr>
+  <tr><td class="n">1</td><td><b>Plumb on our own work</b></td><td>A separate dogfood daemon reads this repository; our 567 decision files become real decision records; noise findings gone; agents use Plumb's answers, with 9 of 10 lookups right.</td>
+      <td class="n"><span class="bar"><i style="width:33%"></i></span>4 of 12</td></tr>
+  <tr><td class="n">2</td><td><b>What people see first is right</b></td><td>Plain words everywhere; numbers that agree; every mark explains itself; no shortcut clashes; progress that moves; index correctness.</td>
+      <td class="n"><span class="bar"><i style="width:34%"></i></span>11 of 32</td></tr>
+  <tr><td class="n">C</td><td><b>Contracts for phase 3</b></td><td>Protocol shapes with demo fakes for proposals and undo, scan and briefing, Timeline and Change Report.</td>
+      <td class="n"><span class="bar"><i style="width:57%"></i></span>4 of 7</td></tr>
+  <tr><td class="n">3</td><td><b>Finish the v1 features</b></td><td>Indexing at kernel scale, Add Repository, first-run briefing, proposals with Undo, Repository page, full Timeline, secret scanner, Privacy and Advanced panes, CLI and MCP gaps, drill-in navigation, Quick Look on every list.</td>
+      <td class="n"><span class="bar"><i style="width:6%"></i></span>5 of 82</td></tr>
+  <tr class="cutover"><td colspan="4">Feature complete: then verify and release</td></tr>
+  <tr><td class="n">4</td><td><b>Verify, then release</b></td><td>Every UI audit row green in light and dark; website with Help and download pages; updates and a notarised download; one performance pass on a quiet machine; acceptance runs; final full gate, then you reinstall.</td>
+      <td class="n"><span class="bar"><i style="width:9%"></i></span>3 of 32</td></tr>
+</table>
+<p class="small" style="margin-top:8px">190 finish-plan tickets (3 more are small extras): 41 landed, 4 building, 36 ready,
+105 not yet ready, 9 held for the test pass. Waiting to land when work resumes: fp-26a (shortcut clashes) and fp-69
+(sidebar tint), both done but not submitted; fp-23b and fp-55j need a fresh builder; fp-06d holds 214 re-recorded
+screenshots that nobody has reviewed yet.</p>
+
+<h2>4. Yours to decide</h2>
+<table>
+  <tr><th>Decision</th><th>My recommendation</th><th>Default I work to meanwhile</th></tr>
+  <tr><td><b>Release credentials</b></td>
+      <td>An Apple Developer ID with a notary profile, and a Sparkle signing key you keep. Needed only for phase 4; nothing earlier waits on them.</td>
+      <td>The release tickets build with placeholders and throwaway keys; local builds are unsigned and named so.</td></tr>
+  <tr><td><b>Feedback mailbox and early-access sign-up</b></td>
+      <td>An address on <code>plumb.dmann.dev</code> for feedback, and a simple hosted form for early access.</td>
+      <td>Placeholders in the one site setting; Help › Send Feedback shows the placeholder address.</td></tr>
+  <tr><td><b>Old agent paths in the installed app's spool</b></td>
+      <td>Purge them. Before fp-01 the hooks recorded file paths from every project on this Mac, not just registered ones. fp-01 stops new ones but keeps the old.</td>
+      <td>Kept, untouched (the installed app is never touched without you).</td></tr>
+  <tr><td><b>Leftover work</b></td>
+      <td><span class="tag warn">review</span> Branch <code>site/preview-wip-2026-11-28</code> (38 changes, unreviewed): review it in fp-61, keep what fits.<br>
+          <span class="tag warn">cancel</span> m7a2-08 (old Today acceptance, 3 unlanded commits): Today was rebuilt as the Briefing; fp-65 owns its acceptance now.</td>
+      <td>Both kept as they are; nothing is deleted.</td></tr>
+  <tr><td><b>A spec change to approve</b></td>
+      <td><code>decisions/fp-27c-keys.md</code>: which later documents count when a claim is escalated. The on-call monitor approved it; it is flagged for you.</td>
+      <td>Built as the monitor approved.</td></tr>
+  <tr><td><b>A permissions edit only you can make</b></td>
+      <td>For dogfooding: in <code>.claude/settings.json</code> allow Plumb's read tools and deny its four write tools. I will send the exact lines when fp-10 and fp-11 land.</td>
+      <td>Dogfood stays off on this repository until then.</td></tr>
+</table>
+
+<h2>5. Risks I am watching</h2>
+<div class="grid3">
+  <div class="card"><h3>Built is not the same as working</h3><p class="small">Most of the app has never been run end to end on screen. Phase 0's UI baseline and phase 4's audit are where we learn how far off it is; expect a bug wave there.</p></div>
+  <div class="card"><h3>Tests owed</h3><p class="small">Tests were cut to the minimum while building (decisions 0008 and 0009). The Swift targets show about 350 and 313 failures, mostly unreviewed screenshots, and the Go suite has had no clean full run since the last fixes.</p></div>
+  <div class="card"><h3>Phase 3 is the bulk</h3><p class="small">82 tickets, 5 landed. Proposals with Undo, the full Timeline and the Repository page are the large ones. The contracts land first so screens and daemon can be built side by side.</p></div>
+  <div class="card"><h3>The installed app is shared</h3><p class="small">Your other project runs on <code>/Applications/Plumb.app</code>, so no agent may reinstall it. Fixes reach it only when you run <code>make install</code> yourself.</p></div>
+  <div class="card"><h3>AI scheduler change untested</h3><p class="small">Jobs now run on battery and while you work. Go and Swift build, but its tests have not run; check that the queue drains and the "why it waits" sentence reads right.</p></div>
+  <div class="card"><h3>Speed not yet measured properly</h3><p class="small">A cold index took 190 s of wall time for 27 s of work. Timing checks only warn; one deliberate performance pass on a quiet machine is in phase 4.</p></div>
+</div>
+
+<h2>6. What happens when you resume</h2>
+<ul>
+  <li><code>swairm tell --resume</code>; restart the on-call agents (the PM agent solves stuck questions and builders itself).</li>
+  <li>Land the finished work first: fp-26a and fp-69, then fresh builders for fp-23b and fp-55j.</li>
+  <li>Restart the round with the same settings as before (three builders, dependencies respected); landed tickets are skipped.</li>
+  <li>Phases 0 to 2 first, then the contracts, then phase 3. Held test tickets are released once their features land.</li>
+  <li>I come back to you only for the decisions above, the permissions edit, or something blocked that only you can unblock.</li>
+</ul>
+
+</main>
+</body>
+</html>

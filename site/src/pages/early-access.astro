@@ -1,0 +1,71 @@
+---
+// Early access (BRIEF 8.6, 4.1): the form island when the site was built with an endpoint, the copy's closed state when
+// not. The words and the form on one side, the product in layers on the other: what the visitor is asking to try.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import LayeredShot from "../components/page/LayeredShot.astro";
+import Notice from "../components/page/Notice.astro";
+import EarlyAccessForm from "../islands/EarlyAccessForm/EarlyAccessForm.tsx";
+import { earlyAccess as c } from "../copy/earlyAccess.ts";
+import { earlyAccessEndpoint } from "../lib/earlyAccess.ts";
+
+const open = earlyAccessEndpoint !== "";
+if (!open) {
+  console.warn("early-access: PUBLIC_EARLY_ACCESS_ENDPOINT is empty, so /early-access is built in its closed state and takes no names. Set it to the address that receives {email, profile} and build again.");
+}
+---
+<Page title={c.meta.title} description={c.meta.description}>
+  <Section ground="window" labelledby="ea-title" class="ea">
+    <div class="ea__grid">
+      <div class="ea__words">
+        <h1 id="ea-title" class="t-web-display page-title ea__title">{c.title}</h1>
+        {open ? (
+          <>
+            <div id="ea-root" data-endpoint={earlyAccessEndpoint}><EarlyAccessForm endpoint={earlyAccessEndpoint} /></div>
+            <p class="t-web-small ea__requirement">{c.requirement}</p>
+          </>
+        ) : (
+          <div class="ea__form">
+            <Notice title={c.closed.title} message={c.closed.body} actions={[c.closed.back]} />
+          </div>
+        )}
+      </div>
+      <LayeredShot bleed class="ea__shot" />
+    </div>
+  </Section>
+</Page>
+
+<script>
+  // The form is complete HTML from the server. This wakes it up once the browser is idle, as a deferred module,
+  // so no script blocks the page from showing (BRIEF 5). Astro's own island loader is inline and render-blocking.
+  const root = document.getElementById("ea-root");
+  if (root) {
+    const wake = async () => {
+      const [{ hydrateRoot }, { createElement }, { default: Form }] = await Promise.all([
+        import("react-dom/client"),
+        import("react"),
+        import("../islands/EarlyAccessForm/EarlyAccessForm.tsx"),
+      ]);
+      hydrateRoot(root, createElement(Form, { endpoint: root.dataset.endpoint ?? "" }));
+    };
+    if ("requestIdleCallback" in window) requestIdleCallback(() => void wake());
+    else setTimeout(() => void wake(), 200);
+  }
+</script>
+
+<style>
+  :global(.ea) { overflow-x: clip; }
+  .ea__grid {
+    display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+    column-gap: var(--ds-space-xxxl); align-items: start;
+  }
+  .ea__title { max-width: 12em; }
+  .ea__form { margin-top: var(--ds-space-xxl); }
+  .ea__requirement { margin-top: var(--ds-space-xl); color: var(--ds-label-tertiary); }
+  .ea__grid :global(.ea__shot) { margin-top: var(--ds-space-xxl); }
+  /* Below 1180 px the picture needs the full width to stay legible: it follows the form. */
+  @media (max-width: 1179px) {
+    .ea__grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--web-space-block); }
+    .ea__grid :global(.ea__shot) { margin-top: 0; max-width: 820px; }
+  }
+</style>

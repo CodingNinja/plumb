@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexStageStatus.json",
+  "title": "IndexStageStatus",
+  "description": "Where one stage of an index run is.",
+  "type": "string",
+  "enum": ["waiting", "running", "done", "failed"],
+  "x-enum-descriptions": {
+    "waiting": "Not started yet.",
+    "running": "Under way; done and total count it when they can be counted.",
+    "done": "Finished.",
+    "failed": "Was under way when the run stopped."
+  }
+}

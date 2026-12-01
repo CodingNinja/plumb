@@ -1,0 +1,2926 @@
+{
+  "repo": "/Users/davidmann/www/markdown-doc-app",
+  "snapshot": 1,
+  "generated": "2026-11-29T01:23:25Z",
+  "counts": {
+    "claim_to_code": 0,
+    "code_file_to_system": 0,
+    "code_without_doc": 0,
+    "decision_to_doc": 578,
+    "decision_to_system": 578,
+    "doc_authority": 1356,
+    "doc_kind": 1356,
+    "doc_same_as": 2,
+    "doc_supersedes": 45,
+    "doc_to_code": 3930,
+    "doc_to_system": 1054,
+    "idea_to_doc": 109,
+    "idea_to_system": 109,
+    "last_changed": 1356,
+    "mention_to_target": 15385,
+    "system_source_of_truth": 37,
+    "system_summary": 36
+  },
+  "rows": [
+    {
+      "kind": "system_source_of_truth",
+      "subject": "api",
+      "subject_path": "design/ideas.more.md",
+      "attributed_to": "design/ideas.more.md",
+      "score": 70,
+      "margin": 10,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "api_reference",
+        "document_path_names_system": false,
+        "document_title": "1. The ideas we've forgotten",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 5,
+        "system_folders": "[\"api\"]",
+        "system_title": "Api"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "backend",
+      "subject_path": "design/architecture-seams.md",
+      "attributed_to": "design/architecture-seams.md",
+      "score": 74,
+      "margin": 4,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "architecture",
+        "document_path_names_system": false,
+        "document_title": "Architecture seams: 58 things we must not lock ourselves out of",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 521,
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "bindings",
+      "subject_path": "decisions/verify/V55.md",
+      "attributed_to": "decisions/verify/V55.md",
+      "score": 64,
+      "margin": 64,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "V55",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 1,
+        "system_folders": "[\"bindings\"]",
+        "system_title": "Bindings"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "clients-apple-packages-plumbshell-tests-plumbshelltests",
+      "subject_path": "decisions/lead-22-test-wait-sweep.md",
+      "attributed_to": "decisions/lead-22-test-wait-sweep.md",
+      "score": 63,
+      "margin": 63,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "lead-22: sweep of short test waits (PlumbShell, PlumbKit, PlumbClient)",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 24,
+        "system_folders": "[\"clients/apple/packages/PlumbShell/Tests/PlumbShellTests\"]",
+        "system_title": "PlumbShellTests"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "demo",
+      "subject_path": "decisions/verify/V13.md",
+      "attributed_to": "decisions/verify/V13.md",
+      "score": 70,
+      "margin": 0,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "V13: WKWebView createPDF cropped by WKPDFConfiguration.rect (macOS 26), Mermaid",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 11,
+        "system_folders": "[\"demo\"]",
+        "system_title": "Demo"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "fixtures-demo",
+      "subject_path": "decisions/m7a2-06-today-ui-tests.md",
+      "attributed_to": "decisions/m7a2-06-today-ui-tests.md",
+      "score": 59,
+      "margin": 59,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m7a2-06: how the Today UI tests find things",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 11,
+        "system_folders": "[\"fixtures-demo\"]",
+        "system_title": "Fixtures demo"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "golang-org",
+      "subject_path": "decisions/m0b-04-portable-translators.md",
+      "attributed_to": "decisions/m0b-04-portable-translators.md",
+      "score": 60,
+      "margin": 60,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m0b-04-portable-translators",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 3,
+        "system_folders": "[\"golang.org\"]",
+        "system_title": "Golang org"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "ledger-seed",
+      "subject_path": "decisions/m1-06-rule-choices.md",
+      "attributed_to": "decisions/m1-06-rule-choices.md",
+      "score": 66,
+      "margin": 66,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m1-06-rule-choices",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 2,
+        "system_folders": "[\"ledger-seed\"]",
+        "system_title": "Ledger seed"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "markdown",
+      "subject_path": "decisions/m3a-21-source-extractor-choice.md",
+      "attributed_to": "decisions/m3a-21-source-extractor-choice.md",
+      "score": 65,
+      "margin": 0,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m3a-21-source-extractor-choice",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 12,
+        "system_folders": "[\"markdown\"]",
+        "system_title": "Markdown"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "queries",
+      "subject_path": "backend/internal/source/treesitter/queries/README.md",
+      "attributed_to": "backend/internal/source/treesitter/queries/README.md",
+      "score": 66,
+      "margin": 1,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "readme",
+        "document_path_names_system": true,
+        "document_title": "Tree-sitter queries",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 3,
+        "system_folders": "[\"queries\"]",
+        "system_title": "Queries"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "refs",
+      "subject_path": "decisions/m2-go-07-facts-choices.md",
+      "attributed_to": "decisions/m2-go-07-facts-choices.md",
+      "score": 65,
+      "margin": 1,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m2-go-07-facts-choices",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 4,
+        "system_folders": "[\"refs\"]",
+        "system_title": "Refs"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "run",
+      "subject_path": "decisions/fp-01-hook-registered-repos-only.md",
+      "attributed_to": "decisions/fp-01-hook-registered-repos-only.md",
+      "score": 65,
+      "margin": 5,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "fp-01: plumb-hook records events only for repositories Plumb was told about",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 23,
+        "system_folders": "[\"run\"]",
+        "system_title": "Run"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "scripts-2",
+      "subject_path": "tools/agents/README.md",
+      "attributed_to": "tools/agents/README.md",
+      "score": 75,
+      "margin": 5,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "readme",
+        "document_path_names_system": false,
+        "document_title": "tools/agents: forwarders",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 34,
+        "system_folders": "[\"scripts\"]",
+        "system_title": "Scripts"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "testdata",
+      "subject_path": "decisions/m3a-04-github-slugger.md",
+      "attributed_to": "decisions/m3a-04-github-slugger.md",
+      "score": 64,
+      "margin": 64,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m3a-04: GitHub slugger semantics and the fixture corpus",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 3,
+        "system_folders": "[\"testdata\"]",
+        "system_title": "Testdata"
+      }
+    },
+    {
+      "kind": "system_source_of_truth",
+      "subject": "tools-entropy-sources-entropycore",
+      "subject_path": "decisions/m1-01-minhash-mixers.md",
+      "attributed_to": "decisions/m1-01-minhash-mixers.md",
+      "score": 70,
+      "margin": 2,
+      "inputs": {
+        "authority_label": "current",
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m1-01-minhash-mixers",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 8,
+        "system_folders": "[\"tools/entropy/Sources/EntropyCore\"]",
+        "system_title": "EntropyCore"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "api",
+      "subject_path": "design/ideas.more.md",
+      "attributed_to": "I think there's another level we haven't explored yet.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "api_reference",
+        "document_path_names_system": false,
+        "document_title": "1. The ideas we've forgotten",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 5,
+        "paragraph": "I think there's another level we haven't explored yet. We've been thinking about how to manage documentation, but what if we treated the repository as a living, queryable record of everything that has happened during software development?",
+        "system_folders": "[\"api\"]",
+        "system_title": "Api"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "backend",
+      "subject_path": "design/architecture-seams.md",
+      "attributed_to": "Written 2026-11-24 for the PO, alongside AM1 (design/amendments/AM1-go-core.md).",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "architecture",
+        "document_path_names_system": false,
+        "document_title": "Architecture seams: 58 things we must not lock ourselves out of",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 521,
+        "paragraph": "Written 2026-11-24 for the PO, alongside AM1 (design/amendments/AM1-go-core.md). Each idea is a seam: a boundary we draw now, cheaply, so a later change (Windows, hosted, Postgres, a search service, Android, billing) is an implementation swap rather than a rewrite. \"Seam\" never means building the later thing now.",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "bindings",
+      "subject_path": "decisions/verify/V55.md",
+      "attributed_to": "Result: yes for all 6 families.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "V55",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 1,
+        "paragraph": "Result: yes for all 6 families. Every grammar has a Go binding package for the official github.com/tree-sitter/go-tree-sitter v0.25.0 runtime and ships a queries/tags.scm; all are MIT. One gap: Swift's module cannot be used as a dependency, so Swift's generated C sources are vendored (the fallback, for that family only).",
+        "system_folders": "[\"bindings\"]",
+        "system_title": "Bindings"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "clients-apple-packages-plumbshell-tests-plumbshelltests",
+      "subject_path": "decisions/lead-22-test-wait-sweep.md",
+      "attributed_to": "Rule (lessons.md 9, 10): a wait on a condition uses a 30 s ContinuousClock deadline and returns the moment the condition holds.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "lead-22: sweep of short test waits (PlumbShell, PlumbKit, PlumbClient)",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 24,
+        "paragraph": "Rule (lessons.md 9, 10): a wait on a condition uses a 30 s ContinuousClock deadline and returns the moment the condition holds. Only the waits changed; no assertion, test or timing budget was touched. Paths are under clients/apple/packages/.",
+        "system_folders": "[\"clients/apple/packages/PlumbShell/Tests/PlumbShellTests\"]",
+        "system_title": "PlumbShellTests"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "demo",
+      "subject_path": "decisions/verify/V13.md",
+      "attributed_to": "Verified by m6b-13 on macOS 26.5.1 (sw_vers), swift test --build-system swiftbuild, PlumbRenderTests MermaidRendererTests.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "V13: WKWebView createPDF cropped by WKPDFConfiguration.rect (macOS 26), Mermaid",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 11,
+        "paragraph": "Verified by m6b-13 on macOS 26.5.1 (sw_vers), swift test --build-system swiftbuild, PlumbRenderTests MermaidRendererTests.",
+        "system_folders": "[\"demo\"]",
+        "system_title": "Demo"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "fixtures-demo",
+      "subject_path": "decisions/m7a2-06-today-ui-tests.md",
+      "attributed_to": "XCUITest runs in its own bundle, which does not link PlumbShell and cannot change project.yml (hot file).",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m7a2-06: how the Today UI tests find things",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 11,
+        "paragraph": "XCUITest runs in its own bundle, which does not link PlumbShell and cannot change project.yml (hot file). The PlumbShell views are outside this task's scope, so no new accessibility identifiers could be added; the tests use the identifiers that exist (today.card, today.card.action.\u003ckind\u003e, today.doneLine, today.quietStart, today.empty) and the English labels.",
+        "system_folders": "[\"fixtures-demo\"]",
+        "system_title": "Fixtures demo"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "indexer",
+      "subject_path": "decisions/b2-19-follow-provisional-doc.md",
+      "attributed_to": "A cold index writes provisional p_ documents first (lead-86) and the documents pass later replaces them in place with real d_ documents (same path).",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "b2-19: a reader follows a provisional document through the first scan's swap",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 5,
+        "paragraph": "A cold index writes provisional p_ documents first (lead-86) and the documents pass later replaces them in place with real d_ documents (same path). The swap deletes the p_ documents. A reader that opened a p_ document kept that uid and got not_found once the swap finished (found by b2-16).",
+        "system_folders": "[\"indexer\"]",
+        "system_title": "Indexer"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "ledger-seed",
+      "subject_path": "decisions/m1-06-rule-choices.md",
+      "attributed_to": "Context: §15.4 names the findings but not every basis or anchor.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m1-06-rule-choices",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 2,
+        "paragraph": "Context: §15.4 names the findings but not every basis or anchor. Decision: certainty_escalation medium/inferred on CAPTURE_SUMMARY.md \"Our helm is S12X (uxdbwabr).\" citing inventory line 49; claim_value_conflict medium/observed on both docs (one finding per doc, conflicts_with names the other); claim_lost_evidence high/observed on the verified doc; refusal.premise medium/inferred anchored on the weakest link (summary \"Our binnacle is S12X, so ...\"); refuted_restated medium/inferred on the summary (match pattern_key) and on HELM_FLASH_PLAN.md (\"Our binnacle = S12X\", match subject_object), both",
+        "system_folders": "[\"ledger-seed\"]",
+        "system_title": "Ledger seed"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "notes",
+      "subject_path": "decisions/qa-05-accent.md",
+      "attributed_to": "Status: done by convention (HIG), PO may overrule.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "qa-05: the accent colour follows the user's system accent (DS-05, ENG-08, X-03)",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 7,
+        "paragraph": "Status: done by convention (HIG), PO may overrule.",
+        "system_folders": "[\"notes\"]",
+        "system_title": "Notes"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "queries",
+      "subject_path": "backend/internal/source/treesitter/queries/README.md",
+      "attributed_to": "One tags.scm per grammar directory, embedded into the binary with go:embed.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "readme",
+        "document_path_names_system": true,
+        "document_title": "Tree-sitter queries",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 3,
+        "paragraph": "One tags.scm per grammar directory, embedded into the binary with go:embed. Each file is derived from the grammar's own queries/tags.scm (MIT licence; the notices are the LICENSE-\u003cgrammar\u003e files here) and rewritten to the capture convention below, because the upstream files differ per grammar and do not tell structs from classes, members from functions, or constants from variables. TypeScript and TSX share typescript/.",
+        "system_folders": "[\"queries\"]",
+        "system_title": "Queries"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "reports",
+      "subject_path": "decisions/m89-02-fm-worker.md",
+      "attributed_to": "Spec: APP_DESIGN §11.2-11.4, §11.13; AM1 §5.7.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m89-02: the on-device Foundation Models worker (decisions)",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 5,
+        "paragraph": "Spec: APP_DESIGN §11.2-11.4, §11.13; AM1 §5.7. Code: clients/apple/packages/PlumbKit/Sources/PlumbIntelligence, wired in clients/apple/mac/Sources/App/OnDeviceAI.swift.",
+        "system_folders": "[\"reports\"]",
+        "system_title": "Reports"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "run",
+      "subject_path": "decisions/fp-01-hook-registered-repos-only.md",
+      "attributed_to": "The user-wide Claude Code hook runs in every project on the Mac.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "fp-01: plumb-hook records events only for repositories Plumb was told about",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 23,
+        "paragraph": "The user-wide Claude Code hook runs in every project on the Mac. Before fp-01 it spooled every event it was given, so the spool held file paths from projects the person never added to Plumb (audit-dogfood.md 1.1). This is a privacy bug, and these are the choices made to fix it.",
+        "system_folders": "[\"run\"]",
+        "system_title": "Run"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "scripts-2",
+      "subject_path": "tools/agents/README.md",
+      "attributed_to": "This repository uses the global swairm kit (swairm --help; it lives in ~/.claude/skills/swairm).",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "readme",
+        "document_path_names_system": false,
+        "document_title": "tools/agents: forwarders",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 34,
+        "paragraph": "This repository uses the global swairm kit (swairm --help; it lives in ~/.claude/skills/swairm). Each kit tool here is a three-line forwarder to swairm \u003ctool\u003e, kept so old scripts, Makefiles and running agents keep working. New instructions should call swairm \u003ctool\u003e directly. Any other file here belongs to this repository.",
+        "system_folders": "[\"scripts\"]",
+        "system_title": "Scripts"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "testdata",
+      "subject_path": "decisions/m3a-04-github-slugger.md",
+      "attributed_to": "APP_DESIGN §10.3 asks for a GitHub-compatible slugger tested against a GitHub-rendered corpus; AM1 §4.2 says we write it ourselves.",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m3a-04: GitHub slugger semantics and the fixture corpus",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 3,
+        "paragraph": "APP_DESIGN §10.3 asks for a GitHub-compatible slugger tested against a GitHub-rendered corpus; AM1 §4.2 says we write it ourselves.",
+        "system_folders": "[\"testdata\"]",
+        "system_title": "Testdata"
+      }
+    },
+    {
+      "kind": "system_summary",
+      "subject": "tools-entropy-sources-entropycore",
+      "subject_path": "decisions/m1-01-minhash-mixers.md",
+      "attributed_to": "Context: Ledger anchors need normalized_sha256 and a 16 × UInt32 MinHash prefix (§9.4 doc_anchors).",
+      "inputs": {
+        "authority_label": "current",
+        "describes_the_document_not_the_system": false,
+        "document_kind": "decision",
+        "document_path_names_system": false,
+        "document_title": "m1-01-minhash-mixers",
+        "document_under_system_folder": false,
+        "how_picked": "most authoritative trusted document",
+        "lifecycle": "active",
+        "members_considered": 8,
+        "paragraph": "Context: Ledger anchors need normalized_sha256 and a 16 × UInt32 MinHash prefix (§9.4 doc_anchors). §10.8 says \"body minus frontmatter, whitespace collapsed\" and \"MinHash 128, seeded 64-bit mixers over 5-word shingles, lowercased, punctuation stripped\" but does not name the mixers. Decision: Normalised text = body minus a leading --- YAML block, whitespace runs collapsed to one space, trimmed; sha256 hex. Shingles = 5-word windows over lowercased text with non-alphanumerics as separators (fewer than 5 words: one shingle). Base hash FNV-1a 64 of the shingle; mixer i = SplitMix64.mix(base XOR ke",
+        "system_folders": "[\"tools/entropy/Sources/EntropyCore\"]",
+        "system_title": "EntropyCore"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "backend",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "agent_instructions",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "decisions/lead-17-reconnect-subscribe-hang.md",
+      "subject_path": "decisions/lead-17-reconnect-subscribe-hang.md",
+      "attributed_to": "clients-apple-packages-plumbclient-tests-plumbclienttests",
+      "score": 0.4705882352941177,
+      "margin": 0.11764705882352944,
+      "inputs": {
+        "doc_kind": "decision",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"clients/apple/packages/PlumbClient/Tests/PlumbClientTests\"]",
+        "system_title": "PlumbClientTests",
+        "systems_claiming_it": 2,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "decisions/m3a-02-range-strategy.md",
+      "subject_path": "decisions/m3a-02-range-strategy.md",
+      "attributed_to": "markdown",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "decision",
+        "document_under_system_folder": false,
+        "reason": "heading",
+        "system_folders": "[\"markdown\"]",
+        "system_title": "Markdown",
+        "systems_claiming_it": 1,
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "decisions/m4-28-findings-diff.md",
+      "subject_path": "decisions/m4-28-findings-diff.md",
+      "attributed_to": "backend",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "decision",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "decisions/m89-01-ai-queue.md",
+      "subject_path": "decisions/m89-01-ai-queue.md",
+      "attributed_to": "backend",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path x4",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "decisions/ui-03-document-groups.md",
+      "subject_path": "decisions/ui-03-document-groups.md",
+      "attributed_to": "engines",
+      "score": 0.2727272727272727,
+      "margin": -0.4545454545454546,
+      "inputs": {
+        "doc_kind": "decision",
+        "document_under_system_folder": false,
+        "reason": "heading",
+        "system_folders": "[\"engines\"]",
+        "system_title": "Engines",
+        "systems_claiming_it": 2,
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "design/repo-layout.md",
+      "subject_path": "design/repo-layout.md",
+      "attributed_to": "apps",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "other",
+        "document_under_system_folder": false,
+        "reason": "path x3",
+        "system_folders": "[\"Apps\"]",
+        "system_title": "Apps",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/b2-30.md",
+      "subject_path": "handoffs/b2-30.md",
+      "attributed_to": "service",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"service\"]",
+        "system_title": "Service",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/gf-09.md",
+      "subject_path": "handoffs/gf-09.md",
+      "attributed_to": "backend",
+      "score": 0.6666666666666666,
+      "margin": 0.3333333333333333,
+      "inputs": {
+        "doc_kind": "other",
+        "document_under_system_folder": false,
+        "reason": "path x2",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend",
+        "systems_claiming_it": 2,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/m0b-05.md",
+      "subject_path": "handoffs/m0b-05.md",
+      "attributed_to": "core",
+      "score": 0.33333333333333337,
+      "margin": 0,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path x3",
+        "system_folders": "[\"core\"]",
+        "system_title": "Core",
+        "systems_claiming_it": 2,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/m3a-13.md",
+      "subject_path": "handoffs/m3a-13.md",
+      "attributed_to": "backend",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path x2",
+        "system_folders": "[\"backend\"]",
+        "system_title": "plumb.app/backend",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/m4-27.md",
+      "subject_path": "handoffs/m4-27.md",
+      "attributed_to": "b",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"B\"]",
+        "system_title": "B",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/m5-35.md",
+      "subject_path": "handoffs/m5-35.md",
+      "attributed_to": "reports",
+      "score": 0.4,
+      "margin": -0.20000000000000007,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path x2",
+        "system_folders": "[\"reports\"]",
+        "system_title": "Reports",
+        "systems_claiming_it": 2,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/m89-11.md",
+      "subject_path": "handoffs/m89-11.md",
+      "attributed_to": "clients-apple-packages-plumbshell-sources-plumbshell",
+      "score": 0.7500000000000001,
+      "margin": 0.5000000000000001,
+      "inputs": {
+        "doc_kind": "other",
+        "document_under_system_folder": false,
+        "reason": "path x3",
+        "system_folders": "[\"clients/apple/packages/PlumbShell/Sources/PlumbShell\"]",
+        "system_title": "PlumbShell",
+        "systems_claiming_it": 2,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_system",
+      "subject": "handoffs/pp-16.md",
+      "subject_path": "handoffs/pp-16.md",
+      "attributed_to": "clients-apple-packages-plumbshell-tests-plumbshelltests",
+      "score": 1,
+      "margin": 1,
+      "inputs": {
+        "doc_kind": "generated_reference",
+        "document_under_system_folder": false,
+        "reason": "path",
+        "system_folders": "[\"clients/apple/packages/PlumbShell/Tests/PlumbShellTests\"]",
+        "system_title": "PlumbShellTests",
+        "systems_claiming_it": 1,
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "agent_instructions",
+      "score": 0.8333333333333334,
+      "inputs": {
+        "basis": "path",
+        "opening": "Every 10 minutes the watcher asks for a safety check that catches file changes it missed. It used to re-run the whole index (documents, links, findings, publish), so the app showed \"indexing\" and \"Fin",
+        "stance": "current",
+        "title": "READ FIRST: the 10-minute check ends quietly when nothing changed",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/fp-40a-indexing-limits.md",
+      "subject_path": "decisions/fp-40a-indexing-limits.md",
+      "attributed_to": "decision",
+      "score": 0.75,
+      "inputs": {
+        "basis": "path",
+        "opening": "Context: design/plans/indexing-limits.md section 6 asked the PO five questions. The PO has not answered them (decisions/0004-finish-plan-po-answers-2026-11-28.md, audit items D3, B20, E4/Q5), so the p",
+        "stance": "current",
+        "title": "fp-40a: the five indexing-limits questions, answered (2026-11-28)",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/m1-03-fixture-positions.md",
+      "subject_path": "decisions/m1-03-fixture-positions.md",
+      "attributed_to": "decision",
+      "score": 0.75,
+      "inputs": {
+        "basis": "path",
+        "opening": "Context: \"untouched 40 days\", \"last touched 7 months before HEAD\" and \"created 20 days ago\" depend on the final dates. Decision: These use .daysBeforeHead(n), which picks the last slot at least n days",
+        "stance": "current",
+        "title": "m1-03-fixture-positions",
+        "title_source": "filename"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/m3a-19-config-keys.md",
+      "subject_path": "decisions/m3a-19-config-keys.md",
+      "attributed_to": "generated_reference",
+      "score": 1,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Context: APP_DESIGN §10.4 gives the config adapter *.yaml|*.yml|*.json|*.toml|.env.example and key paths to 3 levels as config_key symbols.",
+        "stance": "current",
+        "title": "m3a-19: config adapter reads keys, never .env, withholds secret-looking values",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/m5-07-claims-adapter.md",
+      "subject_path": "decisions/m5-07-claims-adapter.md",
+      "attributed_to": "decision",
+      "score": 0.8571428571428571,
+      "inputs": {
+        "basis": "path",
+        "opening": "M3b does not persist claim candidates or label occurrences. The markdown adapter's Output carries Claims but drops markdown/claims' Labels and the InSpeculationSection flag. Adoption of epistemic labe",
+        "stance": "current",
+        "title": "m5-07: the claims adapter (eng_claims.go)",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/m7a-01-layout-contract.md",
+      "subject_path": "decisions/m7a-01-layout-contract.md",
+      "attributed_to": "generated_reference",
+      "score": 1,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Context. M7a runs up to three builders in parallel on one new Swift package and a thin Mac host. Every scope glob in design/plans/M7a.json depends on where files live, and the shared files (Makefile, ",
+        "stance": "current",
+        "title": "m7a-01: PlumbShell layout contract",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "decisions/pp-07-plain-names.md",
+      "subject_path": "decisions/pp-07-plain-names.md",
+      "attributed_to": "decision",
+      "score": 0.75,
+      "inputs": {
+        "basis": "path",
+        "opening": "Status: built, compiles; tests owed (see handoffs/pp-07.md). Source: design/product-pages.md section 3 and build row 15, design/ideas.user-profiles.md (\"Wording follows the profile\").",
+        "stance": "current",
+        "title": "pp-07: plain names live (2026-11-27)",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "design/copy/finding-cards.md",
+      "subject_path": "design/copy/finding-cards.md",
+      "attributed_to": "other",
+      "score": 0,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Every finding card, Today row, menu item and tooltip that a finding rule produces follows this page. It applies to every rule, including rules added later (M5 and after): a rule is not done until its ",
+        "stance": "current",
+        "title": "Finding card copy standard",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/b2-02.md",
+      "subject_path": "handoffs/b2-02.md",
+      "attributed_to": "generated_reference",
+      "score": 1,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Next step: lead merges into batch2/integration Status: ready",
+        "stance": "current",
+        "title": "b2-02: scope-merged-rows",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/fp-68.md",
+      "subject_path": "handoffs/fp-68.md",
+      "attributed_to": "other",
+      "score": 0,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Next step: submit Status: in progress",
+        "stance": "current",
+        "title": "fp-68: Receipt card: Copy Summary after Acknowledge undoes the acknowledged state",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/lead-72.md",
+      "subject_path": "handoffs/lead-72.md",
+      "attributed_to": "other",
+      "score": 0,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Status: ready Next step: none",
+        "stance": "current",
+        "title": "lead-72: verify-sheet-layout",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/m3a-08.md",
+      "subject_path": "handoffs/m3a-08.md",
+      "attributed_to": "generated_reference",
+      "score": 1,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Next step: run task-land from the main checkout with LAND_GATE='make test-backend \u0026\u0026 make lint-backend' Status: ready",
+        "stance": "current",
+        "title": "m3a-08: links-mentions",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/m5-07.md",
+      "subject_path": "handoffs/m5-07.md",
+      "attributed_to": "generated_reference",
+      "score": 1,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Next step: merge into m5/integration Status: ready",
+        "stance": "current",
+        "title": "m5-07: engine-claims",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/m7a-02.md",
+      "subject_path": "handoffs/m7a-02.md",
+      "attributed_to": "other",
+      "score": 0,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Status: ready",
+        "stance": "current",
+        "title": "m7a-02: Demo data: week of notifications export",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_kind",
+      "subject": "handoffs/pp-11.md",
+      "subject_path": "handoffs/pp-11.md",
+      "attributed_to": "other",
+      "score": 0,
+      "inputs": {
+        "basis": "structure",
+        "opening": "Next step: lead merges into batch2/integration Status: ready",
+        "stance": "current",
+        "title": "pp-11: today-reach",
+        "title_source": "h1"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "file **",
+      "score": 1,
+      "inputs": {
+        "evidence": "**",
+        "evidence_kind": "location",
+        "line": 1,
+        "relation": "INSTRUCTS",
+        "rule": "instructions.stack@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "decisions/lead-22-test-wait-sweep.md",
+      "subject_path": "decisions/lead-22-test-wait-sweep.md",
+      "attributed_to": "file clients/apple/packages/PlumbKit/Tests/PlumbRenderTests/Reader/Session/ReaderSessionPagingTests.swift",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "Reader/Session/ReaderSessionPagingTests.swift",
+        "evidence_kind": "path_mention",
+        "line": 20,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "decisions/m5-27-capsules.md",
+      "subject_path": "decisions/m5-27-capsules.md",
+      "attributed_to": "file engines/capsule",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "engines/capsule",
+        "evidence_kind": "path_mention",
+        "line": 3,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "decisions/mp-06-repos-scopes.md",
+      "subject_path": "decisions/mp-06-repos-scopes.md",
+      "attributed_to": "symbol protocol/plumb.v1/schemas/EventKind.json::x-enum-descriptions.repo.removed.v1",
+      "score": 1,
+      "inputs": {
+        "evidence": "repo.removed.v1",
+        "evidence_kind": "symbol_match",
+        "line": 32,
+        "relation": "MENTIONS",
+        "rule": "links@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "design/APP_DESIGN.md",
+      "subject_path": "design/APP_DESIGN.md",
+      "attributed_to": "symbol protocol/plumb.v1/schemas/ListItemTask.json::x-enum-descriptions.open",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "NSWorkspace.open",
+        "evidence_kind": "symbol_match",
+        "line": 1563,
+        "relation": "MENTIONS",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "design/plans/finish-audit-2026-11-28/audit-apps.md",
+      "subject_path": "design/plans/finish-audit-2026-11-28/audit-apps.md",
+      "attributed_to": "file site/src/lib/auth.ts",
+      "score": 1,
+      "inputs": {
+        "evidence": "site/src/lib/auth.ts:19",
+        "evidence_kind": "path_mention",
+        "line": 355,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "design/plans/greenfield-plumb-readiness.md",
+      "subject_path": "design/plans/greenfield-plumb-readiness.md",
+      "attributed_to": "file backend/internal/git/history/trailers.go",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "git/history/trailers.go:8",
+        "evidence_kind": "path_mention",
+        "line": 124,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/ai-scheduler-2026-11-28.md",
+      "subject_path": "handoffs/ai-scheduler-2026-11-28.md",
+      "attributed_to": "symbol protocol/plumb.v1/schemas/AnnotationsStatusResult.json::properties.waiting",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "IntelligenceWords.waiting",
+        "evidence_kind": "symbol_match",
+        "line": 16,
+        "relation": "MENTIONS",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/dg-01.md",
+      "subject_path": "handoffs/dg-01.md",
+      "attributed_to": "file backend/internal/engines/attention/reach.go",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "engines/attention/reach.go",
+        "evidence_kind": "path_mention",
+        "line": 6,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/lead-46.md",
+      "subject_path": "handoffs/lead-46.md",
+      "attributed_to": "file .mcp.json",
+      "score": 1,
+      "inputs": {
+        "evidence": ".mcp.json",
+        "evidence_kind": "path_mention",
+        "line": 17,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/m2-go-09.md",
+      "subject_path": "handoffs/m2-go-09.md",
+      "attributed_to": "file clients/apple/packages/PlumbClient/Sources/PlumbClient/Client/PlumbClient.swift",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "PlumbClient.swift",
+        "evidence_kind": "path_mention",
+        "line": 30,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/m5-18t.md",
+      "subject_path": "handoffs/m5-18t.md",
+      "attributed_to": "file backend/internal/engines/ideas/ideas_more_test.go",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "engines/ideas/ideas_more_test.go",
+        "evidence_kind": "path_mention",
+        "line": 6,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/m7a-16.md",
+      "subject_path": "handoffs/m7a-16.md",
+      "attributed_to": "file clients/apple/packages/PlumbShell/Sources/PlumbShell/Notifications/NotificationPresentation.swift",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "NotificationPresentation.swift:8",
+        "evidence_kind": "path_mention",
+        "line": 13,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/nav-01.md",
+      "subject_path": "handoffs/nav-01.md",
+      "attributed_to": "file clients/apple/packages/PlumbShell/Sources/PlumbShell/Navigation/DrillDemo.swift",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "DrillDemo.swift",
+        "evidence_kind": "path_mention",
+        "line": 20,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_to_code",
+      "subject": "handoffs/search-fix-2026-11-28.md",
+      "subject_path": "handoffs/search-fix-2026-11-28.md",
+      "attributed_to": "file backend/internal/daemon/ai_feed_test.go",
+      "score": 0.5,
+      "inputs": {
+        "evidence": "ai_feed_test.go",
+        "evidence_kind": "path_mention",
+        "line": 34,
+        "relation": "REFERENCES",
+        "rule": "links@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "backend/internal/indexer/pipeline/quiet.go",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "backend/internal/indexer/pipeline/quiet.go",
+      "inputs": {
+        "line": 12,
+        "link_kind": "path_mention",
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": ".build/perf-warnings.jsonl",
+      "subject_path": "decisions/lead-33-timing-checks-warn-only.md",
+      "attributed_to": ".build/perf-warnings.jsonl",
+      "inputs": {
+        "line": 9,
+        "link_kind": "path_mention",
+        "status": "missing_file"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "scores.go",
+      "subject_path": "decisions/m4-02-store-contracts.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 5,
+        "link_kind": "path_mention",
+        "other_candidates": "[\"backend/internal/indexer/derive/derivetest/scores.go\",\"backend/internal/store/records/index/scores.go\",\"backend/internal/store/scores.go\",\"backend/internal/store/storetest/scores.go\"]",
+        "status": "ambiguous"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "actor.LocalOwner()",
+      "subject_path": "decisions/mp-04-live-watcher.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 28,
+        "link_kind": "symbol_mention",
+        "status": "external_unchecked"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "xmark.circle",
+      "subject_path": "design/APP_DESIGN.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 1931,
+        "link_kind": "symbol_mention",
+        "status": "external_unchecked"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "APP_DESIGN.md",
+      "subject_path": "design/amendments/AM1-go-core.md",
+      "attributed_to": "design/APP_DESIGN.md",
+      "inputs": {
+        "line": 4,
+        "link_kind": "path_mention",
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "plumbd.log",
+      "subject_path": "design/plans/finish-audit-2026-11-28/audit-handoffs.md",
+      "attributed_to": "plumbd.log",
+      "inputs": {
+        "line": 60,
+        "link_kind": "path_mention",
+        "status": "missing_file"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "documents.verify",
+      "subject_path": "design/verify-mode.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 291,
+        "link_kind": "symbol_mention",
+        "status": "external_unchecked"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "make test",
+      "subject_path": "docs/ARCHITECTURE.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 28,
+        "link_kind": "command_mention",
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "0000-template.md",
+      "subject_path": "handoffs/fp-20.md",
+      "attributed_to": "0000-template.md",
+      "inputs": {
+        "line": 15,
+        "link_kind": "path_mention",
+        "status": "missing_file"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "make bench-index-dry",
+      "subject_path": "handoffs/lead-handover-2026-11-27b.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 55,
+        "link_kind": "command_mention",
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "Tree.Files(t)",
+      "subject_path": "handoffs/m3a-01.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 9,
+        "link_kind": "symbol_mention",
+        "status": "external_unchecked"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "indexer/derive/eng_capsule.go",
+      "subject_path": "handoffs/m5-27.md",
+      "attributed_to": "backend/internal/indexer/derive/eng_capsule.go",
+      "inputs": {
+        "line": 9,
+        "link_kind": "path_mention",
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "Package.swift",
+      "subject_path": "handoffs/m7a2-01.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 40,
+        "link_kind": "path_mention",
+        "other_candidates": "[\"clients/apple/packages/PlumbClient/Package.swift\",\"clients/apple/packages/PlumbKit/Package.swift\",\"clients/apple/packages/PlumbShell/Package.swift\",\"tools/designlint/Package.swift\",\"tools/entropy/Package.swift\"]",
+        "status": "ambiguous"
+      }
+    },
+    {
+      "kind": "mention_to_target",
+      "subject": "Health.xcstrings",
+      "subject_path": "handoffs/pp-10.md",
+      "attributed_to": "",
+      "inputs": {
+        "line": 37,
+        "link_kind": "symbol_mention",
+        "status": "external_unchecked"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "Removing a repository keeps its judgments; re-adding the same folder brings them back",
+      "subject_path": "decisions/0001-removing-a-repository-keeps-its-judgments-re-addin.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_4sfo2mvibyduy5dunslr",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "Remove keeps a tombstone of the repositories row; Registry.Add reuses the old repo_id when locator or root_path matches. Judgments are never deleted by Remove (an-05)."
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "General settings that need no daemon",
+      "subject_path": "decisions/b2-23-settings-general.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_iin4rsiary57yy7vmfas",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. **Reader style and text size are two user defaults** (`reader.style`, `reader.textSize`, `ReaderPreferences` in PlumbShell).\n   Every reader window starts from them (`ReaderAppModel.makeSession` passes `ReaderPreferences.context()`), and"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "incremental overlay derive (absorbs lead-84)",
+      "subject_path": "decisions/fp-40b-incremental-overlay-derive.md",
+      "attributed_to": "backend",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_di6noxmmzkgqvez4rt3c",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "An overlay (a worktree or branch snapshot whose base is the default) that is not derived incrementally from its own\nlast state (a cold run, a background derive, a full re-derive) **starts from its base's L1 rows** and derives in\nDirty mode "
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "Targets and package links deferred to their milestone",
+      "subject_path": "decisions/m0-deferred-targets.md",
+      "attributed_to": "clients",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_teo4x27rghfatvpvygw3",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "M0 generates Plumb, plumb-cli, plumb-hook, PlumbTests, PlumbMacUITests, PlumbCompanion, PlumbCompanionTests, PlumbCompanionUITests. PlumbWidget arrives in M13 (widgets are ship-if-green) and plumb-eval in M9 (the harness). DesignLint is a S"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "layout moves, kept choices",
+      "subject_path": "decisions/m0c-01-layout-moves.md",
+      "attributed_to": "apps",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_lhcf57cbyuszs45jtln4",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. `make test` keeps `cross-backend` (`test: test-backend cross-backend test-entropy test-apple-pkg test-mac test-ios`).\n   The spec's composition omits it, but the current `make test` runs `cross-core`, and dropping it would remove a gate."
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "TreeLister drops -l in partial clones",
+      "subject_path": "decisions/m2-06-ls-tree-size-in-partial-clones.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_6ukmpwja6kmptyuwvktz",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "`TreeLister(runner:isPartialClone:)` adds `-l` only when `isPartialClone` is false. In partial clones entries have `size = nil`; callers wanting a size for a present blob ask `ObjectReader.info` (presence-gated)."
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "git ingest design choices",
+      "subject_path": "decisions/m2-go-19-git-ingest.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_g3yflnberq23ml2mrarx",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- `gitingest.New(repoID, source, writer, Deps)` returns an `*Ingester` with `Ingest`, `SnapshotAtCommit`, `RecordCheckpoint`, `UpdateRootPath` and `Counters` (HistoryWalks, CommitsWritten). Methods are serialised by a mutex.\n- Old tips come"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "content store layout (contents, sections, bands, links, symbols, facts)",
+      "subject_path": "decisions/m3b-03-content-store.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_cavobyvrhesnfzncj3g4",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Interfaces:** `store.ContentWriter/ContentTx/ContentReader` in store/content.go use store and core types only.\n  SQLite implementation: `records/index.Contents` (`NewContents(db, repoID)`), on the per-repo index lane (S31).\n- **MinHash "
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "derivetest harness",
+      "subject_path": "decisions/m4-05-harness.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_n2yirrcgofqcdoz7mwxx",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Real M3b stores, fake M4 stores.** The harness opens a temp data directory with `files.Open`, registers the\n  repository (index row, commits 0 and 1, default snapshot `refs/heads/main` at commit 1) and builds the real M3b\n  readers and "
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "epistemic mapping choices",
+      "subject_path": "decisions/m5-06-epistemic-mapping.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_arwvvmh5pxc62j73wifx",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "an open_question label overrides to assertion speculative and sets Override.OpenQuestion so the claims engine also records an idea. When several adopted labels apply to one claim the weakest wins (never upgrades certainty). Occurrences outs"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "what the demo converter and the demo reader do (and do not do)",
+      "subject_path": "decisions/m6a-04-demo-render.md",
+      "attributed_to": "backend",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_ggutzkv3y6lnnv32za7i",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Demo-only converter** (`backend/internal/demo/reader`: convert.go, inline.go, links.go, highlight.go; never\n  imported outside `internal/demo`). goldmark (+ GFM tables, task lists, strikethrough, footnotes, heading\n  attributes) with a "
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "Source highlighting reads the built render document, never the markdown",
+      "subject_path": "decisions/m6b-19-structure-from-tree.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_hkgclogu6xrxcxo474x7",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "`SourceStructure` is read from the RenderDocument the reader already built: block kinds and source ranges\n(headings), `meta.frontmatter.range`, the source ranges of runs that carry a link target, and for code blocks the\ncode text plus the t"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "Today card, what it reads and what it leaves out",
+      "subject_path": "decisions/m7a2-03-today-card.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_gvrfgpq7hsl5xuvrzadq",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- `TodayCard(data, extras:, now:, perform:, openEvidence:)` reads `TodayCardData` plus `TodayCardExtras` (actor name,\n  branch, pair document, classification, rationale, optional typed chips). `TodayCardExtras(item:branch:)` fills what the\n"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "how timeline.list and repo.changes read the index",
+      "subject_path": "decisions/mp-10-ops-timeline.md",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_3onq3eh33gbugfcqg3vd",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. **Commits.** Pages walk `IndexReader.Commits` (newest first) and keep commits with `TouchesKnowledge` and at least one mapped document change. Each store read asks for just the entries still missing, so the cursor is a store cursor right"
+      }
+    },
+    {
+      "kind": "decision_to_system",
+      "subject": "plain names, the final pass (2026-11-27)",
+      "subject_path": "decisions/pp-19-plain-names-final.md",
+      "attributed_to": "clients",
+      "inputs": {
+        "basis": "observed",
+        "source_doc_id": "d_3zmrrykftbdfkt5y76eq",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "Removing a repository keeps its judgments; re-adding the same folder brings them back",
+      "subject_path": "decisions/0001-removing-a-repository-keeps-its-judgments-re-addin.md",
+      "attributed_to": "decisions/0001-removing-a-repository-keeps-its-judgments-re-addin.md",
+      "inputs": {
+        "anchor": "removing-a-repository-keeps-its-judgments-re-adding-the-same-folder-brings-them-back",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "Remove keeps a tombstone of the repositories row; Registry.Add reuses the old repo_id when locator or root_path matches. Judgments are never deleted by Remove (an-05)."
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "General settings that need no daemon",
+      "subject_path": "decisions/b2-23-settings-general.md",
+      "attributed_to": "decisions/b2-23-settings-general.md",
+      "inputs": {
+        "anchor": "b2-23-general-settings-that-need-no-daemon",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. **Reader style and text size are two user defaults** (`reader.style`, `reader.textSize`, `ReaderPreferences` in PlumbShell).\n   Every reader window starts from them (`ReaderAppModel.makeSession` passes `ReaderPreferences.context()`), and"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "incremental overlay derive (absorbs lead-84)",
+      "subject_path": "decisions/fp-40b-incremental-overlay-derive.md",
+      "attributed_to": "decisions/fp-40b-incremental-overlay-derive.md",
+      "inputs": {
+        "anchor": "fp-40b-incremental-overlay-derive-absorbs-lead-84",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "An overlay (a worktree or branch snapshot whose base is the default) that is not derived incrementally from its own\nlast state (a cold run, a background derive, a full re-derive) **starts from its base's L1 rows** and derives in\nDirty mode "
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "Targets and package links deferred to their milestone",
+      "subject_path": "decisions/m0-deferred-targets.md",
+      "attributed_to": "decisions/m0-deferred-targets.md",
+      "inputs": {
+        "anchor": "m0-deferred-targets--2026-11-13--m0--targets-and-package-links-deferred-to-their-milestone",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "M0 generates Plumb, plumb-cli, plumb-hook, PlumbTests, PlumbMacUITests, PlumbCompanion, PlumbCompanionTests, PlumbCompanionUITests. PlumbWidget arrives in M13 (widgets are ship-if-green) and plumb-eval in M9 (the harness). DesignLint is a S"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "layout moves, kept choices",
+      "subject_path": "decisions/m0c-01-layout-moves.md",
+      "attributed_to": "decisions/m0c-01-layout-moves.md",
+      "inputs": {
+        "anchor": "m0c-01-layout-moves-kept-choices",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. `make test` keeps `cross-backend` (`test: test-backend cross-backend test-entropy test-apple-pkg test-mac test-ios`).\n   The spec's composition omits it, but the current `make test` runs `cross-core`, and dropping it would remove a gate."
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "TreeLister drops -l in partial clones",
+      "subject_path": "decisions/m2-06-ls-tree-size-in-partial-clones.md",
+      "attributed_to": "decisions/m2-06-ls-tree-size-in-partial-clones.md",
+      "inputs": {
+        "anchor": "m2-06-ls-tree-size-in-partial-clones--2026-11-13--m2--treelister-drops--l-in-partial-clones",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "`TreeLister(runner:isPartialClone:)` adds `-l` only when `isPartialClone` is false. In partial clones entries have `size = nil`; callers wanting a size for a present blob ask `ObjectReader.info` (presence-gated)."
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "git ingest design choices",
+      "subject_path": "decisions/m2-go-19-git-ingest.md",
+      "attributed_to": "decisions/m2-go-19-git-ingest.md",
+      "inputs": {
+        "anchor": "m2-go-19-git-ingest-design-choices",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- `gitingest.New(repoID, source, writer, Deps)` returns an `*Ingester` with `Ingest`, `SnapshotAtCommit`, `RecordCheckpoint`, `UpdateRootPath` and `Counters` (HistoryWalks, CommitsWritten). Methods are serialised by a mutex.\n- Old tips come"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "content store layout (contents, sections, bands, links, symbols, facts)",
+      "subject_path": "decisions/m3b-03-content-store.md",
+      "attributed_to": "decisions/m3b-03-content-store.md",
+      "inputs": {
+        "anchor": "m3b-03-content-store-layout-contents-sections-bands-links-symbols-facts",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Interfaces:** `store.ContentWriter/ContentTx/ContentReader` in store/content.go use store and core types only.\n  SQLite implementation: `records/index.Contents` (`NewContents(db, repoID)`), on the per-repo index lane (S31).\n- **MinHash "
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "derivetest harness",
+      "subject_path": "decisions/m4-05-harness.md",
+      "attributed_to": "decisions/m4-05-harness.md",
+      "inputs": {
+        "anchor": "m4-05-derivetest-harness",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Real M3b stores, fake M4 stores.** The harness opens a temp data directory with `files.Open`, registers the\n  repository (index row, commits 0 and 1, default snapshot `refs/heads/main` at commit 1) and builds the real M3b\n  readers and "
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "epistemic mapping choices",
+      "subject_path": "decisions/m5-06-epistemic-mapping.md",
+      "attributed_to": "decisions/m5-06-epistemic-mapping.md",
+      "inputs": {
+        "anchor": "m5-06-epistemic-mapping-choices",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "an open_question label overrides to assertion speculative and sets Override.OpenQuestion so the claims engine also records an idea. When several adopted labels apply to one claim the weakest wins (never upgrades certainty). Occurrences outs"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "what the demo converter and the demo reader do (and do not do)",
+      "subject_path": "decisions/m6a-04-demo-render.md",
+      "attributed_to": "decisions/m6a-04-demo-render.md",
+      "inputs": {
+        "anchor": "m6a-04-what-the-demo-converter-and-the-demo-reader-do-and-do-not-do",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- **Demo-only converter** (`backend/internal/demo/reader`: convert.go, inline.go, links.go, highlight.go; never\n  imported outside `internal/demo`). goldmark (+ GFM tables, task lists, strikethrough, footnotes, heading\n  attributes) with a "
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "Source highlighting reads the built render document, never the markdown",
+      "subject_path": "decisions/m6b-19-structure-from-tree.md",
+      "attributed_to": "decisions/m6b-19-structure-from-tree.md",
+      "inputs": {
+        "anchor": "m6b-19-source-highlighting-reads-the-built-render-document-never-the-markdown",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "`SourceStructure` is read from the RenderDocument the reader already built: block kinds and source ranges\n(headings), `meta.frontmatter.range`, the source ranges of runs that carry a link target, and for code blocks the\ncode text plus the t"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "Today card, what it reads and what it leaves out",
+      "subject_path": "decisions/m7a2-03-today-card.md",
+      "attributed_to": "decisions/m7a2-03-today-card.md",
+      "inputs": {
+        "anchor": "m7a2-03-today-card-what-it-reads-and-what-it-leaves-out",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "- `TodayCard(data, extras:, now:, perform:, openEvidence:)` reads `TodayCardData` plus `TodayCardExtras` (actor name,\n  branch, pair document, classification, rationale, optional typed chips). `TodayCardExtras(item:branch:)` fills what the\n"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "how timeline.list and repo.changes read the index",
+      "subject_path": "decisions/mp-10-ops-timeline.md",
+      "attributed_to": "decisions/mp-10-ops-timeline.md",
+      "inputs": {
+        "anchor": "mp-10-how-timelinelist-and-repochanges-read-the-index",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": "1. **Commits.** Pages walk `IndexReader.Commits` (newest first) and keep commits with `TouchesKnowledge` and at least one mapped document change. Each store read asks for just the entries still missing, so the cursor is a store cursor right"
+      }
+    },
+    {
+      "kind": "decision_to_doc",
+      "subject": "plain names, the final pass (2026-11-27)",
+      "subject_path": "decisions/pp-19-plain-names-final.md",
+      "attributed_to": "decisions/pp-19-plain-names-final.md",
+      "inputs": {
+        "anchor": "pp-19-plain-names-the-final-pass-2026-11-27",
+        "basis": "observed",
+        "source_kind": "adr",
+        "status": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "a dashboard-first home with tiles of charts, because it creates score anxiety and buries the three items that need you",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "rejected",
+        "text": "Rejected: a dashboard-first home with tiles of charts, because it creates score anxiety and buries the three items that need you. The Briefing leads with a sentence and a judgment queue."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Agents",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "deferred",
+        "text": "Agents: search answers from the agent's own worktree. Seam now: index searchable text per content blob, not per snapshot."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Automatic thresholds",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Automatic thresholds: all history up to 20,000 commits, otherwise 12 months clamped to 5k-50k commits? *Recommend yes.* Almost everyone gets complete history and never sees an edge, and only giant repos get a window."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "A bare worktree entry is stored with no head and reads back as non-bare (the schema has no bare column)",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "extractor": "rule:madr-options@1",
+        "status": "proposed",
+        "text": "A bare worktree entry is stored with no head and reads back as non-bare (the schema has no bare column)"
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "RenameSuccessor: the current (open-ended) path of the document that had the path closed by a rename, newest closing com…",
+      "attributed_to": "decisions",
+      "inputs": {
+        "basis": "observed",
+        "extractor": "rule:madr-options@1",
+        "status": "proposed",
+        "text": "RenameSuccessor: the current (open-ended) path of the document that had the path closed by a rename, newest closing commit first; none if some document holds the path now"
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Do customers author packs in data only, or also in a rule language (Cypher, or a small DSL)?",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Do customers author packs in data only, or also in a rule language (Cypher, or a small DSL)?"
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Greenfield first, or also \"re-architect an existing system\" (design lens over a real codebase)?",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Greenfield first, or also \"re-architect an existing system\" (design lens over a real codebase)?"
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "How the asking model identifies itself reliably (the client says it, a hook adds it, or settings name it)",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "How the asking model identifies itself reliably (the client says it, a hook adds it, or settings name it)."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Loading",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "proposed",
+        "text": "Loading: list renders from cached rows; a static caption \"Still reading 3 documents\" while the dirty set drains."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "modal triage dialogs, because judgment must be one keystroke",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "rejected",
+        "text": "Rejected: modal triage dialogs, because judgment must be one keystroke."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Preview pane by default? Recommend on, at a wider panel (≈ 820 wide) only while a row has something to show; ⌘Y for ful…",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Preview pane by default? Recommend on, at a wider panel (≈ 820 wide) only while a row has something to show; ⌘Y for full size. Spotlight and Raycast users expect it; ␣ peek moves to ⌘Y (spec delta)."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "\"Reopen → copy as agent task\" copies a ready-to-paste agent brief",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "proposed",
+        "text": "\"Reopen → copy as agent task\" copies a ready-to-paste agent brief: the idea, the original reasoning, the alternatives, the evidence that changed and the related code. | State | Design | |---|---| | Empty | \"No ideas found yet. Plumb looks f"
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Should Plumb deepen on its own when the Mac is idle and on power? *Recommend no.* Predictable disk and CPU beat silent…",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Should Plumb deepen on its own when the Mac is idle and on power? *Recommend no.* Predictable disk and CPU beat silent growth, and anyone who wants everything picks \"All history\" once. The cheap outline still covers ids and ages fully."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "Timeline edge",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Timeline edge: button or infinite scroll? *Recommend the button row.* Scrolling shouldn't quietly spend minutes of CPU. The row is honest about the edge, and one click continues."
+      }
+    },
+    {
+      "kind": "idea_to_system",
+      "subject": "*(verify)* The Local Network denial signal on iOS 26 for NWBrowser (DTS notes the first update can say ready regardless)",
+      "attributed_to": "design",
+      "inputs": {
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "*(verify)* The Local Network denial signal on iOS 26 for NWBrowser (DTS notes the first update can say ready regardless)."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "a dashboard-first home with tiles of charts, because it creates score anxiety and buries the three items that need you",
+      "subject_path": "design/workshop/01-product-experience.md",
+      "attributed_to": "design/workshop/01-product-experience.md",
+      "inputs": {
+        "anchor": "13-rejected-alternatives-one-line-each",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "rejected",
+        "text": "Rejected: a dashboard-first home with tiles of charts, because it creates score anxiety and buries the three items that need you. The Briefing leads with a sentence and a judgment queue."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Agents",
+      "subject_path": "design/plans/indexing-scale.md",
+      "attributed_to": "design/plans/indexing-scale.md",
+      "inputs": {
+        "anchor": "later-search-across-branches-po-2026-11-27",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "deferred",
+        "text": "Agents: search answers from the agent's own worktree. Seam now: index searchable text per content blob, not per snapshot."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Automatic thresholds",
+      "subject_path": "design/plans/indexing-limits.md",
+      "attributed_to": "design/plans/indexing-limits.md",
+      "inputs": {
+        "anchor": "6-open-questions-for-the-po-answered-2026-11-28",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Automatic thresholds: all history up to 20,000 commits, otherwise 12 months clamped to 5k-50k commits? *Recommend yes.* Almost everyone gets complete history and never sees an edge, and only giant repos get a window."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "A bare worktree entry is stored with no head and reads back as non-bare (the schema has no bare column)",
+      "subject_path": "decisions/m2-go-11-index-units.md",
+      "attributed_to": "decisions/m2-go-11-index-units.md",
+      "inputs": {
+        "anchor": "m2-go-11-how-indexwriterupdate-splits-large-writes-into-units",
+        "basis": "observed",
+        "extractor": "rule:madr-options@1",
+        "status": "proposed",
+        "text": "A bare worktree entry is stored with no head and reads back as non-bare (the schema has no bare column)"
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "RenameSuccessor: the current (open-ended) path of the document that had the path closed by a rename, newest closing com…",
+      "subject_path": "decisions/m3b-05-feed.md",
+      "attributed_to": "decisions/m3b-05-feed.md",
+      "inputs": {
+        "anchor": "m3b-05-change-feed-records-of-the-document-store",
+        "basis": "observed",
+        "extractor": "rule:madr-options@1",
+        "status": "proposed",
+        "text": "RenameSuccessor: the current (open-ended) path of the document that had the path closed by a rename, newest closing commit first; none if some document holds the path now"
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Do customers author packs in data only, or also in a rule language (Cypher, or a small DSL)?",
+      "subject_path": "design/ideas.profiles-packs-graph.md",
+      "attributed_to": "design/ideas.profiles-packs-graph.md",
+      "inputs": {
+        "anchor": "open-questions",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Do customers author packs in data only, or also in a rule language (Cypher, or a small DSL)?"
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Greenfield first, or also \"re-architect an existing system\" (design lens over a real codebase)?",
+      "subject_path": "design/ideas.architect-mode.md",
+      "attributed_to": "design/ideas.architect-mode.md",
+      "inputs": {
+        "anchor": "open-questions",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Greenfield first, or also \"re-architect an existing system\" (design lens over a real codebase)?"
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "How the asking model identifies itself reliably (the client says it, a hook adds it, or settings name it)",
+      "subject_path": "design/ideas.many-ai-accounts.md",
+      "attributed_to": "design/ideas.many-ai-accounts.md",
+      "inputs": {
+        "anchor": "open-questions",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "How the asking model identifies itself reliably (the client says it, a hook adds it, or settings name it)."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Loading",
+      "subject_path": "design/APP_DESIGN.md",
+      "attributed_to": "design/APP_DESIGN.md",
+      "inputs": {
+        "anchor": "457-idea-registry",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "proposed",
+        "text": "Loading: list renders from cached rows; a static caption \"Still reading 3 documents\" while the dirty set drains."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "modal triage dialogs, because judgment must be one keystroke",
+      "subject_path": "design/workshop/01-product-experience.md",
+      "attributed_to": "design/workshop/01-product-experience.md",
+      "inputs": {
+        "anchor": "13-rejected-alternatives-one-line-each",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "rejected",
+        "text": "Rejected: modal triage dialogs, because judgment must be one keystroke."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Preview pane by default? Recommend on, at a wider panel (≈ 820 wide) only while a row has something to show; ⌘Y for ful…",
+      "subject_path": "design/ideas.palette-understanding.md",
+      "attributed_to": "design/ideas.palette-understanding.md",
+      "inputs": {
+        "anchor": "6-open-questions-for-the-po",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Preview pane by default? Recommend on, at a wider panel (≈ 820 wide) only while a row has something to show; ⌘Y for full size. Spotlight and Raycast users expect it; ␣ peek moves to ⌘Y (spec delta)."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "\"Reopen → copy as agent task\" copies a ready-to-paste agent brief",
+      "subject_path": "design/workshop/01-product-experience.md",
+      "attributed_to": "design/workshop/01-product-experience.md",
+      "inputs": {
+        "anchor": "45-idea-registry",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "proposed",
+        "text": "\"Reopen → copy as agent task\" copies a ready-to-paste agent brief: the idea, the original reasoning, the alternatives, the evidence that changed and the related code. | State | Design | |---|---| | Empty | \"No ideas found yet. Plumb looks f"
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Should Plumb deepen on its own when the Mac is idle and on power? *Recommend no.* Predictable disk and CPU beat silent…",
+      "subject_path": "design/plans/indexing-limits.md",
+      "attributed_to": "design/plans/indexing-limits.md",
+      "inputs": {
+        "anchor": "6-open-questions-for-the-po-answered-2026-11-28",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Should Plumb deepen on its own when the Mac is idle and on power? *Recommend no.* Predictable disk and CPU beat silent growth, and anyone who wants everything picks \"All history\" once. The cheap outline still covers ids and ages fully."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "Timeline edge",
+      "subject_path": "design/plans/indexing-limits.md",
+      "attributed_to": "design/plans/indexing-limits.md",
+      "inputs": {
+        "anchor": "6-open-questions-for-the-po-answered-2026-11-28",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "Timeline edge: button or infinite scroll? *Recommend the button row.* Scrolling shouldn't quietly spend minutes of CPU. The row is honest about the edge, and one click continues."
+      }
+    },
+    {
+      "kind": "idea_to_doc",
+      "subject": "*(verify)* The Local Network denial signal on iOS 26 for NWBrowser (DTS notes the first update can say ready regardless)",
+      "subject_path": "design/workshop/04-companion-and-sync.md",
+      "attributed_to": "design/workshop/04-companion-and-sync.md",
+      "inputs": {
+        "anchor": "16-open-questions-and-items-to-verify",
+        "basis": "inferred",
+        "extractor": "rule:alternatives-section@1",
+        "status": "open_question",
+        "text": "*(verify)* The Local Network denial signal on iOS 26 for NWBrowser (DTS notes the first update can say ready regardless)."
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "superseded/superseded",
+      "score": 10,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "agent_instructions",
+        "final_basis": "lifecycle_base",
+        "freshness": "exempt",
+        "lifecycle_base": "superseded",
+        "lifecycle_basis": "supersession: link sentence, by design/APP_DESIGN.md",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/fp-40a-indexing-limits.md",
+      "subject_path": "decisions/fp-40a-indexing-limits.md",
+      "attributed_to": "current/active",
+      "score": 68,
+      "inputs": {
+        "authority_rank": 5,
+        "contested": 0,
+        "doc_kind": "decision",
+        "final_basis": "active",
+        "freshness": "fresh",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/m1-03-fixture-positions.md",
+      "subject_path": "decisions/m1-03-fixture-positions.md",
+      "attributed_to": "current/active",
+      "score": 60,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "decision",
+        "final_basis": "active",
+        "freshness": "unknown",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/m3a-19-config-keys.md",
+      "subject_path": "decisions/m3a-19-config-keys.md",
+      "attributed_to": "current/active",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "generated_reference",
+        "final_basis": "active",
+        "freshness": "exempt",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/m5-07-claims-adapter.md",
+      "subject_path": "decisions/m5-07-claims-adapter.md",
+      "attributed_to": "current/active",
+      "score": 56,
+      "inputs": {
+        "authority_rank": 115,
+        "contested": 0,
+        "doc_kind": "decision",
+        "final_basis": "active",
+        "freshness": "drifting",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/m7a-01-layout-contract.md",
+      "subject_path": "decisions/m7a-01-layout-contract.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "generated_reference",
+        "final_basis": "agent_draft",
+        "freshness": "exempt",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "decisions/pp-07-plain-names.md",
+      "subject_path": "decisions/pp-07-plain-names.md",
+      "attributed_to": "current/active",
+      "score": 64,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "decision",
+        "final_basis": "active",
+        "freshness": "drifting",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "design/copy/finding-cards.md",
+      "subject_path": "design/copy/finding-cards.md",
+      "attributed_to": "current/active",
+      "score": 49,
+      "inputs": {
+        "authority_rank": 130,
+        "contested": 0,
+        "doc_kind": "other",
+        "final_basis": "active",
+        "freshness": "fresh",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/b2-02.md",
+      "subject_path": "handoffs/b2-02.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "generated_reference",
+        "final_basis": "agent_draft",
+        "freshness": "exempt",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/fp-68.md",
+      "subject_path": "handoffs/fp-68.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "other",
+        "final_basis": "agent_draft",
+        "freshness": "unknown",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/lead-72.md",
+      "subject_path": "handoffs/lead-72.md",
+      "attributed_to": "current/active",
+      "score": 49,
+      "inputs": {
+        "authority_rank": 208,
+        "contested": 0,
+        "doc_kind": "other",
+        "final_basis": "active",
+        "freshness": "fresh",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/m3a-08.md",
+      "subject_path": "handoffs/m3a-08.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "generated_reference",
+        "final_basis": "agent_draft",
+        "freshness": "exempt",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/m5-07.md",
+      "subject_path": "handoffs/m5-07.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "contested": 0,
+        "doc_kind": "generated_reference",
+        "final_basis": "agent_draft",
+        "freshness": "exempt",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/m7a-02.md",
+      "subject_path": "handoffs/m7a-02.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "authority_rank": 3,
+        "contested": 0,
+        "doc_kind": "other",
+        "final_basis": "agent_draft",
+        "freshness": "fresh",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_authority",
+      "subject": "handoffs/pp-11.md",
+      "subject_path": "handoffs/pp-11.md",
+      "attributed_to": "current/draft",
+      "score": 49,
+      "inputs": {
+        "authority_rank": 288,
+        "contested": 0,
+        "doc_kind": "other",
+        "final_basis": "agent_draft",
+        "freshness": "fresh",
+        "lifecycle_base": "active",
+        "lifecycle_basis": "default",
+        "stance": "current"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "design/APP_DESIGN.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "| `adrChain` | ADR-0001 superseded by ADR-0004 (header); ADR-0007 rejecting Redis with reasons (\"single-box deploy, no ops budget\") and option list; ADR-0012 accepting Postgres after a CLAUDE.md \"SQLite only\" rule | decisions with statuses; supersession; tripwire suggestion `ioredis`; stale_vs_decis",
+        "evidence_path": "design/APP_DESIGN.md",
+        "relation": "SUPERSEDES",
+        "rule": "lifecycle.supersedes@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "decisions/am1-go-core.md",
+      "subject_path": "decisions/am1-go-core.md",
+      "attributed_to": "backend/internal/adapters/adr/testdata/decisions/am1-go-core.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "same text as backend/internal/adapters/adr/testdata/decisions/am1-go-core.md",
+        "evidence_path": "decisions/am1-go-core.md",
+        "relation": "DUPLICATES",
+        "rule": "dups.exact@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "decisions/nav-07-decisions-drill.md",
+      "subject_path": "decisions/nav-07-decisions-drill.md",
+      "attributed_to": "handoffs/nav-07.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "- \"Replaced by\" picks the other decision in the column rather than a nested drill (decisions/nav-07-decisions-drill.md, 2).",
+        "evidence_path": "handoffs/nav-07.md",
+        "relation": "SUPERSEDES",
+        "rule": "lifecycle.supersedes@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "design/APP_DESIGN.md",
+      "subject_path": "design/APP_DESIGN.md",
+      "attributed_to": "CLAUDE.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "Hover → popover explaining why (\"Source of truth: declared in frontmatter `status: active` + linked from README and CLAUDE.md\" vs \"Source of truth (inferred): most inbound links, newest, supersedes 2\").",
+        "evidence_path": "design/APP_DESIGN.md",
+        "relation": "SUPERSEDES",
+        "rule": "lifecycle.supersedes@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "design/plans/finish-audit-2026-11-28/audit-plans.md",
+      "subject_path": "design/plans/finish-audit-2026-11-28/audit-plans.md",
+      "attributed_to": "handoffs/fp-04a.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "- F9 closed: m2-05/12/13/14/15 stated as superseded by the Go core (m2-go-07, -13, -18, -19, -20) with the evidence from audit-plans.md section 2.",
+        "evidence_path": "handoffs/fp-04a.md",
+        "relation": "SUPERSEDES",
+        "rule": "lifecycle.supersedes@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-15.md",
+      "subject_path": "handoffs/lead-15.md",
+      "attributed_to": "handoffs/lead-12.md",
+      "score": 0.9090909090909091,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-12.md (references 100%, headings 91%)",
+        "evidence_path": "handoffs/lead-15.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-24.md",
+      "subject_path": "handoffs/lead-24.md",
+      "attributed_to": "handoffs/lead-19.md",
+      "score": 0.8703882797784892,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-19.md (references 100%, headings 87%)",
+        "evidence_path": "handoffs/lead-24.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-25.md",
+      "subject_path": "handoffs/lead-25.md",
+      "attributed_to": "handoffs/lead-24.md",
+      "score": 0.7205766921228922,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-24.md (references 100%, headings 72%)",
+        "evidence_path": "handoffs/lead-25.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-34.md",
+      "subject_path": "handoffs/lead-34.md",
+      "attributed_to": "handoffs/lead-24.md",
+      "score": 0.8333333333333335,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-24.md (references 100%, headings 83%)",
+        "evidence_path": "handoffs/lead-34.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-60.md",
+      "subject_path": "handoffs/lead-60.md",
+      "attributed_to": "handoffs/lead-42.md",
+      "score": 0.7500000000000001,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-42.md (references 100%, headings 75%)",
+        "evidence_path": "handoffs/lead-60.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-62.md",
+      "subject_path": "handoffs/lead-62.md",
+      "attributed_to": "handoffs/lead-45.md",
+      "score": 0.7833494518006403,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-45.md (references 100%, headings 78%)",
+        "evidence_path": "handoffs/lead-62.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-64.md",
+      "subject_path": "handoffs/lead-64.md",
+      "attributed_to": "handoffs/lead-45.md",
+      "score": 0.7526178090063818,
+      "inputs": {
+        "evidence": "same topic as handoffs/lead-45.md (references 100%, headings 75%)",
+        "evidence_path": "handoffs/lead-64.md",
+        "relation": "DUPLICATES",
+        "rule": "families.same_topic@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-handover-2026-11-25.md",
+      "subject_path": "handoffs/lead-handover-2026-11-25.md",
+      "attributed_to": "handoffs/lead-handover-2026-11-27.md",
+      "score": 0.8,
+      "inputs": {
+        "evidence": "same file name stem as handoffs/lead-handover-2026-11-27.md",
+        "evidence_path": "handoffs/lead-handover-2026-11-25.md",
+        "relation": "DUPLICATES",
+        "rule": "families.version@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/lead-handover-2026-11-27b.md",
+      "subject_path": "handoffs/lead-handover-2026-11-27b.md",
+      "attributed_to": "handoffs/lead-handover-2026-11-27.md",
+      "score": 1,
+      "inputs": {
+        "evidence": "Supersedes the \"batch 2\" parts of lead-handover-2026-11-27.md. Live queue: ~/plumb-scratch/lead-backlog.md (bottom).",
+        "evidence_path": "handoffs/lead-handover-2026-11-27b.md",
+        "relation": "SUPERSEDES",
+        "rule": "lifecycle.supersedes@1",
+        "tier": "direct"
+      }
+    },
+    {
+      "kind": "doc_supersedes",
+      "subject": "handoffs/sys-map-backend.md",
+      "subject_path": "handoffs/sys-map-backend.md",
+      "attributed_to": "decisions/sys-map-backend.md",
+      "score": 0.8,
+      "inputs": {
+        "evidence": "same file name stem as decisions/sys-map-backend.md",
+        "evidence_path": "handoffs/sys-map-backend.md",
+        "relation": "DUPLICATES",
+        "rule": "families.version@1",
+        "tier": "structural"
+      }
+    },
+    {
+      "kind": "doc_same_as",
+      "subject": "decisions/m0-dependency-versions.md",
+      "subject_path": "decisions/m0-dependency-versions.md",
+      "attributed_to": "decisions/m0b-03-sqlite-driver.md",
+      "inputs": {
+        "authority_gap": 17,
+        "cluster_kind": "subsystem_topic",
+        "cluster_label": "Subsystem topic around decisions/m0b-03-sqlite-driver.md",
+        "role": "member"
+      }
+    },
+    {
+      "kind": "doc_same_as",
+      "subject": "decisions/verify/V59.md",
+      "subject_path": "decisions/verify/V59.md",
+      "attributed_to": "decisions/m0b-03-sqlite-driver.md",
+      "inputs": {
+        "authority_gap": 17,
+        "cluster_kind": "subsystem_topic",
+        "cluster_label": "Subsystem topic around decisions/m0b-03-sqlite-driver.md",
+        "role": "member"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "CLAUDE.md",
+      "subject_path": "CLAUDE.md",
+      "attributed_to": "d3bfc68f78 Periodic 10-minute check ends quietly when nothing changed; design for the AI curator",
+      "inputs": {
+        "age_days": 0,
+        "agent_kind": "claude-code",
+        "author": "David Mann",
+        "committed_at": 1795912897,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/fp-40a-indexing-limits.md",
+      "subject_path": "decisions/fp-40a-indexing-limits.md",
+      "attributed_to": "c1cfa8e0ef fp-40a: Settle the five indexing-limits questions and add history-depth settings and the worktree cap",
+      "inputs": {
+        "age_days": 0.1940162037037037,
+        "author": "David Mann",
+        "committed_at": 1795854037,
+        "freshness": "fresh",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/m1-03-fixture-positions.md",
+      "subject_path": "decisions/m1-03-fixture-positions.md",
+      "attributed_to": "e0efdb3106 m1-03: docs-scenarios",
+      "inputs": {
+        "age_days": 15.223321759259258,
+        "author": "David Mann",
+        "committed_at": 1794555505,
+        "freshness": "unknown",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/m3a-19-config-keys.md",
+      "subject_path": "decisions/m3a-19-config-keys.md",
+      "attributed_to": "60cbca8177 m3a-19: config-openapi-adapters",
+      "inputs": {
+        "age_days": 3.501423611111111,
+        "author": "David Mann",
+        "committed_at": 1795568277,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/m5-07-claims-adapter.md",
+      "subject_path": "decisions/m5-07-claims-adapter.md",
+      "attributed_to": "c52465eb28 m5-07: Claims (L1 claims.checkable@1 + claims.spo@1): claim rows from the ada",
+      "inputs": {
+        "age_days": 1.834699074074074,
+        "agent_kind": "claude-code",
+        "author": "David Mann",
+        "committed_at": 1795712282,
+        "freshness": "drifting",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/m7a-01-layout-contract.md",
+      "subject_path": "decisions/m7a-01-layout-contract.md",
+      "attributed_to": "6f6f51e548 m7a-01: wiring",
+      "inputs": {
+        "age_days": 3.5683796296296295,
+        "author": "David Mann",
+        "committed_at": 1795562492,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "decisions/pp-07-plain-names.md",
+      "subject_path": "decisions/pp-07-plain-names.md",
+      "attributed_to": "ce43dafe9a pp-07: plain-names",
+      "inputs": {
+        "age_days": 1.2603703703703704,
+        "author": "David Mann",
+        "committed_at": 1795761904,
+        "freshness": "drifting",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "design/copy/finding-cards.md",
+      "subject_path": "design/copy/finding-cards.md",
+      "attributed_to": "cb0dc10406 b2-03: m5-card-copy",
+      "inputs": {
+        "age_days": 1.5811689814814816,
+        "author": "David Mann",
+        "committed_at": 1795734187,
+        "freshness": "fresh",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/b2-02.md",
+      "subject_path": "handoffs/b2-02.md",
+      "attributed_to": "aa844d699f b2-02: scope-merged-rows",
+      "inputs": {
+        "age_days": 1.5528703703703703,
+        "author": "David Mann",
+        "committed_at": 1795736632,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/fp-68.md",
+      "subject_path": "handoffs/fp-68.md",
+      "attributed_to": "38851b2cf8 fp-68: Receipt card: Copy Summary after Acknowledge undoes the acknowledged state",
+      "inputs": {
+        "age_days": 0.3425,
+        "author": "David Mann",
+        "committed_at": 1795841208,
+        "freshness": "unknown",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/lead-72.md",
+      "subject_path": "handoffs/lead-72.md",
+      "attributed_to": "81b7c2aaf8 lead-72: verify-sheet-layout",
+      "inputs": {
+        "age_days": 2.0627546296296297,
+        "author": "David Mann",
+        "committed_at": 1795692578,
+        "freshness": "fresh",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/m3a-08.md",
+      "subject_path": "handoffs/m3a-08.md",
+      "attributed_to": "6e48462f15 m3a-08: links-mentions",
+      "inputs": {
+        "age_days": 3.571342592592593,
+        "author": "David Mann",
+        "committed_at": 1795562236,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/m5-07.md",
+      "subject_path": "handoffs/m5-07.md",
+      "attributed_to": "c52465eb28 m5-07: Claims (L1 claims.checkable@1 + claims.spo@1): claim rows from the ada",
+      "inputs": {
+        "age_days": 1.834699074074074,
+        "agent_kind": "claude-code",
+        "author": "David Mann",
+        "committed_at": 1795712282,
+        "freshness": "exempt",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/m7a-02.md",
+      "subject_path": "handoffs/m7a-02.md",
+      "attributed_to": "d34759e3b0 m7a-02: Demo data: week of notifications export",
+      "inputs": {
+        "age_days": 3.588125,
+        "author": "David Mann",
+        "committed_at": 1795560786,
+        "freshness": "fresh",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    },
+    {
+      "kind": "last_changed",
+      "subject": "handoffs/pp-11.md",
+      "subject_path": "handoffs/pp-11.md",
+      "attributed_to": "40dc577e1c Merge branch 'master' into m89/integration",
+      "inputs": {
+        "age_days": 0.7648032407407407,
+        "author": "David Mann",
+        "committed_at": 1795804721,
+        "freshness": "fresh",
+        "freshness_baseline": "last_change",
+        "status": "clean"
+      }
+    }
+  ]
+}

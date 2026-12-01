@@ -1,0 +1,171 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "ts.reading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading history: %1$lld of %2$lld changes. The recent days are ready to use now."
+          }
+        }
+      }
+    },
+    "ts.readingNoTotal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading history: %lld changes so far. The recent days are ready to use now."
+          }
+        }
+      }
+    },
+    "ts.starting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starting to read this project's history. The recent days appear first."
+          }
+        }
+      }
+    },
+    "ts.reading.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading history"
+          }
+        }
+      }
+    },
+    "ts.shallow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History starts %@. This copy of the project was downloaded with only its recent history, so older changes can't be shown."
+          }
+        }
+      }
+    },
+    "ts.shallow.how": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Command"
+          }
+        }
+      }
+    },
+    "ts.shallow.how.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the command that downloads the rest of the history. Paste it into Terminal, inside the project folder. Plumb reads the older changes once it arrives."
+          }
+        }
+      }
+    },
+    "ts.gitError": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git couldn't read this project's history, so the list may be incomplete. %@"
+          }
+        }
+      }
+    },
+    "ts.gitError.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To check the project, open Terminal in its folder and run the command below, then choose Try Again."
+          }
+        }
+      }
+    },
+    "ts.gitError.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Command"
+          }
+        }
+      }
+    },
+    "ts.gitError.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the command that checks the project's saved history for damage. Paste it into Terminal, inside the project folder."
+          }
+        }
+      }
+    },
+    "ts.gitError.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "ts.gitError.retry.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads the history again."
+          }
+        }
+      }
+    },
+    "ts.empty.reading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to show yet. Plumb is still reading this project's history, and changes appear here as they are read."
+          }
+        }
+      }
+    },
+    "ts.empty.partial": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document changes in the history read so far. Older history hasn't been read yet."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

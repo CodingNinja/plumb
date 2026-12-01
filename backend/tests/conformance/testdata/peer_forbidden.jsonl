@@ -1,0 +1,3 @@
+{"note":"AM1 5.1: the peer uid is not the daemon's user"}
+{"open":{"subprotocols":["plumb.v1+json"],"peer":"forbidden"}}
+{"close":4403}

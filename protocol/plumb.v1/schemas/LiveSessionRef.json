@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LiveSessionRef.json",
+  "title": "LiveSessionRef",
+  "description": "An agent session in progress.",
+  "type": "object",
+  "properties": {
+    "session_id": {"type": "string", "minLength": 1, "description": "The session."},
+    "agent": {"type": "string", "minLength": 1, "description": "Agent name, for example Claude Code."},
+    "docs_touched": {"type": "integer", "minimum": 0, "description": "Documents touched so far."}
+  },
+  "required": ["session_id", "agent", "docs_touched"]
+}

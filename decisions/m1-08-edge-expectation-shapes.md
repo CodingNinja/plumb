@@ -1,0 +1,5 @@
+### m1-08-edge-expectation-shapes · 2026-11-13 · M1 · How the edge profile labels its cases
+Context: the edge profile has no primary repository, and §10.17 needs labels (intent, availability, encoding) that the findings section cannot carry.
+Decision: labels go in `expected_docs` entries (repo, path, key, open `details`); each case also adds one `negative` entry with rule `any@high` ("zero High findings"); true findings (a broken link per encoding, the legacy case mismatch, the dangling sparse link, the non-English structural links) are `expected_findings` with severity medium and basis observed, and the encodings ones use byte needles so `byte_offset` is recorded. Counts go in `expected_counts`. Cases that need a second repository keep the origin next to it (`<case>-origin`), and the nested repository is `nestedRepo/tools/plugin-kit`.
+Why: matches the Core contract (m1-01 handoff) without touching it. The minified document's `partial_timeout` and the generated-doc detection groups are fixture expectations of the future parser, not measurements.
+Revisit if: M4 settles the rule ids for the case negatives, or the Findings schema gains a label field.

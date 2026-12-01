@@ -1,0 +1,10 @@
+# m6b-20: reader screen composition
+
+- **Header sits above the scroll view, not inside it.** `ReaderScreen` stacks banners, header and the TextKit view (m6b-05 owns its own scroll view). The header is aligned to the text column by the same measure and margins (`ReaderColumnLayout.Idiom.mac.sidePadding` + gutter). Scrolling the header away with the text is a follow-up if the PO wants it (it needs an accessory-style insert in `ReaderTextView`, outside this task's scope).
+- **Branch in the meta line** comes from the screen's `branch:` argument, else `Scope.name`. The default scope has no name in plumb.v1, so the chrome (m6b-27) passes the repository's default branch; with neither, the branch is left out rather than guessed.
+- **Frontmatter entries come from the render's `RenderFrontmatter`** (documents.render first page), not documents.get, which carries only the key count. Until the first page arrives the disclosure shows the count and an empty grid is not drawn.
+- **Empty-file finding** is the `quality.empty_document` row from the session's findings loader, loaded when the empty state shows. If plumbd lists none, only the sentence shows (no invented finding).
+- **Source view for files over 2 MB** is a small monospaced, line-numbered list over `panels.source` (paged as the reader scrolls). The Source mode proper (m6b-19's) can replace it behind the same state.
+- **Formatting is injected** (`ReaderFormatting`: locale, time zone, now). The screen reads locale and time zone from the environment and `now` from the session's `ReaderClock`; tests and snapshots pass fixed values.
+- **Snapshot tests disable the fixture backend's live snapshot** (`setAutoSnapshot(false)`): the subscription's first snapshot is staged and committed at the first scroll stop, and would replace an edited documents.get (deleted state) under the picture.
+- **Action slots** (`ReaderScreenActions`) are optional closures; a button without an action is not drawn. The Open current hint shows ⌘↓ as text; m6b-27 registers the shortcut.

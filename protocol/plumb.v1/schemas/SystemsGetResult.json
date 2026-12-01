@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemsGetResult.json",
+  "title": "SystemsGetResult",
+  "description": "One system with what belongs to it and what Plumb knows about it (APP_DESIGN 4.5.5). Sections without data are empty or absent.",
+  "type": "object",
+  "properties": {
+    "system": {
+      "$ref": "SystemRow.json",
+      "description": "The system."
+    },
+    "parent_title": {
+      "type": "string",
+      "description": "The parent system's title; absent for a top-level system."
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemDocument.json"
+      },
+      "maxItems": 200,
+      "description": "Its documents, nearest first, at most 200."
+    },
+    "documents_truncated": {
+      "type": "boolean",
+      "description": "True when it has more documents than are listed."
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeRef.json"
+      },
+      "maxItems": 200,
+      "description": "Decisions that belong to it, by key, at most 200."
+    },
+    "ideas": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeRef.json"
+      },
+      "maxItems": 200,
+      "description": "Ideas and open questions that belong to it, by key, at most 200."
+    },
+    "knowledge_truncated": {
+      "type": "boolean",
+      "description": "True when it has more decisions or ideas than are listed."
+    },
+    "summary": {
+      "$ref": "SystemSummary.json",
+      "description": "In one paragraph: the source of truth's first paragraph, quoted; absent when there is none."
+    },
+    "summary_note": {
+      "type": "string",
+      "description": "Why there is no summary although the system has a best-match document: Plumb isn't sure the paragraph describes the system (a plain sentence for the screen). Absent when there is a summary or nothing to say."
+    },
+    "source_of_truth_note": {
+      "type": "string",
+      "description": "Why there is no source of truth although Plumb found a best-match document: it isn't sure that document is the system's main one (a plain sentence for the screen). Absent otherwise."
+    },
+    "last_doc_change_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When one of its documents last changed (UTC); absent when unknown."
+    },
+    "valid_documents": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents whose claims check out against the code (validity verified_current)."
+    },
+    "checked_documents": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents whose validity is known (not unknown)."
+    },
+    "source_of_truth": {
+      "$ref": "SystemSource.json",
+      "description": "The source of truth; absent when there is none."
+    },
+    "competing": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemSource.json"
+      },
+      "maxItems": 20,
+      "description": "Documents competing with the source of truth, by authority."
+    },
+    "claims_at_risk": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemClaim.json"
+      },
+      "maxItems": 40,
+      "description": "Claims of its documents the code no longer supports."
+    },
+    "code": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemCode.json"
+      },
+      "maxItems": 8,
+      "description": "Its most referenced code: entry points ranked by how many places refer to them."
+    },
+    "instructions": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemInstruction.json"
+      },
+      "maxItems": 50,
+      "description": "Agent instruction files whose rules apply in it."
+    },
+    "recent": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemChange.json"
+      },
+      "maxItems": 10,
+      "description": "Its newest document changes, newest first."
+    },
+    "activity": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "maxItems": 14,
+      "description": "Document changes per day for the 14 days up to activity_through, oldest first."
+    },
+    "activity_through": {
+      "type": "string",
+      "format": "date-time",
+      "description": "The end of the last day of activity (the index run's time, UTC)."
+    },
+    "non_facts": {
+      "type": "array",
+      "items": {
+        "$ref": "SystemNonFact.json"
+      },
+      "maxItems": 20,
+      "description": "Known non-facts: statements a person refuted that concern it."
+    },
+    "capsule": {
+      "$ref": "SystemCapsule.json",
+      "description": "What an agent receives about it (get_context): stored by the last index run, else built now."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "system",
+    "documents",
+    "decisions",
+    "ideas",
+    "_meta"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocGate.json",
+  "title": "DocGate",
+  "description": "The documentation gate (APP_DESIGN 12.5, 12.8): whether a session's changes left documents behind. The same shape on receipts and on impact_of_changes with a session_id.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "$ref": "DocGateStatus.json"
+    },
+    "message": {
+      "type": "string",
+      "description": "What the status means for this session, in one plain sentence.",
+      "minLength": 1
+    },
+    "docs": {
+      "type": "array",
+      "items": {
+        "$ref": "DocGateDoc.json"
+      },
+      "description": "Documents to look at, strongest first; empty unless status is warn.",
+      "maxItems": 50
+    }
+  },
+  "required": [
+    "status",
+    "message",
+    "docs"
+  ]
+}

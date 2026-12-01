@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderMention.json",
+  "title": "RenderMention",
+  "description": "A path, symbol or command mention in text (structural unless written as a link).",
+  "type": "object",
+  "properties": {
+    "mention_kind": {"$ref": "MentionKind.json"},
+    "text": {"type": "string", "minLength": 1, "description": "The mention as written."},
+    "resolution": {"$ref": "LinkResolution.json"}
+  },
+  "required": ["mention_kind", "text", "resolution"]
+}

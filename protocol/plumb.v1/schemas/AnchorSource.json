@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnchorSource.json",
+  "title": "AnchorSource",
+  "description": "Where an anchor comes from (APP_DESIGN 10.3).",
+  "type": "string",
+  "enum": ["heading", "custom", "html"],
+  "x-enum-descriptions": {
+    "heading": "A heading's GitHub slug.",
+    "custom": "A {#custom-id}.",
+    "html": "An <a name> or <a id>."
+  }
+}

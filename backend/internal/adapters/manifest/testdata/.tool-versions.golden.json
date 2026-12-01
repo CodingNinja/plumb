@@ -1,0 +1,47 @@
+{
+  "facts": [
+    {
+      "key": "node.version",
+      "value": "22.1.0",
+      "line": 1,
+      "rule_id": "manifest.tool-versions@1"
+    },
+    {
+      "key": "python.version",
+      "value": "3.12.2",
+      "line": 2,
+      "rule_id": "manifest.tool-versions@1"
+    },
+    {
+      "key": "ruby.version",
+      "value": "3.3.0",
+      "line": 3,
+      "rule_id": "manifest.tool-versions@1"
+    },
+    {
+      "key": "go.version",
+      "value": "1.22.3",
+      "line": 4,
+      "rule_id": "manifest.tool-versions@1"
+    },
+    {
+      "key": "terraform.version",
+      "value": "1.7.0",
+      "line": 5,
+      "rule_id": "manifest.tool-versions@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": [
+    {
+      "kind": "fact_conflict",
+      "key": "python.version",
+      "value": "3.11.0",
+      "kept": "3.12.2",
+      "line": 6,
+      "rule_id": "manifest.tool-versions@1",
+      "message": "fact python.version is defined more than once in the file; the first value is kept"
+    }
+  ]
+}

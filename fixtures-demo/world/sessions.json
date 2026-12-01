@@ -1,0 +1,220 @@
+[
+  {
+    "id": "a_5527006e6039",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "model": "claude-opus-4-1",
+    "branch": "feature/can-decoder",
+    "start": "2026-10-23T08:18:00Z",
+    "live": true,
+    "exact": true,
+    "source": "hook",
+    "commits": [],
+    "docs": [
+      {
+        "doc_id": "d_07b15db8a79a",
+        "change": "NEW",
+        "intent": "other",
+        "lifecycle": "draft",
+        "session_artifact": true,
+        "change_fact": "new file in the worktree telltale-wt-can"
+      },
+      {
+        "doc_id": "d_783c6bdc2f28",
+        "change": "CHG",
+        "intent": "other",
+        "lifecycle": "active",
+        "change_fact": "uncommitted edit in the worktree telltale-wt-can"
+      },
+      {
+        "doc_id": "d_d1b9c592ead6",
+        "change": "CHG",
+        "intent": "other",
+        "lifecycle": "active",
+        "change_fact": "uncommitted edit in the worktree telltale-wt-can"
+      }
+    ],
+    "reads": [
+      {
+        "doc_id": "d_07b15db8a79a",
+        "at": "2026-10-23T08:22:00Z",
+        "open_findings": 2,
+        "note": "read before coding; it had open findings"
+      }
+    ],
+    "gate": "pending"
+  },
+  {
+    "id": "a_043c3ba8b786",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "model": "claude-opus-4-1",
+    "branch": "main",
+    "start": "2026-10-19T10:49:04Z",
+    "end": "2026-10-19T11:34:49Z",
+    "exact": true,
+    "source": "transcript",
+    "commits": [],
+    "docs": [],
+    "reads": [
+      {
+        "doc_id": "d_2655d41a86a2",
+        "at": "2026-10-19T10:50:34Z",
+        "open_findings": 2,
+        "note": "read while it had 2 open findings"
+      },
+      {
+        "doc_id": "d_abdf25c6e673",
+        "at": "2026-10-19T10:52:49Z",
+        "open_findings": 1,
+        "note": "read while it had 1 open findings"
+      },
+      {
+        "doc_id": "d_71438d87b890",
+        "at": "2026-10-19T10:55:04Z",
+        "open_findings": 0,
+        "note": "read while it had no open findings"
+      }
+    ],
+    "couldnt_verify": [
+      "our binnacle is S12X: the only evidence read was a hedged nearest-relative note",
+      "FOCUS.md was relevant but never read"
+    ],
+    "gate": "pass",
+    "turns": 62,
+    "transcript": "transcripts/transcriptBeliefTrace.jsonl"
+  },
+  {
+    "id": "a_51fdf93f9743",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "branch": "main",
+    "start": "2026-10-02T14:43:08Z",
+    "end": "2026-10-02T14:43:08Z",
+    "exact": false,
+    "source": "commit_trailers",
+    "rule": "Co-Authored-By trailer; commits within 6 hours are one session",
+    "commits": [
+      "e77be0665adde97fe69a3d5553b44ba5a0b48977"
+    ],
+    "docs": [
+      {
+        "doc_id": "d_1473421cc61e",
+        "change": "NEW",
+        "intent": "session_notes",
+        "lifecycle": "active",
+        "session_artifact": true,
+        "change_fact": "Analyse the gateway and summarise the session"
+      },
+      {
+        "doc_id": "d_3ba51373e4d4",
+        "change": "NEW",
+        "intent": "session_notes",
+        "lifecycle": "active",
+        "session_artifact": true,
+        "change_fact": "Analyse the gateway and summarise the session"
+      },
+      {
+        "doc_id": "d_60e9b7e47c8b",
+        "change": "NEW",
+        "intent": "session_notes",
+        "lifecycle": "active",
+        "session_artifact": true,
+        "change_fact": "Analyse the gateway and summarise the session"
+      },
+      {
+        "doc_id": "d_88b295c8bc03",
+        "change": "NEW",
+        "intent": "session_notes",
+        "lifecycle": "active",
+        "session_artifact": true,
+        "change_fact": "Analyse the gateway and summarise the session"
+      },
+      {
+        "doc_id": "d_fae7ee23b957",
+        "change": "NEW",
+        "intent": "session_notes",
+        "lifecycle": "active",
+        "session_artifact": true,
+        "change_fact": "Analyse the gateway and summarise the session"
+      }
+    ],
+    "reads": [],
+    "reviewed": true
+  },
+  {
+    "id": "a_d2bd552474af",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "branch": "main",
+    "start": "2026-09-16T12:26:00Z",
+    "end": "2026-09-16T12:26:00Z",
+    "exact": false,
+    "source": "commit_trailers",
+    "rule": "Co-Authored-By trailer; commits within 6 hours are one session",
+    "commits": [
+      "188127eef4025ee63ce5bcce75569dd5ea7595b1"
+    ],
+    "docs": [
+      {
+        "doc_id": "d_018e14498a3d",
+        "change": "CHG",
+        "intent": "other",
+        "lifecycle": "active",
+        "change_fact": "Record the first sea trial results"
+      }
+    ],
+    "reads": [],
+    "reviewed": true
+  },
+  {
+    "id": "a_9ef371e9cda7",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "branch": "main",
+    "start": "2026-09-15T19:45:23Z",
+    "end": "2026-09-15T19:45:23Z",
+    "exact": false,
+    "source": "commit_trailers",
+    "rule": "Co-Authored-By trailer; commits within 6 hours are one session",
+    "commits": [
+      "ae095b6993fea46f682dd492dfb1ad3c0d1d266b"
+    ],
+    "docs": [
+      {
+        "doc_id": "d_018e14498a3d",
+        "change": "NEW",
+        "intent": "other",
+        "lifecycle": "active",
+        "change_fact": "Start the trim tuning notes"
+      }
+    ],
+    "reads": [],
+    "reviewed": true
+  },
+  {
+    "id": "a_ab2a5414550e",
+    "repo_id": "r_9776797959db",
+    "agent": "Claude Code",
+    "branch": "main",
+    "start": "2026-02-09T11:06:05Z",
+    "end": "2026-02-09T11:06:05Z",
+    "exact": false,
+    "source": "commit_trailers",
+    "rule": "Co-Authored-By trailer; commits within 6 hours are one session",
+    "commits": [
+      "9be9cf9bd83401e95abee6672f3a6bc58f89970a"
+    ],
+    "docs": [
+      {
+        "doc_id": "d_660bae9f7524",
+        "change": "CHG",
+        "intent": "agent_instructions",
+        "lifecycle": "active",
+        "change_fact": "Add a database change rule to CLAUDE.md"
+      }
+    ],
+    "reads": [],
+    "reviewed": true
+  }
+]

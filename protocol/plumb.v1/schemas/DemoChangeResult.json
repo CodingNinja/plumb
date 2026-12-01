@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DemoChangeResult.json",
+  "title": "DemoChangeResult",
+  "description": "demo.changeFile's simulated commit.",
+  "type": "object",
+  "properties": {
+    "commit": {"type": "string", "minLength": 1, "description": "The simulated commit id."},
+    "affected": {"type": "array", "items": {"type": "string"}, "description": "doc_uids whose lockfiles locked the file; they turn drifted."}
+  },
+  "required": ["commit", "affected"]
+}

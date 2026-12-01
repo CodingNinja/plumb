@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeFindDecisionsResult.json",
+  "title": "KnowledgeFindDecisionsResult",
+  "description": "Result of knowledge.findDecisions (MCP tool find_decisions).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeDecision.json"
+      },
+      "description": "Matching decisions, best match first when a query is given, else by key."
+    },
+    "total": {
+      "type": "integer",
+      "description": "Decisions matching the filters before the limit.",
+      "minimum": 0
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "decisions",
+    "total",
+    "_meta"
+  ]
+}

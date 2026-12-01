@@ -1,0 +1,121 @@
+{
+  "language": "lua",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.lua::M.decode",
+      "name": "decode",
+      "qualified_name": "M.decode",
+      "kind": "method",
+      "container": "M",
+      "range": {
+        "start_byte": 71,
+        "end_byte": 225,
+        "start_line": 6,
+        "end_line": 15,
+        "col": 1
+      },
+      "signature": "function M.decode(bytes, strict)",
+      "signature_hash": "20d364d087d5b14a5d5e2ca36780eee563d6a406908902755e06deb2c98c27e4",
+      "body_hash": "a8329dc9390f210f9d7e8450a2bf419b9e03750fc2007df460b1bf87c2b5542d",
+      "doc_comment": "Decodes bytes.\nReturns a frame.",
+      "exported": true
+    },
+    {
+      "key": "sample.lua::M.send",
+      "name": "send",
+      "qualified_name": "M.send",
+      "kind": "method",
+      "container": "M",
+      "range": {
+        "start_byte": 227,
+        "end_byte": 267,
+        "start_line": 17,
+        "end_line": 19,
+        "col": 1
+      },
+      "signature": "function M:send(frame)",
+      "signature_hash": "8bbc44176774435d43e5fcd8c70fe4df94e6d62f0c62025f0058829ddeb01b78",
+      "body_hash": "4a09081df338511d6808efd1354c529a49e289fe0155eba34cbcb23306f845ae",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.lua::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 269,
+        "end_byte": 308,
+        "start_line": 21,
+        "end_line": 23,
+        "col": 1
+      },
+      "signature": "local function helper(x)",
+      "signature_hash": "2101e33d8fe37688a9032040b16ac6b2a46ac9f985d0aa26e5cbd9d1a68f088d",
+      "body_hash": "b3503120d47f31569cf7af8e8c4215a1b8395218a618ced4f2376c0efa347dd7",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.lua::global_fn",
+      "name": "global_fn",
+      "qualified_name": "global_fn",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 357,
+        "end_byte": 381,
+        "start_line": 27,
+        "end_line": 27,
+        "col": 1
+      },
+      "signature": "function global_fn() end",
+      "signature_hash": "437b5846ee2096b4e368989fbada388a0f58e349d7775a63a99bbc2249b876ec",
+      "body_hash": "",
+      "doc_comment": "block\ncomment with function fake() end",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "line",
+      "text": "Frame helpers.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 17,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.\nReturns a frame.",
+      "range": {
+        "start_byte": 32,
+        "end_byte": 70,
+        "start_line": 4,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "M.decode"
+    },
+    {
+      "kind": "doc",
+      "text": "block\ncomment with function fake() end",
+      "range": {
+        "start_byte": 310,
+        "end_byte": 356,
+        "start_line": 25,
+        "end_line": 26,
+        "col": 1
+      },
+      "documents": "global_fn"
+    }
+  ]
+}

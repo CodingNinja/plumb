@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The public domain of the site, Help and the feedback mailbox (decisions/0007). One setting: config/public-site.json
+	     -> make gen -> build setting PLUMB_PUBLIC_DOMAIN (project.yml) -> here -> HelpLinks. -->
+	<key>PlumbPublicDomain</key>
+	<string>$(PLUMB_PUBLIC_DOMAIN)</string>
+	<!-- A folder dropped on Plumb's Dock icon (or "Open With > Plumb") is added as a repository (qa-12b). Alternate
+	     rank: Plumb accepts folders but never becomes the app that opens them. Merged with the generated keys
+	     (GENERATE_INFOPLIST_FILE + INFOPLIST_FILE). -->
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Folder</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.folder</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayItemKind.json",
+  "title": "TodayItemKind",
+  "description": "Kind of a Today item (APP_DESIGN 4.5.3).",
+  "type": "string",
+  "enum": ["session_receipt", "new_document", "significant_change", "finding", "conflict", "proposal", "flagged_from_phone", "confirm_from_phone", "deja_vu", "instruction_conflict", "refutation_rederived"],
+  "x-enum-descriptions": {
+    "session_receipt": "Agent session receipt: the Morning Review unit.",
+    "new_document": "New document; classification to confirm.",
+    "significant_change": "Significant change (Change Report).",
+    "finding": "A finding.",
+    "conflict": "A conflict between documents or instruction files.",
+    "proposal": "An agent proposal (propose_change, register_decision, supersede).",
+    "flagged_from_phone": "Flagged on the companion.",
+    "confirm_from_phone": "Confirm at the Mac a judgment made on the companion.",
+    "deja_vu": "An agent proposed a previously rejected option.",
+    "instruction_conflict": "Agent instruction files disagree.",
+    "refutation_rederived": "An agent or doc restated a refuted inference."
+  }
+}

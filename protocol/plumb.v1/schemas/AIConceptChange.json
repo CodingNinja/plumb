@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIConceptChange.json",
+  "title": "AIConceptChange",
+  "description": "One change of meaning.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "description": "added, removed, changed_meaning, clarified, reorganized or cosmetic."
+    },
+    "concept": {
+      "type": "string",
+      "description": "Concept affected, 2-6 words."
+    },
+    "before": {
+      "type": "string",
+      "description": "What it said before."
+    },
+    "after": {
+      "type": "string",
+      "description": "What it says now."
+    },
+    "old_sentences": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Evidence positions of role old."
+    },
+    "new_sentences": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Evidence positions of role new."
+    }
+  },
+  "required": [
+    "kind",
+    "concept"
+  ]
+}

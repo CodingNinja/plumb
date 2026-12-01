@@ -1,0 +1,194 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 103,
+      "line_count": 6,
+      "word_count": 10,
+      "title": "API Reference",
+      "title_source": "h1",
+      "first_paragraph": "The Foo class has 3 methods.",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "8519334d74748531fe1ad7c413f0eb5128cdc0f74af2fb3c6bc4098f63467c46",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 2
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "marker",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 0,
+        "parent": -1,
+        "level": 0,
+        "heading": "",
+        "anchor": "",
+        "path": "",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 42,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 0,
+          "start_line": 0,
+          "end_line": 0,
+          "col": 0
+        },
+        "word_count": 0,
+        "body_sha256": "88c5c9423fb0824d33299f34046e150f92427b92756ea07123173c39c8183833",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "API Reference",
+        "anchor": "api-reference",
+        "path": "API Reference",
+        "range": {
+          "start_byte": 43,
+          "end_byte": 102,
+          "start_line": 2,
+          "end_line": 6,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 43,
+          "end_byte": 58,
+          "start_line": 2,
+          "end_line": 2,
+          "col": 1
+        },
+        "word_count": 2,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "Class Foo",
+        "anchor": "class-foo",
+        "path": "API Reference › Class Foo",
+        "range": {
+          "start_byte": 60,
+          "end_byte": 102,
+          "start_line": 4,
+          "end_line": 6,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 60,
+          "end_byte": 72,
+          "start_line": 4,
+          "end_line": 4,
+          "col": 1
+        },
+        "word_count": 8,
+        "body_sha256": "967f07df55e5dfa6646b854fce712618d1bee17ff75de842c0fc5a9c5a452c08",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [
+      {
+        "intent": "generated_reference",
+        "weight": 10,
+        "rule_id": "generated.marker@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": []
+  },
+  "minhash_sha256": "a5392523a858e4b229ccdebcb7b4e8a91b96b40fe9caf86066dc26c2326f0874"
+}

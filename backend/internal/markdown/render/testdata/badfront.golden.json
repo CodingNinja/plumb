@@ -1,0 +1,62 @@
+{
+  "doc_uid": "doc_1",
+  "content_oid": "oid_1",
+  "renderer_version": "md-1",
+  "frontmatter": {
+    "format": "yaml",
+    "range": {
+      "start_line": 1,
+      "start_column": 1,
+      "end_line": 3,
+      "end_column": 4,
+      "start_offset": 0,
+      "end_offset": 24
+    },
+    "properties": [],
+    "error": {
+      "message": "yaml: [1:8] sequence end token ']' not found\n>  1 | title: [unclosed\n              ^\n",
+      "line": 2
+    }
+  },
+  "anchors": [],
+  "blocks": [
+    {
+      "id": "be9eb3ef78a0d460b",
+      "kind": "paragraph",
+      "range": {
+        "start_line": 5,
+        "start_column": 1,
+        "end_line": 5,
+        "end_column": 6,
+        "start_offset": 26,
+        "end_offset": 31
+      },
+      "section_path": [],
+      "data": {
+        "inlines": [
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 5,
+              "start_column": 1,
+              "end_line": 5,
+              "end_column": 6,
+              "start_offset": 26,
+              "end_offset": 31
+            },
+            "data": {
+              "text": "Body."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "total_blocks": 1,
+  "_meta": {
+    "snapshot_id": "snap_1",
+    "generation": 1,
+    "indexed_at": "2026-11-25T00:00:00Z",
+    "stale": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessBand.json",
+  "title": "FreshnessBand",
+  "description": "Freshness band (APP_DESIGN 5.4.3).",
+  "type": "string",
+  "enum": ["fresh", "drifting", "stale", "unknown", "exempt"],
+  "x-enum-descriptions": {
+    "fresh": "Score 70 or more.",
+    "drifting": "Score 40-69.",
+    "stale": "Score under 40.",
+    "unknown": "No dependencies to measure.",
+    "exempt": "Historical, changelog, superseded or intentional: not scored."
+  }
+}

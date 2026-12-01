@@ -1,0 +1,52 @@
+{
+  "content": {
+    "byte_size": 132,
+    "line_count": 5,
+    "word_count": 17,
+    "title": "Rename internal trim helpers",
+    "title_source": "adapter",
+    "first_paragraph": "",
+    "frontmatter": null,
+    "frontmatter_error": "",
+    "normalized_sha256": "",
+    "minhash": [],
+    "simhash": 0,
+    "tasks_total": 0,
+    "tasks_checked": 0,
+    "has_mermaid": false,
+    "has_math": false,
+    "structure_features": [],
+    "hedge_density": 0,
+    "source_encoding": "utf-8",
+    "line_endings": "lf",
+    "doc_language": "",
+    "generated_reason": "",
+    "is_lfs_pointer": false,
+    "parse_status": "complete"
+  },
+  "sections": [],
+  "links": [],
+  "symbols": [],
+  "entities": [],
+  "claims": [],
+  "directives": [],
+  "decisions": [],
+  "ideas": [],
+  "facts": [
+    {
+      "key": "docs_not_needed",
+      "value": "internal rename, no documented behaviour changes",
+      "line": 5,
+      "rule_id": "rule:commit-docs-not-needed@1"
+    }
+  ],
+  "edges": [],
+  "intent_hints": [],
+  "source_parse": null,
+  "extractors": [
+    {
+      "name": "rule:commit-docs-not-needed",
+      "version": 1
+    }
+  ]
+}

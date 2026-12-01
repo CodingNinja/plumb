@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingReadFirst.json",
+  "title": "RepoBriefingReadFirst",
+  "description": "A document worth reading first.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "The document."
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why, in a sentence."
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "About how many minutes it takes to read."
+    }
+  },
+  "required": [
+    "path",
+    "reason",
+    "minutes"
+  ]
+}

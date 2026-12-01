@@ -1,0 +1,2 @@
+{"send":{"jsonrpc":"2.0","id":"1","method":"session.hello","params":{"client":{"name":"conformance","version":"1.0","platform":"test","build":"1"},"auth":{"kind":"peer"},"want":{"ops_version":"plumb.v2.0","features":[]},"capabilities":["open_in_editor","some_future_capability"]}}}
+{"close":4409}

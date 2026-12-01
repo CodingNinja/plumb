@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TableAlignment.json",
+  "title": "TableAlignment",
+  "description": "Column alignment.",
+  "type": "string",
+  "enum": ["none", "left", "center", "right"],
+  "x-enum-descriptions": {
+    "none": "Not specified.",
+    "left": "Left.",
+    "center": "Centre.",
+    "right": "Right."
+  }
+}

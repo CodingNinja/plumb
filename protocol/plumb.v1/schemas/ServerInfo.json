@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ServerInfo.json",
+  "title": "ServerInfo",
+  "description": "Who the server is (session.welcome server).",
+  "type": "object",
+  "properties": {
+    "version": {"type": "string", "minLength": 1, "description": "Server marketing version."},
+    "build": {"type": "string", "minLength": 1, "description": "Server build identifier."},
+    "protocol": {"type": "string", "minLength": 1, "description": "The protocol version the server speaks, for example plumb.v1.0."}
+  },
+  "required": ["version", "build", "protocol"]
+}

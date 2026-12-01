@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingCounts.json",
+  "title": "FindingCounts",
+  "description": "Findings per state for the list's filters.",
+  "type": "object",
+  "properties": {
+    "confirmed": {"type": "integer", "minimum": 0, "description": "In state confirmed."},
+    "suspected": {"type": "integer", "minimum": 0, "description": "In state suspected."},
+    "historical": {"type": "integer", "minimum": 0, "description": "In state historical."},
+    "intentional_exception": {"type": "integer", "minimum": 0, "description": "In state intentional_exception."},
+    "dismissed": {"type": "integer", "minimum": 0, "description": "In state dismissed."},
+    "verified_correct": {"type": "integer", "minimum": 0, "description": "In state verified_correct."},
+    "resolved": {"type": "integer", "minimum": 0, "description": "In state resolved."},
+    "suppressed": {"type": "integer", "minimum": 0, "description": "In state suppressed."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["confirmed", "suspected", "historical", "intentional_exception", "dismissed", "verified_correct", "resolved", "suppressed"]
+}

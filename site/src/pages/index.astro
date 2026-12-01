@@ -1,0 +1,29 @@
+---
+// Home (BRIEF 8.2). Top to bottom: hero, the live example, the problem, what Plumb does, certainty, AI tools, the
+// privacy band, audience, closing. Each section sits on its own full-width ground (BRIEF 4.1 item 4).
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import Hero from "../components/home/Hero.astro";
+import Problem from "../components/home/Problem.astro";
+import Does from "../components/home/Does.astro";
+import Certainty from "../components/home/Certainty.astro";
+import Agents from "../components/home/Agents.astro";
+import PrivacyBand from "../components/home/PrivacyBand.astro";
+import Audience from "../components/home/Audience.astro";
+import Closing from "../components/home/Closing.astro";
+import TruthDemo from "../islands/TruthDemo/TruthDemo.tsx";
+import { home } from "../copy/home.ts";
+---
+<Page title={home.meta.title} description={home.meta.description}>
+  <Hero />
+  <Section ground="reader" class="home-demo">
+    <TruthDemo client:visible />
+  </Section>
+  <Problem />
+  <Does />
+  <Certainty />
+  <Agents />
+  <PrivacyBand />
+  <Audience />
+  <Closing />
+</Page>

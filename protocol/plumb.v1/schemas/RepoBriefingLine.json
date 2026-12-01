@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingLine.json",
+  "title": "RepoBriefingLine",
+  "description": "A short titled line in the briefing.",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "What it is."
+    },
+    "detail": {
+      "type": "string",
+      "description": "One plain sentence about it."
+    }
+  },
+  "required": [
+    "title",
+    "detail"
+  ]
+}

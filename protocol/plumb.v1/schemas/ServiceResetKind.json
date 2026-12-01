@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ServiceResetKind.json",
+  "title": "ServiceResetKind",
+  "description": "What service.reset removed. Open: a client shows a value it does not know generically.",
+  "type": "string",
+  "enum": [
+    "index",
+    "cache",
+    "settings",
+    "activity",
+    "judgments"
+  ],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "index": "The index Plumb rebuilds from the repositories.",
+    "cache": "Temporary files.",
+    "settings": "Plumb's own settings, back to their defaults.",
+    "activity": "The record of what Plumb and agents did.",
+    "judgments": "The person's judgments and decisions: only when also_delete_judgments was true."
+  }
+}

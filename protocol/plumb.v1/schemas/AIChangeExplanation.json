@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIChangeExplanation.json",
+  "title": "AIChangeExplanation",
+  "description": "change.explain output.",
+  "type": "object",
+  "properties": {
+    "changes": {
+      "type": "array",
+      "items": {
+        "$ref": "AIConceptChange.json"
+      },
+      "description": "At most 6 changes."
+    }
+  },
+  "required": [
+    "changes"
+  ]
+}

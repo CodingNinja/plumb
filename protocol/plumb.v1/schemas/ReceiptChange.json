@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReceiptChange.json",
+  "title": "ReceiptChange",
+  "description": "Change of a document in a session receipt.",
+  "type": "string",
+  "enum": ["new", "changed", "deleted"],
+  "x-enum-descriptions": {
+    "new": "NEW.",
+    "changed": "CHG.",
+    "deleted": "DEL."
+  }
+}

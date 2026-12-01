@@ -1,0 +1,12 @@
+---
+// The 404 (BRIEF 8.6): the copy's title, sentence and two links. Not indexed and left out of the sitemap.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import Notice from "../components/page/Notice.astro";
+import { notFound } from "../copy/account.ts";
+---
+<Page title={notFound.meta.title} description={notFound.meta.description} noindex>
+  <Section ground="window" class="page-ground--notice">
+    <Notice headingLevel={1} lead title={notFound.title} message={notFound.body} actions={[...notFound.actions]} />
+  </Section>
+</Page>

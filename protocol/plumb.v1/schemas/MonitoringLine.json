@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/MonitoringLine.json",
+  "title": "MonitoringLine",
+  "description": "The monitoring sentence of the freshness popover.",
+  "type": "object",
+  "properties": {
+    "sentence": {"type": "string", "minLength": 1, "description": "For example 'Updated after 8 of 10 past changes to Engine Trim'."},
+    "basis": {"$ref": "Basis.json"}
+  },
+  "required": ["sentence", "basis"]
+}

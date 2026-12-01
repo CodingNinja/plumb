@@ -1,0 +1,403 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "markkey.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the marks mean"
+          }
+        }
+      }
+    },
+    "markkey.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark key: %@"
+          }
+        }
+      }
+    },
+    "markkey.more.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show every mark on this page and what it means."
+          }
+        }
+      }
+    },
+    "markkey.hide": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide"
+          }
+        }
+      }
+    },
+    "markkey.hide.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide this key. To bring it back, choose View > Show Mark Key."
+          }
+        }
+      }
+    },
+    "markkey.hidden.announce": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark key hidden. To bring it back, choose Show Mark Key from the View menu."
+          }
+        }
+      }
+    },
+    "markkey.popover.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hover over any mark on the page to see this again. To bring this key back after hiding it, choose View > Show Mark Key."
+          }
+        }
+      }
+    },
+    "markkey.popover.hide": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide Mark Key"
+          }
+        }
+      }
+    },
+    "markkey.menu.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Mark Key"
+          }
+        }
+      }
+    },
+    "markkey.menu.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show a line in the page header that says what each mark on the page means. It shows by itself while you are getting started."
+          }
+        }
+      }
+    },
+    "markkey.timeline.commit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved change"
+          }
+        }
+      }
+    },
+    "markkey.timeline.noticed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not saved yet"
+          }
+        }
+      }
+    },
+    "markkey.change.added.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change added the document."
+          }
+        }
+      }
+    },
+    "markkey.change.modified.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change edited the document."
+          }
+        }
+      }
+    },
+    "markkey.change.renamed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change moved or renamed the document."
+          }
+        }
+      }
+    },
+    "markkey.change.deleted.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change removed the document."
+          }
+        }
+      }
+    },
+    "markkey.change.other.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change touched the document."
+          }
+        }
+      }
+    },
+    "markkey.fileKind.document.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A document Plumb reads and keeps track of. Open it to read it."
+          }
+        }
+      }
+    },
+    "markkey.fileKind.source.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A file of code. Open it to see what Plumb knows about it."
+          }
+        }
+      }
+    },
+    "markkey.fileKind.config.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A file that sets how something is built or run. Open it to see what Plumb knows about it."
+          }
+        }
+      }
+    },
+    "markkey.fileKind.asset.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An image or other file that is not text. Open it to see where it lives."
+          }
+        }
+      }
+    },
+    "markkey.agents.importMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found"
+          }
+        }
+      }
+    },
+    "markkey.agents.importMissing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file points to another file that isn't there, so whoever reads it won't get that part. Select the file to see which one."
+          }
+        }
+      }
+    },
+    "markkey.agents.fixedPath": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fixed path"
+          }
+        }
+      }
+    },
+    "markkey.agents.fixedPath.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This rule names one exact place on this computer, so it will not work for anyone else. Select it to see why."
+          }
+        }
+      }
+    },
+    "markkey.agents.problems": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs a look"
+          }
+        }
+      }
+    },
+    "markkey.agents.problems.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some of these files need a look. Select one below to see why."
+          }
+        }
+      }
+    },
+    "markkey.authority.sourceOfTruth.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document Plumb treats as the right answer on its subject. If others disagree, this one wins."
+          }
+        }
+      }
+    },
+    "markkey.authority.current.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A document that is up to date and in use."
+          }
+        }
+      }
+    },
+    "markkey.authority.proposal.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An idea or plan that has not been agreed or built yet."
+          }
+        }
+      }
+    },
+    "markkey.authority.workingNotes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes written while working. Useful background, but not the final word."
+          }
+        }
+      }
+    },
+    "markkey.authority.historical.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A record of how things were. It is kept for the record and is not expected to stay up to date."
+          }
+        }
+      }
+    },
+    "markkey.authority.superseded.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A newer document replaces this one. Open it to see which."
+          }
+        }
+      }
+    },
+    "markkey.authority.contested.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents disagree about which one is right. Open it to see them and choose."
+          }
+        }
+      }
+    },
+    "markkey.more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

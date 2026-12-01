@@ -1,0 +1,5 @@
+### m2-06-presence-gate · 2026-11-13 · M2 · ObjectReader gates on `isPartialClone`, not on the lazy-fetch probe
+Context: the card says gate under `LazyFetchGuard.presenceSetOnly` "or any partial clone when unsure". Building the presence set in a large non-partial repo costs a full object listing for no benefit, since only a promisor remote can be fetched from.
+Decision: a reader is presence-gated exactly when `isPartialClone` is true, regardless of the probe result. The set is built from `cat-file --batch-check=%(objectname) --batch-all-objects --unordered` on first use (`refreshPresence()` rebuilds it); absent oids answer `.unavailable` and never reach the session. Non-partial repos ask git, and a `missing` reply also maps to `.unavailable`. The reader takes no `LazyFetchGuard`.
+Why: Safe on every git version without depending on the probe; no cost where no fetch is possible.
+Revisit if: m2-05's probe shows `GIT_NO_LAZY_FETCH` is honoured everywhere supported and the set's memory matters on huge partial clones.

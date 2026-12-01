@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDecisionOption.json",
+  "title": "KnowledgeDecisionOption",
+  "description": "One option a decision weighed and what happened to it.",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "The option, as written.",
+      "minLength": 1
+    },
+    "outcome": {
+      "type": "string",
+      "description": "chosen, rejected or deferred (as recorded; an unknown value means the source did not say).",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why, in the source's words."
+    }
+  },
+  "required": [
+    "title",
+    "outcome"
+  ]
+}

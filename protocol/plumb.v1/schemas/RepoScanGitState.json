@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoScanGitState.json",
+  "title": "RepoScanGitState",
+  "description": "Whether Plumb can use git on this Mac.",
+  "type": "string",
+  "enum": [
+    "ok",
+    "missing",
+    "too_old",
+    "dubious_ownership"
+  ],
+  "x-enum-descriptions": {
+    "ok": "Git works.",
+    "missing": "Git is not installed.",
+    "too_old": "Git is older than 2.36, which Plumb needs.",
+    "dubious_ownership": "Git refuses a folder because someone else owns it; one command marks it safe."
+  }
+}

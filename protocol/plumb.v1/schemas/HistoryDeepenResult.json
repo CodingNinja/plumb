@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryDeepenResult.json",
+  "title": "HistoryDeepenResult",
+  "description": "history.deepen: whether Plumb started reading older history.",
+  "type": "object",
+  "properties": {
+    "started": {"type": "boolean", "description": "True when a read of older history started; false when the history asked for is already read."},
+    "job_id": {"type": "string", "description": "Opaque job id; progress arrives on topic index.progress. Absent when nothing started."},
+    "status": {"$ref": "HistoryStatusResult.json", "description": "How far back history reaches now."}
+  },
+  "required": ["started", "status"]
+}

@@ -1,0 +1,38 @@
+---
+// What a page says when there is nothing to show yet, or nothing here (BRIEF 8.6): a title, one or two sentences
+// and the way on. Used by /early-access without an endpoint, by /signin and /signup while accounts are closed, and by the 404.
+// `headingLevel` 1 when this title is the page's own title (display size), 2 when the page already has its h1.
+// No mark: a health mark would borrow a meaning ("Not checked yet") that this state doesn't have.
+import Button from "../ui/Button.astro";
+
+interface Props {
+  title: string;
+  message: string;
+  headingLevel?: 1 | 2;
+  /** The first action is the prominent one when `lead` is set; the rest are plain. */
+  actions: { label: string; href: string }[];
+  lead?: boolean;
+}
+const { title, message, headingLevel = 2, actions, lead = false } = Astro.props;
+const H = `h${headingLevel}` as "h1" | "h2";
+---
+<div class="closed">
+  <H class:list={["closed__title", "page-title", headingLevel === 1 ? "t-web-display" : "t-web-h2"]}>{title}</H>
+  <p class="closed__message">{message}</p>
+  <div class="site-actions closed__actions">
+    {actions.map((a, i) => <Button variant={lead && i === 0 ? "prominent" : i === 0 ? "secondary" : "plain"} href={a.href}>{a.label}</Button>)}
+  </div>
+</div>
+
+<style>
+  .closed { max-width: 40rem; }
+  .closed__title { max-width: 12em; }
+  /* Under the page's own title, the notice speaks a step down. */
+  h2.closed__title { font-size: 32px; line-height: 38px; letter-spacing: -0.2px; }
+  .closed__message { margin-top: var(--ds-space-xl); max-width: 30em; color: var(--ds-label-secondary); font: 400 24px/34px var(--font-sans); }
+  .closed__actions { margin-top: var(--ds-space-xxl); }
+  @media (max-width: 734px) {
+    .closed__message { font: 400 18px/28px var(--font-sans); }
+    h2.closed__title { font-size: 26px; line-height: 32px; }
+  }
+</style>

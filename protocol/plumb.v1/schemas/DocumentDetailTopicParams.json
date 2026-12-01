@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentDetailTopicParams.json",
+  "title": "DocumentDetailTopicParams",
+  "description": "Params for topic documents.detail.",
+  "type": "object",
+  "properties": {
+    "scope": {"$ref": "Scope.json"},
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."}
+  },
+  "required": ["scope", "doc_uid"]
+}

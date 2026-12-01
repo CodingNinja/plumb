@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIWaitReason.json",
+  "title": "AIWaitReason",
+  "description": "Why queued AI jobs are not running now (an open set; clients show unknown ones generically).",
+  "type": "string",
+  "enum": ["ai_off", "no_worker", "model_not_ready"],
+  "x-enum-descriptions": {
+    "ai_off": "AI is turned off for the app or this repository.",
+    "no_worker": "No on-device model is connected: the Plumb app is not running, or this Mac cannot run Apple Intelligence.",
+    "model_not_ready": "The on-device model is downloading, turned off in System Settings, or busy for a moment."
+  }
+}

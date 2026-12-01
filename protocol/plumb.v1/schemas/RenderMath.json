@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderMath.json",
+  "title": "RenderMath",
+  "description": "TeX math: a display block (```math or $$) or an inline span.",
+  "type": "object",
+  "properties": {
+    "tex": {"type": "string", "description": "The TeX source."}
+  },
+  "required": ["tex"]
+}

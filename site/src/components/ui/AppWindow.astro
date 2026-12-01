@@ -1,0 +1,19 @@
+---
+// AppWindow (AppWindow README, web addition): a quiet Mac window frame for showing a real piece of Plumb, built
+// from these components with realistic content. Neutral window buttons, hidden from screen readers. Never glass.
+interface Props {
+  /** The window's title bar. */
+  title: string;
+  /** Names the picture for screen readers, e.g. "Example: Plumb's Today window". */
+  label?: string;
+  /** Showcase size for marketing pages: the window lays itself out larger (type, spacing, frame), never transformed. */
+  showcase?: boolean;
+  class?: string;
+  bodyClass?: string;
+}
+const { title, label, showcase = false, class: cls, bodyClass } = Astro.props;
+---
+<div class:list={["pl-window", "pl-root", showcase && "pl-window--showcase", cls]} role={label ? "group" : undefined} aria-label={label}>
+  <div class="pl-window__bar"><span class="pl-window__lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="pl-window__title">{title}</span></div>
+  <div class:list={["pl-window__body", bodyClass]}><slot /></div>
+</div>

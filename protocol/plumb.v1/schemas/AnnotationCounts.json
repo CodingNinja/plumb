@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationCounts.json",
+  "title": "AnnotationCounts",
+  "description": "How many of a repository's judgments the ledger holds, by kind (APP_DESIGN 9.5).",
+  "type": "object",
+  "properties": {
+    "finding_states": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Findings a person judged (dismissed, historical, accepted, ...)."
+    },
+    "suppressions": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Scope rules: \"intentional for docs like this\" rules."
+    },
+    "doc_overrides": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Document annotations: kept classification, authority, superseded, lifecycle."
+    },
+    "verifications": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents a person verified against the code."
+    },
+    "tripwires": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Decision tripwires."
+    },
+    "refutations": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Refutations: statements a person said are wrong."
+    }
+  },
+  "required": [
+    "finding_states",
+    "suppressions",
+    "doc_overrides",
+    "verifications",
+    "tripwires",
+    "refutations"
+  ]
+}

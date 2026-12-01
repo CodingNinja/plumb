@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClaimActionMapping.json",
+  "title": "ClaimActionMapping",
+  "description": "An evidence-card action and the finding state it sets through findings.setState.",
+  "type": "object",
+  "properties": {
+    "action": {"$ref": "ClaimAction.json"},
+    "sets": {"$ref": "FindingJudgment.json"}
+  },
+  "required": ["action", "sets"]
+}

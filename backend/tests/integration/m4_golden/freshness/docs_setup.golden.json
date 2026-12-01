@@ -1,0 +1,28 @@
+{
+  "freshness": {
+    "score": null,
+    "band": "unknown",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "9ac3d30",
+      "date": "2025-10-03",
+      "age_days": 393.2
+    },
+    "reason": "no dependencies and no links",
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "docs/setup.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

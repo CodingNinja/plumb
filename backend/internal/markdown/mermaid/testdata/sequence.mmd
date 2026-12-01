@@ -1,0 +1,11 @@
+sequenceDiagram
+    autonumber
+    participant A as Alice
+    actor Bob
+    A->>Bob: Hello, Bob
+    Bob-->>+A: "Hi there"
+    Note over A,Bob: ignored note
+    loop Every minute
+      A-)Carol: ping
+    end
+    activate Dave

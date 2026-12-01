@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TopicParams.json",
+  "title": "TopicParams",
+  "description": "Topic params: the variant is chosen by the sibling topic member.",
+  "x-union": {"tag": "topic", "from": "topics.params"},
+  "oneOf": [{"$ref": "SystemTicksParams.json"}, {"$ref": "AccountChangesParams.json"}, {"$ref": "ReposTopicParams.json"}, {"$ref": "ReposSummaryTopicParams.json"}, {"$ref": "IndexProgressTopicParams.json"}, {"$ref": "SettingsTopicParams.json"}, {"$ref": "ProposalsTopicParams.json"}, {"$ref": "TodayTopicParams.json"}, {"$ref": "AgentsActivityTopicParams.json"}, {"$ref": "NotificationsTopicParams.json"}, {"$ref": "DocumentDetailTopicParams.json"}, {"$ref": "DocumentsListTopicParams.json"}, {"$ref": "TimelineTopicParams.json"}, {"$ref": "FindingsSettledTopicParams.json"}, {"$ref": "AIJobsTopicParams.json"}]
+}

@@ -1,0 +1,21 @@
+---
+// Audience (BRIEF 8.2): title, paragraph, then the word switch: a two-option radio group and the sample Today list
+// in a window that re-words itself (the WordSwitch island). With script off both versions show, each labelled.
+import Section from "../page/Section.astro";
+import WordSwitch from "../../islands/WordSwitch/WordSwitch.tsx";
+import { home } from "../../copy/home.ts";
+
+const a = home.audience;
+---
+<Section ground="window" labelledby="audience-title">
+  <div class="page-split">
+    <div class="page-split__words">
+      <h2 id="audience-title" class="t-web-h2 page-title">{a.title}</h2>
+      <p class="t-web-lead page-lead">{a.body}</p>
+      <p class="t-web-small page-note">{a.note}</p>
+    </div>
+    <div class="page-split__visual">
+      <WordSwitch client:visible />
+    </div>
+  </div>
+</Section>

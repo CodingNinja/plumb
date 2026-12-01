@@ -1,0 +1,1183 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "aij.title.duplicate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do these say the same thing?"
+          }
+        }
+      }
+    },
+    "aij.title.contradiction": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do these really disagree?"
+          }
+        }
+      }
+    },
+    "aij.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking this on your Mac…"
+          }
+        }
+      }
+    },
+    "aij.checking.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI model on this Mac is reading both sides to say whether they agree. Nothing leaves your Mac. The finding is complete without it."
+          }
+        }
+      }
+    },
+    "aij.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No AI opinion on this one."
+          }
+        }
+      }
+    },
+    "aij.nothing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There was not enough to compare, so the AI said nothing. The finding above still stands on its own evidence."
+          }
+        }
+      }
+    },
+    "aij.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI could not give an answer you can check."
+          }
+        }
+      }
+    },
+    "aij.failed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model's answer did not hold up against the evidence, so Plumb dropped it. Try Again asks once more."
+          }
+        }
+      }
+    },
+    "aij.dup.same_content_keep_one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These say the same thing. Keeping one would lose nothing."
+          }
+        }
+      }
+    },
+    "aij.dup.same_topic_different_conclusions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These cover the same topic but reach different conclusions."
+          }
+        }
+      }
+    },
+    "aij.dup.complementary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These go together: each adds something the other lacks."
+          }
+        }
+      }
+    },
+    "aij.dup.not_duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These are not duplicates."
+          }
+        }
+      }
+    },
+    "aij.dup.unclear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It is not clear whether these are duplicates."
+          }
+        }
+      }
+    },
+    "aij.con.contradict": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These disagree."
+          }
+        }
+      }
+    },
+    "aij.con.compatible": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These do not conflict."
+          }
+        }
+      }
+    },
+    "aij.con.different_scope_or_time": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Both can be true: they apply to different things or different times."
+          }
+        }
+      }
+    },
+    "aij.con.unclear": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It is not clear whether these conflict."
+          }
+        }
+      }
+    },
+    "aij.primary %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document %lld in the list above looks the most current and complete."
+          }
+        }
+      }
+    },
+    "aij.divergences": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where they differ"
+          }
+        }
+      }
+    },
+    "aij.factor": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What sets them apart"
+          }
+        }
+      }
+    },
+    "aij.quote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The words that decide it"
+          }
+        }
+      }
+    },
+    "aij.reasoning": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why the AI thinks so"
+          }
+        }
+      }
+    },
+    "aij.yourCall": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is a guess from the text. You decide what to do about the finding."
+          }
+        }
+      }
+    },
+    "aij.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hypothesis from AI on this Mac. %@"
+          }
+        }
+      }
+    },
+    "aij.fix.writing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drafting a prompt for an AI assistant on your Mac…"
+          }
+        }
+      }
+    },
+    "aij.fix.writing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When it is ready, Copy for an AI Assistant uses it. If you copy sooner, you get Plumb's own prompt."
+          }
+        }
+      }
+    },
+    "aij.fix.ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A drafted prompt is ready. Copy for an AI Assistant will use it."
+          }
+        }
+      }
+    },
+    "aij.fix.ready.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written on your Mac from this finding's evidence. It is a guess: read it before you paste it. Plumb's own exact details follow it."
+          }
+        }
+      }
+    },
+    "aij.fix.check %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to tell it worked: %@"
+          }
+        }
+      }
+    },
+    "aij.fix.details": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details from Plumb:"
+          }
+        }
+      }
+    },
+    "aij.notice.fixDraftCopied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied a prompt drafted by AI on your Mac, with Plumb's details. Read it before you paste it."
+          }
+        }
+      }
+    },
+    "aij.q.how.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How does ___ work?"
+          }
+        }
+      }
+    },
+    "aij.q.how.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name a folder. Plumb reads what is in it on your Mac and writes a short answer, with numbered sources you can open."
+          }
+        }
+      }
+    },
+    "aij.q.how.field": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder, for example docs/billing"
+          }
+        }
+      }
+    },
+    "aij.q.how.field.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder to explain"
+          }
+        }
+      }
+    },
+    "aij.q.how.ask": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explain"
+          }
+        }
+      }
+    },
+    "aij.q.how.ask.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads the documents in this folder on your Mac and writes a short answer with sources. Nothing leaves your Mac."
+          }
+        }
+      }
+    },
+    "aij.q.how.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs Plumb's background service. It is not connected right now."
+          }
+        }
+      }
+    },
+    "aij.q.how.question %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How does %@ work?"
+          }
+        }
+      }
+    },
+    "aij.q.how.answerAbout %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How does %@ work?"
+          }
+        }
+      }
+    },
+    "aij.q.how.writing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading this folder and writing an answer on your Mac…"
+          }
+        }
+      }
+    },
+    "aij.q.how.writing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This can take a minute. You can keep working."
+          }
+        }
+      }
+    },
+    "aij.q.how.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There was nothing to read in that folder."
+          }
+        }
+      }
+    },
+    "aij.q.how.nothing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the folder name. It is the path from the top of the repository."
+          }
+        }
+      }
+    },
+    "aij.q.how.insufficient": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is not enough written about this to answer."
+          }
+        }
+      }
+    },
+    "aij.q.how.insufficient.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb would rather say so than guess. Read the documents in the folder directly."
+          }
+        }
+      }
+    },
+    "aij.q.how.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer from AI on this Mac, with numbered sources. A hypothesis."
+          }
+        }
+      }
+    },
+    "intel.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the AI settings…"
+          }
+        }
+      }
+    },
+    "intel.needsRestart": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service is older than this app and has no AI settings. Restart Plumb to update it."
+          }
+        }
+      }
+    },
+    "intel.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "intel.section.status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI"
+          }
+        }
+      }
+    },
+    "intel.enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use AI on this Mac"
+          }
+        }
+      }
+    },
+    "intel.enabled.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summaries, explanations and comparisons written by an AI model on your Mac. Everything works without it."
+          }
+        }
+      }
+    },
+    "intel.enabled.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off to stop all AI in Plumb. Nothing is queued and every screen shows its own data."
+          }
+        }
+      }
+    },
+    "intel.locked.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is fixed outside the app, so it cannot be changed here."
+          }
+        }
+      }
+    },
+    "intel.avail.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI is off. Every screen shows its own data."
+          }
+        }
+      }
+    },
+    "intel.avail.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking whether a model is ready on this Mac…"
+          }
+        }
+      }
+    },
+    "intel.avail.notRunning": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI has not started yet. It runs while Plumb is open."
+          }
+        }
+      }
+    },
+    "intel.avail.ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI is ready. It runs on this Mac and sends nothing out."
+          }
+        }
+      }
+    },
+    "intel.avail.unavailable %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI is not ready. %@"
+          }
+        }
+      }
+    },
+    "intel.avail.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status. %@"
+          }
+        }
+      }
+    },
+    "intel.section.repos": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repositories"
+          }
+        }
+      }
+    },
+    "intel.repos.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI can be turned off for one repository, for example one with private notes."
+          }
+        }
+      }
+    },
+    "intel.repo.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use AI for %@. Off means nothing from this repository is ever read by the AI."
+          }
+        }
+      }
+    },
+    "intel.section.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What leaves your Mac"
+          }
+        }
+      }
+    },
+    "intel.onDevice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing. AI runs only on this Mac."
+          }
+        }
+      }
+    },
+    "intel.onDevice.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your documents are never sent to a server or another company. Plumb has no off-Mac route, so there is nothing to switch."
+          }
+        }
+      }
+    },
+    "intel.section.activity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Router activity"
+          }
+        }
+      }
+    },
+    "intel.activity.repo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository"
+          }
+        }
+      }
+    },
+    "intel.activity.counts %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld waiting, %lld running now."
+          }
+        }
+      }
+    },
+    "intel.activity.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No AI calls yet."
+          }
+        }
+      }
+    },
+    "intel.activity.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not read yet."
+          }
+        }
+      }
+    },
+    "intel.activity.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb could not read the activity list. Try Update."
+          }
+        }
+      }
+    },
+    "intel.activity.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every call the AI made, newest first. The right-hand column is how many bytes left your Mac."
+          }
+        }
+      }
+    },
+    "intel.update": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update"
+          }
+        }
+      }
+    },
+    "intel.update.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads the latest from Plumb. The list does not refresh by itself."
+          }
+        }
+      }
+    },
+    "intel.row.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One AI call: what it did, where the answer came from, how it ended and how much left your Mac."
+          }
+        }
+      }
+    },
+    "intel.sent.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0 bytes sent"
+          }
+        }
+      }
+    },
+    "intel.sent.some %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bytes sent"
+          }
+        }
+      }
+    },
+    "intel.task.doc_summarize": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarise a document"
+          }
+        }
+      }
+    },
+    "intel.task.change_explain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explain a change"
+          }
+        }
+      }
+    },
+    "intel.task.answer_cite": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer with sources"
+          }
+        }
+      }
+    },
+    "intel.task.duplicate_adjudicate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compare similar documents"
+          }
+        }
+      }
+    },
+    "intel.task.contradiction_check": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check two statements"
+          }
+        }
+      }
+    },
+    "intel.task.fix_prompt_draft": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draft a fix prompt"
+          }
+        }
+      }
+    },
+    "intel.task.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other AI task"
+          }
+        }
+      }
+    },
+    "intel.route.model": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple's model on this Mac"
+          }
+        }
+      }
+    },
+    "intel.route.cache": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved answer"
+          }
+        }
+      }
+    },
+    "intel.route.replay": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded answer"
+          }
+        }
+      }
+    },
+    "intel.route.queued": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the model"
+          }
+        }
+      }
+    },
+    "intel.route.skipped": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not run"
+          }
+        }
+      }
+    },
+    "intel.route.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        }
+      }
+    },
+    "intel.outcome.ok": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "intel.outcome.queued": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting"
+          }
+        }
+      }
+    },
+    "intel.outcome.skipped": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skipped"
+          }
+        }
+      }
+    },
+    "intel.outcome.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No usable answer"
+          }
+        }
+      }
+    },
+    "intel.outcome.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ended"
+          }
+        }
+      }
+    },
+    "intel.section.mac": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Mac"
+          }
+        }
+      }
+    },
+    "intel.mac.model": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple's on-device model"
+          }
+        }
+      }
+    },
+    "intel.mac.model.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb writes summaries, explanations and answers with Apple's model on this Mac. Nothing is sent anywhere. Without it, every screen still works with Plumb's own facts."
+          }
+        }
+      }
+    },
+    "intel.mac.activity.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now: %@"
+          }
+        }
+      }
+    },
+    "intel.mac.openSettings.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens System Settings at Apple Intelligence & Siri, where you can turn Apple Intelligence on."
+          }
+        }
+      }
+    },
+    "intel.activity.why.working": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb works through them one at a time on this Mac, starting with what you have open."
+          }
+        }
+      }
+    },
+    "intel.activity.why.ai_off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They're waiting because AI is turned off. Turn it on above to let them run."
+          }
+        }
+      }
+    },
+    "intel.activity.why.no_worker": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They're waiting because the on-device model isn't connected. Keep Plumb open; if this doesn't change, check that Apple Intelligence is on in System Settings."
+          }
+        }
+      }
+    },
+    "intel.activity.why.model_not_ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They're waiting because the on-device model isn't ready. It may be downloading or busy for a moment; they start on their own when it's ready."
+          }
+        }
+      }
+    },
+    "intel.activity.why.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They start on their own as soon as the on-device model can run them."
+          }
+        }
+      }
+    }
+  }
+}

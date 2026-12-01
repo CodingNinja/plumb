@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TimelineTopicParams.json",
+  "title": "TimelineTopicParams",
+  "description": "Params for topic repo.changes.",
+  "type": "object",
+  "properties": {
+    "scope": {"$ref": "Scope.json"}
+  },
+  "required": ["scope"]
+}

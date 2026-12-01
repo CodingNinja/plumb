@@ -1,0 +1,34 @@
+{
+  "freshness": {
+    "score": 97,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "b5a6828",
+      "date": "2026-03-23",
+      "age_days": 222.3
+    },
+    "signals": [
+      {
+        "id": "age",
+        "points": 3.5,
+        "detail": "222 days; architecture half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "TRIM_ARCHITECTURE.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

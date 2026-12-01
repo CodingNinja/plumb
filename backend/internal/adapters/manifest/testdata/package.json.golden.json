@@ -1,0 +1,157 @@
+{
+  "facts": [
+    {
+      "key": "package.name",
+      "value": "dashboard",
+      "line": 2,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "package_manager",
+      "value": "pnpm",
+      "line": 3,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "package_manager.version",
+      "value": "9.1.0",
+      "line": 3,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "engines.node",
+      "value": ">=22",
+      "line": 4,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "engines.pnpm",
+      "value": ">=9",
+      "line": 4,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "node.version",
+      "value": "22.3.0",
+      "line": 5,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "module_root:packages/*",
+      "value": "packages/*",
+      "line": 6,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "module_root:apps/web",
+      "value": "apps/web",
+      "line": 6,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "script:dev",
+      "value": "vite",
+      "line": 8,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "script:test",
+      "value": "vitest run",
+      "line": 9,
+      "rule_id": "manifest.package-json@1"
+    },
+    {
+      "key": "script:lint",
+      "value": "eslint .",
+      "line": 10,
+      "rule_id": "manifest.package-json@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "npm:react",
+      "name": "react",
+      "value": "^18.3.0",
+      "range": {
+        "start_byte": 303,
+        "end_byte": 361,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 1
+      },
+      "rule_id": "manifest.package-json@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "npm:zod",
+      "name": "zod",
+      "value": "3.23.8",
+      "range": {
+        "start_byte": 303,
+        "end_byte": 361,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 1
+      },
+      "rule_id": "manifest.package-json@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "npm:vitest",
+      "name": "vitest",
+      "value": "^2.0.0",
+      "range": {
+        "start_byte": 362,
+        "end_byte": 425,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      },
+      "rule_id": "manifest.package-json@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [
+    {
+      "kind": "script",
+      "name": "dev",
+      "line": 8,
+      "signature": "vite"
+    },
+    {
+      "kind": "script",
+      "name": "test",
+      "line": 9,
+      "signature": "vitest run"
+    },
+    {
+      "kind": "script",
+      "name": "lint",
+      "line": 10,
+      "signature": "eslint ."
+    }
+  ],
+  "diagnostics": [
+    {
+      "kind": "fact_conflict",
+      "key": "script:test",
+      "value": "jest",
+      "kept": "vitest run",
+      "line": 11,
+      "rule_id": "manifest.package-json@1",
+      "message": "fact script:test is defined more than once in the file; the first value is kept"
+    },
+    {
+      "kind": "duplicate_entity",
+      "key": "npm:react",
+      "value": "^19.0.0",
+      "kept": "",
+      "line": 14,
+      "rule_id": "manifest.package-json@1",
+      "message": "dependency npm:react is listed more than once in the file; the first is kept"
+    }
+  ]
+}

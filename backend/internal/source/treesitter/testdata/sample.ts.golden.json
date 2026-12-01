@@ -1,0 +1,354 @@
+{
+  "language": "typescript",
+  "extractor": "ts:typescript@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.ts::DEFAULT_TIMEOUT",
+      "name": "DEFAULT_TIMEOUT",
+      "qualified_name": "DEFAULT_TIMEOUT",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 91,
+        "end_byte": 112,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 14
+      },
+      "signature": "DEFAULT_TIMEOUT",
+      "signature_hash": "b6deb0ad66bcad133e0b5636b9159c24ef33634aea89763b12b8a0e8339e7f96",
+      "body_hash": "0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a",
+      "doc_comment": "The default timeout in milliseconds.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::internalLimit",
+      "name": "internalLimit",
+      "qualified_name": "internalLimit",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 121,
+        "end_byte": 138,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 7
+      },
+      "signature": "internalLimit",
+      "signature_hash": "092683d3d0f7fa424d024a03c55c42612822a6c3258922ff4bdc7a2f54f53c44",
+      "body_hash": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::load",
+      "name": "load",
+      "qualified_name": "load",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 207,
+        "end_byte": 299,
+        "start_line": 12,
+        "end_line": 14,
+        "col": 8
+      },
+      "signature": "function load(path: string): Promise<string>",
+      "signature_hash": "f04de5db6b9d32c9e82c56e2b068b007f9718ecb76594eb4f7a5e22b261e2f2b",
+      "body_hash": "b8a7f5ae81958f6062b2d88b454534013146d50952f1625fe454ed8fafbcb3a1",
+      "doc_comment": "Loads a document.\n@param path where it lives",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 301,
+        "end_byte": 355,
+        "start_line": 16,
+        "end_line": 18,
+        "col": 1
+      },
+      "signature": "function helper(x: number): number",
+      "signature_hash": "fa96b62a997196fdf89db00c9b2336531d8cad323e1568cead0b68df6af710f5",
+      "body_hash": "4900548644ea2c314b52c96d83b9910423d5611d170cfc02053071c475c9cb51",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::DocStore",
+      "name": "DocStore",
+      "qualified_name": "DocStore",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 393,
+        "end_byte": 699,
+        "start_line": 21,
+        "end_line": 35,
+        "col": 8
+      },
+      "signature": "class DocStore extends Base implements Store",
+      "signature_hash": "c3a1a2b642a1ad613a0af5700104bf412886a67725b0de3541ee537a56fe8604",
+      "body_hash": "12170e22764d05d8208598139e48ca2f0072073224c98c93d19ec6c939275064",
+      "doc_comment": "A store of documents.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::DocStore.docs",
+      "name": "docs",
+      "qualified_name": "DocStore.docs",
+      "kind": "field",
+      "container": "DocStore",
+      "range": {
+        "start_byte": 442,
+        "end_byte": 496,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 3
+      },
+      "signature": "private readonly docs: Map<string, string>",
+      "signature_hash": "834c6059169843e2678f672496a9f0e242e32201650aa504da81c8e5e4cc228c",
+      "body_hash": "cc227fdc77844ad681174b1fba61d194b1e7a75cade6c5a33f32488540a0eaf1",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::DocStore.count",
+      "name": "count",
+      "qualified_name": "DocStore.count",
+      "kind": "field",
+      "container": "DocStore",
+      "range": {
+        "start_byte": 500,
+        "end_byte": 509,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 3
+      },
+      "signature": "count",
+      "signature_hash": "6c35493a2b937829c9815c39e23af964bc84e5430a7dc104c700bbc0de2b59e3",
+      "body_hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::DocStore.constructor",
+      "name": "constructor",
+      "qualified_name": "DocStore.constructor",
+      "kind": "method",
+      "container": "DocStore",
+      "range": {
+        "start_byte": 514,
+        "end_byte": 566,
+        "start_line": 25,
+        "end_line": 27,
+        "col": 3
+      },
+      "signature": "constructor(private root: string)",
+      "signature_hash": "bbda780fbaa87590690098a1d90b9174e17213a1cb8ee15e908e20a083414c66",
+      "body_hash": "d61b9414d14d09bae6873029f07a1e4300f02ee2896e7b00e9a26a4c939557e3",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::DocStore.get",
+      "name": "get",
+      "qualified_name": "DocStore.get",
+      "kind": "method",
+      "container": "DocStore",
+      "range": {
+        "start_byte": 598,
+        "end_byte": 669,
+        "start_line": 30,
+        "end_line": 32,
+        "col": 3
+      },
+      "signature": "get(id: string): string | undefined",
+      "signature_hash": "09f67224f32c644fce60f3ef2b83f52457120f0a4e24413f5ec10e3e5291ece8",
+      "body_hash": "ecc4f68553917e47a514accc621c7168b3e577e7165bcc47ad60dfd0728aa75c",
+      "doc_comment": "Gets one document.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::DocStore.evict",
+      "name": "evict",
+      "qualified_name": "DocStore.evict",
+      "kind": "method",
+      "container": "DocStore",
+      "range": {
+        "start_byte": 673,
+        "end_byte": 697,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 3
+      },
+      "signature": "private evict(): void",
+      "signature_hash": "9b3100e7ca131fb5049d6af33eabbec24513d1cc7e89c9c8adec5371928b8ec0",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::Store",
+      "name": "Store",
+      "qualified_name": "Store",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 708,
+        "end_byte": 766,
+        "start_line": 37,
+        "end_line": 39,
+        "col": 8
+      },
+      "signature": "interface Store",
+      "signature_hash": "fdadfe0931f190c431996a89c72128fda03055568557cf7808c8e0e1dc5d17ae",
+      "body_hash": "7d568673f4dcf233b631e7a3f0fb9319e5e2266f19296e5ecebb021dda444ddd",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Store.get",
+      "name": "get",
+      "qualified_name": "Store.get",
+      "kind": "method",
+      "container": "Store",
+      "range": {
+        "start_byte": 728,
+        "end_byte": 763,
+        "start_line": 38,
+        "end_line": 38,
+        "col": 3
+      },
+      "signature": "get(id: string): string | undefined",
+      "signature_hash": "09f67224f32c644fce60f3ef2b83f52457120f0a4e24413f5ec10e3e5291ece8",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::DocId",
+      "name": "DocId",
+      "qualified_name": "DocId",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 775,
+        "end_byte": 795,
+        "start_line": 41,
+        "end_line": 41,
+        "col": 8
+      },
+      "signature": "type DocId",
+      "signature_hash": "7275d797d9fb021fc10b66f1300506c2cacac62cdf784d51b75b40566a0440e2",
+      "body_hash": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Level",
+      "name": "Level",
+      "qualified_name": "Level",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 804,
+        "end_byte": 833,
+        "start_line": 43,
+        "end_line": 46,
+        "col": 8
+      },
+      "signature": "enum Level",
+      "signature_hash": "8b102398d997e7d01a5d1b08ec4ae5d1cee475d785e2735ae92345109433e4bb",
+      "body_hash": "71ab8ef5f6f6f472813d4041c8a8dae9b300d217ff900069235eed08d06e0e12",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::render",
+      "name": "render",
+      "qualified_name": "render",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 902,
+        "end_byte": 946,
+        "start_line": 49,
+        "end_line": 49,
+        "col": 14
+      },
+      "signature": "render = (doc: string): string",
+      "signature_hash": "fab04cc5dd54bf72065546deed1f1ffe0e273b141dea17a711c89016c744f948",
+      "body_hash": "51b964fa4c7b7f0e1b1f3486f7b4ed91639b13271747106a0aa71734da017cfc",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "The default timeout in milliseconds.",
+      "range": {
+        "start_byte": 34,
+        "end_byte": 77,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "DEFAULT_TIMEOUT"
+    },
+    {
+      "kind": "doc",
+      "text": "Loads a document.\n@param path where it lives",
+      "range": {
+        "start_byte": 141,
+        "end_byte": 199,
+        "start_line": 8,
+        "end_line": 11,
+        "col": 1
+      },
+      "documents": "load"
+    },
+    {
+      "kind": "doc",
+      "text": "A store of documents.",
+      "range": {
+        "start_byte": 357,
+        "end_byte": 385,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 1
+      },
+      "documents": "DocStore"
+    },
+    {
+      "kind": "doc",
+      "text": "Gets one document.",
+      "range": {
+        "start_byte": 570,
+        "end_byte": 595,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 3
+      },
+      "documents": "DocStore.get"
+    },
+    {
+      "kind": "line",
+      "text": "Arrow functions bound to names count as functions.",
+      "range": {
+        "start_byte": 835,
+        "end_byte": 888,
+        "start_line": 48,
+        "end_line": 48,
+        "col": 1
+      },
+      "documents": ""
+    }
+  ]
+}

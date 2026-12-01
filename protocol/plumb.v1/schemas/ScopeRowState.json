@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ScopeRowState.json",
+  "title": "ScopeRowState",
+  "description": "Why a scope menu row is not a normal scope. Absent on a normal row.",
+  "type": "string",
+  "enum": [
+    "merged",
+    "not_indexed",
+    "indexing"
+  ],
+  "x-enum-descriptions": {
+    "merged": "A worktree whose branch is merged into the default branch and has no changes of its own. The index skips it (nothing new), so the row only says it exists.",
+    "not_indexed": "A branch or worktree the repository's settings leave out of the index. It has no content until it is indexed: on demand with scopes.index when the row's indexable is true.",
+    "indexing": "A branch or worktree Plumb has not finished indexing: it is indexed in the background, after the default branch and the worktree you work in, or at once when you pick it. Its findings and Today appear when it is done."
+  }
+}

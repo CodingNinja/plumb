@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDocRef.json",
+  "title": "KnowledgeDocRef",
+  "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+  "type": "object",
+  "properties": {
+    "doc_id": {"type": "string", "minLength": 1, "description": "Opaque document id, stable across renames; pass it as get_document doc."},
+    "path": {"type": "string", "minLength": 1, "description": "Repository-relative path."},
+    "title": {"type": "string", "description": "Title: the first heading, else the file name."}
+  },
+  "required": ["doc_id", "path", "title"]
+}

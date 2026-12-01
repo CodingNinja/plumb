@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalsSnapshot.json",
+  "title": "ProposalsSnapshot",
+  "description": "Snapshot of topic proposals: how many proposals wait for review in each repository.",
+  "type": "object",
+  "properties": {
+    "repositories": {
+      "type": "array",
+      "description": "One row per repository (only the asked one when repo_id is given).",
+      "items": {
+        "$ref": "ProposalsPending.json"
+      }
+    }
+  },
+  "required": [
+    "repositories"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoHealth.json",
+  "title": "RepoHealth",
+  "description": "A repository's state word in the sidebar switcher and the menu bar (APP_DESIGN 4.10).",
+  "type": "string",
+  "enum": ["calm", "needs_you", "drifting", "paused", "lost_access", "unknown"],
+  "x-enum-descriptions": {
+    "calm": "All quiet.",
+    "needs_you": "Items need a judgment.",
+    "drifting": "A source of truth or agent file is broken.",
+    "paused": "Watching is paused.",
+    "lost_access": "Plumb moved or lost access to the folder.",
+    "unknown": "Not computed: the engines that decide health have not run."
+  }
+}

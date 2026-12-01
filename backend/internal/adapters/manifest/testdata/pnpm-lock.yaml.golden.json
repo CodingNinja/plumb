@@ -1,0 +1,19 @@
+{
+  "facts": [
+    {
+      "key": "package_manager",
+      "value": "pnpm",
+      "line": 0,
+      "rule_id": "manifest.pnpm-lock@1"
+    },
+    {
+      "key": "pnpm.lockfile_version",
+      "value": "9.0",
+      "line": 1,
+      "rule_id": "manifest.pnpm-lock@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

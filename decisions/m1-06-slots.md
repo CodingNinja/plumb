@@ -1,0 +1,5 @@
+### m1-06-slots · 2026-11-13 · M1 · Main-line slots of the golden scenarios
+Context: scenarios claim main-line slots and a slot may be claimed once.
+Decision: 409 firmware set (inventory rev 1, FOCUS, cross-check, engine), 410 owner note, 411 claimValues docs + source with literal, 412 bench-session docs, 413 verification (unclaimed commit), 414 capture summary, 415 literal removed from source, 416 flash plan, 417 inventory rev 2 (appends a review log; lines 1-56 unchanged). The transcript session starts an hour after slot 412 and must end before slot 414.
+Why: slots 281-321 clash with m1-05 (squashMergeAgentBranch fork/merge at 281/287, found at landing) so the golden slots moved up to 409-417 (slots 391-399 are crossed by seed-dependent daysBeforeHead scenarios such as agentBurst, 340-380 by rebaseAgentBranch); they are unused by m1-02..m1-05. The inventory has two blobs so the context ledger has a revision to resolve turn 6 to; rev 1 is the one in force during the session.
+Revisit if: m1-05 (History) claims any of these slots; move the golden slots, the tests read them from Golden.Slot.

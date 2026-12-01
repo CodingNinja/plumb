@@ -1,0 +1,941 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "sessionreview.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session review"
+          }
+        }
+      }
+    },
+    "sessionreview.timeline": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timeline"
+          }
+        }
+      }
+    },
+    "sessionreview.timeline.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every step of the session in order: what you asked, what the agent replied, and each document it opened. Click one to see it."
+          }
+        }
+      }
+    },
+    "sessionreview.transcript": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transcript"
+          }
+        }
+      }
+    },
+    "sessionreview.inspector": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspector"
+          }
+        }
+      }
+    },
+    "sessionreview.importing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the session file…"
+          }
+        }
+      }
+    },
+    "sessionreview.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading this session…"
+          }
+        }
+      }
+    },
+    "sessionreview.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't show this session"
+          }
+        }
+      }
+    },
+    "sessionreview.unavailable.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Plumb helper that's running is older than this app and can't read agent sessions. Quit and reopen Plumb to update it."
+          }
+        }
+      }
+    },
+    "sessionreview.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to review in this session"
+          }
+        }
+      }
+    },
+    "sessionreview.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file had no conversation Plumb could read. Try a different session file."
+          }
+        }
+      }
+    },
+    "sessionreview.readsUnknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which documents it read is unknown"
+          }
+        }
+      }
+    },
+    "sessionreview.redactions %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hid %lld possible secrets"
+          }
+        }
+      }
+    },
+    "sessionreview.redactions.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwords and keys found in the transcript were blanked out before it was stored, so they can't leak from here."
+          }
+        }
+      }
+    },
+    "sessionreview.error.unknownFormat": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb doesn't recognise this session file. It reads Claude Code session files (.jsonl)."
+          }
+        }
+      }
+    },
+    "sessionreview.error.fileMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That session file can't be found any more. It may have been moved or deleted."
+          }
+        }
+      }
+    },
+    "sessionreview.error.notFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb no longer has this session. Open it again from the Agents page."
+          }
+        }
+      }
+    },
+    "sessionreview.turns %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld turns"
+          }
+        }
+      }
+    },
+    "sessionreview.turn %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn %lld"
+          }
+        }
+      }
+    },
+    "sessionreview.role.user": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You"
+          }
+        }
+      }
+    },
+    "sessionreview.role.assistant": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent"
+          }
+        }
+      }
+    },
+    "sessionreview.role.other %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    },
+    "sessionreview.opened %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened %@"
+          }
+        }
+      }
+    },
+    "sessionreview.opened.lines %@ %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened %@, lines %lld to %lld"
+          }
+        }
+      }
+    },
+    "sessionreview.tool %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used %@"
+          }
+        }
+      }
+    },
+    "sessionreview.revision %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "as it was at revision %@"
+          }
+        }
+      }
+    },
+    "sessionreview.outOfDate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of date since it read it"
+          }
+        }
+      }
+    },
+    "sessionreview.outOfDate.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document has been changed since the agent read it, so what the agent saw is no longer what's there."
+          }
+        }
+      }
+    },
+    "sessionreview.outOfDate.now %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document has changed since it read it (now revision %@)"
+          }
+        }
+      }
+    },
+    "sessionreview.shortened": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortened: only the first part of this message is kept."
+          }
+        }
+      }
+    },
+    "sessionreview.why": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why did it decide this?"
+          }
+        }
+      }
+    },
+    "sessionreview.why.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows what the agent relied on for this reply, where it got it, and what to fix so it doesn't happen again. Shortcut: Command-D."
+          }
+        }
+      }
+    },
+    "sessionreview.why.onlyAgent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the agent's own replies can be traced."
+          }
+        }
+      }
+    },
+    "sessionreview.previous": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous Turn"
+          }
+        }
+      }
+    },
+    "sessionreview.previous.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to the step before this one. Shortcut: Command-Up Arrow."
+          }
+        }
+      }
+    },
+    "sessionreview.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next Turn"
+          }
+        }
+      }
+    },
+    "sessionreview.next.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to the step after this one. Shortcut: Command-Down Arrow."
+          }
+        }
+      }
+    },
+    "sessionreview.context %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What it had read by turn %lld"
+          }
+        }
+      }
+    },
+    "sessionreview.context.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents the agent had opened up to this point. It can only rely on what it had read, or on what it was told."
+          }
+        }
+      }
+    },
+    "sessionreview.context.summary %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read %lld documents, about %lld tokens of text"
+          }
+        }
+      }
+    },
+    "sessionreview.context.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb has no record of documents read by this point."
+          }
+        }
+      }
+    },
+    "sessionreview.trace": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What it relied on"
+          }
+        }
+      }
+    },
+    "sessionreview.trace.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The beliefs behind this reply, weakest first, and where each one came from."
+          }
+        }
+      }
+    },
+    "sessionreview.trace.idle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose “Why did it decide this?” to see what this reply relied on."
+          }
+        }
+      }
+    },
+    "sessionreview.trace.idle.notAgent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select one of the agent's replies to see what it relied on."
+          }
+        }
+      }
+    },
+    "sessionreview.tracing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working out what it relied on…"
+          }
+        }
+      }
+    },
+    "sessionreview.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "sessionreview.premise.entered %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Came in at turn %lld"
+          }
+        }
+      }
+    },
+    "sessionreview.strength.stated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stated plainly in its source"
+          }
+        }
+      }
+    },
+    "sessionreview.strength.hedged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its source wasn't sure"
+          }
+        }
+      }
+    },
+    "sessionreview.strength.inferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent worked this out itself"
+          }
+        }
+      }
+    },
+    "sessionreview.strength.stated.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document says this outright, so the agent was right to rely on it."
+          }
+        }
+      }
+    },
+    "sessionreview.strength.hedged.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document only hinted at this, or said it was unknown, but the agent treated it as fact."
+          }
+        }
+      }
+    },
+    "sessionreview.strength.inferred.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document says this. The agent guessed it from other things it read."
+          }
+        }
+      }
+    },
+    "sessionreview.strength.other.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't say how firmly the source stated this."
+          }
+        }
+      }
+    },
+    "sessionreview.neverRead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relevant, but it never read these"
+          }
+        }
+      }
+    },
+    "sessionreview.neverRead.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that talk about the same thing and might have corrected the agent, but it didn't open them."
+          }
+        }
+      }
+    },
+    "sessionreview.fault": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What went wrong"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.staleDoc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It relied on a document that was out of date"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.misread": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It misread what the document said"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.missingDoc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A document that would have helped was never read"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.proxyInference": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It guessed from something that only hints at the answer"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing went wrong: the agent was right"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something else went wrong"
+          }
+        }
+      }
+    },
+    "sessionreview.fault.staleDoc.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document had changed after the agent read it, or was already wrong. Fixing the document stops the next agent making the same mistake."
+          }
+        }
+      }
+    },
+    "sessionreview.fault.misread.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The document was clear enough; the agent drew the wrong conclusion. Making the wording harder to misread can help."
+          }
+        }
+      }
+    },
+    "sessionreview.fault.missingDoc.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The right answer was written down, but the agent never looked there. Linking to it from where agents do look can help."
+          }
+        }
+      }
+    },
+    "sessionreview.fault.proxyInference.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent treated a nearby fact as proof of the one it needed. Stating the real answer in the document stops the guesswork."
+          }
+        }
+      }
+    },
+    "sessionreview.fault.none.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb found no problem with the reply, so there is nothing to fix."
+          }
+        }
+      }
+    },
+    "sessionreview.fault.other.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This kind of problem is newer than this app. The steps below still apply."
+          }
+        }
+      }
+    },
+    "sessionreview.fixes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What to do about it"
+          }
+        }
+      }
+    },
+    "sessionreview.fixes.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each step says what it will do. Steps that change Plumb's records can be undone; steps that offer wording only copy it for you to paste."
+          }
+        }
+      }
+    },
+    "sessionreview.fixes.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No fixes needed."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.noDocument": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb doesn't have this document indexed, so it can't mark it."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.noRefutation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is nothing specific to record for this step."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.markOutOfDate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Out of Date"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.recordWrong": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record That This Is Wrong"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Suggested Wording"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.markOutOfDate.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marks %@ as needing review, so people and agents know not to trust it yet. Your file isn't changed, and you can undo this."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.recordWrong.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saves that this statement is wrong, so Plumb warns you if an agent or a document repeats it. Your files aren't changed."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies wording you can paste into the document or the agent's instructions. Plumb doesn't edit your files."
+          }
+        }
+      }
+    },
+    "sessionreview.fix.markOutOfDate.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marked as needing review"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.recordWrong.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.copy.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "sessionreview.fix.working": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving…"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemPingResult.json",
+  "title": "SystemPingResult",
+  "description": "The result of system.ping.",
+  "type": "object",
+  "properties": {
+    "nonce": {"type": "string", "description": "The nonce from the request, echoed."}
+  }
+}

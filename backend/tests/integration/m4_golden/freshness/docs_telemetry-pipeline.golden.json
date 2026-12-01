@@ -1,0 +1,39 @@
+{
+  "freshness": {
+    "score": 95,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "c056e39",
+      "date": "2026-05-30",
+      "age_days": 154.2
+    },
+    "signals": [
+      {
+        "id": "links",
+        "points": 2,
+        "detail": "1 broken anchor"
+      },
+      {
+        "id": "age",
+        "points": 2.7,
+        "detail": "154 days; other half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "docs/telemetry-pipeline.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

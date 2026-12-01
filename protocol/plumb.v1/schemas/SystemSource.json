@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemSource.json",
+  "title": "SystemSource",
+  "description": "A document in the source-of-truth card: the source itself or a competitor.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {
+      "type": "string",
+      "description": "The document.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "Its path in the scope."
+    },
+    "basis": {
+      "type": "string",
+      "description": "observed when a person verified it, inferred when Plumb ranked it (an open string)."
+    },
+    "freshness": {
+      "type": "string",
+      "description": "Its freshness band, an open string."
+    },
+    "verified_at": {
+      "type": "string",
+      "description": "When a person last verified it (UTC).",
+      "format": "date-time"
+    },
+    "verified_commit": {
+      "type": "string",
+      "description": "The commit it was verified against (short)."
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20,
+      "description": "Paths of the documents it replaces."
+    }
+  },
+  "required": [
+    "doc_uid",
+    "basis"
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "connection.a11y.connecting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting"
+          }
+        }
+      }
+    },
+    "connection.connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected to Plumb's background service."
+          }
+        }
+      }
+    },
+    "connection.connecting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to Plumb's background service…"
+          }
+        }
+      }
+    },
+    "connection.needs_approval.why": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb checks your repositories in the background, even when its windows are closed. It needs your permission to do that."
+          }
+        }
+      }
+    },
+    "connection.notice.reconnected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnected to Plumb's background service. Showing the latest."
+          }
+        }
+      }
+    },
+    "connection.notice.updated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service was updated."
+          }
+        }
+      }
+    },
+    "connection.offline.attempt %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attempt %lld"
+          }
+        }
+      }
+    },
+    "connection.offline.detail.could_not_start": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again. If it still doesn't start, quit Plumb and open it again."
+          }
+        }
+      }
+    },
+    "connection.offline.detail.long": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still not reachable. Try again, or restart Plumb."
+          }
+        }
+      }
+    },
+    "connection.offline.detail.needs_approval": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Plumb on in System Settings, under General > Login Items. Plumb tries again as soon as you come back."
+          }
+        }
+      }
+    },
+    "connection.offline.detail.retry %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trying again in %lld second"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trying again in %lld seconds"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "connection.offline.detail.soon": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trying again soon"
+          }
+        }
+      }
+    },
+    "connection.offline.detail.trying": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trying to connect…"
+          }
+        }
+      }
+    },
+    "connection.offline.stale": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Showing what Plumb last knew."
+          }
+        }
+      }
+    },
+    "connection.offline.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach Plumb's background service"
+          }
+        }
+      }
+    },
+    "connection.offline.title.could_not_start": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service didn't start"
+          }
+        }
+      }
+    },
+    "connection.offline.title.needs_approval": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service is turned off"
+          }
+        }
+      }
+    },
+    "connection.open_login_items": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Login Items Settings"
+          }
+        }
+      }
+    },
+    "connection.open_login_items.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens System Settings at General > Login Items, where you can turn Plumb on."
+          }
+        }
+      }
+    },
+    "connection.quit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Plumb"
+          }
+        }
+      }
+    },
+    "connection.quit.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quits Plumb. Open it again to reconnect to its background service."
+          }
+        }
+      }
+    },
+    "connection.reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect Now"
+          }
+        }
+      }
+    },
+    "connection.reconnect.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tries to reach Plumb's background service again."
+          }
+        }
+      }
+    },
+    "connection.stopped.refused": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service refused the connection. Quit and reopen Plumb."
+          }
+        }
+      }
+    },
+    "connection.stopped.rejected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb and its background service are out of step. Update Plumb, then reopen it."
+          }
+        }
+      }
+    },
+    "connection.stopped.requested": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is not connected to its background service. Reopen Plumb to connect."
+          }
+        }
+      }
+    },
+    "connection.try_again": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "connection.stopped.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't connect to its background service"
+          }
+        }
+      }
+    },
+    "connection.log.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Log"
+          }
+        }
+      }
+    },
+    "connection.log.show.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows Plumb's service log in Finder, in case someone is helping you."
+          }
+        }
+      }
+    },
+    "connection.log.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No log file yet"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

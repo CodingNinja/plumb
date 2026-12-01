@@ -1,0 +1,305 @@
+{
+  "minhash_sha256": "ffd4693d7a591ddbf8f11a07fff107f7bc50cf92ef148aa520ccdeb8dfc289f2",
+  "output": {
+    "content": {
+      "byte_size": 294,
+      "line_count": 18,
+      "word_count": 39,
+      "title": "ADR-0003: Use REST for the public API",
+      "title_source": "h1",
+      "first_paragraph": "Supersedes ADR-1 and ADR-2.",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "1d0ed89e5cbc2b2f9d049753d62d209b456a0e3c319e3c98932a2f6c3a5d8527",
+      "minhash": [],
+      "simhash": 15114538555157480343,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 3
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 4
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 3
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "ADR-0003: Use REST for the public API",
+        "anchor": "adr-0003-use-rest-for-the-public-api",
+        "path": "ADR-0003: Use REST for the public API",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 293,
+          "start_line": 1,
+          "end_line": 18,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 39,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 19,
+        "body_sha256": "315bacf8749eed26b213445a13d7482d66b4866067321b193ca2cc3dd92e53ae",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "Context",
+        "anchor": "context",
+        "path": "ADR-0003: Use REST for the public API › Context",
+        "range": {
+          "start_byte": 151,
+          "end_byte": 196,
+          "start_line": 8,
+          "end_line": 10,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 151,
+          "end_byte": 161,
+          "start_line": 8,
+          "end_line": 8,
+          "col": 1
+        },
+        "word_count": 7,
+        "body_sha256": "e9485e3f30c26bd1252af6dd462c21534f51e2f4ddcf3312a9f46dba1e200fba",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 3,
+        "parent": 1,
+        "level": 2,
+        "heading": "Decision",
+        "anchor": "decision",
+        "path": "ADR-0003: Use REST for the public API › Decision",
+        "range": {
+          "start_byte": 198,
+          "end_byte": 253,
+          "start_line": 12,
+          "end_line": 14,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 198,
+          "end_byte": 209,
+          "start_line": 12,
+          "end_line": 12,
+          "col": 1
+        },
+        "word_count": 10,
+        "body_sha256": "6bebb0af5082831386ce37f48aede5db6313d81d5e1f93b5641d1a0b46a9ae20",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 4,
+        "parent": 1,
+        "level": 2,
+        "heading": "Consequences",
+        "anchor": "consequences",
+        "path": "ADR-0003: Use REST for the public API › Consequences",
+        "range": {
+          "start_byte": 255,
+          "end_byte": 293,
+          "start_line": 16,
+          "end_line": 18,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 255,
+          "end_byte": 270,
+          "start_line": 16,
+          "end_line": 16,
+          "col": 1
+        },
+        "word_count": 3,
+        "body_sha256": "e59f7f5a031a1f80982a5d615488bc7a95a513670b63d99f8ac17c75341e0270",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "kind": "inline",
+        "section_ordinal": 1,
+        "raw": "[ADR-0009](0009-use-graphql.md)",
+        "destination": "0009-use-graphql.md",
+        "text": "ADR-0009",
+        "target_path": "docs/adr/0009-use-graphql.md",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": true,
+        "range": {
+          "start_byte": 65,
+          "end_byte": 96,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 25
+        }
+      }
+    ],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [
+      {
+        "key": "adr:0003",
+        "title": "Use REST for the public API",
+        "question": "",
+        "status": "superseded",
+        "decided_at": "2022-01-05T00:00:00Z",
+        "decided_commit": "",
+        "source_kind": "adr",
+        "source_anchor": "adr-0003-use-rest-for-the-public-api",
+        "source_range": {
+          "start_byte": 0,
+          "end_byte": 293,
+          "start_line": 1,
+          "end_line": 18,
+          "col": 1
+        },
+        "context": "Clients need a simple public API.",
+        "decision_text": "The public API is REST over HTTP and JSON.",
+        "consequences": "- Clients over-fetch.",
+        "rationale_quote": "",
+        "superseded_by_key": "adr:0009",
+        "options": [],
+        "extractor": "adr.decision@1",
+        "basis": "observed"
+      }
+    ],
+    "ideas": [],
+    "facts": [],
+    "edges": [
+      {
+        "src": {
+          "kind": "decision",
+          "id": "adr:0003"
+        },
+        "type": "SUPERSEDES",
+        "dst": {
+          "kind": "decision",
+          "id": "adr:0001"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "adr.supersedes@1"
+      },
+      {
+        "src": {
+          "kind": "decision",
+          "id": "adr:0003"
+        },
+        "type": "SUPERSEDES",
+        "dst": {
+          "kind": "decision",
+          "id": "adr:0002"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "adr.supersedes@1"
+      },
+      {
+        "src": {
+          "kind": "decision",
+          "id": "adr:0009"
+        },
+        "type": "SUPERSEDES",
+        "dst": {
+          "kind": "decision",
+          "id": "adr:0003"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "adr.supersedes@1"
+      }
+    ],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  }
+}

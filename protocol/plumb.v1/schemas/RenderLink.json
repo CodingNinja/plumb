@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderLink.json",
+  "title": "RenderLink",
+  "description": "A Markdown or HTML link.",
+  "type": "object",
+  "properties": {
+    "children": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Link text."},
+    "raw_target": {"type": "string", "description": "The target as written."},
+    "title": {"type": "string", "description": "Link title."},
+    "resolution": {"$ref": "LinkResolution.json"}
+  },
+  "required": ["children", "raw_target", "resolution"]
+}

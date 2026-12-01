@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TimelineEntry.json",
+  "title": "TimelineEntry",
+  "description": "One entry of the Timeline (APP_DESIGN 4.5.12). The kind is an open string: clients render kinds they do not know generically (S54).",
+  "type": "object",
+  "properties": {
+    "entry_id": {"type": "string", "minLength": 1, "description": "Stable id of the entry."},
+    "kind": {"type": "string", "minLength": 1, "description": "commit, working_tree, and later kinds such as agent_session."},
+    "at": {"type": "string", "format": "date-time", "description": "When it happened (UTC)."},
+    "commit": {"$ref": "TimelineCommit.json", "description": "Set for kind commit."},
+    "docs": {"type": "array", "items": {"$ref": "TimelineDocChange.json"}, "description": "The documents it touched."}
+  },
+  "required": ["entry_id", "kind", "at", "docs"]
+}

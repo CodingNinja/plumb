@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Principal.json",
+  "title": "Principal",
+  "description": "The authenticated actor of a session (AM1 6.1). Ids are opaque strings from the identity system.",
+  "type": "object",
+  "properties": {
+    "subject_id": {"type": "string", "minLength": 1, "description": "Opaque subject id; locally local:<uid>."},
+    "kind": {"$ref": "PrincipalKind.json"},
+    "display": {"type": "string", "description": "Display name."},
+    "org_id": {"type": "string", "minLength": 1, "description": "The principal's default org; locally local."},
+    "acting_for": {"type": "string", "description": "For agents and devices: the user subject they act for."},
+    "scopes": {"type": "array", "items": {"type": "string"}, "description": "Permission scopes the credential carries."}
+  },
+  "required": ["subject_id", "kind", "display", "org_id", "scopes"]
+}

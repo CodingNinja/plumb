@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalsChanged.json",
+  "title": "ProposalsChanged",
+  "description": "A proposal arrived or its status changed.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "description": "The repository the proposal belongs to."
+    },
+    "proposal_id": {
+      "type": "string",
+      "description": "The proposal that arrived or changed."
+    },
+    "status": {
+      "$ref": "ProposalStatus.json",
+      "description": "Its status now."
+    },
+    "pending_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many proposals in this repository now wait for a person to review them."
+    }
+  },
+  "required": [
+    "repo_id",
+    "proposal_id",
+    "status",
+    "pending_count"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AITaskInfo.json",
+  "title": "AITaskInfo",
+  "description": "One catalogue task a worker may run.",
+  "type": "object",
+  "properties": {
+    "task": {
+      "$ref": "AITask.json",
+      "description": "The task."
+    },
+    "prompt_version": {
+      "type": "integer",
+      "description": "Current prompt version."
+    },
+    "output_schema_version": {
+      "type": "integer",
+      "description": "Current output schema version."
+    },
+    "tier": {
+      "$ref": "AITier.json",
+      "description": "What it needs."
+    }
+  },
+  "required": [
+    "task",
+    "prompt_version",
+    "output_schema_version",
+    "tier"
+  ]
+}

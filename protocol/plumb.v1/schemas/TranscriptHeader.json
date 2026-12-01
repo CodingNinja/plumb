@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TranscriptHeader.json",
+  "title": "TranscriptHeader",
+  "description": "The heading of Session review: what the transcript is.",
+  "type": "object",
+  "properties": {
+    "transcript_id": {
+      "type": "string",
+      "description": "The transcript.",
+      "minLength": 1
+    },
+    "repo_id": {
+      "type": "string",
+      "description": "Repository.",
+      "minLength": 1
+    },
+    "agent": {
+      "type": "string",
+      "description": "Agent name.",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "description": "The agent's own session id; absent when the file does not say."
+    },
+    "branch": {
+      "type": "string",
+      "description": "Branch; absent when the file does not say."
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "First turn (UTC)."
+    },
+    "ended_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last turn (UTC)."
+    },
+    "turns": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Turns."
+    },
+    "adapter": {
+      "type": "string",
+      "description": "The reader that understood the file, for example claude-code@1.",
+      "minLength": 1
+    },
+    "source_path": {
+      "type": "string",
+      "description": "Where the file was imported from; absent for pasted text."
+    },
+    "kept_copy": {
+      "type": "boolean",
+      "description": "Plumb kept a copy of the file (the person ticked Keep a copy); otherwise only the derived rows are stored."
+    },
+    "redactions": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Secrets replaced on import."
+    },
+    "reads_known": {
+      "type": "boolean",
+      "description": "False when the transcript recorded no file reads: the belief trace then searches the whole repository and says the agent's reads are unknown."
+    }
+  },
+  "required": [
+    "transcript_id",
+    "repo_id",
+    "agent",
+    "started_at",
+    "ended_at",
+    "turns",
+    "adapter",
+    "kept_copy",
+    "redactions",
+    "reads_known"
+  ]
+}

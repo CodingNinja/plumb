@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobInput.json",
+  "title": "AIJobInput",
+  "description": "One job's input: what the worker is given and what its output is checked against.",
+  "type": "object",
+  "properties": {
+    "task": {
+      "$ref": "AITask.json",
+      "description": "The task."
+    },
+    "repo_id": {
+      "type": "string",
+      "description": "The repository."
+    },
+    "subject": {
+      "$ref": "AISubject.json",
+      "description": "What it is about."
+    },
+    "audience": {
+      "type": "string",
+      "description": "Lens of summary, change and briefing tasks; developer when absent."
+    },
+    "payload": {
+      "$ref": "AIJobPayload.json",
+      "description": "Task fields."
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "AIEvidence.json"
+      },
+      "description": "The only material the output may cite."
+    }
+  },
+  "required": [
+    "task",
+    "repo_id",
+    "subject",
+    "evidence"
+  ]
+}

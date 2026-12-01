@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeSearchMode.json",
+  "title": "KnowledgeSearchMode",
+  "description": "How knowledge.search matches (APP_DESIGN 12.2.1).",
+  "type": "string",
+  "enum": ["exact", "hybrid"],
+  "x-enum-descriptions": {
+    "exact": "Full-text match on the query terms.",
+    "hybrid": "Full text plus embeddings; falls back to exact when embeddings are not built."
+  }
+}

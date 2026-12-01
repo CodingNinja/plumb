@@ -1,0 +1,61 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "viewAtCommit.banner": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're reading an older version of this document, saved as %@. It is read-only. Press Esc to go back."
+          }
+        }
+      }
+    },
+    "viewAtCommit.banner.dated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're reading an older version of this document, as it was on %@ (saved as %@). It is read-only. Press Esc to go back."
+          }
+        }
+      }
+    },
+    "viewAtCommit.back": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Today's Version"
+          }
+        }
+      }
+    },
+    "viewAtCommit.back.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close this older version and open the current document (Esc)"
+          }
+        }
+      }
+    },
+    "viewAtCommit.menu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View at This Commit"
+          }
+        }
+      }
+    }
+  }
+}

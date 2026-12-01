@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeCertainty.json",
+  "title": "ChangeCertainty",
+  "description": "How sure Plumb is about a knock-on effect.",
+  "type": "string",
+  "enum": [
+    "rule",
+    "inferred",
+    "guess"
+  ],
+  "x-enum-descriptions": {
+    "rule": "Worked out by a fixed rule.",
+    "inferred": "Worked out by reasoning from the evidence; may be wrong.",
+    "guess": "A guess; check before relying on it."
+  }
+}

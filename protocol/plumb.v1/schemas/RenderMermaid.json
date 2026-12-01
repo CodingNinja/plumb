@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderMermaid.json",
+  "title": "RenderMermaid",
+  "description": "A mermaid block.",
+  "type": "object",
+  "properties": {
+    "source": {"type": "string", "description": "Diagram source."},
+    "diagram_key": {"type": "string", "minLength": 1, "description": "Content hash of source; the cache key of the rendered diagram."}
+  },
+  "required": ["source", "diagram_key"]
+}

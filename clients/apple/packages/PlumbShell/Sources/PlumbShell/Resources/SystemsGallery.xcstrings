@@ -1,0 +1,671 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "systems.card.decisions %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld decision"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld decisions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.card.decisions.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No decisions"
+          }
+        }
+      }
+    },
+    "systems.card.documents %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld document"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld documents"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.card.documents.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documents"
+          }
+        }
+      }
+    },
+    "systems.card.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens this system’s page"
+          }
+        }
+      }
+    },
+    "systems.card.summary.code %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code in %@"
+          }
+        }
+      }
+    },
+    "systems.card.summary.codeMany %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code in %@ and other folders"
+          }
+        }
+      }
+    },
+    "systems.card.summary.fromDocuments": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found from your documents"
+          }
+        }
+      }
+    },
+    "systems.card.summary.planned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mentioned in documents, with no code yet"
+          }
+        }
+      }
+    },
+    "systems.gallery.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systems"
+          }
+        }
+      }
+    },
+    "systems.health.cantTell": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t tell if docs are up to date"
+          }
+        }
+      }
+    },
+    "systems.health.cantTell.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents don’t name anything Plumb can check against the code."
+          }
+        }
+      }
+    },
+    "systems.health.competing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Several documents claim to be the main one"
+          }
+        }
+      }
+    },
+    "systems.health.competing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More than one document says it is the main description of this system. Open it to choose which one to trust."
+          }
+        }
+      }
+    },
+    "systems.health.drifting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docs may be out of date"
+          }
+        }
+      }
+    },
+    "systems.health.drifting.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The code has changed since the main document was last updated or checked. Open the system to review it."
+          }
+        }
+      }
+    },
+    "systems.health.fresh": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docs up to date"
+          }
+        }
+      }
+    },
+    "systems.health.fresh.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The main document has kept up with the code it describes."
+          }
+        }
+      }
+    },
+    "systems.health.noDocs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documents yet"
+          }
+        }
+      }
+    },
+    "systems.health.noDocs.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document describes this system. Open it to see what Plumb found."
+          }
+        }
+      }
+    },
+    "systems.health.notChecked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked yet"
+          }
+        }
+      }
+    },
+    "systems.health.notChecked.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn’t checked this system’s documents yet. It does that while it reads your files."
+          }
+        }
+      }
+    },
+    "systems.health.open %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld thing needs a look"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld things need a look"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.health.open.help %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Plumb found %lld open problem in this system’s documents or code. Open the system to see it."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Plumb found %lld open problems in this system’s documents or code. Open the system to see them."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.health.planned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planned, no code yet"
+          }
+        }
+      }
+    },
+    "systems.health.planned.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only plans or proposals mention it so far. Open it to read them."
+          }
+        }
+      }
+    },
+    "systems.health.removed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed from the code"
+          }
+        }
+      }
+    },
+    "systems.health.removed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its code was deleted, but documents still describe it. Open it to see which."
+          }
+        }
+      }
+    },
+    "systems.health.stale": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docs are out of date"
+          }
+        }
+      }
+    },
+    "systems.health.stale.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The code has moved on a lot since the main document was last updated. Open the system to see which documents to review."
+          }
+        }
+      }
+    },
+    "systems.health.thin": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Few documents"
+          }
+        }
+      }
+    },
+    "systems.health.thin.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Few documents describe this system, or they look out of date. Open it to see them."
+          }
+        }
+      }
+    },
+    "systems.icon.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon for %@. Change icon."
+          }
+        }
+      }
+    },
+    "systems.icon.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The icon for %@. Click to choose another."
+          }
+        }
+      }
+    },
+    "systems.map.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map needs to know which systems depend on which. Use Gallery or List for now."
+          }
+        }
+      }
+    },
+    "systems.map.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map of which systems use which is not available in this version. Gallery and List show the same systems."
+          }
+        }
+      }
+    },
+    "systems.map.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map isn’t built yet"
+          }
+        }
+      }
+    },
+    "systems.menu.as %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As %@"
+          }
+        }
+      }
+    },
+    "systems.plain.card.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens this project area’s page"
+          }
+        }
+      }
+    },
+    "systems.plain.health.competing.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More than one document says it is the main description of this project area. Open it to choose which one to trust."
+          }
+        }
+      }
+    },
+    "systems.plain.health.noDocs.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No document describes this project area. Open it to see what Plumb found."
+          }
+        }
+      }
+    },
+    "systems.plain.health.open.help %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Plumb found %lld open problem in this project area’s documents or code. Open the project area to see it."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Plumb found %lld open problems in this project area’s documents or code. Open the project area to see them."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "systems.plain.health.thin.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Few documents describe this project area, or they look out of date. Open it to see them."
+          }
+        }
+      }
+    },
+    "systems.plain.map.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map needs to know which project areas depend on which. Use Gallery or List for now."
+          }
+        }
+      }
+    },
+    "systems.plain.map.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map of which project areas use which is not available in this version. Gallery and List show the same project areas."
+          }
+        }
+      }
+    },
+    "systems.plain.singular": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "project area"
+          }
+        }
+      }
+    },
+    "systems.plain.view.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the project areas as cards, as a map of how they connect, or as a list"
+          }
+        }
+      }
+    },
+    "systems.setting.plain.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ open as"
+          }
+        }
+      }
+    },
+    "systems.setting.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systems open as"
+          }
+        }
+      }
+    },
+    "systems.singular": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "system"
+          }
+        }
+      }
+    },
+    "systems.view.gallery": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallery"
+          }
+        }
+      }
+    },
+    "systems.view.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the systems as cards, as a map of how they connect, or as a list"
+          }
+        }
+      }
+    },
+    "systems.view.list": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List"
+          }
+        }
+      }
+    },
+    "systems.view.map": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map"
+          }
+        }
+      }
+    },
+    "systems.view.picker": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View as"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

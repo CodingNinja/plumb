@@ -1,0 +1,4810 @@
+{
+  "items": [
+    {
+      "id": "i_c7effa22ac27",
+      "repo_id": "r_9776797959db",
+      "kind": "session_receipt",
+      "section": "needs_you",
+      "title": "Claude Code is working on feature/can-decoder",
+      "subject_kind": "doc",
+      "subject_id": "d_07b15db8a79a",
+      "subject_path": "docs/can/bring-up-notes.md",
+      "session_id": "a_5527006e6039",
+      "strongest_evidence": {
+        "text": "live session: 3 docs touched, started 08:18",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "session"
+      },
+      "evidence": [
+        {
+          "text": "live session: 3 docs touched, started 08:18",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "session"
+        }
+      ],
+      "actions": [
+        "Mark session reviewed"
+      ],
+      "created_at": "2026-10-23T08:00:00Z"
+    },
+    {
+      "id": "i_d0e92379ce2b",
+      "repo_id": "r_9776797959db",
+      "kind": "session_receipt",
+      "section": "needs_you",
+      "title": "Claude Code session · read 6 docs, 3 with open findings",
+      "subject_kind": "doc",
+      "subject_id": "d_2655d41a86a2",
+      "subject_path": "reports/ENGINE_IDENTITY.md",
+      "session_id": "a_043c3ba8b786",
+      "strongest_evidence": {
+        "text": "agent read FIRMWARE_INVENTORY.md (a hedged claim) before it summarised without the hedge",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "session"
+      },
+      "evidence": [
+        {
+          "text": "agent read FIRMWARE_INVENTORY.md (a hedged claim) before it summarised without the hedge",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "session"
+        },
+        {
+          "text": "Couldn't verify: our binnacle is S12X: the only evidence read was a hedged nearest-relative note",
+          "basis": "observed",
+          "weight": 70,
+          "kind": "session"
+        }
+      ],
+      "actions": [
+        "Mark session reviewed"
+      ],
+      "created_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "id": "i_640af2eedc01",
+      "repo_id": "r_9776797959db",
+      "kind": "new_document",
+      "section": "needs_you",
+      "title": "NEW bring-up-notes.md · Working notes · session artifact",
+      "subject_kind": "doc",
+      "subject_id": "d_07b15db8a79a",
+      "subject_path": "docs/can/bring-up-notes.md",
+      "session_id": "a_5527006e6039",
+      "strongest_evidence": {
+        "text": "created by Claude Code in the worktree telltale-wt-can, not linked from any doc",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "session"
+      },
+      "evidence": [
+        {
+          "text": "created by Claude Code in the worktree telltale-wt-can, not linked from any doc",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "session"
+        }
+      ],
+      "actions": [
+        "Keep",
+        "Mark Working notes",
+        "Mark superseded by…",
+        "Archive candidate"
+      ],
+      "created_at": "2026-10-23T08:00:00Z",
+      "ai": {
+        "text": "Reads as bring-up notes: hypotheses about the decoder timeout, not guidance.",
+        "basis": "hypothesis",
+        "model": "apple-foundation-on-device",
+        "prompt_version": "adjudicate@3",
+        "input_hash": "2d80eb65c5efd8a5cb2372738d91c918",
+        "at": "2026-10-23T08:30:00Z"
+      }
+    },
+    {
+      "id": "i_fd9b0096db8b",
+      "repo_id": "r_9776797959db",
+      "kind": "significant_change",
+      "section": "needs_you",
+      "title": "CHG README.md · 3 changes in 14 days",
+      "subject_kind": "doc",
+      "subject_id": "d_216fd0ed4102",
+      "subject_path": "README.md",
+      "strongest_evidence": {
+        "text": "last change 09865e4: Plan the next helm flash",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "commit",
+        "commit": "09865e4"
+      },
+      "evidence": [
+        {
+          "text": "last change 09865e4: Plan the next helm flash",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "commit",
+          "commit": "09865e4"
+        }
+      ],
+      "actions": [
+        "Review change"
+      ],
+      "created_at": "2026-10-22T03:00:00Z"
+    },
+    {
+      "id": "i_86c3cb7902ad",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "Dead reference: src/legacy/auth.ts was deleted",
+      "subject_kind": "doc",
+      "subject_id": "d_660bae9f7524",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_a162dc1c0233",
+      "strongest_evidence": {
+        "text": "src/legacy/auth.ts was deleted",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 12
+      },
+      "evidence": [
+        {
+          "text": "src/legacy/auth.ts was deleted",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        },
+        {
+          "text": "line 12: - Authentication lives in `src/legacy/auth.ts`; read it before changing login.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T13:00:00Z"
+    },
+    {
+      "id": "i_958c1dc946be",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "architecture.md mentions a file that was deleted: src/gateway/engine_gateway.cpp",
+      "subject_kind": "doc",
+      "subject_id": "d_d0a6da3d92ef",
+      "subject_path": "docs/architecture.md",
+      "finding_id": "f_fad7bd3ee770",
+      "strongest_evidence": {
+        "text": "src/gateway/engine_gateway.cpp points to a file that is not there",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/architecture.md",
+        "line": 7
+      },
+      "evidence": [
+        {
+          "text": "src/gateway/engine_gateway.cpp points to a file that is not there",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/architecture.md",
+          "line": 7
+        },
+        {
+          "text": "line 7: The gateway runs in `src/gateway/engine_gateway.cpp` and forwards every accepted frame to the pipeline.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/architecture.md",
+          "line": 7
+        }
+      ],
+      "suggestion": "Remove or update the reference.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T12:00:00Z"
+    },
+    {
+      "id": "i_d79594721f54",
+      "repo_id": "r_9776797959db",
+      "kind": "instruction_conflict",
+      "section": "needs_you",
+      "title": "Instruction conflict: Combine is required here and banned in CLAUDE.md",
+      "subject_kind": "doc",
+      "subject_id": "d_3f2b0b76a1a3",
+      "subject_path": ".cursor/rules/architecture.mdc",
+      "finding_id": "f_20311ddc2620",
+      "strongest_evidence": {
+        "text": "line 9: - Use Combine for state in view models.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": ".cursor/rules/architecture.mdc",
+        "line": 9
+      },
+      "evidence": [
+        {
+          "text": "line 9: - Use Combine for state in view models.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 9
+        },
+        {
+          "text": "CLAUDE.md:14 bans Combine",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 14
+        },
+        {
+          "text": "the rule at .cursor/rules/architecture.mdc:9 requires it",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 9
+        }
+      ],
+      "suggestion": "Decide which rule stands and delete the other.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T11:00:00Z",
+      "ai": {
+        "text": "CLAUDE.md bans Combine while the Cursor rule requires it; an agent will follow whichever file it read last.",
+        "basis": "hypothesis",
+        "model": "apple-foundation-on-device",
+        "prompt_version": "adjudicate@3",
+        "input_hash": "42f797b78a6b33415e77f01e29bb38af",
+        "at": "2026-10-23T08:05:00Z"
+      }
+    },
+    {
+      "id": "i_6c8c3597d5b1",
+      "repo_id": "r_9776797959db",
+      "kind": "conflict",
+      "section": "needs_you",
+      "title": "rates.md says 10 Hz for CAN id 0x1F201; gateway-sampling.md disagrees",
+      "subject_kind": "doc",
+      "subject_id": "d_f02784215f2b",
+      "subject_path": "docs/can/rates.md",
+      "finding_id": "f_5d14a5d5d01b",
+      "strongest_evidence": {
+        "text": "docs/can/rates.md says 10 Hz",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/can/rates.md",
+        "line": 7
+      },
+      "evidence": [
+        {
+          "text": "docs/can/rates.md says 10 Hz",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/rates.md",
+          "line": 7
+        },
+        {
+          "text": "a different value is stated in docs/bench/gateway-sampling.md",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/bench/gateway-sampling.md",
+          "line": 7
+        },
+        {
+          "text": "line 7: The gateway samples CAN id 0x1F201 at 10 Hz.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/rates.md",
+          "line": 7
+        }
+      ],
+      "suggestion": "Check the decoder source and fix the document that is wrong.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T10:00:00Z"
+    },
+    {
+      "id": "i_b7472a164c09",
+      "repo_id": "r_9776797959db",
+      "kind": "flagged_from_iphone",
+      "section": "needs_you",
+      "title": "Flagged from iPhone: telemetry-pipeline.md links to a section that doesn't exist: can-gateway.md#sampling-rates",
+      "subject_kind": "doc",
+      "subject_id": "d_5135e1ae134b",
+      "subject_path": "docs/telemetry-pipeline.md",
+      "finding_id": "f_174400b6e427",
+      "strongest_evidence": {
+        "text": "the file exists, but it points to a heading that is not there",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/telemetry-pipeline.md",
+        "line": 9
+      },
+      "evidence": [
+        {
+          "text": "the file exists, but it points to a heading that is not there",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/telemetry-pipeline.md",
+          "line": 9
+        },
+        {
+          "text": "line 9: The stage budgets follow the [sampling rates](can-gateway.md#sampling-rates).",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/telemetry-pipeline.md",
+          "line": 9
+        }
+      ],
+      "suggestion": "Use can-gateway.md#sampling-rate",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T03:00:00Z",
+      "from_device": "Theo's iPhone",
+      "ai_pending": true
+    },
+    {
+      "id": "i_942feef36154",
+      "repo_id": "r_9776797959db",
+      "kind": "confirm_from_iphone",
+      "section": "needs_you",
+      "title": "Mark overview.md Historical?",
+      "subject_kind": "doc",
+      "subject_id": "d_eeece8784743",
+      "subject_path": "docs/legacy-telemetry/overview.md",
+      "finding_id": "f_bcf20a18b164",
+      "strongest_evidence": {
+        "text": "You marked its finding Historical on Theo's iPhone. That changes nothing on the Mac until you confirm.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "ledger"
+      },
+      "evidence": [
+        {
+          "text": "You marked its finding Historical on Theo's iPhone. That changes nothing on the Mac until you confirm.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "ledger"
+        }
+      ],
+      "actions": [
+        "Mark Historical",
+        "Finding only"
+      ],
+      "created_at": "2026-10-23T04:00:00Z",
+      "from_device": "Theo's iPhone"
+    },
+    {
+      "id": "i_915de41a738d",
+      "repo_id": "r_9776797959db",
+      "kind": "deja_vu",
+      "section": "needs_you",
+      "title": "Déjà vu: an agent proposed Redis again",
+      "subject_kind": "doc",
+      "subject_id": "d_f75837bdc191",
+      "subject_path": "docs/decisions/0007-use-redis-for-rate-limiting.md",
+      "strongest_evidence": {
+        "text": "ADR-0007 rejected Redis: single-box deploy, no ops budget",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/decisions/0007-use-redis-for-rate-limiting.md",
+        "line": 3
+      },
+      "evidence": [
+        {
+          "text": "ADR-0007 rejected Redis: single-box deploy, no ops budget",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/decisions/0007-use-redis-for-rate-limiting.md",
+          "line": 3
+        },
+        {
+          "text": "Claude Code's plan (session today) adds the ioredis client for rate limiting",
+          "basis": "observed",
+          "weight": 80,
+          "kind": "agent"
+        }
+      ],
+      "actions": [
+        "Reject again",
+        "Reopen the decision"
+      ],
+      "created_at": "2026-10-23T00:00:00Z",
+      "ai": {
+        "text": "The proposal restates option 1 of ADR-0007 with a different library name.",
+        "basis": "hypothesis",
+        "model": "apple-foundation-on-device",
+        "prompt_version": "adjudicate@3",
+        "input_hash": "3508738c8506ef53e387f244a8627c03",
+        "at": "2026-10-23T07:50:00Z"
+      }
+    },
+    {
+      "id": "i_25f2ea2be82b",
+      "repo_id": "r_9776797959db",
+      "kind": "refutation_rederived",
+      "section": "needs_you",
+      "title": "Refutation re-derived: CAPTURE_SUMMARY.md restates \"our binnacle is S12X\"",
+      "subject_kind": "doc",
+      "subject_id": "d_fbde0045242f",
+      "subject_path": "reports/CAPTURE_SUMMARY.md",
+      "finding_id": "f_8566f537ba7a",
+      "strongest_evidence": {
+        "text": "line 8: - Our binnacle is S12X, so the uxdbwabr loader applies.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "reports/CAPTURE_SUMMARY.md",
+        "line": 8
+      },
+      "evidence": [
+        {
+          "text": "line 8: - Our binnacle is S12X, so the uxdbwabr loader applies.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "reports/CAPTURE_SUMMARY.md",
+          "line": 8
+        },
+        {
+          "text": "fix: restore the hedge",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "reports/CAPTURE_SUMMARY.md",
+          "line": 8
+        },
+        {
+          "text": "match: pattern_key",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "reports/CAPTURE_SUMMARY.md",
+          "line": 8
+        },
+        {
+          "text": "requires_ledger_seed: ledger-seed/premiseRefusal.json",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "reports/CAPTURE_SUMMARY.md",
+          "line": 8
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T04:00:00Z"
+    },
+    {
+      "id": "i_d4b247062222",
+      "repo_id": "r_9776797959db",
+      "kind": "proposal",
+      "section": "needs_you",
+      "title": "Proposal from Codex · update can-gateway.md §Sampling",
+      "subject_kind": "doc",
+      "subject_id": "d_5d8bebd7340f",
+      "subject_path": "docs/can-gateway.md",
+      "strongest_evidence": {
+        "text": "Codex called propose_change: replace the sampling rate sentence and drop the reference to parse_packet_v1()",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "agent"
+      },
+      "evidence": [
+        {
+          "text": "Codex called propose_change: replace the sampling rate sentence and drop the reference to parse_packet_v1()",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "agent"
+        }
+      ],
+      "suggestion": "Plumb never writes to the repo: copy the proposed edit and apply it yourself.",
+      "actions": [
+        "Accept",
+        "Reject",
+        "Edit…"
+      ],
+      "created_at": "2026-10-22T19:00:00Z"
+    },
+    {
+      "id": "i_a4b60e5c8e75",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "operator-guide.md links to a file that was renamed: hardware-matrix.md",
+      "subject_kind": "doc",
+      "subject_id": "d_74b474a99eb5",
+      "subject_path": "docs/operator-guide.md",
+      "finding_id": "f_843b42a4d25d",
+      "strongest_evidence": {
+        "text": "the file history shows it was renamed",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/operator-guide.md",
+        "line": 9
+      },
+      "evidence": [
+        {
+          "text": "the file history shows it was renamed",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/operator-guide.md",
+          "line": 9
+        },
+        {
+          "text": "line 9: Check the controller revision in the [hardware matrix](hardware-matrix.md).",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/operator-guide.md",
+          "line": 9
+        }
+      ],
+      "suggestion": "Update the link to hardware-support.md",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T07:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_0ca6dbd93e80",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "Plan probably completed · IMPLEMENTATION_PLAN.md",
+      "subject_kind": "doc",
+      "subject_id": "d_ae3899d1ec80",
+      "subject_path": "IMPLEMENTATION_PLAN.md",
+      "finding_id": "f_3f4e54a2ed39",
+      "strongest_evidence": {
+        "text": "lifecycle_base: completed",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "IMPLEMENTATION_PLAN.md"
+      },
+      "evidence": [
+        {
+          "text": "lifecycle_base: completed",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "IMPLEMENTATION_PLAN.md"
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T05:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_de0f9d290e0c",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "retention.md is hard to find from the README",
+      "subject_kind": "doc",
+      "subject_id": "d_3c991414bd2b",
+      "subject_path": "docs/legacy-telemetry/retention.md",
+      "finding_id": "f_2fb04c1c91d0",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/legacy-telemetry/retention.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/retention.md"
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T03:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_e8adff1fb25e",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "9 source files changed without updating TRIM_CONTROL.md",
+      "subject_kind": "doc",
+      "subject_id": "d_45cb449585e1",
+      "subject_path": "TRIM_CONTROL.md",
+      "finding_id": "f_5d4dddb13522",
+      "strongest_evidence": {
+        "text": "commit range e1d8421..9e33706 touches 9 EngineTrim files",
+        "basis": "inferred",
+        "weight": 60,
+        "kind": "commit"
+      },
+      "evidence": [
+        {
+          "text": "commit range e1d8421..9e33706 touches 9 EngineTrim files",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "commit"
+        }
+      ],
+      "suggestion": "Update the document, or record Docs-Not-Needed: in the commit.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T01:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_643d211f0e5e",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "bench-session-2.md has only 41 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_f45ea2515782",
+      "subject_path": "docs/field-notes/bench-session-2.md",
+      "finding_id": "f_15c5bb0d5634",
+      "strongest_evidence": {
+        "text": "bench-session-2.md has only 41 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/field-notes/bench-session-2.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "bench-session-2.md has only 41 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/field-notes/bench-session-2.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Bench session 2",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/field-notes/bench-session-2.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T23:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_ce09057abb5a",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "Plumb is guessing what data-retention-policy.md is for (a general note)",
+      "subject_kind": "doc",
+      "subject_id": "d_d52ba2170fd4",
+      "subject_path": "docs/data-retention-policy.md",
+      "finding_id": "f_6e2a5371bb2e",
+      "strongest_evidence": {
+        "text": "line 1: # Data retention policy",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/data-retention-policy.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Data retention policy",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/data-retention-policy.md",
+          "line": 1
+        },
+        {
+          "text": "Plumb is guessing what data-retention-policy.md is for (a general note). Confirm or correct it.",
+          "basis": "hypothesis",
+          "weight": 30,
+          "kind": "file",
+          "path": "docs/data-retention-policy.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T21:00:00Z",
+      "held_reason": "attention_budget",
+      "ai": {
+        "text": "Plumb is guessing what data-retention-policy.md is for (a general note). Confirm or correct it.",
+        "basis": "hypothesis",
+        "model": "apple-foundation-on-device",
+        "prompt_version": "adjudicate@3",
+        "input_hash": "9c7f9dc2178c10fd9a799f5b57a6440c",
+        "at": "2026-10-23T06:59:00Z"
+      }
+    },
+    {
+      "id": "i_b51b2877948d",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "glossary.md has only 23 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_cfd3a0fc8835",
+      "subject_path": "docs/glossary.md",
+      "finding_id": "f_1885b70b1d2d",
+      "strongest_evidence": {
+        "text": "glossary.md has only 23 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/glossary.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "glossary.md has only 23 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/glossary.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Glossary",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/glossary.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T19:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_3912cd3ff569",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "naming-rapid-tank.md looks like working notes and nothing has finalised them in 141 days.",
+      "subject_kind": "doc",
+      "subject_id": "d_33dfd68d060a",
+      "subject_path": "docs/notes/naming-rapid-tank.md",
+      "finding_id": "f_0f3626d10839",
+      "strongest_evidence": {
+        "text": "line 1: # Naming rapid tank",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/notes/naming-rapid-tank.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Naming rapid tank",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/notes/naming-rapid-tank.md",
+          "line": 1
+        },
+        {
+          "text": "naming-rapid-tank.md looks like working notes and nothing has finalised them in 141 days.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/notes/naming-rapid-tank.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T17:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_a1467894e700",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "onboarding-granular-wind.md has not changed for 258 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_409d7ea7c97f",
+      "subject_path": "docs/design-notes/onboarding-granular-wind.md",
+      "finding_id": "f_669ee9bcdf0a",
+      "strongest_evidence": {
+        "text": "line 1: # Onboarding granular wind",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/design-notes/onboarding-granular-wind.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Onboarding granular wind",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/design-notes/onboarding-granular-wind.md",
+          "line": 1
+        },
+        {
+          "text": "onboarding-granular-wind.md has not changed for 258 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/design-notes/onboarding-granular-wind.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T15:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_4a23bca7ae3f",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "FOCUS.md has only 51 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_0735b2b8009f",
+      "subject_path": "FOCUS.md",
+      "finding_id": "f_99c5075a63a0",
+      "strongest_evidence": {
+        "text": "FOCUS.md has only 51 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "FOCUS.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "FOCUS.md has only 51 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "FOCUS.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Focus",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "FOCUS.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T13:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_1d6fbdf27a72",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "TRIM.md has only 94 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_6a845ee0b375",
+      "subject_path": "TRIM.md",
+      "finding_id": "f_169729438011",
+      "strongest_evidence": {
+        "text": "TRIM.md has only 94 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "TRIM.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "TRIM.md has only 94 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "TRIM.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Trim controller",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "TRIM.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T11:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_4336112b95e9",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "later",
+      "title": "release-rapid-compass.md has not changed for 215 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_0fedf9b6d037",
+      "subject_path": "docs/design-notes/release-rapid-compass.md",
+      "finding_id": "f_37c9202e55b9",
+      "strongest_evidence": {
+        "text": "line 1: # Release rapid compass",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/design-notes/release-rapid-compass.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Release rapid compass",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/design-notes/release-rapid-compass.md",
+          "line": 1
+        },
+        {
+          "text": "release-rapid-compass.md has not changed for 215 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/design-notes/release-rapid-compass.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T09:00:00Z",
+      "held_reason": "attention_budget"
+    },
+    {
+      "id": "i_6d43ec92a5c7",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "Plumb is guessing what LEDGER_DESIGN.md is for (a general note)",
+      "subject_kind": "doc",
+      "subject_id": "d_6fac83976725",
+      "subject_path": "LEDGER_DESIGN.md",
+      "finding_id": "f_a92e02c73b98",
+      "strongest_evidence": {
+        "text": "line 1: # Ledger design",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "LEDGER_DESIGN.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Ledger design",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "LEDGER_DESIGN.md",
+          "line": 1
+        },
+        {
+          "text": "Plumb is guessing what LEDGER_DESIGN.md is for (a general note). Confirm or correct it.",
+          "basis": "hypothesis",
+          "weight": 30,
+          "kind": "file",
+          "path": "LEDGER_DESIGN.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-06-07T09:07:16Z",
+      "resolved_at": "2026-10-17T10:00:00Z",
+      "resolved_by": "user"
+    },
+    {
+      "id": "i_a3b54214a094",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "Nothing links to SAMPLING_ANALYSIS.md",
+      "subject_kind": "doc",
+      "subject_id": "d_60e9b7e47c8b",
+      "subject_path": "SAMPLING_ANALYSIS.md",
+      "finding_id": "f_bab89060751f",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "SAMPLING_ANALYSIS.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "SAMPLING_ANALYSIS.md"
+        },
+        {
+          "text": "line 1: # Sampling schedule",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "SAMPLING_ANALYSIS.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-10-02T14:43:08Z",
+      "resolved_at": "2026-10-19T11:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_36fd5ba6468a",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "Plumb is guessing what gateway-sampling.md is for (a general note)",
+      "subject_kind": "doc",
+      "subject_id": "d_146fa6aecaa3",
+      "subject_path": "docs/bench/gateway-sampling.md",
+      "finding_id": "f_d59d4ec2eac5",
+      "strongest_evidence": {
+        "text": "line 1: # Gateway sampling notes",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/bench/gateway-sampling.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Gateway sampling notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/bench/gateway-sampling.md",
+          "line": 1
+        },
+        {
+          "text": "Plumb is guessing what gateway-sampling.md is for (a general note). Confirm or correct it.",
+          "basis": "hypothesis",
+          "weight": 30,
+          "kind": "file",
+          "path": "docs/bench/gateway-sampling.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-10-18T22:48:49Z",
+      "resolved_at": "2026-10-18T07:00:00Z",
+      "resolved_by": "user"
+    },
+    {
+      "id": "i_a74a8baa6adf",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "gateway-sampling.md has only 34 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_146fa6aecaa3",
+      "subject_path": "docs/bench/gateway-sampling.md",
+      "finding_id": "f_82826495f427",
+      "strongest_evidence": {
+        "text": "gateway-sampling.md has only 34 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/bench/gateway-sampling.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "gateway-sampling.md has only 34 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/bench/gateway-sampling.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Gateway sampling notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/bench/gateway-sampling.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-10-18T22:48:49Z",
+      "resolved_at": "2026-10-21T12:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_6ce3d79ad95e",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "Nothing links to bring-up-notes.md",
+      "subject_kind": "doc",
+      "subject_id": "d_07b15db8a79a",
+      "subject_path": "docs/can/bring-up-notes.md",
+      "finding_id": "f_91f4a9416745",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/can/bring-up-notes.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/bring-up-notes.md"
+        },
+        {
+          "text": "line 1: # CAN bring-up notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/bring-up-notes.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-09-17T11:47:36Z",
+      "resolved_at": "2026-10-21T19:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_0fb98fb6276b",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "bring-up-notes.md has only 32 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_07b15db8a79a",
+      "subject_path": "docs/can/bring-up-notes.md",
+      "finding_id": "f_032617491eaf",
+      "strongest_evidence": {
+        "text": "bring-up-notes.md has only 32 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/can/bring-up-notes.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "bring-up-notes.md has only 32 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/bring-up-notes.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # CAN bring-up notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/can/bring-up-notes.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-09-17T11:47:36Z",
+      "resolved_at": "2026-10-22T02:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_3e65e72e5d72",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "ci-notes.md has only 59 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_e80269478d06",
+      "subject_path": "docs/ci-notes.md",
+      "finding_id": "f_d7a7d4f576fd",
+      "strongest_evidence": {
+        "text": "ci-notes.md has only 59 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/ci-notes.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "ci-notes.md has only 59 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/ci-notes.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # CI notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/ci-notes.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-04-12T09:44:23Z",
+      "resolved_at": "2026-10-19T04:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_b8de4dfef464",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "dashboard.md has not changed for 145 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_192c1edb3e4b",
+      "subject_path": "docs/dashboard.md",
+      "finding_id": "f_6c96e99bd22a",
+      "strongest_evidence": {
+        "text": "line 1: # Dashboard",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/dashboard.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Dashboard",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/dashboard.md",
+          "line": 1
+        },
+        {
+          "text": "dashboard.md has not changed for 145 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/dashboard.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-05-30T19:40:04Z",
+      "resolved_at": "2026-10-21T05:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_389341b31758",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "release-rapid-compass.md proposes a design and no decision record followed in 215 days.",
+      "subject_kind": "doc",
+      "subject_id": "d_0fedf9b6d037",
+      "subject_path": "docs/design-notes/release-rapid-compass.md",
+      "finding_id": "f_270af71fcbb3",
+      "strongest_evidence": {
+        "text": "line 1: # Release rapid compass",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/design-notes/release-rapid-compass.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Release rapid compass",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/design-notes/release-rapid-compass.md",
+          "line": 1
+        },
+        {
+          "text": "release-rapid-compass.md proposes a design and no decision record followed in 215 days.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/design-notes/release-rapid-compass.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-03-21T18:07:40Z",
+      "resolved_at": "2026-10-18T21:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_80216815bf39",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "sensors-wet-windlass.md has not changed for 390 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_2625cec2e0d8",
+      "subject_path": "docs/guides/sensors-wet-windlass.md",
+      "finding_id": "f_83d43e6efab8",
+      "strongest_evidence": {
+        "text": "line 1: # Sensors wet windlass",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/sensors-wet-windlass.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Sensors wet windlass",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md",
+          "line": 1
+        },
+        {
+          "text": "sensors-wet-windlass.md has not changed for 390 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2025-09-27T22:14:18Z",
+      "resolved_at": "2026-10-22T16:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_64125d47bd29",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "hardware-support.md has 50 words and no sections to navigate by.",
+      "subject_kind": "doc",
+      "subject_id": "d_b5721bd037c4",
+      "subject_path": "docs/hardware-support.md",
+      "finding_id": "f_42ce2cc8ec0e",
+      "strongest_evidence": {
+        "text": "hardware-support.md has 50 words and no sections to navigate by.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/hardware-support.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "hardware-support.md has 50 words and no sections to navigate by.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/hardware-support.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Hardware matrix",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/hardware-support.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-02-25T16:28:04Z",
+      "resolved_at": "2026-10-18T14:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_edf5f15d7b97",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "hardware-support.md has only 50 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_b5721bd037c4",
+      "subject_path": "docs/hardware-support.md",
+      "finding_id": "f_d10e37584cd1",
+      "strongest_evidence": {
+        "text": "hardware-support.md has only 50 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/hardware-support.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "hardware-support.md has only 50 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/hardware-support.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Hardware matrix",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/hardware-support.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-02-25T16:28:04Z",
+      "resolved_at": "2026-10-18T00:00:00Z",
+      "resolved_by": "user"
+    },
+    {
+      "id": "i_0dc9d5dc497d",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "collector.md has only 21 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_f593978e03c4",
+      "subject_path": "docs/legacy-telemetry/collector.md",
+      "finding_id": "f_c9364263cb70",
+      "strongest_evidence": {
+        "text": "collector.md has only 21 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/legacy-telemetry/collector.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "collector.md has only 21 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/collector.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Legacy telemetry: Collector",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/collector.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-02-03T18:44:10Z",
+      "resolved_at": "2026-10-20T15:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_c6340a392124",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "retention.md and wire-format.md may cover the same topic (title overlap 40%).",
+      "subject_kind": "doc",
+      "subject_id": "d_3c991414bd2b",
+      "subject_path": "docs/legacy-telemetry/retention.md",
+      "finding_id": "f_ef8034173c07",
+      "strongest_evidence": {
+        "text": "line 1: # Legacy telemetry: Retention",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/legacy-telemetry/retention.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Legacy telemetry: Retention",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/retention.md",
+          "line": 1
+        },
+        {
+          "text": "retention.md and wire-format.md may cover the same topic (title overlap 40%).",
+          "basis": "hypothesis",
+          "weight": 30,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/retention.md",
+          "line": 1
+        },
+        {
+          "text": "other_path: docs/legacy-telemetry/wire-format.md",
+          "basis": "hypothesis",
+          "weight": 30,
+          "kind": "file",
+          "path": "docs/legacy-telemetry/retention.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-03-20T14:53:28Z",
+      "resolved_at": "2026-10-23T06:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_97e3126fb1e5",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "layout-calm-throttle.md looks like working notes and nothing has finalised them in 327 days.",
+      "subject_kind": "doc",
+      "subject_id": "d_c9f965b3d97f",
+      "subject_path": "docs/notes/layout-calm-throttle.md",
+      "finding_id": "f_dd4b14db6db5",
+      "strongest_evidence": {
+        "text": "line 1: # Layout calm throttle",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/notes/layout-calm-throttle.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Layout calm throttle",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/notes/layout-calm-throttle.md",
+          "line": 1
+        },
+        {
+          "text": "layout-calm-throttle.md looks like working notes and nothing has finalised them in 327 days.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/notes/layout-calm-throttle.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2025-11-30T08:25:49Z",
+      "resolved_at": "2026-10-20T01:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_d98765760231",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "units-rapid-logbook.md has not changed for 126 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_38e991e4f03f",
+      "subject_path": "docs/reference/units-rapid-logbook.md",
+      "finding_id": "f_d21117fb73e7",
+      "strongest_evidence": {
+        "text": "line 1: # Units rapid logbook",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/units-rapid-logbook.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Units rapid logbook",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/units-rapid-logbook.md",
+          "line": 1
+        },
+        {
+          "text": "units-rapid-logbook.md has not changed for 126 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/units-rapid-logbook.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-06-18T17:31:42Z",
+      "resolved_at": "2026-10-20T22:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_b3fe574c033b",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "power-primary-halyard.md has not changed for 181 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_a962db6a5a6d",
+      "subject_path": "docs/runbooks/power-primary-halyard.md",
+      "finding_id": "f_c9273e06c2a3",
+      "strongest_evidence": {
+        "text": "line 1: # Power primary halyard",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/runbooks/power-primary-halyard.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Power primary halyard",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/runbooks/power-primary-halyard.md",
+          "line": 1
+        },
+        {
+          "text": "power-primary-halyard.md has not changed for 181 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/runbooks/power-primary-halyard.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-04-24T09:59:19Z",
+      "resolved_at": "2026-10-19T18:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_2a7a3bb1d4c2",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "setup-copy.md has only 42 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_c1cb016da312",
+      "subject_path": "docs/setup-copy.md",
+      "finding_id": "f_4165047292fb",
+      "strongest_evidence": {
+        "text": "setup-copy.md has only 42 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/setup-copy.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "setup-copy.md has only 42 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/setup-copy.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Bench setup",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/setup-copy.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-01-02T21:18:54Z",
+      "resolved_at": "2026-10-22T09:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_af9899b84d05",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "setup.md has not changed for 384 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_be47a5c4a50d",
+      "subject_path": "docs/setup.md",
+      "finding_id": "f_f7e7ff2c275b",
+      "strongest_evidence": {
+        "text": "line 1: # Bench setup",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/setup.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Bench setup",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/setup.md",
+          "line": 1
+        },
+        {
+          "text": "setup.md has not changed for 384 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/setup.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2025-10-03T20:15:40Z",
+      "resolved_at": "2026-10-22T23:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_13b8f8aad2c5",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "trim-tuning-notes.md has only 77 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_018e14498a3d",
+      "subject_path": "docs/trim-tuning-notes.md",
+      "finding_id": "f_f336d9d17a00",
+      "strongest_evidence": {
+        "text": "trim-tuning-notes.md has only 77 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/trim-tuning-notes.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "trim-tuning-notes.md has only 77 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/trim-tuning-notes.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Trim tuning notes",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/trim-tuning-notes.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-09-16T12:26:00Z",
+      "resolved_at": "2026-10-17T17:00:00Z",
+      "resolved_by": "user"
+    },
+    {
+      "id": "i_0bab3e29ddd0",
+      "repo_id": "r_9776797959db",
+      "kind": "finding",
+      "section": "resolved",
+      "title": "HELM_FLASH_PLAN.md has only 32 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_d3ede64c49e3",
+      "subject_path": "reports/HELM_FLASH_PLAN.md",
+      "finding_id": "f_ad44cf716f09",
+      "strongest_evidence": {
+        "text": "HELM_FLASH_PLAN.md has only 32 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "reports/HELM_FLASH_PLAN.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "HELM_FLASH_PLAN.md has only 32 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "reports/HELM_FLASH_PLAN.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Helm flash plan",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "reports/HELM_FLASH_PLAN.md",
+          "line": 1
+        }
+      ],
+      "actions": [],
+      "created_at": "2026-10-21T21:54:55Z",
+      "resolved_at": "2026-10-20T08:00:00Z",
+      "resolved_by": "auto"
+    },
+    {
+      "id": "i_ca76d3c1cb95",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "Command mismatch: the Makefile has no lint target",
+      "subject_kind": "doc",
+      "subject_id": "d_38d26ac078c3",
+      "subject_path": "AGENTS.md",
+      "finding_id": "f_866feee7571a",
+      "strongest_evidence": {
+        "text": "the Makefile has no lint target",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "AGENTS.md",
+        "line": 7
+      },
+      "evidence": [
+        {
+          "text": "the Makefile has no lint target",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 7
+        },
+        {
+          "text": "line 7: - Run `make lint` before committing.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 7
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T06:00:00Z"
+    },
+    {
+      "id": "i_960ed5ac7f4b",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "Command mismatch: the dashboard uses pnpm (tools/dashboard/pnpm-lock.yaml)",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_a55f203a0b9d",
+      "strongest_evidence": {
+        "text": "the dashboard uses pnpm (tools/dashboard/pnpm-lock.yaml)",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 8
+      },
+      "evidence": [
+        {
+          "text": "the dashboard uses pnpm (tools/dashboard/pnpm-lock.yaml)",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 8
+        },
+        {
+          "text": "line 8: - Run the dashboard tests with `npm test`.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 8
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T05:00:00Z"
+    },
+    {
+      "id": "i_683776cfcb3f",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "Dead reference: src/legacy/auth.ts was deleted",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_f0996c31ff12",
+      "strongest_evidence": {
+        "text": "src/legacy/auth.ts was deleted",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 12
+      },
+      "evidence": [
+        {
+          "text": "src/legacy/auth.ts was deleted",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        },
+        {
+          "text": "line 12: - Authentication lives in `src/legacy/auth.ts`; read it before changing login.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T04:00:00Z"
+    },
+    {
+      "id": "i_5d23bebc15a8",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "needs_you",
+      "title": "CLAUDE.md mentions src/legacy/auth.ts, which no longer exists.",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_ef38f56a1521",
+      "strongest_evidence": {
+        "text": "src/legacy/auth.ts points to a file that is not there",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 12
+      },
+      "evidence": [
+        {
+          "text": "src/legacy/auth.ts points to a file that is not there",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        },
+        {
+          "text": "line 12: - Authentication lives in `src/legacy/auth.ts`; read it before changing login.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 12
+        }
+      ],
+      "suggestion": "Remove or update the reference.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T03:00:00Z"
+    },
+    {
+      "id": "i_3e2a5ae6545d",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "sensors-wet-windlass.md has not changed for 390 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_f17c381c98ee",
+      "subject_path": "docs/guides/sensors-wet-windlass.md",
+      "finding_id": "f_30dedc10f65c",
+      "strongest_evidence": {
+        "text": "line 1: # Sensors wet windlass",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/sensors-wet-windlass.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Sensors wet windlass",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md",
+          "line": 1
+        },
+        {
+          "text": "sensors-wet-windlass.md has not changed for 390 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T07:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_3ce7dd910684",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "release-outer-fuse.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_c2ba90bba7dc",
+      "subject_path": "docs/reference/release-outer-fuse.md",
+      "finding_id": "f_30a9b0669b08",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/release-outer-fuse.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/release-outer-fuse.md"
+        },
+        {
+          "text": "line 1: # Release outer fuse",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/release-outer-fuse.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T05:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_512ba827a522",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to sensors-spare-mast.md",
+      "subject_kind": "doc",
+      "subject_id": "d_e6d1c290a859",
+      "subject_path": "docs/reference/sensors-spare-mast.md",
+      "finding_id": "f_b051655db295",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/sensors-spare-mast.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/sensors-spare-mast.md"
+        },
+        {
+          "text": "line 1: # Sensors spare mast",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/sensors-spare-mast.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T03:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_65aca8502185",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "config-keys.md has only 48 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_291cba40bea4",
+      "subject_path": "docs/reference/config-keys.md",
+      "finding_id": "f_fcfc0454342f",
+      "strongest_evidence": {
+        "text": "config-keys.md has only 48 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/config-keys.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "config-keys.md has only 48 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Configuration keys",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-23T01:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_4450e797ae81",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to review-calm-sensor.md",
+      "subject_kind": "doc",
+      "subject_id": "d_b5bffb8ad228",
+      "subject_path": "docs/reference/review-calm-sensor.md",
+      "finding_id": "f_54c4c544aacf",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-calm-sensor.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-calm-sensor.md"
+        },
+        {
+          "text": "line 1: # Review calm sensor",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-calm-sensor.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T23:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_d673736cd6ce",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to power-broad-current.md",
+      "subject_kind": "doc",
+      "subject_id": "d_2fd3cc83b865",
+      "subject_path": "docs/guides/power-broad-current.md",
+      "finding_id": "f_2efab774aa6a",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/power-broad-current.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-broad-current.md"
+        },
+        {
+          "text": "line 1: # Power broad current",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-broad-current.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T21:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_bc4bcf55e681",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "power-central-logbook.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_c84d2be40af7",
+      "subject_path": "docs/guides/power-central-logbook.md",
+      "finding_id": "f_db92ec08d274",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/power-central-logbook.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md"
+        },
+        {
+          "text": "line 1: # Power central logbook",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T19:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_a87416157b41",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to layout-coastal-wind.md",
+      "subject_kind": "doc",
+      "subject_id": "d_19582e9594d2",
+      "subject_path": "docs/reference/layout-coastal-wind.md",
+      "finding_id": "f_6ca184303769",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/layout-coastal-wind.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/layout-coastal-wind.md"
+        },
+        {
+          "text": "line 1: # Layout coastal wind",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/layout-coastal-wind.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T17:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_bd9de6ef8e05",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to sensors-wet-windlass.md",
+      "subject_kind": "doc",
+      "subject_id": "d_f17c381c98ee",
+      "subject_path": "docs/guides/sensors-wet-windlass.md",
+      "finding_id": "f_504246c18e2a",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/sensors-wet-windlass.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md"
+        },
+        {
+          "text": "line 1: # Sensors wet windlass",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/sensors-wet-windlass.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T15:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_14c1e9158f2f",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "CLAUDE.md has not changed for 255 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_0247f0b2fecf",
+      "strongest_evidence": {
+        "text": "line 1: # CLAUDE.md",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # CLAUDE.md",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 1
+        },
+        {
+          "text": "CLAUDE.md has not changed for 255 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T13:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_394624387cb3",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "AGENTS.md has only 89 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_38d26ac078c3",
+      "subject_path": "AGENTS.md",
+      "finding_id": "f_85ca259c7b51",
+      "strongest_evidence": {
+        "text": "AGENTS.md has only 89 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "AGENTS.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "AGENTS.md has only 89 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # AGENTS.md",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T11:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_45a60355221b",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "logging-bright-tank.md has not changed for 388 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_f30f9b926489",
+      "subject_path": "docs/guides/logging-bright-tank.md",
+      "finding_id": "f_d3134b078bc1",
+      "strongest_evidence": {
+        "text": "line 1: # Logging bright tank",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/logging-bright-tank.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Logging bright tank",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/logging-bright-tank.md",
+          "line": 1
+        },
+        {
+          "text": "logging-bright-tank.md has not changed for 388 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/logging-bright-tank.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T09:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_5860ea8657b4",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "sensors-spare-mast.md has only 101 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_e6d1c290a859",
+      "subject_path": "docs/reference/sensors-spare-mast.md",
+      "finding_id": "f_22ab0645b895",
+      "strongest_evidence": {
+        "text": "sensors-spare-mast.md has only 101 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/sensors-spare-mast.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "sensors-spare-mast.md has only 101 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/sensors-spare-mast.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Sensors spare mast",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/sensors-spare-mast.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T07:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_6e14197e1e57",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Freshness: spec/ moved to test/",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_39398bb6f3e7",
+      "strongest_evidence": {
+        "text": "line 13: - Tests live in /spec.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 13
+      },
+      "evidence": [
+        {
+          "text": "line 13: - Tests live in /spec.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 13
+        },
+        {
+          "text": "spec/ moved to test/",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 13
+        },
+        {
+          "text": "base_severity: medium",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 13
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T05:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_39c5cc869fc2",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to logging-bright-tank.md",
+      "subject_kind": "doc",
+      "subject_id": "d_f30f9b926489",
+      "subject_path": "docs/guides/logging-bright-tank.md",
+      "finding_id": "f_d80319b02664",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/logging-bright-tank.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/logging-bright-tank.md"
+        },
+        {
+          "text": "line 1: # Logging bright tank",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/logging-bright-tank.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T03:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_60cd299f0d00",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "power-central-logbook.md has not changed for 342 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_c84d2be40af7",
+      "subject_path": "docs/guides/power-central-logbook.md",
+      "finding_id": "f_8922eb345cf1",
+      "strongest_evidence": {
+        "text": "line 1: # Power central logbook",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/power-central-logbook.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Power central logbook",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md",
+          "line": 1
+        },
+        {
+          "text": "power-central-logbook.md has not changed for 342 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-22T01:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_7c6308fb4c87",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "api.md has not changed for 391 days while 4 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_052b414111e6",
+      "subject_path": "docs/reference/api.md",
+      "finding_id": "f_0890b4cefadc",
+      "strongest_evidence": {
+        "text": "line 1: # Fleet API reference",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/api.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Fleet API reference",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/api.md",
+          "line": 1
+        },
+        {
+          "text": "api.md has not changed for 391 days while 4 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/api.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T23:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_27ebe51614c7",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "wiring-tidal-pump.md has not changed for 216 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_daf336e144b8",
+      "subject_path": "docs/guides/wiring-tidal-pump.md",
+      "finding_id": "f_3bcce3d00a16",
+      "strongest_evidence": {
+        "text": "line 1: # Wiring tidal pump",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/wiring-tidal-pump.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Wiring tidal pump",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/wiring-tidal-pump.md",
+          "line": 1
+        },
+        {
+          "text": "wiring-tidal-pump.md has not changed for 216 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/wiring-tidal-pump.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T21:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_c2f43105b719",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to review-narrow-winch.md",
+      "subject_kind": "doc",
+      "subject_id": "d_cf8889a0de3d",
+      "subject_path": "docs/reference/review-narrow-winch.md",
+      "finding_id": "f_9273211ff0cb",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-narrow-winch.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md"
+        },
+        {
+          "text": "line 1: # Review narrow winch",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T19:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_45c9412eb605",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to storage-central-wind.md",
+      "subject_kind": "doc",
+      "subject_id": "d_f0398ba6247e",
+      "subject_path": "docs/guides/storage-central-wind.md",
+      "finding_id": "f_bab08274db18",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/storage-central-wind.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/storage-central-wind.md"
+        },
+        {
+          "text": "line 1: # Storage central wind",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/storage-central-wind.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T17:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_9d22f1c93f50",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "calibration-fixed-current.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_c4c7090faf08",
+      "subject_path": "docs/guides/calibration-fixed-current.md",
+      "finding_id": "f_04fc2787b401",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/calibration-fixed-current.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/calibration-fixed-current.md"
+        },
+        {
+          "text": "line 1: # Calibration fixed current",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/calibration-fixed-current.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T15:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ff1f01273544",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "logging-plain-throttle.md has only 95 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_231a867fe2da",
+      "subject_path": "docs/reference/logging-plain-throttle.md",
+      "finding_id": "f_6b44e00dc140",
+      "strongest_evidence": {
+        "text": "logging-plain-throttle.md has only 95 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/logging-plain-throttle.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "logging-plain-throttle.md has only 95 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-plain-throttle.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Logging plain throttle",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-plain-throttle.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T13:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_a43931abac8e",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "architecture.mdc has not changed for 404 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_f51e393b9153",
+      "subject_path": ".cursor/rules/architecture.mdc",
+      "finding_id": "f_03b65994f648",
+      "strongest_evidence": {
+        "text": "line 1: ---",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": ".cursor/rules/architecture.mdc",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: ---",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 1
+        },
+        {
+          "text": "architecture.mdc has not changed for 404 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T11:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_76a7126c3093",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "calibration-layered-display.md has not changed for 125 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_de32c50ac23a",
+      "subject_path": "docs/reference/calibration-layered-display.md",
+      "finding_id": "f_9a01993a7f56",
+      "strongest_evidence": {
+        "text": "line 1: # Calibration layered display",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/calibration-layered-display.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Calibration layered display",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/calibration-layered-display.md",
+          "line": 1
+        },
+        {
+          "text": "calibration-layered-display.md has not changed for 125 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/calibration-layered-display.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T09:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_59ba9929894f",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Agent written unreviewed: Co-Authored-By commit, no human commit touches the line since",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_878e43af3bf8",
+      "strongest_evidence": {
+        "text": "Co-Authored-By commit, no human commit touches the line since",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 36
+      },
+      "evidence": [
+        {
+          "text": "Co-Authored-By commit, no human commit touches the line since",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 36
+        },
+        {
+          "text": "line 36: - Never add database migrations without asking first.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 36
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T07:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ed5f0a1afb67",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "config-keys.md has 48 words and no sections to navigate by.",
+      "subject_kind": "doc",
+      "subject_id": "d_291cba40bea4",
+      "subject_path": "docs/reference/config-keys.md",
+      "finding_id": "f_2af7b1cbf5aa",
+      "strongest_evidence": {
+        "text": "config-keys.md has 48 words and no sections to navigate by.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/config-keys.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "config-keys.md has 48 words and no sections to navigate by.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Configuration keys",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T05:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_585a6fc85f4d",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "config-keys.md has not changed for 389 days while 1 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_291cba40bea4",
+      "subject_path": "docs/reference/config-keys.md",
+      "finding_id": "f_adea74b2a5cf",
+      "strongest_evidence": {
+        "text": "line 1: # Configuration keys",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/config-keys.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Configuration keys",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        },
+        {
+          "text": "config-keys.md has not changed for 389 days while 1 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/config-keys.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T03:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ccd51b05f8ea",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "AGENTS.md has not changed for 342 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_38d26ac078c3",
+      "subject_path": "AGENTS.md",
+      "finding_id": "f_98a3be6c87a9",
+      "strongest_evidence": {
+        "text": "line 1: # AGENTS.md",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "AGENTS.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # AGENTS.md",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 1
+        },
+        {
+          "text": "AGENTS.md has not changed for 342 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-21T01:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_580db0301f14",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "logging-narrow-manifold.md has not changed for 156 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_09799c79fd16",
+      "subject_path": "docs/reference/logging-narrow-manifold.md",
+      "finding_id": "f_e5e30108944e",
+      "strongest_evidence": {
+        "text": "line 1: # Logging narrow manifold",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/logging-narrow-manifold.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Logging narrow manifold",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-narrow-manifold.md",
+          "line": 1
+        },
+        {
+          "text": "logging-narrow-manifold.md has not changed for 156 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/logging-narrow-manifold.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T23:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_a96b57718ab5",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to review-tidal-keel.md",
+      "subject_kind": "doc",
+      "subject_id": "d_39d4d0381887",
+      "subject_path": "docs/reference/review-tidal-keel.md",
+      "finding_id": "f_624265256c71",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-tidal-keel.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-tidal-keel.md"
+        },
+        {
+          "text": "line 1: # Review tidal keel",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-tidal-keel.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T21:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_6d76dcfb9795",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "review-calm-sensor.md has not changed for 162 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_b5bffb8ad228",
+      "subject_path": "docs/reference/review-calm-sensor.md",
+      "finding_id": "f_c955e0b210f1",
+      "strongest_evidence": {
+        "text": "line 1: # Review calm sensor",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-calm-sensor.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Review calm sensor",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-calm-sensor.md",
+          "line": 1
+        },
+        {
+          "text": "review-calm-sensor.md has not changed for 162 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/review-calm-sensor.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T19:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_6886ec9ff90e",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "bench-ordered-buoy.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_5301404fda9d",
+      "subject_path": "docs/reference/bench-ordered-buoy.md",
+      "finding_id": "f_5662d2b03975",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/bench-ordered-buoy.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/bench-ordered-buoy.md"
+        },
+        {
+          "text": "line 1: # Bench ordered buoy",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/bench-ordered-buoy.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T17:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_fe4a935906ff",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to storage-broad-switch.md",
+      "subject_kind": "doc",
+      "subject_id": "d_e36f32ef58ef",
+      "subject_path": "docs/reference/storage-broad-switch.md",
+      "finding_id": "f_f902b87a9eca",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/storage-broad-switch.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/storage-broad-switch.md"
+        },
+        {
+          "text": "line 1: # Storage broad switch",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/storage-broad-switch.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T15:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_4afad5ec1955",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to calibration-layered-display.md",
+      "subject_kind": "doc",
+      "subject_id": "d_de32c50ac23a",
+      "subject_path": "docs/reference/calibration-layered-display.md",
+      "finding_id": "f_d80c2e126244",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/calibration-layered-display.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/calibration-layered-display.md"
+        },
+        {
+          "text": "line 1: # Calibration layered display",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/calibration-layered-display.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T13:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_2611e1c6c676",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "testing-coastal-beacon.md has not changed for 199 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_3f413a8580c5",
+      "subject_path": "docs/guides/testing-coastal-beacon.md",
+      "finding_id": "f_e8cb2516333e",
+      "strongest_evidence": {
+        "text": "line 1: # Testing coastal beacon",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/testing-coastal-beacon.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Testing coastal beacon",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/testing-coastal-beacon.md",
+          "line": 1
+        },
+        {
+          "text": "testing-coastal-beacon.md has not changed for 199 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/testing-coastal-beacon.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T11:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_6bc8776682a3",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Stale vs decision: ADR-0012 accepts Postgres after this rule",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_9b0a38f2a815",
+      "strongest_evidence": {
+        "text": "line 32: - Use SQLite only; the project has no other database.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 32
+      },
+      "evidence": [
+        {
+          "text": "line 32: - Use SQLite only; the project has no other database.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 32
+        },
+        {
+          "text": "ADR-0012 accepts Postgres after this rule",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 32
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T09:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_71412c451368",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to logging-plain-throttle.md",
+      "subject_kind": "doc",
+      "subject_id": "d_231a867fe2da",
+      "subject_path": "docs/reference/logging-plain-throttle.md",
+      "finding_id": "f_e0993192f475",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/logging-plain-throttle.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-plain-throttle.md"
+        },
+        {
+          "text": "line 1: # Logging plain throttle",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-plain-throttle.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T07:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_b39f8bbd849f",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "power-central-logbook.md has only 98 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_c84d2be40af7",
+      "subject_path": "docs/guides/power-central-logbook.md",
+      "finding_id": "f_0d869308f1ce",
+      "strongest_evidence": {
+        "text": "power-central-logbook.md has only 98 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/power-central-logbook.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "power-central-logbook.md has only 98 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Power central logbook",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/power-central-logbook.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T05:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_c6707870e6a2",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "wiring-tidal-pump.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_daf336e144b8",
+      "subject_path": "docs/guides/wiring-tidal-pump.md",
+      "finding_id": "f_e3527a36bcff",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/wiring-tidal-pump.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/wiring-tidal-pump.md"
+        },
+        {
+          "text": "line 1: # Wiring tidal pump",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/wiring-tidal-pump.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T03:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_5bbe61139d72",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "review-portside-dial.md has not changed for 301 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_2c676b4988e1",
+      "subject_path": "docs/guides/review-portside-dial.md",
+      "finding_id": "f_cfb8ff814b7a",
+      "strongest_evidence": {
+        "text": "line 1: # Review portside dial",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/review-portside-dial.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Review portside dial",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/review-portside-dial.md",
+          "line": 1
+        },
+        {
+          "text": "review-portside-dial.md has not changed for 301 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/review-portside-dial.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-20T01:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_547a31d5e877",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "review-narrow-winch.md has only 108 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_cf8889a0de3d",
+      "subject_path": "docs/reference/review-narrow-winch.md",
+      "finding_id": "f_ed2c0ba7bc31",
+      "strongest_evidence": {
+        "text": "review-narrow-winch.md has only 108 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-narrow-winch.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "review-narrow-winch.md has only 108 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Review narrow winch",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T23:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ac4b4d1cf835",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to review-portside-dial.md",
+      "subject_kind": "doc",
+      "subject_id": "d_2c676b4988e1",
+      "subject_path": "docs/guides/review-portside-dial.md",
+      "finding_id": "f_1566cffa8527",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/review-portside-dial.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/review-portside-dial.md"
+        },
+        {
+          "text": "line 1: # Review portside dial",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/review-portside-dial.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T21:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_853a44e6fea8",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "release-outer-fuse.md has not changed for 328 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_c2ba90bba7dc",
+      "subject_path": "docs/reference/release-outer-fuse.md",
+      "finding_id": "f_0e26ac59557a",
+      "strongest_evidence": {
+        "text": "line 1: # Release outer fuse",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/release-outer-fuse.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Release outer fuse",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/release-outer-fuse.md",
+          "line": 1
+        },
+        {
+          "text": "release-outer-fuse.md has not changed for 328 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/release-outer-fuse.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T19:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_e09f54655c35",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "logging-stable-logbook.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_a1ac1411d594",
+      "subject_path": "docs/reference/logging-stable-logbook.md",
+      "finding_id": "f_e3dcae131003",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/logging-stable-logbook.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-stable-logbook.md"
+        },
+        {
+          "text": "line 1: # Logging stable logbook",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-stable-logbook.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T17:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_1a7bc0cf4565",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Instruction conflict: Combine is required here and banned in CLAUDE.md",
+      "subject_kind": "doc",
+      "subject_id": "d_f51e393b9153",
+      "subject_path": ".cursor/rules/architecture.mdc",
+      "finding_id": "f_1b9522249893",
+      "strongest_evidence": {
+        "text": "line 9: - Use Combine for state in view models.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": ".cursor/rules/architecture.mdc",
+        "line": 9
+      },
+      "evidence": [
+        {
+          "text": "line 9: - Use Combine for state in view models.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 9
+        },
+        {
+          "text": "CLAUDE.md:14 bans Combine",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 14
+        },
+        {
+          "text": "the rule at .cursor/rules/architecture.mdc:9 requires it",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 9
+        }
+      ],
+      "suggestion": "Decide which rule stands and delete the other.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T15:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_7856b28e65f8",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "storage-broad-switch.md has not changed for 180 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_e36f32ef58ef",
+      "subject_path": "docs/reference/storage-broad-switch.md",
+      "finding_id": "f_11d9f42cc029",
+      "strongest_evidence": {
+        "text": "line 1: # Storage broad switch",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/storage-broad-switch.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Storage broad switch",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/storage-broad-switch.md",
+          "line": 1
+        },
+        {
+          "text": "storage-broad-switch.md has not changed for 180 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/storage-broad-switch.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T13:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_1e27b709028e",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Toolchain mismatch · README.md",
+      "subject_kind": "doc",
+      "subject_id": "d_db65dd0f5d25",
+      "subject_path": "README.md",
+      "finding_id": "f_c7cc127ebaf1",
+      "strongest_evidence": {
+        "text": "manifest: .nvmrc",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "README.md",
+        "line": 17
+      },
+      "evidence": [
+        {
+          "text": "manifest: .nvmrc",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "README.md",
+          "line": 17
+        },
+        {
+          "text": "manifest_value: 22",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "README.md",
+          "line": 17
+        },
+        {
+          "text": "says: 20",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "README.md",
+          "line": 17
+        },
+        {
+          "text": "line 17: The dashboard tooling is tested with Node 20.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "README.md",
+          "line": 17
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T11:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_1a505c53ff46",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "onboarding-dry-halyard.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_798c71de701a",
+      "subject_path": "docs/guides/onboarding-dry-halyard.md",
+      "finding_id": "f_09073cb422f2",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/onboarding-dry-halyard.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/onboarding-dry-halyard.md"
+        },
+        {
+          "text": "line 1: # Onboarding dry halyard",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/onboarding-dry-halyard.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T09:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_b0516349fc2b",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Absolute unscoped: never, with no scope or expiry",
+      "subject_kind": "doc",
+      "subject_id": "d_61f85e7728e1",
+      "subject_path": "CLAUDE.md",
+      "finding_id": "f_6ee51c46ea94",
+      "strongest_evidence": {
+        "text": "never, with no scope or expiry",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "CLAUDE.md",
+        "line": 36
+      },
+      "evidence": [
+        {
+          "text": "never, with no scope or expiry",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 36
+        },
+        {
+          "text": "line 36: - Never add database migrations without asking first.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "CLAUDE.md",
+          "line": 36
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T07:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_7a547a2ed2e4",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "onboarding-dry-halyard.md has not changed for 345 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_798c71de701a",
+      "subject_path": "docs/guides/onboarding-dry-halyard.md",
+      "finding_id": "f_a71a2997abac",
+      "strongest_evidence": {
+        "text": "line 1: # Onboarding dry halyard",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/onboarding-dry-halyard.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Onboarding dry halyard",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/onboarding-dry-halyard.md",
+          "line": 1
+        },
+        {
+          "text": "onboarding-dry-halyard.md has not changed for 345 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/onboarding-dry-halyard.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T05:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_c6f5f5744fc9",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "testing-coastal-beacon.md cannot be reached from a README or index within 3 links.",
+      "subject_kind": "doc",
+      "subject_id": "d_3f413a8580c5",
+      "subject_path": "docs/guides/testing-coastal-beacon.md",
+      "finding_id": "f_a3b926b24899",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/testing-coastal-beacon.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/testing-coastal-beacon.md"
+        },
+        {
+          "text": "line 1: # Testing coastal beacon",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/testing-coastal-beacon.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T03:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_418cf7f56c81",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "storage-central-wind.md has not changed for 264 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_f0398ba6247e",
+      "subject_path": "docs/guides/storage-central-wind.md",
+      "finding_id": "f_37a05360702f",
+      "strongest_evidence": {
+        "text": "line 1: # Storage central wind",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/storage-central-wind.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Storage central wind",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/storage-central-wind.md",
+          "line": 1
+        },
+        {
+          "text": "storage-central-wind.md has not changed for 264 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/storage-central-wind.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-19T01:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ceb5189f53fe",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Nothing links to logging-narrow-manifold.md",
+      "subject_kind": "doc",
+      "subject_id": "d_09799c79fd16",
+      "subject_path": "docs/reference/logging-narrow-manifold.md",
+      "finding_id": "f_d86aef396cfa",
+      "strongest_evidence": {
+        "text": "no inbound link from any document, code comment or instruction file",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/logging-narrow-manifold.md"
+      },
+      "evidence": [
+        {
+          "text": "no inbound link from any document, code comment or instruction file",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-narrow-manifold.md"
+        },
+        {
+          "text": "line 1: # Logging narrow manifold",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/logging-narrow-manifold.md",
+          "line": 1
+        }
+      ],
+      "suggestion": "Link it from an index, or archive it if it is dead.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T23:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ca45f1ae9c5c",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "calibration-fixed-current.md has not changed for 341 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_c4c7090faf08",
+      "subject_path": "docs/guides/calibration-fixed-current.md",
+      "finding_id": "f_adca4bd14242",
+      "strongest_evidence": {
+        "text": "line 1: # Calibration fixed current",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/guides/calibration-fixed-current.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Calibration fixed current",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/guides/calibration-fixed-current.md",
+          "line": 1
+        },
+        {
+          "text": "calibration-fixed-current.md has not changed for 341 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/guides/calibration-fixed-current.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T21:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_ee5c186797bf",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "architecture.mdc has only 18 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_f51e393b9153",
+      "subject_path": ".cursor/rules/architecture.mdc",
+      "finding_id": "f_5d2326998d49",
+      "strongest_evidence": {
+        "text": "architecture.mdc has only 18 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": ".cursor/rules/architecture.mdc",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "architecture.mdc has only 18 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 1
+        },
+        {
+          "text": "line 1: ---",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": ".cursor/rules/architecture.mdc",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T19:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_d25bf1aa06af",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "Duplicate drift: the style block matches CLAUDE.md except for 3 lines",
+      "subject_kind": "doc",
+      "subject_id": "d_38d26ac078c3",
+      "subject_path": "AGENTS.md",
+      "finding_id": "f_d3f3109bbb10",
+      "strongest_evidence": {
+        "text": "the style block matches CLAUDE.md except for 3 lines",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "AGENTS.md",
+        "line": 10
+      },
+      "evidence": [
+        {
+          "text": "the style block matches CLAUDE.md except for 3 lines",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 10
+        },
+        {
+          "text": "line 10: ## Code style",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "AGENTS.md",
+          "line": 10
+        }
+      ],
+      "suggestion": "Fix the instruction so an agent reading it is not misled.",
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T17:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_5d7e6e05353b",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "review-narrow-winch.md has not changed for 170 days while 0 source files it relates to did.",
+      "subject_kind": "doc",
+      "subject_id": "d_cf8889a0de3d",
+      "subject_path": "docs/reference/review-narrow-winch.md",
+      "finding_id": "f_e51b49eaa6d9",
+      "strongest_evidence": {
+        "text": "line 1: # Review narrow winch",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/review-narrow-winch.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "line 1: # Review narrow winch",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md",
+          "line": 1
+        },
+        {
+          "text": "review-narrow-winch.md has not changed for 170 days while 0 source files it relates to did.",
+          "basis": "inferred",
+          "weight": 60,
+          "kind": "file",
+          "path": "docs/reference/review-narrow-winch.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T15:00:00Z",
+      "held_reason": "quiet_start"
+    },
+    {
+      "id": "i_03186d44da0f",
+      "repo_id": "r_743d614118b3",
+      "kind": "finding",
+      "section": "later",
+      "title": "api.md has only 36 words.",
+      "subject_kind": "doc",
+      "subject_id": "d_052b414111e6",
+      "subject_path": "docs/reference/api.md",
+      "finding_id": "f_759235298c95",
+      "strongest_evidence": {
+        "text": "api.md has only 36 words.",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/reference/api.md",
+        "line": 1
+      },
+      "evidence": [
+        {
+          "text": "api.md has only 36 words.",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/api.md",
+          "line": 1
+        },
+        {
+          "text": "line 1: # Fleet API reference",
+          "basis": "observed",
+          "weight": 90,
+          "kind": "file",
+          "path": "docs/reference/api.md",
+          "line": 1
+        }
+      ],
+      "actions": [
+        "C",
+        "V",
+        "E",
+        "X"
+      ],
+      "created_at": "2026-10-18T13:00:00Z",
+      "held_reason": "quiet_start"
+    }
+  ],
+  "summaries": [
+    {
+      "repo_id": "",
+      "headline": "17 things need your judgment.",
+      "needs_you": 17,
+      "held": 70,
+      "resolved_week": 21,
+      "resolved_auto": 17,
+      "empty": false,
+      "ai_off_note": "AI hypotheses off: Apple Intelligence is unavailable on this Mac [Why?]"
+    },
+    {
+      "repo_id": "r_9776797959db",
+      "headline": "13 things need your judgment.",
+      "needs_you": 13,
+      "held": 12,
+      "resolved_week": 21,
+      "resolved_auto": 17,
+      "empty": false,
+      "quiet_banner": "Quiet start is over for telltale: up to 5 new items a day will appear here"
+    },
+    {
+      "repo_id": "r_743d614118b3",
+      "headline": "4 things need your judgment.",
+      "needs_you": 4,
+      "held": 58,
+      "resolved_week": 0,
+      "resolved_auto": 0,
+      "empty": false,
+      "quiet_banner": "Quiet start · day 2 of 7 · 58 findings are waiting in Findings and will arrive here gradually.  [Review now]"
+    },
+    {
+      "repo_id": "r_c11923f4a508",
+      "headline": "Nothing needs you today.",
+      "needs_you": 0,
+      "held": 0,
+      "resolved_week": 0,
+      "resolved_auto": 0,
+      "empty": true,
+      "empty_copy": "Nothing needs your judgment. Plumb will let you know."
+    },
+    {
+      "repo_id": "r_fdde05ab68e7",
+      "headline": "Nothing needs you today.",
+      "needs_you": 0,
+      "held": 0,
+      "resolved_week": 0,
+      "resolved_auto": 0,
+      "empty": true,
+      "empty_copy": "Nothing needs your judgment. Plumb will let you know.",
+      "quiet_banner": "Quiet start · day 1 of 7 · 0 findings are waiting in Findings and will arrive here gradually.  [Review now]"
+    },
+    {
+      "repo_id": "r_4aec32be734a",
+      "headline": "Nothing needs you today.",
+      "needs_you": 0,
+      "held": 0,
+      "resolved_week": 0,
+      "resolved_auto": 0,
+      "empty": true,
+      "empty_copy": "Nothing needs your judgment. Plumb will let you know."
+    }
+  ]
+}

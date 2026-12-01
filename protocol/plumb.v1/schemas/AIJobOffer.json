@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobOffer.json",
+  "title": "AIJobOffer",
+  "description": "A job offered to a worker (event ai.job.offer.v1). Claim it with ai.job.claim; the first claim wins.",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "The job."
+    },
+    "task": {
+      "$ref": "AITask.json",
+      "description": "The task."
+    },
+    "prompt_version": {
+      "type": "integer",
+      "description": "Prompt version the output must follow."
+    },
+    "output_schema_version": {
+      "type": "integer",
+      "description": "Output schema version."
+    },
+    "tier": {
+      "$ref": "AITier.json",
+      "description": "What the task needs."
+    },
+    "priority": {
+      "$ref": "AIPriority.json",
+      "description": "Queue priority."
+    },
+    "input": {
+      "$ref": "AIJobInput.json",
+      "description": "The input."
+    }
+  },
+  "required": [
+    "job_id",
+    "task",
+    "prompt_version",
+    "output_schema_version",
+    "tier",
+    "priority",
+    "input"
+  ]
+}

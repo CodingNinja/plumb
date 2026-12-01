@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WatchingResult.json",
+  "title": "WatchingResult",
+  "description": "Watching state after repos.setWatching.",
+  "type": "object",
+  "properties": {
+    "paused": {"type": "boolean", "description": "The new state."},
+    "repo_ids": {"type": "array", "items": {"type": "string"}, "description": "Repositories it applies to."}
+  },
+  "required": ["paused", "repo_ids"]
+}

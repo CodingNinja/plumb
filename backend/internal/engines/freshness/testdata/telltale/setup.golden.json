@@ -1,0 +1,46 @@
+{
+  "score": 87,
+  "band": "fresh",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "verification",
+    "commit": "5e7a900",
+    "date": "2026-10-22",
+    "age_days": 10
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 12.9,
+      "detail": "2 of 4 dependencies changed (weighted drift 0.32)",
+      "top": [
+        {
+          "key": "node.version",
+          "tier": "direct",
+          "lockfile": true,
+          "drift": 1,
+          "note": "value changed"
+        },
+        {
+          "path": "pnpm-lock.yaml",
+          "tier": "direct",
+          "drift": 0.29,
+          "lines": "+40 −38"
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "points": 0.5,
+      "detail": "10 days; guide_setup half-life 120 d; damped by churn"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)",
+    "1 lockfile literal entry (validity checks it)"
+  ],
+  "validity": {
+    "state": "drifted",
+    "reason": "1 lockfile entry no longer matches"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "language": "objc",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.m::MAX_FRAMES",
+      "name": "MAX_FRAMES",
+      "qualified_name": "MAX_FRAMES",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 35,
+        "end_byte": 55,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "signature": "#define MAX_FRAMES 8",
+      "signature_hash": "169f5d335fb2037513b6b4540b1c49e30da5b59f8ff00dcbf5fd8d8472824123",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.m::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 75,
+        "end_byte": 192,
+        "start_line": 6,
+        "end_line": 11,
+        "col": 1
+      },
+      "signature": "@interface Decoder : NSObject",
+      "signature_hash": "afe31a5609eab9162869bdde908a8255ec21842318b2920b7fe54d3ccef79731",
+      "body_hash": "",
+      "doc_comment": "A decoder.",
+      "exported": null
+    },
+    {
+      "key": "sample.m::Decoder.initWithDepth",
+      "name": "initWithDepth",
+      "qualified_name": "Decoder.initWithDepth",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 125,
+        "end_byte": 166,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 1
+      },
+      "signature": "- (instancetype)initWithDepth:(int)depth",
+      "signature_hash": "f6485722908edee3bdfa06d65b73fde3711fc6a06b764ed284955f40c585b57b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.m::Decoder.shared",
+      "name": "shared",
+      "qualified_name": "Decoder.shared",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 167,
+        "end_byte": 187,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "signature": "+ (Decoder *)shared",
+      "signature_hash": "040f6bce6b722d3532bb32db0f85f52b085ca6c691c296ba8b1795b9c1a37d8d",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.m::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 378,
+        "end_byte": 424,
+        "start_line": 26,
+        "end_line": 28,
+        "col": 1
+      },
+      "signature": "static int helper(int x)",
+      "signature_hash": "44c23107efd08b823035d45a90d17370e8878d4a36a23dbf44de7f871a453efa",
+      "body_hash": "88576d552c9c20c3b9194d7f8a77829c3712cefc7317ed4c42a892b6f07ef38e",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A decoder.",
+      "range": {
+        "start_byte": 57,
+        "end_byte": 74,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "Decoder"
+    }
+  ]
+}

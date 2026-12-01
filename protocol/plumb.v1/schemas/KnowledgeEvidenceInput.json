@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeEvidenceInput.json",
+  "title": "KnowledgeEvidenceInput",
+  "description": "One piece of evidence an agent gives for a decision in register_decision: a file, optionally a line, a commit or a quote. A person sees it next to the decision when they review it.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "The file the evidence is in, relative to the repository root.",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "line": {
+      "type": "integer",
+      "description": "The line in that file, counted from 1.",
+      "minimum": 1
+    },
+    "commit": {
+      "type": "string",
+      "description": "The commit the evidence comes from.",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "quote": {
+      "type": "string",
+      "description": "The words that show it, copied from the file or commit.",
+      "maxLength": 1000
+    }
+  },
+  "required": [
+    "path"
+  ]
+}

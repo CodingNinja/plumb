@@ -1,0 +1,15 @@
+{
+  "name": "dashboard",
+  "packageManager": "pnpm@9.1.0+sha256.abc",
+  "engines": { "node": ">=22", "pnpm": ">=9" },
+  "volta": { "node": "22.3.0" },
+  "workspaces": ["packages/*", "apps/web"],
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "dependencies": { "react": "^18.3.0", "zod": "3.23.8" },
+  "devDependencies": { "vitest": "^2.0.0", "react": "^19.0.0" }
+}

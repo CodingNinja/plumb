@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Derivation.json",
+  "title": "Derivation",
+  "description": "How a line was derived, for the Why? popover (APP_DESIGN 4.1.1): a rule id and version, or a model with prompt version, input hash and date, plus the inputs.",
+  "type": "object",
+  "properties": {
+    "basis": {"$ref": "Basis.json"},
+    "rule_id": {"type": "string", "description": "Deterministic rule, for example dup.near; absent for AI lines."},
+    "rule_version": {"type": "integer", "minimum": 1, "description": "Version of rule_id."},
+    "model": {"type": "string", "description": "Model id, for hypothesis lines."},
+    "prompt_version": {"type": "string", "description": "Prompt version, for hypothesis lines."},
+    "input_hash": {"type": "string", "description": "Hash of the model input, for hypothesis lines."},
+    "generated_at": {"type": "string", "format": "date-time", "description": "When the hypothesis was generated (UTC)."},
+    "inputs": {"type": "array", "items": {"type": "string"}, "maxItems": 50, "description": "What the rule or model read, as display strings (paths, symbols, commits)."}
+  },
+  "required": ["basis", "inputs"]
+}

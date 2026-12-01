@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SourceHealth.json",
+  "title": "SourceHealth",
+  "description": "State of a source of truth in the overview module.",
+  "type": "string",
+  "enum": ["ok", "drifting", "competing", "conflict"],
+  "x-enum-descriptions": {
+    "ok": "Verified or fresh.",
+    "drifting": "Drifting.",
+    "competing": "Several guides compete (contested).",
+    "conflict": "Instruction files disagree."
+  }
+}

@@ -1,0 +1,52 @@
+/* The documentation pages (/docs and /docs/*): warm paper, like the privacy promise. Tokens only. */
+
+/* The index: the title and lead at page scale, then each group's title beside its pages. */
+.docs-index__title { max-width: 12em; }
+.docs-index__lead { margin-top: var(--ds-space-xl); max-width: 32em; font: 400 24px/34px var(--font-sans); color: var(--ds-reader-text); }
+.docs-index__group { margin-top: var(--web-space-block); padding-top: var(--ds-space-xxl); border-top: 1px solid var(--ds-separator); row-gap: var(--ds-space-xl); }
+.docs-index__list { list-style: none; margin: 0; padding: 0; }
+.docs-index__list > li + li { margin-top: var(--ds-space-xl); }
+.docs-index__link { display: inline-flex; align-items: baseline; gap: var(--ds-space-xs); font: 600 21px/28px var(--font-serif); color: var(--ds-label-primary); }
+.docs-index__link:hover { color: var(--ds-accent); }
+.docs-index__summary { margin-top: var(--ds-space-xxs); max-width: 36em; font: 400 17px/27px var(--font-sans); color: var(--ds-reader-text); }
+.docs-index__away { font: 400 15px/1 var(--font-sans); color: var(--ds-label-secondary); }
+
+/* A page: the list of pages at the side, the document in the reading measure. */
+.docs-layout { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); column-gap: var(--web-space-block); align-items: start; }
+.docs-nav { position: sticky; top: calc(56px + var(--ds-space-xl)); font: 400 14px/21px var(--font-sans); }
+.docs-nav__home { font-weight: 600; color: var(--ds-label-primary); }
+.docs-nav__group { margin-top: var(--ds-space-xl); font-weight: 600; color: var(--ds-label-secondary); }
+.docs-nav ul { list-style: none; margin: var(--ds-space-xs) 0 0; padding: 0; }
+.docs-nav li a {
+  display: block; padding: var(--ds-space-xs) var(--ds-space-s); margin-inline: calc(-1 * var(--ds-space-s));
+  color: var(--ds-label-secondary); border-radius: var(--ds-radius-s);
+}
+.docs-nav li a:hover { color: var(--ds-label-primary); background: var(--ds-bg-hover); text-decoration: none; }
+.docs-nav li a[aria-current="page"] { color: var(--ds-label-primary); font-weight: 600; background: color-mix(in srgb, var(--ds-accent) 10%, transparent); }
+.docs-back { font: 400 15px/21px var(--font-sans); }
+.docs-title { margin-top: var(--ds-space-m); max-width: 18em; }
+.docs-prose { margin-top: var(--ds-space-xxl); max-width: 42em; font: 400 17px/27px var(--font-sans); }
+.docs-prose h2 { font: 600 26px/32px var(--font-serif); margin-top: var(--ds-space-xxxl); scroll-margin-top: 80px; }
+.docs-prose h3 { font-size: 19px; line-height: 26px; scroll-margin-top: 80px; }
+.docs-prose table { font-size: 15px; line-height: 22px; }
+.docs-prose pre { font-size: 14px; line-height: 21px; }
+.docs-source { margin-top: var(--web-space-block); padding-top: var(--ds-space-l); border-top: 1px solid var(--ds-separator); max-width: 42em; font: 400 14px/21px var(--font-sans); color: var(--ds-label-secondary); }
+.docs-source code { font: 400 0.92em var(--font-mono); }
+.docs-source .site-actions { margin-top: var(--ds-space-s); }
+
+@media (max-width: 1023px) {
+  .docs-layout { grid-template-columns: minmax(0, 1fr); }
+  .docs-nav { position: static; order: 2; margin-top: var(--web-space-block); padding-top: var(--ds-space-xl); border-top: 1px solid var(--ds-separator); }
+}
+@media (max-width: 734px) {
+  .docs-index__lead { font: 400 18px/28px var(--font-sans); }
+  .docs-index__group { margin-top: var(--ds-space-xxxl); padding-top: var(--ds-space-xl); }
+  .docs-index__link { font-size: 19px; line-height: 26px; }
+  .docs-prose { font-size: 16px; line-height: 25px; }
+  .docs-prose h2 { font-size: 22px; line-height: 28px; }
+}
+@media print {
+  .docs-nav, .docs-back, .docs-source .site-actions { display: none; }
+  .docs-layout { display: block; }
+  .docs-prose { font-size: 11pt; line-height: 1.5; }
+}

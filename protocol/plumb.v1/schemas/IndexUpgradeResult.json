@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexUpgradeResult.json",
+  "title": "IndexUpgradeResult",
+  "description": "repos.upgradeIndex started rebuilding the repository's saved results.",
+  "type": "object",
+  "properties": {
+    "job_id": {"type": "string", "minLength": 1, "description": "Opaque job id; progress arrives on topic index.progress and in index.activity."}
+  },
+  "required": ["job_id"]
+}

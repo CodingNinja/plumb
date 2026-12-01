@@ -1,0 +1,13 @@
+---
+// The glyph tile: a document mark on a 12% tint of its category (18% in dark). Says what kind, never how bad.
+import Mark from "./Mark.astro";
+import type { Intent, MarkName } from "../../lib/marks.ts";
+
+interface Props {
+  intent?: Intent;
+  size?: "small" | "large";
+  mark?: MarkName;
+}
+const { intent = "reference", size = "small", mark = "doc" } = Astro.props;
+---
+<span class:list={["pl-tile", intent !== "reference" && `pl-tile--${intent}`, size === "large" && "pl-tile--large"]} aria-hidden="true"><Mark name={mark} size={size === "large" ? 20 : 12} tone={false} /></span>

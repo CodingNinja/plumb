@@ -1,0 +1,41 @@
+{
+  "score": 88,
+  "band": "fresh",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "74d3a80",
+    "date": "2026-12-16",
+    "age_days": 0,
+    "ignored_future_commits": 3
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 12,
+      "detail": "2 of 2 dependencies changed (weighted drift 0.30)",
+      "top": [
+        {
+          "path": "src/ledger/store.cpp",
+          "tier": "direct",
+          "drift": 0.5,
+          "note": "size of change unknown (partial clone)"
+        },
+        {
+          "path": "src/ledger/schema.sql",
+          "tier": "direct",
+          "drift": 0.1,
+          "lines": "+4 −2"
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "points": 0,
+      "detail": "0 days; specification half-life 720 d; damped by churn; 3 future-dated commits ignored"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

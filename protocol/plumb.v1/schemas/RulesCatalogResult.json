@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RulesCatalogResult.json",
+  "title": "RulesCatalogResult",
+  "description": "rules.catalog: the packs of checks this Plumb has installed, each with its rules. It describes the software, not a repository, so it takes no scope and does not change while Plumb runs. Every pack is returned in one answer (no paging): the whole catalogue is a few hundred rules at most.",
+  "type": "object",
+  "properties": {
+    "packs": {"type": "array", "items": {"$ref": "RulePack.json"}, "maxItems": 50, "description": "The installed packs, Plumb's own (core) first, then the others by title."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness (AM1 5.4). The catalogue is not indexed state: snapshot_id is rules@ and the catalogue version, generation is 0 and stale is false."}
+  },
+  "required": ["packs", "_meta"]
+}

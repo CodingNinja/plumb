@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandRow.json",
+  "title": "KnowledgeUnderstandRow",
+  "description": "One idea, decision or system that fits the understood question.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "KnowledgeResultKind.json", "description": "decision, idea or system."},
+    "id": {"type": "string", "minLength": 1, "description": "The key, as knowledge.search returns it for that kind."},
+    "title": {"type": "string", "description": "Its title."},
+    "status": {"type": "string", "description": "The stored status word; absent for a system."},
+    "system": {"type": "string", "description": "The title of the system it belongs to, when it has one."}
+  },
+  "required": ["kind", "id", "title"]
+}

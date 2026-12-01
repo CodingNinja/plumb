@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexFooter.json",
+  "title": "IndexFooter",
+  "description": "The sidebar's index footer ('Indexing 412/2,300').",
+  "type": "object",
+  "properties": {
+    "activity": {"$ref": "IndexActivity.json"},
+    "done": {"type": "integer", "minimum": 0, "description": "Units done."},
+    "total": {"type": "integer", "minimum": 0, "description": "Units in this run."}
+  },
+  "required": ["activity", "done", "total"]
+}

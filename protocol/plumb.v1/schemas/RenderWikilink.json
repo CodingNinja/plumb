@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderWikilink.json",
+  "title": "RenderWikilink",
+  "description": "A wikilink [[Page#H|alias]].",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "minLength": 1, "description": "Display text (alias, else the page)."},
+    "raw_target": {"type": "string", "minLength": 1, "description": "Target as written."},
+    "resolution": {"$ref": "LinkResolution.json"}
+  },
+  "required": ["text", "raw_target", "resolution"]
+}

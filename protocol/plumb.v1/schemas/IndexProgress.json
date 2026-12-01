@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexProgress.json",
+  "title": "IndexProgress",
+  "description": "Progress of one repository's index run.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "phase": {"$ref": "IndexPhase.json"},
+    "done": {"type": "integer", "minimum": 0, "description": "Units done."},
+    "total": {"type": "integer", "minimum": 0, "description": "Units in the run."}
+  },
+  "required": ["repo_id", "phase", "done", "total"]
+}

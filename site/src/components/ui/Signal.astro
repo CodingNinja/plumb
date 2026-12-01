@@ -1,0 +1,19 @@
+---
+// A mark with its word beside it (pl-signal). `help` adds a tooltip that says what it means and what to do.
+import Mark from "./Mark.astro";
+import Tip from "./Tip.astro";
+import type { MarkName, Tone } from "../../lib/marks.ts";
+
+interface Props {
+  mark: MarkName;
+  word: string;
+  help?: string | undefined;
+  tone?: Tone;
+  size?: 10 | 12 | 16;
+  knockout?: string;
+  align?: "start" | "end";
+  class?: string;
+}
+const { mark, word, help, tone, size = 16, knockout, align, class: cls } = Astro.props;
+---
+<Tip text={help} align={align} class={["pl-signal", cls].filter(Boolean).join(" ")}><Mark name={mark} size={size} tone={tone} knockout={knockout} />{word}</Tip>

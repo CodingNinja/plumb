@@ -1,0 +1,5 @@
+name: not an api
+info:
+  title: x
+paths:
+  /a: {}

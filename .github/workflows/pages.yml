@@ -1,0 +1,56 @@
+# The website (site/) on GitHub Pages. Every push that touches the site, the docs it renders (docs/) or the public
+# settings (config/public-site.json) runs the site's gate and, if it passes, publishes site/dist.
+#
+# One-time setup in the repository's Settings > Pages: Source "GitHub Actions"; Custom domain = the "domain" in
+# config/public-site.json (plumb.dmann.dev), with a DNS CNAME record for it pointing at <owner>.github.io.
+name: Website
+
+on:
+  push:
+    branches: [master, main]
+    paths:
+      - "site/**"
+      - "docs/**"
+      - "config/public-site.json"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install
+        run: npm ci
+      - name: Gate (tokens, types, unit tests, build, page checks)
+        run: npm run check
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

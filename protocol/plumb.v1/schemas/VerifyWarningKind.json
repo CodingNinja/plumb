@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerifyWarningKind.json",
+  "title": "VerifyWarningKind",
+  "description": "A warning on the Verify sheet.",
+  "type": "string",
+  "enum": ["uncommitted_changes", "not_default_branch", "missing_dependency"],
+  "x-enum-descriptions": {
+    "uncommitted_changes": "Locked files have uncommitted changes: verifying against HEAD.",
+    "not_default_branch": "The scope is not the default branch.",
+    "missing_dependency": "A referenced file or symbol is missing."
+  }
+}

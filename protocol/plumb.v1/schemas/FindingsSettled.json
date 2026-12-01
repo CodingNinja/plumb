@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingsSettled.json",
+  "title": "FindingsSettled",
+  "description": "One snapshot's checks finished and its findings were published together. The counts compare the published findings with the ones they replaced; several settles of one snapshot inside the coalescing window add up. Read the findings again to see them; nothing in the event is a finding.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "snapshot": {"type": "string", "minLength": 1, "description": "The snapshot that settled, as its view id: main, or the worktree or branch name."},
+    "added": {"type": "integer", "minimum": 0, "description": "Findings that were not there before."},
+    "removed": {"type": "integer", "minimum": 0, "description": "Findings that are gone."},
+    "changed": {"type": "integer", "minimum": 0, "description": "Findings still there whose severity or evidence changed."}
+  },
+  "required": ["repo_id", "snapshot", "added", "removed", "changed"]
+}

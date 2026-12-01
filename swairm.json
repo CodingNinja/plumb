@@ -1,0 +1,45 @@
+{
+ "base": "master",
+ "gate": "cd backend && go build ./... && { go run ./cmd/plumb finding-key --no-save || echo \"WARN the finding answer key did not run (this only warns)\"; }",
+ "env": {
+  "GOFLAGS": "-timeout=60m"
+ },
+ "shared": [
+  "backend/go.sum",
+  "tools/attribution-audit/go.sum",
+  "clients/apple/packages/*/Package.resolved",
+  "tools/designlint/Package.resolved",
+  "site/package-lock.json"
+ ],
+ "lanes": 6,
+ "agent_models": {
+  "builder": "sonnet",
+  "reviewer": "sonnet",
+  "conductor": "sonnet"
+ },
+ "brief_common": "UI/copy: pass CLAUDE.md's test (a non-technical person knows what it means and what to do); plain words. Never touch /Applications/Plumb.app, its plumbd, ~/Library/Application Support/Plumb, ~/.local/bin, ~/.claude/settings.json, ~/www/fish-mfd; never make install. No wait loops: under 9 min run in the foreground; longer: swairm run --bg --name N -- <cmd>, then swairm wait job:N. Timing checks only warn. Go tests: PLUMB_TEST_DEADLINE_FACTOR=10. Heavy commands (go test -race, swift test, swift build, xcodebuild and the make test targets) go through swairm run --heavy -- <cmd>. Mac UI tests only via scripts/ui-batch.sh (it waits for a free screen through scripts/ui-screen.sh), never UI_FORCE. Out-of-scope file: swairm ask conductor \"...\". Notes go in the ticket (swairm save \"did; next: ...\"), not in handoffs/. A brief written before 2026-11-29 may name old commands (task-start, checkpoint, task-submit, swairm job, slot, screen or decide, tools/agents/*, handoffs/<id>.md): use the swairm commands on your card instead. Decisions in decisions/<id>-<slug>.md. FINISH TODAY (PO 2026-11-30, overrides every earlier test rule and any test, screenshot or review wording in a ticket): the investor demo is today. Build the feature fast and wire it into every place it belongs (menus, routes, sidebar, strings). Write no new tests and run no tests; the only check is that it builds. Don't fix or re-record tests you didn't break. Keep tokens low: read only the files on your card, no exploring, no long write-ups, short saves. If unsure, pick the plain default and say so in the done summary. The PO tests by hand and reports bugs later.",
+ "heavy_slots": 5,
+ "areas": {
+    "backend": [
+      "backend/**"
+    ],
+    "app": [
+      "clients/apple/**"
+    ],
+    "site": [
+      "site/**"
+    ],
+    "design": [
+      "design/**"
+    ],
+    "docs": [
+      "decisions/**",
+      "handoffs/**",
+      "docs/**"
+    ],
+    "scripts": [
+      "scripts/**",
+      "Makefile"
+    ]
+  }
+}

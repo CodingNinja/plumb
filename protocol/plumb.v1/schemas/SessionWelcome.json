@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionWelcome.json",
+  "title": "SessionWelcome",
+  "description": "The result of session.hello (AM1 5.3).",
+  "type": "object",
+  "properties": {
+    "session_id": {"type": "string", "minLength": 1, "description": "Id to resume this session with."},
+    "server": {"$ref": "ServerInfo.json"},
+    "principal": {"$ref": "Principal.json"},
+    "account": {"$ref": "Account.json"},
+    "limits": {"$ref": "SessionLimits.json"},
+    "features": {"type": "array", "items": {"type": "string"}, "description": "Feature keys enabled for this session."},
+    "ops": {"type": "array", "items": {"type": "string"}, "description": "The method names this principal may call."}
+  },
+  "required": ["session_id", "server", "principal", "account", "limits", "features", "ops"]
+}

@@ -1,0 +1,39 @@
+{
+  "freshness": {
+    "score": 95,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "17765a9",
+      "date": "2026-05-14",
+      "age_days": 170.4
+    },
+    "signals": [
+      {
+        "id": "related",
+        "points": 2.5,
+        "detail": "docs/architecture-final.md became superseded"
+      },
+      {
+        "id": "age",
+        "points": 2.9,
+        "detail": "170 days; architecture half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "7 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "docs/architecture-final-v2.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandCount.json",
+  "title": "KnowledgeUnderstandCount",
+  "description": "How many of the matching ideas or decisions are in one state.",
+  "type": "object",
+  "properties": {
+    "state": {"type": "string", "minLength": 1, "description": "A state word as in KnowledgeUnderstandToken (open, parked, accepted, ...)."},
+    "count": {"type": "integer", "minimum": 0, "description": "How many."}
+  },
+  "required": ["state", "count"]
+}

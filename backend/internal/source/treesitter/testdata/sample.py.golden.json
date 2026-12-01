@@ -1,0 +1,328 @@
+{
+  "language": "python",
+  "extractor": "ts:python@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.py::MAX_TRIM",
+      "name": "MAX_TRIM",
+      "qualified_name": "MAX_TRIM",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 40,
+        "end_byte": 53,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "signature": "MAX_TRIM",
+      "signature_hash": "7cb347538d3c89648ce66af4891dcf6611bfa9ec0ab447d0ec29870d802c5863",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::_private_limit",
+      "name": "_private_limit",
+      "qualified_name": "_private_limit",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 54,
+        "end_byte": 72,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "_private_limit",
+      "signature_hash": "6d6aeddcabf0d8632b77c7db9fee87b453f04a8a8118298606623280e8070796",
+      "body_hash": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.py::TrimEngine",
+      "name": "TrimEngine",
+      "qualified_name": "TrimEngine",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 75,
+        "end_byte": 522,
+        "start_line": 9,
+        "end_line": 33,
+        "col": 1
+      },
+      "signature": "class TrimEngine(Base)",
+      "signature_hash": "e2a48b60ef07d80933946d1419c6a4cb8b3275c5c2c0ca0102c1906b6115f688",
+      "body_hash": "a79a0b6cc1b1cf9cb0be67d393c097d2871c3abdea2e4dfb122017450cc2ecdb",
+      "doc_comment": "A trim engine.\n\nIt keeps state between calls.",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine.level",
+      "name": "level",
+      "qualified_name": "TrimEngine.level",
+      "kind": "field",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 169,
+        "end_byte": 178,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 5
+      },
+      "signature": "level",
+      "signature_hash": "0081779c287d567d9ca622f4c0cc2ede819b0cc7f286a5f01d8c3c0178191ad6",
+      "body_hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine.__init__",
+      "name": "__init__",
+      "qualified_name": "TrimEngine.__init__",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 184,
+        "end_byte": 237,
+        "start_line": 17,
+        "end_line": 18,
+        "col": 5
+      },
+      "signature": "def __init__(self, level)",
+      "signature_hash": "9371ad2d780f458c424c28719adb015ca0589d82ee813f83213f8ddc5f91f86e",
+      "body_hash": "1312b5140b53823d69a63c846191970f13044be2187c940dfedc5e73249660f8",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine.apply",
+      "name": "apply",
+      "qualified_name": "TrimEngine.apply",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 243,
+        "end_byte": 344,
+        "start_line": 20,
+        "end_line": 22,
+        "col": 5
+      },
+      "signature": "def apply(self, amount: int) -> int",
+      "signature_hash": "61fbe4f7c4db822a3f8c6db93292e91eb104ca06c879106153979b31fbdb35f4",
+      "body_hash": "67e0fedae3af664c5fd69aeb36a0844cb138001f6da5d58e00e0e9d4c857a4c9",
+      "doc_comment": "Applies a trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine._reset",
+      "name": "_reset",
+      "qualified_name": "TrimEngine._reset",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 350,
+        "end_byte": 417,
+        "start_line": 24,
+        "end_line": 26,
+        "col": 5
+      },
+      "signature": "def _reset(self)",
+      "signature_hash": "e32a0cbc1125a74470cbe4cde5ad98a44b9ab470045db183ce4c7a1ba4f9414a",
+      "body_hash": "48411fcbf292de02f69e6a670fc8ec0d71a6a810b05e846ff90f4823f717ee9d",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.py::TrimEngine.doubled",
+      "name": "doubled",
+      "qualified_name": "TrimEngine.doubled",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 437,
+        "end_byte": 485,
+        "start_line": 29,
+        "end_line": 30,
+        "col": 5
+      },
+      "signature": "def doubled(self)",
+      "signature_hash": "db557cf1c6033da5a731e84754ce471ce9d4314e7f782ac1ff0425a39bdbcb8a",
+      "body_hash": "ef21cac52d8bd14c6e29a24e234c8d9ac330603654959e7493194d91f821513f",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine.Config",
+      "name": "Config",
+      "qualified_name": "TrimEngine.Config",
+      "kind": "class",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 491,
+        "end_byte": 522,
+        "start_line": 32,
+        "end_line": 33,
+        "col": 5
+      },
+      "signature": "class Config",
+      "signature_hash": "771ac877eef9d6e4090ab956b21408b1540fccf491c3e5080b9fbb6e81db5b99",
+      "body_hash": "42d8a1133865d1b56abd5890a3953b2b757971fda2f0689bc8af77b54a6465cb",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::TrimEngine.Config.depth",
+      "name": "depth",
+      "qualified_name": "TrimEngine.Config.depth",
+      "kind": "field",
+      "container": "TrimEngine.Config",
+      "range": {
+        "start_byte": 513,
+        "end_byte": 522,
+        "start_line": 33,
+        "end_line": 33,
+        "col": 9
+      },
+      "signature": "depth",
+      "signature_hash": "ded32129b05bfc16ce501e654a169960583352cbc974824ed16ce94855904386",
+      "body_hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::load",
+      "name": "load",
+      "qualified_name": "load",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 576,
+        "end_byte": 677,
+        "start_line": 37,
+        "end_line": 40,
+        "col": 1
+      },
+      "signature": "def load(path: str) -> str",
+      "signature_hash": "596bdc8556360135f7f49c0312cb6695c7f6bf23535f600ca650fc08661f83d1",
+      "body_hash": "13d63642064eb47f6f39ee2c471c023e943455ce1b2c2e0fcf2795d180a3bf1c",
+      "doc_comment": "Loads a file.",
+      "exported": true
+    },
+    {
+      "key": "sample.py::fetch",
+      "name": "fetch",
+      "qualified_name": "fetch",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 680,
+        "end_byte": 716,
+        "start_line": 43,
+        "end_line": 44,
+        "col": 1
+      },
+      "signature": "async def fetch(url)",
+      "signature_hash": "7c48ae581b1c59db9c1117949ae0e20a60e0dd4f7081b29402a67ba3e42508fe",
+      "body_hash": "25c890ac92b6f97fcbf198878d86c1d8500d27b6bc6a0e72814404bb991efa15",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.py::_helper",
+      "name": "_helper",
+      "qualified_name": "_helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 719,
+        "end_byte": 742,
+        "start_line": 47,
+        "end_line": 48,
+        "col": 1
+      },
+      "signature": "def _helper()",
+      "signature_hash": "478139d73afafef1dc78b7b0072ee52ce6b19760fa23cb558c9ff6a17966f2f6",
+      "body_hash": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Helpers for trimming.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 27,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "A trim engine.\n\nIt keeps state between calls.",
+      "range": {
+        "start_byte": 103,
+        "end_byte": 163,
+        "start_line": 10,
+        "end_line": 13,
+        "col": 5
+      },
+      "documents": "TrimEngine"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a trim.",
+      "range": {
+        "start_byte": 288,
+        "end_byte": 309,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 9
+      },
+      "documents": "TrimEngine.apply"
+    },
+    {
+      "kind": "line",
+      "text": "Reset the level.",
+      "range": {
+        "start_byte": 376,
+        "end_byte": 394,
+        "start_line": 25,
+        "end_line": 25,
+        "col": 9
+      },
+      "documents": ""
+    },
+    {
+      "kind": "line",
+      "text": "A comment above a function is not its docstring.",
+      "range": {
+        "start_byte": 525,
+        "end_byte": 575,
+        "start_line": 36,
+        "end_line": 36,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Loads a file.",
+      "range": {
+        "start_byte": 608,
+        "end_byte": 627,
+        "start_line": 38,
+        "end_line": 38,
+        "col": 5
+      },
+      "documents": "load"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryResult.json",
+  "title": "HistoryResult",
+  "description": "A page of the History tab.",
+  "type": "object",
+  "properties": {
+    "commits": {"type": "array", "items": {"$ref": "HistoryCommit.json"}, "x-page-items": true, "description": "Newest first."},
+    "state": {"$ref": "HistoryState.json", "description": "Absent means available."},
+    "commits_scanned": {"type": "integer", "minimum": 0, "description": "When no commit touched a document: how many commits were looked at."},
+    "next_cursor": {"type": "string", "description": "Cursor of the next page; absent on the last page (S9)."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["commits", "_meta"]
+}

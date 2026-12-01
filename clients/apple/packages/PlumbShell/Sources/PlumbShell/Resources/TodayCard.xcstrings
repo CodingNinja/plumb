@@ -1,0 +1,215 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "card.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "? Why · ␣ Peek · P Copy for an AI Agent"
+          }
+        }
+      }
+    },
+    "card.peek.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excerpt %@, from line %lld"
+          }
+        }
+      }
+    },
+    "card.provenance.actor": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created by %@"
+          }
+        }
+      }
+    },
+    "card.provenance.actor_branch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created by %@ · branch %@"
+          }
+        }
+      }
+    },
+    "card.why.attested": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by an AI agent. Plumb checks it against the files."
+          }
+        }
+      }
+    },
+    "card.why.hypothesis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Written by an AI model. Not a verified fact."
+          }
+        }
+      }
+    },
+    "card.why.inferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worked out by a rule, so likely but not certain."
+          }
+        }
+      }
+    },
+    "card.why.judged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A decision you made earlier."
+          }
+        }
+      }
+    },
+    "card.why.observed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb read this directly from your files or git history. It is not a guess."
+          }
+        }
+      }
+    },
+    "card.hypothesis.prefix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · prompt v%@ · "
+          }
+        }
+      }
+    },
+    "card.plain.why.attested": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by an AI assistant. Plumb checks it against the files."
+          }
+        }
+      }
+    },
+    "card.proposal.kind": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by an agent"
+          }
+        }
+      }
+    },
+    "card.proposal.from": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by %@"
+          }
+        }
+      }
+    },
+    "card.proposal.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading this suggestion…"
+          }
+        }
+      }
+    },
+    "card.proposal.gone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This suggestion has been dealt with. It will leave the list in a moment."
+          }
+        }
+      }
+    },
+    "card.proposal.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A coding agent suggested this change. Nothing is written until you choose to."
+          }
+        }
+      }
+    },
+    "card.proposal.review": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review…"
+          }
+        }
+      }
+    },
+    "card.proposal.review.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the full suggestion with the change itself, to read before you decide."
+          }
+        }
+      }
+    },
+    "card.proposal.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion from an agent: %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

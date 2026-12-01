@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AITier.json",
+  "title": "AITier",
+  "description": "What a task needs from a model, never which model runs it.",
+  "type": "string",
+  "enum": [
+    "fast",
+    "balanced",
+    "deep"
+  ],
+  "x-enum-descriptions": {
+    "fast": "Short classification work.",
+    "balanced": "Most tasks.",
+    "deep": "Long reasoning (v1.x)."
+  }
+}

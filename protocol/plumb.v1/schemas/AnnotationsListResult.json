@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationsListResult.json",
+  "title": "AnnotationsListResult",
+  "description": "annotations.list: the repository's revocable scope rules and refutations (Settings › Annotations), newest first.",
+  "type": "object",
+  "properties": {
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "ScopeRuleRow.json"
+      },
+      "description": "Scope rules (\"intentional for docs like this\")."
+    },
+    "refutations": {
+      "type": "array",
+      "items": {
+        "$ref": "RefutationRow.json"
+      },
+      "description": "Refutations."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the ledger state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "rules",
+    "refutations",
+    "_meta"
+  ]
+}

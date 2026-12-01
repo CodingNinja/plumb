@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentDocReadFinding.json",
+  "title": "AgentDocReadFinding",
+  "description": "A document the agent read while it had open findings.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Document, repository-relative.",
+      "minLength": 1
+    },
+    "open_findings": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Open findings on it when it was read (at least 1)."
+    },
+    "worst_severity": {
+      "$ref": "Severity.json",
+      "description": "The worst of those findings."
+    }
+  },
+  "required": [
+    "path",
+    "open_findings",
+    "worst_severity"
+  ]
+}

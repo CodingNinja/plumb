@@ -1,0 +1,103 @@
+# S42 column classes for activity.sqlite: one `table.column class` per line (decisions/m2-go-01-classification-sidecar.md).
+# code/doc: repo-derived content; secret_prone: free text that can hold pasted or agent text; telemetry: activity;
+# derived: computed values; user: user-entered settings.
+schema_migrations.name derived
+schema_migrations.sha256 derived
+schema_migrations.applied_at derived
+schema_migrations.seq derived
+
+activity_meta.key user
+activity_meta.value user
+
+agent_events.id telemetry
+agent_events.session_id telemetry
+agent_events.at telemetry
+agent_events.kind telemetry
+agent_events.path secret_prone
+agent_events.tool secret_prone
+agent_events.principal_id telemetry
+agent_events.detail secret_prone
+
+context_reads.transcript_id telemetry
+context_reads.event_idx telemetry
+context_reads.doc_id telemetry
+context_reads.path secret_prone
+context_reads.revision_commit_oid telemetry
+context_reads.content_oid telemetry
+context_reads.line_start telemetry
+context_reads.line_end telemetry
+context_reads.tokens_est telemetry
+context_reads.resolution telemetry
+
+decisions_flagged.transcript_id telemetry
+decisions_flagged.event_idx telemetry
+decisions_flagged.span_start telemetry
+decisions_flagged.span_end telemetry
+decisions_flagged.premises secret_prone
+decisions_flagged.trace secret_prone
+decisions_flagged.fault secret_prone
+decisions_flagged.plan secret_prone
+decisions_flagged.created_at telemetry
+
+device_commands.command_id telemetry
+device_commands.device_id telemetry
+device_commands.action telemetry
+device_commands.payload secret_prone
+device_commands.result secret_prone
+device_commands.signature_ok telemetry
+device_commands.received_at telemetry
+device_commands.channel telemetry
+device_commands.principal_id telemetry
+
+egress_payloads.egress_id telemetry
+egress_payloads.payload_key telemetry
+egress_payloads.at telemetry
+
+router_activity.id telemetry
+router_activity.at telemetry
+router_activity.repo_id telemetry
+router_activity.task_id telemetry
+router_activity.tier telemetry
+router_activity.route telemetry
+router_activity.model_generation telemetry
+router_activity.bytes_sent telemetry
+router_activity.outcome telemetry
+router_activity.duration_ms telemetry
+router_activity.principal_id telemetry
+
+session_file_touches.session_id telemetry
+session_file_touches.path secret_prone
+session_file_touches.change telemetry
+session_file_touches.is_doc telemetry
+session_file_touches.first_at telemetry
+session_file_touches.last_at telemetry
+session_file_touches.content_oid_at_first telemetry
+session_file_touches.content_oid_at_last telemetry
+session_file_touches.line_start telemetry
+session_file_touches.line_end telemetry
+
+transcript_events.transcript_id telemetry
+transcript_events.idx telemetry
+transcript_events.at telemetry
+transcript_events.role telemetry
+transcript_events.type telemetry
+transcript_events.tool secret_prone
+transcript_events.text_redacted secret_prone
+transcript_events.paths secret_prone
+transcript_events.tool_use_id telemetry
+
+transcripts.id telemetry
+transcripts.repo_id telemetry
+transcripts.agent telemetry
+transcripts.agent_version telemetry
+transcripts.session_id telemetry
+transcripts.worktree_path secret_prone
+transcripts.branch secret_prone
+transcripts.started_at telemetry
+transcripts.ended_at telemetry
+transcripts.source_path secret_prone
+transcripts.content_sha256 telemetry
+transcripts.adapter telemetry
+transcripts.kept_copy telemetry
+transcripts.redactions telemetry
+transcripts.imported_at telemetry

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FrontmatterError.json",
+  "title": "FrontmatterError",
+  "description": "A frontmatter parse error (kept as an info finding, never fatal).",
+  "type": "object",
+  "properties": {
+    "message": {"type": "string", "minLength": 1, "description": "What failed."},
+    "line": {"type": "integer", "minimum": 1, "description": "Line in the file."}
+  },
+  "required": ["message", "line"]
+}

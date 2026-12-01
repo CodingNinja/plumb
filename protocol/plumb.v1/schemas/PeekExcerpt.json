@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PeekExcerpt.json",
+  "title": "PeekExcerpt",
+  "description": "Lines for a peek (layer 3, hover peeks): a file or document excerpt with an optional highlighted range.",
+  "type": "object",
+  "properties": {
+    "label": {"type": "string", "minLength": 1, "description": "Header, for example 'v2 §3'."},
+    "path": {"type": "string", "description": "File path, for code and file excerpts."},
+    "doc_uid": {"type": "string", "description": "Document, for document excerpts."},
+    "start_line": {"type": "integer", "minimum": 1, "description": "Line number of the first line."},
+    "lines": {"type": "array", "items": {"type": "string"}, "maxItems": 200, "description": "The lines."},
+    "highlight": {"$ref": "LineRange.json", "description": "The cited span, highlighted."}
+  },
+  "required": ["label", "start_line", "lines"]
+}

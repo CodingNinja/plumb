@@ -1,0 +1,24 @@
+---
+// One mark from the sprite (Marks README). Always hidden from screen readers: the word beside it, or a Tip label,
+// carries the meaning. Never use a mark on its own.
+import { markTone, type MarkName, type Tone } from "../../lib/marks.ts";
+
+interface Props {
+  name: MarkName;
+  /** 10, 12, 16 (default) or 20 px. */
+  size?: 10 | 12 | 16 | 20;
+  /** The colour; defaults to the mark's own tone. False: inherit the surrounding colour. */
+  tone?: Tone | false;
+  /** The surface a cut-out mark sits on, e.g. "var(--ds-bg-window)". Defaults to ds-bg-raised. */
+  knockout?: string;
+  class?: string;
+}
+const { name, size = 16, tone, knockout, class: cls } = Astro.props;
+const t = tone === false ? null : (tone ?? markTone[name]);
+const style = knockout ? `--pl-knockout:${knockout}` : undefined;
+---
+{t ? (
+  <span class={`pl-tone-${t}`}><svg class:list={["pl-mark", size !== 16 && `pl-mark--${size}`, cls]} style={style} aria-hidden="true" focusable="false"><use href={`#m-${name}`} /></svg></span>
+) : (
+  <svg class:list={["pl-mark", size !== 16 && `pl-mark--${size}`, cls]} style={style} aria-hidden="true" focusable="false"><use href={`#m-${name}`} /></svg>
+)}

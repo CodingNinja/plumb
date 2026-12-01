@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingState.json",
+  "title": "RepoBriefingState",
+  "description": "How far Plumb has got with the first look at a repository.",
+  "type": "string",
+  "enum": [
+    "scanning",
+    "ready",
+    "empty",
+    "partial"
+  ],
+  "x-enum-descriptions": {
+    "scanning": "Plumb is still reading the repository; the briefing fills in as it goes.",
+    "ready": "The first look is finished.",
+    "empty": "The repository has no documents to brief on.",
+    "partial": "Some parts could not be read; what is shown is true but incomplete, and notes say what is missing."
+  }
+}

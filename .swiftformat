@@ -1,0 +1,5 @@
+--swiftversion 6.0
+--indent 4
+--maxwidth 160
+--disable redundantSelf,trailingCommas,wrapMultilineStatementBraces,preferKeyPath,redundantReturn,opaqueGenericParameters,wrapPropertyBodies,redundantType,sortImports,blankLinesAtStartOfScope,docComments,hoistPatternLet,acronyms,wrapArguments,wrapSingleLineComments,trailingClosures
+--exclude clients/apple/packages/PlumbClient/Sources/PlumbClient/Generated,clients/apple/packages/**/.build,.worktrees,.build

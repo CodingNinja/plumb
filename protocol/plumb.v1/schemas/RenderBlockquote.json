@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderBlockquote.json",
+  "title": "RenderBlockquote",
+  "description": "A block quote that is not a callout.",
+  "type": "object",
+  "properties": {
+    "children": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "description": "Nested blocks."}
+  },
+  "required": ["children"]
+}

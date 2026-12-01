@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderCodeMention.json",
+  "title": "RenderCodeMention",
+  "description": "A mention recognised inside inline code.",
+  "type": "object",
+  "properties": {
+    "mention_kind": {"$ref": "MentionKind.json"},
+    "resolution": {"$ref": "LinkResolution.json"}
+  },
+  "required": ["mention_kind", "resolution"]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EvidenceKind.json",
+  "title": "EvidenceKind",
+  "description": "What an evidence chip points at.",
+  "type": "string",
+  "enum": ["file", "symbol", "commit", "document", "literal", "fact", "session", "verification"],
+  "x-enum-descriptions": {
+    "file": "A file, optionally a line range in it.",
+    "symbol": "A code symbol.",
+    "commit": "A commit.",
+    "document": "A repository document.",
+    "literal": "A literal string found in a file.",
+    "fact": "A configuration or manifest fact.",
+    "session": "An agent session.",
+    "verification": "A ledger verification."
+  }
+}

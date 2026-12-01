@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderHeading.json",
+  "title": "RenderHeading",
+  "description": "A heading.",
+  "type": "object",
+  "properties": {
+    "level": {"type": "integer", "minimum": 1, "maximum": 6, "description": "1-6."},
+    "inlines": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Heading text."},
+    "anchor": {"type": "string", "minLength": 1, "description": "Its anchor slug."}
+  },
+  "required": ["level", "inlines", "anchor"]
+}

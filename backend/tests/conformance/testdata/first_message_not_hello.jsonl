@@ -1,0 +1,2 @@
+{"send":{"jsonrpc":"2.0","id":"1","method":"system.ping","params":{}}}
+{"close":4401,"at_ms":0}

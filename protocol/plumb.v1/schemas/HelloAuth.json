@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HelloAuth.json",
+  "title": "HelloAuth",
+  "description": "Authentication part of session.hello.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "AuthKind.json"},
+    "token": {"type": "string", "description": "The bearer secret for kind token or oidc; absent otherwise."}
+  },
+  "required": ["kind"]
+}

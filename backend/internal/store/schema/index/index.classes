@@ -1,0 +1,691 @@
+# S42 column classes for index.sqlite: one `table.column class` per line (decisions/m2-go-01-classification-sidecar.md).
+# code/doc: repo-derived content; secret_prone: free text that can hold pasted or agent text; telemetry: activity;
+# derived: computed values; user: user-entered settings.
+schema_migrations.name derived
+schema_migrations.sha256 derived
+schema_migrations.applied_at derived
+schema_migrations.seq derived
+
+alignment_items.id derived
+alignment_items.snapshot_id derived
+alignment_items.kind derived
+alignment_items.claim_id derived
+alignment_items.doc_id derived
+alignment_items.doc_path doc
+alignment_items.code_path doc
+alignment_items.symbol_key derived
+alignment_items.code_start_line derived
+alignment_items.code_end_line derived
+alignment_items.doc_value doc
+alignment_items.code_value code
+alignment_items.changed_commit_oid derived
+alignment_items.basis derived
+alignment_items.evidence_id derived
+alignment_items.item_key derived
+alignment_items.evidence_hash derived
+alignment_items.finding_fingerprint derived
+alignment_items.rule_id derived
+
+attention_items.snapshot_id derived
+attention_items.item_key derived
+attention_items.kind derived
+attention_items.priority derived
+attention_items.severity derived
+attention_items.is_critical derived
+attention_items.session_id derived
+attention_items.created_at derived
+attention_items.payload derived
+
+briefings.snapshot_id derived
+briefings.stage derived
+briefings.json derived
+briefings.built_at derived
+
+capsules.snapshot_id derived
+capsules.subsystem_key derived
+capsules.budget_tokens derived
+capsules.capsule_hash derived
+capsules.token_estimate derived
+capsules.markdown doc
+capsules.json derived
+capsules.built_at derived
+
+change_feed.seq derived
+change_feed.repo_id derived
+change_feed.view_id derived
+change_feed.entity_kind derived
+change_feed.entity_id derived
+change_feed.op derived
+change_feed.content_hash derived
+change_feed.at derived
+
+change_reports.old_content_oid derived
+change_reports.new_content_oid derived
+change_reports.rule_version derived
+change_reports.report derived
+change_reports.rewrite_ratio derived
+
+claim_evidence.claim_id derived
+claim_evidence.snapshot_id derived
+claim_evidence.evidence_id derived
+claim_evidence.stance derived
+claim_evidence.tier derived
+claim_evidence.confidence derived
+
+claim_refutations.snapshot_id derived
+claim_refutations.claim_id derived
+claim_refutations.refutation_id derived
+claim_refutations.match derived
+
+claim_states.claim_id derived
+claim_states.snapshot_id derived
+claim_states.state derived
+claim_states.basis derived
+claim_states.judgement_cache_key derived
+
+claims.id derived
+claims.content_id derived
+claims.doc_id derived
+claims.section_ordinal derived
+claims.claim_key derived
+claims.value_signature derived
+claims.text doc
+claims.checkable_tokens derived
+claims.assertion derived
+claims.hedge_cues derived
+claims.start_byte derived
+claims.end_byte derived
+claims.quote_prefix doc
+claims.quote_suffix doc
+claims.assertion_source derived
+claims.epistemic_label derived
+claims.subject_norm derived
+claims.predicate_norm derived
+claims.object_norm derived
+claims.pattern_key derived
+claims.extractor derived
+claims.basis derived
+
+cochange_stats.repo_id derived
+cochange_stats.doc_id derived
+cochange_stats.scope_kind derived
+cochange_stats.scope_id derived
+cochange_stats.scope_changes derived
+cochange_stats.co_updates derived
+cochange_stats.missed_since_doc_change derived
+cochange_stats.p_update derived
+cochange_stats.lift derived
+cochange_stats.through_commit_oid derived
+
+code_symbols.id derived
+code_symbols.content_oid derived
+code_symbols.name code
+code_symbols.qualified_name code
+code_symbols.kind derived
+code_symbols.container derived
+code_symbols.start_line derived
+code_symbols.end_line derived
+code_symbols.signature code
+code_symbols.signature_hash derived
+code_symbols.body_hash derived
+code_symbols.doc_comment code
+code_symbols.is_exported derived
+
+commit_attribution.repo_id derived
+commit_attribution.commit_oid derived
+commit_attribution.agent_kind derived
+commit_attribution.session_id derived
+
+commit_files.commit_id derived
+commit_files.path doc
+commit_files.old_path doc
+commit_files.status derived
+commit_files.blob_oid derived
+commit_files.old_blob_oid derived
+commit_files.lines_added derived
+commit_files.lines_deleted derived
+commit_files.file_kind derived
+
+commits.id derived
+commits.repo_id derived
+commits.oid derived
+commits.parent_oids derived
+commits.tree_oid derived
+commits.author_name secret_prone
+commits.author_email secret_prone
+commits.author_time derived
+commits.committer_time derived
+commits.subject secret_prone
+commits.body secret_prone
+commits.trailers secret_prone
+commits.agent_kind derived
+commits.agent_rule derived
+commits.touches_knowledge derived
+commits.is_reachable derived
+
+contents.id derived
+contents.content_oid derived
+contents.adapter_id derived
+contents.adapter_version derived
+contents.byte_size derived
+contents.line_count derived
+contents.word_count derived
+contents.title doc
+contents.title_source derived
+contents.first_paragraph doc
+contents.frontmatter doc
+contents.frontmatter_error doc
+contents.normalized_sha256 derived
+contents.minhash derived
+contents.simhash derived
+contents.tasks_total derived
+contents.tasks_checked derived
+contents.has_mermaid derived
+contents.has_math derived
+contents.structure_features derived
+contents.hedge_density derived
+contents.source_encoding derived
+contents.line_endings derived
+contents.doc_language derived
+contents.is_generated derived
+contents.generated_reason derived
+contents.is_lfs_pointer derived
+contents.parse_status derived
+contents.parse_ms derived
+contents.parsed_at derived
+
+decision_effective.repo_id derived
+decision_effective.key derived
+decision_effective.effective_basis derived
+decision_effective.effective_status derived
+decision_effective.accepted_at derived
+
+decision_options.decision_id derived
+decision_options.ordinal derived
+decision_options.title doc
+decision_options.outcome doc
+decision_options.pros doc
+decision_options.cons doc
+decision_options.reason doc
+decision_options.subject_tokens derived
+
+decisions.id derived
+decisions.repo_id derived
+decisions.key derived
+decisions.title doc
+decisions.question doc
+decisions.status derived
+decisions.decided_time derived
+decisions.decided_commit_oid derived
+decisions.source_kind derived
+decisions.source_content_id derived
+decisions.source_doc_id derived
+decisions.source_anchor derived
+decisions.source_path doc
+decisions.source_line derived
+decisions.context doc
+decisions.decision_text doc
+decisions.consequences doc
+decisions.rationale_quote doc
+decisions.assumptions doc
+decisions.superseded_by_key derived
+decisions.subsystem_key derived
+decisions.basis derived
+decisions.ai_cache_key derived
+
+diagram_assets.source_sha256 derived
+diagram_assets.theme derived
+diagram_assets.renderer_version derived
+diagram_assets.pdf_blob_sha256 derived
+diagram_assets.width derived
+diagram_assets.height derived
+diagram_assets.labels doc
+diagram_assets.error derived
+
+directives.id derived
+directives.content_id derived
+directives.doc_id derived
+directives.directive_key derived
+directives.text doc
+directives.line derived
+directives.modality derived
+directives.subject derived
+directives.subject_tokens derived
+directives.scope_glob derived
+directives.agents derived
+directives.is_absolute derived
+directives.origin derived
+directives.origin_commit_oid derived
+directives.origin_time derived
+directives.rule_id derived
+
+doc_bursts.id derived
+doc_bursts.repo_id derived
+doc_bursts.started_time derived
+doc_bursts.ended_time derived
+doc_bursts.agent_kind derived
+doc_bursts.branch derived
+doc_bursts.doc_count derived
+doc_bursts.ledger_session_id derived
+
+doc_scores.snapshot_id derived
+doc_scores.doc_id derived
+doc_scores.age_days derived
+doc_scores.baseline_kind derived
+doc_scores.baseline_commit_oid derived
+doc_scores.freshness derived
+doc_scores.freshness_band derived
+doc_scores.validity derived
+doc_scores.authority derived
+doc_scores.authority_rank derived
+doc_scores.topic_cluster_id derived
+doc_scores.decay_sensitivity derived
+doc_scores.decay_risk derived
+doc_scores.completion derived
+doc_scores.explanation derived
+doc_scores.as_of derived
+
+document_paths.doc_id derived
+document_paths.path doc
+document_paths.from_commit_id derived
+document_paths.to_commit_id derived
+document_paths.via derived
+document_paths.similarity derived
+
+documents.id derived
+documents.repo_id derived
+documents.origin_commit_id derived
+documents.origin_path doc
+documents.adapter_id derived
+documents.lineage_basis derived
+documents.created_time derived
+documents.created_by_agent derived
+
+entity_members.snapshot_id derived
+entity_members.owner_kind derived
+entity_members.owner_id derived
+entity_members.member_kind derived
+entity_members.member_id derived
+entity_members.weight derived
+entity_members.tier derived
+entity_members.reason derived
+
+epistemic_vocab.repo_id derived
+epistemic_vocab.label derived
+epistemic_vocab.maps_to derived
+epistemic_vocab.occurrences derived
+epistemic_vocab.doc_count derived
+epistemic_vocab.adopted derived
+epistemic_vocab.examples derived
+
+evidence.id derived
+evidence.kind derived
+evidence.snapshot_id derived
+evidence.path doc
+evidence.content_oid derived
+evidence.commit_oid derived
+evidence.symbol_key derived
+evidence.start_line derived
+evidence.end_line derived
+evidence.excerpt doc
+evidence.detail derived
+evidence.layer derived
+evidence.rule_id derived
+
+facts.snapshot_id derived
+facts.key derived
+facts.value derived
+facts.source_path doc
+facts.source_line derived
+facts.rule_id derived
+
+finding_evidence.finding_id derived
+finding_evidence.evidence_id derived
+
+findings.id derived
+findings.snapshot_id derived
+findings.fingerprint derived
+findings.rule_id derived
+findings.rule_version derived
+findings.category derived
+findings.severity derived
+findings.default_state derived
+findings.subject_kind derived
+findings.subject_id derived
+findings.subject_path doc
+findings.subject_line derived
+findings.title derived
+findings.explanation derived
+findings.evidence_hash derived
+findings.basis derived
+findings.ai_cache_key derived
+findings.first_seen_commit_oid derived
+findings.detected_at derived
+
+fingerprint_aliases.snapshot_id derived
+fingerprint_aliases.fingerprint derived
+fingerprint_aliases.ledger_fingerprint derived
+
+fs_observations.repo_id derived
+fs_observations.path doc
+fs_observations.observed_at derived
+fs_observations.change derived
+fs_observations.content_oid derived
+
+fts_commits.subject secret_prone
+fts_commits.body secret_prone
+
+fts_history.doc_id derived
+fts_history.commit_oid derived
+fts_history.heading doc
+fts_history.body doc
+
+fts_knowledge.kind derived
+fts_knowledge.key derived
+fts_knowledge.title doc
+fts_knowledge.text doc
+
+fts_paths.path doc
+fts_paths.title doc
+
+fts_sections.title doc
+fts_sections.heading doc
+fts_sections.body doc
+fts_sections.path doc
+
+fts_symbols.name code
+fts_symbols.name_tokens code
+fts_symbols.qualified_name code
+fts_symbols.path doc
+fts_symbols.kind derived
+
+graph_components.snapshot_id derived
+graph_components.component_id derived
+graph_components.node_kind derived
+graph_components.node_id derived
+
+health_reports.snapshot_id derived
+health_reports.computed_at derived
+health_reports.metrics derived
+health_reports.counts derived
+health_reports.headline derived
+
+ideas.id derived
+ideas.repo_id derived
+ideas.key derived
+ideas.title doc
+ideas.summary doc
+ideas.status derived
+ideas.source_content_id derived
+ideas.source_doc_id derived
+ideas.source_anchor derived
+ideas.source_line derived
+ideas.source_commit_oid derived
+ideas.reasoning doc
+ideas.why_not doc
+ideas.revisit_condition doc
+ideas.related_decision_key derived
+ideas.subsystem_key derived
+ideas.related_paths doc
+ideas.extractor derived
+ideas.basis derived
+ideas.ai_cache_key derived
+
+instruction_stacks.snapshot_id derived
+instruction_stacks.agent derived
+instruction_stacks.directory derived
+instruction_stacks.stack derived
+instruction_stacks.tokens_est derived
+
+islands.snapshot_id derived
+islands.component_id derived
+islands.doc_count derived
+islands.file_count derived
+islands.newest_change_time derived
+islands.oldest_change_time derived
+islands.label doc
+islands.explanation derived
+
+knowledge_visibility.snapshot_id derived
+knowledge_visibility.entity_kind derived
+knowledge_visibility.entity_id derived
+
+overlay_recomputed.snapshot_id derived
+overlay_recomputed.subject_kind derived
+overlay_recomputed.subject_id derived
+claim_evidence_inherited.snapshot_id derived
+claim_evidence_inherited.claim_id derived
+
+system_graphs.snapshot_id derived
+system_graphs.graph derived
+system_graphs.decision_counts derived
+system_graphs.built_at derived
+
+decision_watches.snapshot_id derived
+decision_watches.decision_key derived
+decision_watches.watch_id derived
+decision_watches.ordinal derived
+decision_watches.kind derived
+decision_watches.pattern derived
+decision_watches.text derived
+
+link_resolutions.snapshot_id derived
+link_resolutions.link_id derived
+link_resolutions.status derived
+link_resolutions.target_doc_id derived
+link_resolutions.target_file_path derived
+link_resolutions.target_symbol_key derived
+link_resolutions.candidates derived
+link_resolutions.renamed_to derived
+
+links.id derived
+links.content_id derived
+links.section_ordinal derived
+links.kind derived
+links.raw doc
+links.target_path doc
+links.target_anchor doc
+links.is_external derived
+links.context_supersedes derived
+links.line derived
+links.col derived
+links.start_byte derived
+links.end_byte derived
+
+map_layouts.snapshot_id derived
+map_layouts.focus_kind derived
+map_layouts.focus_id derived
+map_layouts.hops derived
+map_layouts.layout derived
+
+meta.key derived
+meta.value derived
+
+minhash_bands.band derived
+minhash_bands.bucket derived
+minhash_bands.content_id derived
+
+refs.repo_id derived
+refs.name derived
+refs.oid derived
+refs.kind derived
+refs.upstream derived
+refs.is_tracked derived
+refs.last_walked_oid derived
+
+relationships.id derived
+relationships.snapshot_id derived
+relationships.src_kind derived
+relationships.src_id derived
+relationships.type derived
+relationships.dst_kind derived
+relationships.dst_id derived
+relationships.tier derived
+relationships.confidence derived
+relationships.rule_id derived
+relationships.evidence_id derived
+relationships.ai_cache_key derived
+relationships.layer derived
+
+repositories.id derived
+repositories.root_path user
+repositories.git_common_dir derived
+repositories.object_format derived
+repositories.default_ref derived
+repositories.root_commit_oid derived
+repositories.remote_url_hash derived
+repositories.generation derived
+repositories.fsevents_last_id derived
+repositories.fsevents_device_uuid derived
+repositories.last_reconciled_at derived
+repositories.is_shallow derived
+repositories.was_shallow derived
+repositories.is_partial_clone derived
+repositories.promisor_remotes secret_prone
+repositories.is_sparse derived
+repositories.volume_kind derived
+repositories.watch_mode derived
+
+revisions.id derived
+revisions.doc_id derived
+revisions.commit_id derived
+revisions.path doc
+revisions.old_path doc
+revisions.change derived
+revisions.content_oid derived
+revisions.prev_content_oid derived
+revisions.lines_added derived
+revisions.lines_deleted derived
+revisions.sections_added derived
+revisions.sections_modified derived
+revisions.sections_removed derived
+revisions.claims_changed derived
+revisions.tasks_completed derived
+revisions.burst_id derived
+
+section_text.section_id derived
+section_text.title doc
+section_text.heading doc
+section_text.body doc
+section_text.path doc
+
+sections.id derived
+sections.content_id derived
+sections.ordinal derived
+sections.parent_ordinal derived
+sections.level derived
+sections.heading doc
+sections.anchor derived
+sections.section_path derived
+sections.start_line derived
+sections.end_line derived
+sections.start_byte derived
+sections.end_byte derived
+sections.word_count derived
+sections.body_sha256 derived
+sections.simhash derived
+
+simhash_bands.band derived
+simhash_bands.value derived
+simhash_bands.section_id derived
+
+snapshot_documents.snapshot_id derived
+snapshot_documents.doc_id derived
+snapshot_documents.path doc
+snapshot_documents.content_id derived
+snapshot_documents.status derived
+snapshot_documents.last_changed_commit_id derived
+snapshot_documents.intent derived
+snapshot_documents.intent_confidence derived
+snapshot_documents.intent_basis derived
+snapshot_documents.stance derived
+snapshot_documents.lifecycle_base derived
+snapshot_documents.lifecycle_base_basis derived
+snapshot_documents.lifecycle_judged derived
+snapshot_documents.lifecycle_final derived
+snapshot_documents.lifecycle_final_basis derived
+snapshot_documents.authority_label derived
+snapshot_documents.authority_contested derived
+snapshot_documents.is_session_artifact derived
+snapshot_documents.diverges_from_default derived
+
+snapshot_files.snapshot_id derived
+snapshot_files.path doc
+snapshot_files.content_oid derived
+snapshot_files.status derived
+snapshot_files.file_kind derived
+snapshot_files.language derived
+snapshot_files.adapter_id derived
+snapshot_files.byte_size derived
+snapshot_files.is_ignored_untracked derived
+snapshot_files.availability derived
+
+snapshots.id derived
+snapshots.repo_id derived
+snapshots.kind derived
+snapshots.ref_name derived
+snapshots.worktree_id derived
+snapshots.tip_commit_id derived
+snapshots.base_snapshot_id derived
+snapshots.merge_base_commit_id derived
+snapshots.includes_uncommitted derived
+snapshots.is_default derived
+snapshots.is_merged_into_default derived
+snapshots.ahead derived
+snapshots.behind derived
+snapshots.state derived
+snapshots.generation derived
+snapshots.last_used_at derived
+snapshots.indexed_at derived
+
+source_parses.content_oid derived
+source_parses.language derived
+source_parses.extractor derived
+source_parses.symbol_count derived
+source_parses.parse_ms derived
+source_parses.parsed_at derived
+
+subsystems.id derived
+subsystems.snapshot_id derived
+subsystems.key derived
+subsystems.title doc
+subsystems.title_basis derived
+subsystems.kind derived
+subsystems.status derived
+subsystems.root_paths doc
+subsystems.manifest_path doc
+subsystems.parent_key derived
+subsystems.source_files derived
+subsystems.source_lines derived
+subsystems.coverage derived
+subsystems.canonical_doc_id derived
+subsystems.derivation derived
+
+suppression_matches.snapshot_id derived
+suppression_matches.fingerprint derived
+suppression_matches.suppression_id derived
+
+topic_cluster_members.cluster_id derived
+topic_cluster_members.doc_id derived
+topic_cluster_members.similarity derived
+topic_cluster_members.role derived
+
+topic_clusters.id derived
+topic_clusters.snapshot_id derived
+topic_clusters.cluster_key derived
+topic_clusters.kind derived
+topic_clusters.label doc
+topic_clusters.canonical_doc_id derived
+topic_clusters.authority_gap derived
+topic_clusters.is_contested derived
+topic_clusters.explanation derived
+
+worktrees.id derived
+worktrees.repo_id derived
+worktrees.path doc
+worktrees.is_main derived
+worktrees.head_ref derived
+worktrees.head_oid derived
+worktrees.is_locked derived
+worktrees.is_prunable derived
+worktrees.agent_hint derived

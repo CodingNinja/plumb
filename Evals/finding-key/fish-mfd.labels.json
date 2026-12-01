@@ -1,0 +1,1928 @@
+{
+ "repo": "fish-mfd",
+ "labelled_by": "Claude (reading the evidence and the files on disk), 2026-11-29",
+ "labels": {
+  "integrity.broken_link|docs/plans/build-auditor-brief.md|25|build-auditor-brief.md links to a file that doesn't exist: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "The file is on disk and kept out of git on purpose (.git/info/exclude); the link works for people with the repository"
+  },
+  "staleness.freshness|docs/plans/marathon-brief.md|138|docs/plans/marathon-brief.md may be out of date": {
+   "label": "noise",
+   "reason": "Counts of changed files without naming one sentence that is wrong; nobody can act on it",
+   "spotcheck": true
+  },
+  "staleness.freshness|docs/specs/hotspot-rules.md|125|docs/specs/hotspot-rules.md may be out of date": {
+   "label": "noise",
+   "reason": "Counts of changed files without naming one sentence that is wrong; nobody can act on it",
+   "spotcheck": true
+  },
+  "staleness.freshness|docs/specs/device-and-box.md|63|docs/specs/device-and-box.md may be out of date": {
+   "label": "noise",
+   "reason": "Counts of changed files without naming one sentence that is wrong; nobody can act on it",
+   "spotcheck": true
+  },
+  "provenance.claim_lost_evidence|handoffs/e3-11.md|11|e3-11.md makes a claim the code no longer backs": {
+   "label": "wrong",
+   "reason": "The handoff logs what a command printed on the day; a package version is not something code backs, so it is history, not a claim that went stale",
+   "spotcheck": true
+  },
+  "staleness.freshness|docs/specs/contracts.md|91|docs/specs/contracts.md may be out of date": {
+   "label": "noise",
+   "reason": "Counts of changed files without naming one sentence that is wrong; nobody can act on it",
+   "spotcheck": true
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|70|hotspot-rules.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "integrity.broken_link|docs/plans/conductor-handover.md|14|conductor-handover.md links to a file that doesn't exist: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "The file is on disk and kept out of git on purpose (.git/info/exclude); the link works for people with the repository"
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|48|README.md and hotspot-rules.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|47|README.md and hotspot-rules.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|51|README.md and synthetic-ocean.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"window\" is a hotspot rule type; \"window_h\" is a different thing (a polled-feed column); they are not the same fact"
+  },
+  "instructions.absolute_unscoped|CLAUDE.md|75|CLAUDE.md line 75 gives an always or never rule with no limits": {
+   "label": "wrong",
+   "reason": "The rule sits under \"When reading stored data\"; it is scoped",
+   "spotcheck": true
+  },
+  "instructions.absolute_unscoped|CLAUDE.md|108|CLAUDE.md line 108 gives an always or never rule with no limits": {
+   "label": "noise",
+   "reason": "\"Never hard-code\" colours and sizes is meant to hold everywhere; absolute on purpose and harmless",
+   "spotcheck": true
+  },
+  "integrity.missing_reference|handoffs/e1b-02.md|6|e1b-02.md mentions a file that was deleted: contracts/sources/imos_himawari.format.yaml": {
+   "label": "noise",
+   "reason": "A handoff or note recording history about a file that was later replaced; true but nobody acts on it",
+   "spotcheck": true
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|49|README.md and hotspot-rules.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "consistency.claim_value_conflict|docs/specs/data-checks.md|27|data-checks.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"sst\" is the raw source column and \"sst_c\" the aggregated layer; two different names for two different things"
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|71|hotspot-rules.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "instructions.agent_written_unreviewed|CLAUDE.md|30|CLAUDE.md has 18 rules written by an AI agent that nobody has reviewed": {
+   "label": "real",
+   "reason": "True: 18 lines were written by an agent and not read by a person; low consequence but a fair prompt",
+   "spotcheck": true
+  },
+  "consistency.claim_value_conflict|contracts/features/README.md|99|README.md and data-checks.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"sst\" is the raw source column and \"sst_c\" the aggregated layer; two different names for two different things",
+   "spotcheck": true
+  },
+  "integrity.missing_reference|docs/notes/plumb-and-these-documents.md|65|plumb-and-these-documents.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "integrity.missing_reference|docs/notes/run-log-of-the-first-conductor.md|9|run-log-of-the-first-conductor.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "instructions.absolute_unscoped|CLAUDE.md|144|CLAUDE.md line 144 gives an always or never rule with no limits": {
+   "label": "wrong",
+   "reason": "The rule belongs to \"If you need a file outside the ticket's scope\"; it is scoped",
+   "spotcheck": true
+  },
+  "provenance.claim_lost_evidence|handoffs/e13-01.md|12|e13-01.md makes a claim the code no longer backs": {
+   "label": "wrong",
+   "reason": "The handoff logs what a command printed on the day; a package version is not something code backs, so it is history, not a claim that went stale",
+   "spotcheck": true
+  },
+  "integrity.missing_reference|docs/plans/marathon-brief.md|153|marathon-brief.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|73|hotspot-rules.md and synthetic-ocean.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"window\" is a hotspot rule type; \"window_h\" is a different thing (a polled-feed column); they are not the same fact"
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|72|hotspot-rules.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "integrity.missing_reference|docs/notes/token-steward-cost-review.md|122|token-steward-cost-review.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "consistency.claim_value_conflict|docs/specs/synthetic-ocean.md|175|synthetic-ocean.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"window\" is a hotspot rule type; \"window_h\" is a different thing (a polled-feed column); they are not the same fact"
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|50|README.md and hotspot-rules.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "integrity.missing_reference|docs/plans/conductor-handover.md|14|conductor-handover.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "integrity.missing_reference|docs/plans/marathon-brief.md|71|marathon-brief.md mentions a file that was deleted: docs/specs/mvp-scope.md": {
+   "label": "real",
+   "reason": "mvp-scope.md really was deleted and the current brief still mentions it",
+   "spotcheck": true
+  },
+  "instructions.absolute_unscoped|CLAUDE.md|17|CLAUDE.md line 17 gives an always or never rule with no limits": {
+   "label": "wrong",
+   "reason": "The rule sits under \"When fetching real data\"; it is scoped",
+   "spotcheck": true
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|73|hotspot-rules.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs",
+   "spotcheck": true
+  },
+  "integrity.missing_reference|docs/notes/real-data-copernicus-check.md|180|real-data-copernicus-check.md mentions a file that was deleted: tests/fixtures/imos_himawari/real": {
+   "label": "noise",
+   "reason": "A handoff or note recording history about a file that was later replaced; true but nobody acts on it",
+   "spotcheck": true
+  },
+  "staleness.freshness|docs/architecture.md|129|docs/architecture.md may be out of date": {
+   "label": "wrong",
+   "reason": "Edited the day before; the finding names no wrong sentence",
+   "spotcheck": true
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|51|README.md and hotspot-rules.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "integrity.missing_reference|docs/notes/what-the-first-conductor-knew.md|86|what-the-first-conductor-knew.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "consistency.claim_value_conflict|docs/specs/hotspot-rules.md|69|hotspot-rules.md and README.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "The same parameter names written with and without the unit suffix; the spec and the README agree, only notation differs"
+  },
+  "integrity.missing_reference|docs/plans/conductor-handover-3.md|3|conductor-handover-3.md mentions a file that was deleted: docs/plans/marathon-log.md": {
+   "label": "wrong",
+   "reason": "marathon-log.md is on disk, kept out of git on purpose; it was not deleted"
+  },
+  "consistency.claim_value_conflict|contracts/hotspots/README.md|118|README.md and synthetic-ocean.md give different values for the same fact": {
+   "label": "wrong",
+   "reason": "\"window\" is a hotspot rule type; \"window_h\" is a different thing (a polled-feed column); they are not the same fact"
+  },
+  "orphan.no_inbound|handoffs/e2-12.md|0|e2-12.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-38.md|0|t-38.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-10.md|0|e3-10.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-88.md|0|t-88.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-16.md|0|e4-16.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e5-01.md|0|e5-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-34.md|0|t-34.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-09.md|0|e0-09.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/fix-04.md|0|fix-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-05.md|0|e4-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-17.md|0|e6-17.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-02.md|0|e1b-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-21c.md|0|e1-21c.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-07.md|0|e13-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e13-10.md|0|e13-10.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e15-01.md|0|e15-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-01.md|0|e12-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e14-03.md|0|e14-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-09.md|0|e13-09.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-02.md|0|e12-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-09.md|0|e12-09.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/fix-07.md|0|fix-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-84.md|0|t-84.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e14-05.md|0|e14-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-26.md|0|t-26.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-05.md|0|e9-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-15.md|0|e10-15.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-02.md|0|e8-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-03.md|0|t-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e2-17.md|0|e2-17.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-04.md|0|e7-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-03.md|0|e1b-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-22a.md|0|e1-22a.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e12-07.md|0|e12-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-17.md|0|e8-17.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-13.md|0|t-13.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-05.md|0|e12-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/fix-17.md|0|fix-17.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-22.md|0|e1-22.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-20.md|0|e1-20.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-11.md|0|e3-11.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/fix-23.md|0|fix-23.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e5-02.md|0|e5-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-96.md|0|t-96.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-62.md|0|t-62.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-83.md|0|t-83.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-13.md|0|e7-13.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-37.md|0|t-37.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-10.md|0|e4-10.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-05.md|0|e3-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-01.md|0|e8-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-02.md|0|e6-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-08.md|0|e8-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e5-03.md|0|e5-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-45.md|0|t-45.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-27.md|0|e9-27.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-02.md|0|e0-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-12.md|0|e8-12.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-01.md|0|e0-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e12-03.md|0|e12-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-03.md|0|e8-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-12.md|0|e7-12.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e2-07.md|0|e2-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-22.md|0|e10-22.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e15-02.md|0|e15-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-04.md|0|e4-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-06.md|0|e12-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/t-25.md|0|t-25.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-03.md|0|e10-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-19.md|0|e9-19.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-23.md|0|e9-23.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-21b.md|0|e1-21b.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-07.md|0|e1b-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-28.md|0|t-28.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-25.md|0|e9-25.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-14.md|0|e6-14.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-115.md|0|t-115.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-02.md|0|e9-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-02.md|0|e4-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-06.md|0|e9-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-29.md|0|e4-29.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e4-09.md|0|e4-09.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-54.md|0|t-54.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e12-12.md|0|e12-12.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-03.md|0|e4-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-10.md|0|e0-10.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e14-06.md|0|e14-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-60.md|0|t-60.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-05.md|0|e8-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-28.md|0|e9-28.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-21a.md|0|e1-21a.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-16.md|0|e6-16.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-20.md|0|e4-20.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-04.md|0|e12-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-40.md|0|t-40.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-133.md|0|t-133.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/fix-15.md|0|fix-15.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-18.md|0|e12-18.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-18.md|0|e9-18.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-20.md|0|e10-20.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-04.md|0|e13-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-14.md|0|e10-14.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e2-15.md|0|e2-15.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-04.md|0|e1b-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-01.md|0|e1b-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-02.md|0|e7-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-91.md|0|t-91.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "instructions.not_built_yet|CLAUDE.md|18|CLAUDE.md names 2 files that are not in the repository yet": {
+   "label": "noise",
+   "reason": "CLAUDE.md says \"before those exist\" for data/raw; the files are planned and the text already says so",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/t-103.md|0|t-103.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-02.md|0|e13-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-20.md|0|e3-20.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-08.md|0|e9-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-06.md|0|e3-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-07.md|0|e3-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-29.md|0|e9-29.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e2-08.md|0|e2-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-03.md|0|e13-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-03.md|0|e9-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e12-19.md|0|e12-19.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-08.md|0|e13-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-10.md|0|e10-10.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-05.md|0|e7-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-05.md|0|e1b-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e8-04.md|0|e8-04.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-01.md|0|e13-01.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-18.md|0|t-18.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1b-06.md|0|e1b-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e3-08.md|0|e3-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "orphan.no_inbound|handoffs/e2-11.md|0|e2-11.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-33.md|0|e12-33.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-87.md|0|t-87.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-36.md|0|t-36.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-07.md|0|e6-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/fix-16.md|0|fix-16.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-15.md|0|t-15.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e7-14.md|0|e7-14.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e6-13.md|0|e6-13.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e13-06.md|0|e13-06.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-76.md|0|t-76.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e4-08.md|0|e4-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e8-07.md|0|e8-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-86.md|0|t-86.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-19.md|0|e1-19.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e12-23.md|0|e12-23.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-16.md|0|e9-16.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e1-17.md|0|e1-17.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-128.md|0|t-128.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-08.md|0|e0-08.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-41.md|0|t-41.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-07.md|0|e9-07.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/t-119.md|0|t-119.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e10-02.md|0|e10-02.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e0-03.md|0|e0-03.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e2-05.md|0|e2-05.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state"
+  },
+  "orphan.no_inbound|handoffs/e9-31.md|0|e9-31.md isn't linked from anywhere": {
+   "label": "noise",
+   "reason": "A handoff log is written to be read by the next agent, never linked from the docs; \"not linked\" is its normal state",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|docs/specs/data-sources.md|25|data-sources.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/notes/roaming-senior-handover-2026-11-28.md|7|roaming-senior-handover-2026-11-28.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/e4-03.md|0|e4-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e3-06.md|0|e3-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-27.md|0|e9-27.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-119.md|0|t-119.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-15.md|0|t-15.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e1-21a.md|0|e1-21a.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e14-03.md|0|e14-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e10-24.md|6|e10-24.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/t-87.md|0|t-87.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-09.md|0|e12-09.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/token-steward-cost-review.md|143|token-steward-cost-review.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "orphan.unreachable|handoffs/t-18.md|0|t-18.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/defaults-taken-for-the-owner.md|63|defaults-taken-for-the-owner.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|13|run-log-of-the-first-conductor.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/e1b-03.md|0|e1b-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-01.md|0|e13-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e7-13.md|0|e7-13.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|docs/notes/what-the-first-conductor-knew.md|15|what-the-first-conductor-knew.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e1-21c.md|0|e1-21c.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e5-02.md|0|e5-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/real-data-copernicus-check.md|317|real-data-copernicus-check.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|docs/notes/session-dump-2026-11-29-map-look-and-planner.md|18|session-dump-2026-11-29-map-look-and-planner.md matches dpi, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Names the NSW DPI sites table; unrelated to the decision keyword \"dpi\" (image resolution)"
+  },
+  "decision.tripwire_hit|docs/notes/roaming-senior-handover-2026-11-28.md|83|roaming-senior-handover-2026-11-28.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|docs/index.md|126|index.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/t-62.md|0|t-62.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e4-20.md|0|e4-20.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/sources/README.md|26|README.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|web/src/app/standalone.ts|18|standalone.ts matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "orphan.unreachable|handoffs/e8-03.md|0|e8-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-55.md|23|t-55.md matches gap-filler, which decision adr:0005 rejected or deferred": {
+   "label": "noise",
+   "reason": "Cites the SST blend decision (ADR-0005) as the reason; it follows it"
+  },
+  "decision.tripwire_hit|docs/specs/synthetic-ocean.md|134|synthetic-ocean.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|synth/server/protocols/opendap.py|45|opendap.py matches dap, which decision adr:0033 rejected or deferred": {
+   "label": "noise",
+   "reason": "The code names a protocol table; the keyword matches an unrelated variable"
+  },
+  "orphan.unreachable|handoffs/e12-19.md|0|e12-19.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-04.md|0|e12-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/reorganisation.md|52|reorganisation.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "orphan.unreachable|handoffs/t-54.md|0|t-54.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/defaults-taken-for-the-owner.md|47|defaults-taken-for-the-owner.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "orphan.unreachable|handoffs/e14-06.md|0|e14-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-03.md|0|e13-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-13.md|0|t-13.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/fix-16.md|0|fix-16.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-18.md|0|e9-18.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-06.md|0|e12-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-02.md|0|e13-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/fix-23.md|0|fix-23.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|tests/fixtures/bom_tides/README.md|8|README.md matches pdf, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes the tide PDF source; consistent with the decision not to scrape"
+  },
+  "decision.tripwire_hit|docs/notes/what-the-first-conductor-knew.md|37|what-the-first-conductor-knew.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/specs/sync-layers.md|10|sync-layers.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|21|run-log-of-the-first-conductor.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|21|data-source-status.md matches bureau, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Records that the Bureau feed was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|contracts/sources/README.md|61|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e6-13.md|0|e6-13.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-67.md|1|t-67.md matches access-g, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line records that ACCESS-G was dropped, which is what the decision says; it agrees with it"
+  },
+  "orphan.unreachable|handoffs/e1b-02.md|0|e1b-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1-17.md|0|e1-17.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/device-and-box.md|79|device-and-box.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/e0-02.md|0|e0-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|contracts/checks/vectors/table/README.md|11|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e9-31.md|0|e9-31.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-133.md|0|t-133.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-05.md|0|e12-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e1b-01.md|40|e1b-01.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/e4-05.md|0|e4-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-37.md|0|t-37.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-28.md|0|t-28.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/plumb-and-these-documents.md|64|plumb-and-these-documents.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/t-38.md|0|t-38.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-06.md|0|e9-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-28.md|0|e9-28.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/synthetic-ocean.md|104|synthetic-ocean.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|docs/specs/gap-free-sst.md|12|gap-free-sst.md matches gap-filler, which decision adr:0005 rejected or deferred": {
+   "label": "noise",
+   "reason": "Cites the SST blend decision (ADR-0005) as the reason; it follows it",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|docs/index.md|27|index.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e10-22.md|0|e10-22.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/real-data-copernicus-check.md|180|real-data-copernicus-check.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|docs/index.md|166|index.md matches dagster, which decision adr:0012 rejected or deferred": {
+   "label": "noise",
+   "reason": "The docs index describes the decision file layout; it does not propose using the rejected tool"
+  },
+  "decision.tripwire_hit|docs/architecture.md|108|architecture.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded"
+  },
+  "orphan.unreachable|handoffs/e13-10.md|0|e13-10.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-07.md|0|e13-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e7-05.md|0|e7-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-26.md|0|t-26.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/checks/README.md|42|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "decision.tripwire_hit|docs/specs/device-and-box.md|10|device-and-box.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/e4-09.md|0|e4-09.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e4-29.md|0|e4-29.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e2-16.md|7|e2-16.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/notes/defaults-taken-for-the-owner.md|46|defaults-taken-for-the-owner.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e9-07.md|0|e9-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/sync-layers.md|196|sync-layers.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|23|data-source-status.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|28|data-source-status.md matches dpi, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Names the NSW DPI sites table; unrelated to the decision keyword \"dpi\" (image resolution)"
+  },
+  "decision.tripwire_hit|tests/fixtures/bom_tides/real/README.md|1|README.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e15-02.md|0|e15-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-08.md|0|e13-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e9-08.md|0|e9-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/sync/manifest/v1/rules.md|43|rules.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/t-40.md|0|t-40.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|122|run-log-of-the-first-conductor.md matches bureau, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Records that the Bureau feed was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|handoffs/e1b-00.md|6|e1b-00.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|handoffs/e6-11.md|6|e6-11.md matches bias-corrected, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "A technical word in a handoff; it has nothing to do with the wind-model decision"
+  },
+  "orphan.unreachable|handoffs/e9-29.md|0|e9-29.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e8-01.md|0|e8-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-142.md|15|t-142.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|contracts/sites/README.md|8|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e14-05.md|0|e14-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e8-07.md|0|e8-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e3-12.md|7|e3-12.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/t-76.md|0|t-76.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|23|run-log-of-the-first-conductor.md matches adr-0010, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line says ADR-0010 was superseded; it follows the decision, it does not go against it"
+  },
+  "decision.tripwire_hit|docs/specs/contracts.md|61|contracts.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e9-16.md|0|e9-16.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e5-03.md|0|e5-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e0-09.md|0|e0-09.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/limits/rules.md|16|rules.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|docs/index.md|27|index.md matches adr-0010, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line says ADR-0010 was superseded; it follows the decision, it does not go against it"
+  },
+  "orphan.unreachable|handoffs/e4-08.md|0|e4-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/fix-07.md|0|fix-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/fix-15.md|0|fix-15.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e15-01.md|0|e15-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e13-06.md|0|e13-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e4-04.md|0|e4-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/synthetic-ocean.md|89|synthetic-ocean.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/notes/plumb-and-these-documents.md|58|plumb-and-these-documents.md matches adr-0010, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line says ADR-0010 was superseded; it follows the decision, it does not go against it"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|122|run-log-of-the-first-conductor.md matches nci, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Records that the NCI archive was dropped; consistent with the decision"
+  },
+  "orphan.unreachable|handoffs/e1b-04.md|0|e1b-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|21|data-source-status.md matches nci, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Records that the NCI archive was dropped; consistent with the decision"
+  },
+  "orphan.unreachable|handoffs/e12-12.md|0|e12-12.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e6-17.md|0|e6-17.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-03.md|0|t-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|23|data-source-status.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|contracts/sync/manifest/v1/README.md|32|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e9-02.md|0|e9-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-75.md|1|t-75.md matches dpi, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Names the NSW DPI sites table; unrelated to the decision keyword \"dpi\" (image resolution)"
+  },
+  "orphan.unreachable|handoffs/t-60.md|0|t-60.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-05.md|0|e9-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e4-02.md|0|e4-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-08.md|0|e2-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-25.md|0|e9-25.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e9-19.md|0|e9-19.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/contracts.md|56|contracts.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|89|run-log-of-the-first-conductor.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/t-45.md|0|t-45.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1-19.md|0|e1-19.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e12-11.md|6|e12-11.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "decision.tripwire_hit|docs/notes/token-steward-cost-review.md|43|token-steward-cost-review.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded"
+  },
+  "orphan.unreachable|handoffs/e8-02.md|0|e8-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-116.md|6|t-116.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|contracts/tables/README.md|49|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/t-84.md|0|t-84.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-02.md|0|e12-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/sync/planner/v1/README.md|67|README.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/e9-03.md|0|e9-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/fix-04.md|0|fix-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e6-07.md|0|e6-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-05.md|0|e2-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e12-23.md|0|e12-23.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-91.md|0|t-91.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e6-14.md|0|e6-14.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e3-10.md|0|e3-10.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|ingest/dpi_sites.py|35|dpi_sites.py matches dpi, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Names the NSW DPI sites table; unrelated to the decision keyword \"dpi\" (image resolution)"
+  },
+  "decision.tripwire_hit|docs/specs/data-sources.md|25|data-sources.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|handoffs/e5-20.md|1|e5-20.md matches dpi, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Names the NSW DPI sites table; unrelated to the decision keyword \"dpi\" (image resolution)"
+  },
+  "orphan.unreachable|handoffs/e12-01.md|0|e12-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1b-06.md|0|e1b-06.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|web/src/map/view/controller.ts|77|controller.ts matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "orphan.unreachable|handoffs/e8-08.md|0|e8-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/what-the-first-conductor-knew.md|37|what-the-first-conductor-knew.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|tests/fixtures/open_meteo/real/README.md|8|README.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|handoffs/e1b-07.md|12|e1b-07.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|handoffs/e8-18.md|9|e8-18.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e4-16.md|0|e4-16.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-36.md|0|t-36.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1b-05.md|0|e1b-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-103.md|0|t-103.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e10-14.md|0|e10-14.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1-22.md|0|e1-22.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-25.md|0|t-25.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/reorganisation.md|24|reorganisation.md matches gap-filler, which decision adr:0005 rejected or deferred": {
+   "label": "noise",
+   "reason": "Cites the SST blend decision (ADR-0005) as the reason; it follows it"
+  },
+  "orphan.unreachable|handoffs/e13-09.md|0|e13-09.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1-22a.md|0|e1-22a.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e6-16.md|0|e6-16.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/index.md|166|index.md matches dagster, which decision adr:0017 rejected or deferred": {
+   "label": "noise",
+   "reason": "The docs index describes the decision file layout; it does not propose using the rejected tool"
+  },
+  "orphan.unreachable|handoffs/e0-01.md|0|e0-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-17.md|0|e2-17.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-86.md|0|t-86.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-41.md|0|t-41.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|127|run-log-of-the-first-conductor.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/e6-02.md|0|e6-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e1b-04.md|13|e1b-04.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "orphan.unreachable|handoffs/e3-20.md|0|e3-20.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|23|data-source-status.md matches access-g, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line records that ACCESS-G was dropped, which is what the decision says; it agrees with it"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|122|run-log-of-the-first-conductor.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|handoffs/t-73.md|15|t-73.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "orphan.unreachable|handoffs/e12-18.md|0|e12-18.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/synthetic-ocean.md|187|synthetic-ocean.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "decision.tripwire_hit|docs/notes/what-the-first-conductor-knew.md|37|what-the-first-conductor-knew.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|docs/notes/defaults-taken-for-the-owner.md|22|defaults-taken-for-the-owner.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/fix-17.md|0|fix-17.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|17|run-log-of-the-first-conductor.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded"
+  },
+  "orphan.unreachable|handoffs/e7-04.md|0|e7-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e10-15.md|0|e10-15.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e10-23.md|8|e10-23.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "decision.tripwire_hit|handoffs/e13-13.md|6|e13-13.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|contracts/partitions/README.md|25|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|122|run-log-of-the-first-conductor.md matches pdf, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes the tide PDF source; consistent with the decision not to scrape"
+  },
+  "orphan.unreachable|handoffs/t-34.md|0|t-34.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e8-04.md|0|e8-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/records/README.md|18|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e7-12.md|0|e7-12.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/real-data-copernicus-check.md|313|real-data-copernicus-check.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|docs/notes/real-data-copernicus-check.md|317|real-data-copernicus-check.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/e0-03.md|0|e0-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-115.md|0|t-115.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-15.md|0|e2-15.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e10-10.md|0|e10-10.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|22|data-source-status.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/e1-20.md|0|e1-20.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e10-03.md|0|e10-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e3-07.md|0|e3-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e8-17.md|0|e8-17.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/weather-view.md|81|weather-view.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "decision.tripwire_hit|docs/specs/device-and-box.md|30|device-and-box.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "orphan.unreachable|handoffs/e1-21b.md|0|e1-21b.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e3-11.md|0|e3-11.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e0-08.md|0|e0-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e0-10.md|0|e0-10.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|contracts/tides/README.md|8|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "decision.tripwire_hit|docs/notes/run-log-of-the-first-conductor.md|122|run-log-of-the-first-conductor.md matches access-g, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line records that ACCESS-G was dropped, which is what the decision says; it agrees with it"
+  },
+  "orphan.unreachable|handoffs/e8-05.md|0|e8-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e3-08.md|0|e3-08.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e5-01.md|0|e5-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "orphan.unreachable|handoffs/e12-07.md|0|e12-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|handoffs/e9-17.md|7|e9-17.md matches mvp, which decision adr:0025 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the MVP plan in a history log or index that already knows ADR-0010 was superseded"
+  },
+  "decision.tripwire_hit|docs/notes/data-source-status.md|82|data-source-status.md matches pdf, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes the tide PDF source; consistent with the decision not to scrape"
+  },
+  "decision.tripwire_hit|handoffs/e4-23.md|1|e4-23.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|docs/notes/plumb-and-these-documents.md|40|plumb-and-these-documents.md matches dagster, which decision adr:0017 rejected or deferred": {
+   "label": "noise",
+   "reason": "The docs index describes the decision file layout; it does not propose using the rejected tool"
+  },
+  "orphan.unreachable|handoffs/e10-20.md|0|e10-20.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e10-02.md|0|e10-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|docs/index.md|166|index.md matches postgresql, which decision adr:0021 rejected or deferred": {
+   "label": "noise",
+   "reason": "The docs index text shows a decision format example; not a proposal to use the database"
+  },
+  "orphan.unreachable|handoffs/e9-23.md|0|e9-23.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/e3-15.md|1|e3-15.md matches gfs, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "GFS is kept for model compare; the line agrees with ADR-0006 (ECMWF default) rather than reopening it"
+  },
+  "orphan.unreachable|handoffs/e12-03.md|0|e12-03.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|contracts/sync/manifest/v1/rules.md|0|rules.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "The folder README links to it; it is a detail page of a contract, not lost"
+  },
+  "decision.tripwire_hit|handoffs/e1b-02.md|7|e1b-02.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/e2-12.md|0|e2-12.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/notes/defaults-taken-for-the-owner.md|92|defaults-taken-for-the-owner.md matches tcp, which decision adr:0004 rejected or deferred": {
+   "label": "noise",
+   "reason": "A network-profile detail in a defaults note; not a transport choice",
+   "spotcheck": true
+  },
+  "decision.tripwire_hit|handoffs/e3-09.md|18|e3-09.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|handoffs/e1b-04.md|13|e1b-04.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "decision.tripwire_hit|docs/notes/what-the-first-conductor-knew.md|9|what-the-first-conductor-knew.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "decision.tripwire_hit|contracts/geo/README.md|8|README.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  },
+  "orphan.unreachable|handoffs/e3-05.md|0|e3-05.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-129.md|7|t-129.md matches png, which decision adr:0003 rejected or deferred": {
+   "label": "noise",
+   "reason": "A PNG file or PNG frames mentioned in passing; the decision (ADR-0003) is about data frame encoding, not screenshots"
+  },
+  "decision.tripwire_hit|docs/architecture.md|163|architecture.md matches access, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"access\" is an ordinary word (access to data, device access); ADR-0006 is about the wind model, so this line does not reopen it"
+  },
+  "orphan.unreachable|handoffs/e7-02.md|0|e7-02.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e4-10.md|0|e4-10.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-88.md|0|t-88.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-11.md|0|e2-11.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/architecture.md|108|architecture.md matches ios, which decision adr:0024 rejected or deferred": {
+   "label": "noise",
+   "reason": "Describes iOS as a web-app client or cites the standalone check; the decision is about native iOS later, not this"
+  },
+  "orphan.unreachable|handoffs/e13-04.md|0|e13-04.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-128.md|0|t-128.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-96.md|0|t-96.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/architecture.md|10|architecture.md matches mfd, which decision adr:0007 rejected or deferred": {
+   "label": "noise",
+   "reason": "\"mfd\" is the project name; the line is not about the rejected option"
+  },
+  "orphan.unreachable|handoffs/e8-12.md|0|e8-12.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e7-14.md|0|e7-14.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/t-83.md|0|t-83.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e2-07.md|0|e2-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1b-01.md|0|e1b-01.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "orphan.unreachable|handoffs/e1b-07.md|0|e1b-07.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|handoffs/t-77.md|6|t-77.md matches access-g, which decision adr:0037 rejected or deferred": {
+   "label": "noise",
+   "reason": "The line records that ACCESS-G was dropped, which is what the decision says; it agrees with it"
+  },
+  "orphan.unreachable|handoffs/e12-33.md|0|e12-33.md is hard to find from the README": {
+   "label": "noise",
+   "reason": "A handoff log is not meant to be reached from the README"
+  },
+  "decision.tripwire_hit|docs/specs/weather-view.md|90|weather-view.md matches bom, which decision adr:0006 rejected or deferred": {
+   "label": "noise",
+   "reason": "Mentions the Bureau as a data source or notes it was dropped; consistent with the decision"
+  },
+  "decision.tripwire_hit|docs/specs/data-checks.md|46|data-checks.md matches issued_time, which decision adr:0016 rejected or deferred": {
+   "label": "noise",
+   "reason": "The keyword is the name of a data field used everywhere; the decision it points to is about that field being present, which the line satisfies"
+  }
+ }
+}

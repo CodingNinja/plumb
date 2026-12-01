@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeStackFile.json",
+  "title": "KnowledgeStackFile",
+  "description": "One instruction file of an agent's stack.",
+  "type": "object",
+  "properties": {
+    "doc": {
+      "$ref": "KnowledgeDocRef.json"
+    },
+    "tokens_est": {
+      "type": "integer",
+      "description": "Estimated tokens it costs the agent.",
+      "minimum": 0
+    },
+    "broken_imports": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Imports it names that do not exist."
+    }
+  },
+  "required": [
+    "doc",
+    "tokens_est",
+    "broken_imports"
+  ]
+}

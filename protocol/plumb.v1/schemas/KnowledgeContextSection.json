@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeContextSection.json",
+  "title": "KnowledgeContextSection",
+  "description": "A section of the memory capsule that knowledge.getContext can be limited to (APP_DESIGN 12.4). The ids match KnowledgeOmittedSection.section.",
+  "type": "string",
+  "enum": [
+    "source_of_truth",
+    "known_non_facts",
+    "constraints",
+    "decisions",
+    "entry_points",
+    "instructions",
+    "known_issues",
+    "open_questions",
+    "recent_changes"
+  ],
+  "x-enum-descriptions": {
+    "source_of_truth": "The documents that are the source of truth for the subsystem.",
+    "known_non_facts": "Things that look true but were checked and are not.",
+    "constraints": "Rules the subsystem must keep.",
+    "decisions": "What was decided about the subsystem, and why.",
+    "entry_points": "Where to start reading the code.",
+    "instructions": "The agent instructions that apply here.",
+    "known_issues": "Open problems found in the subsystem.",
+    "open_questions": "Questions nobody has answered yet.",
+    "recent_changes": "What changed lately."
+  }
+}

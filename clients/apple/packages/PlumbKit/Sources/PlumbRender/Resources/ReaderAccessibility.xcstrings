@@ -1,0 +1,366 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "rotor.headings": {
+      "comment": "VoiceOver rotor name: the document's headings.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Headings"
+          }
+        }
+      }
+    },
+    "rotor.claims": {
+      "comment": "VoiceOver rotor name: the claims in the document.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claims"
+          }
+        }
+      }
+    },
+    "rotor.findings": {
+      "comment": "VoiceOver rotor name: findings and broken references in the document.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings"
+          }
+        }
+      }
+    },
+    "markers.container": {
+      "comment": "Accessibility label of the group holding the gutter markers.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Margin markers"
+          }
+        }
+      }
+    },
+    "marker.hypothesis": {
+      "comment": "Spoken after a gutter marker whose basis is an AI interpretation.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI hypothesis, not verified"
+          }
+        }
+      }
+    },
+    "marker.position": {
+      "comment": "Spoken position of a gutter marker among the markers shown: 3 of 12.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "reference.link": {
+      "comment": "Spoken label of a living reference that resolves; the argument is the target path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "link to %@"
+          }
+        }
+      }
+    },
+    "reference.missing": {
+      "comment": "Spoken label of a living reference whose target no longer exists.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "missing reference"
+          }
+        }
+      }
+    },
+    "reference.missing.target": {
+      "comment": "Spoken label of a broken living reference with a known target path.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "missing reference: %@"
+          }
+        }
+      }
+    },
+    "rotor.reference.fallback": {
+      "comment": "Spoken label of a living reference that has no written target.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "link"
+          }
+        }
+      }
+    },
+    "short.claim.supported": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supported"
+          }
+        }
+      }
+    },
+    "short.claim.evidenceChanged": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changed"
+          }
+        }
+      }
+    },
+    "short.claim.contradicted": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contradicted"
+          }
+        }
+      }
+    },
+    "short.claim.unsupported": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported"
+          }
+        }
+      }
+    },
+    "short.claim.aiUnchecked": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked yet"
+          }
+        }
+      }
+    },
+    "short.claim.certaintyEscalation": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escalated"
+          }
+        }
+      }
+    },
+    "short.claim.refuted": {
+      "comment": "Short text label drawn or spoken beside a claim marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refuted"
+          }
+        }
+      }
+    },
+    "short.finding.critical": {
+      "comment": "Short text label beside a finding marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Critical"
+          }
+        }
+      }
+    },
+    "short.finding.high": {
+      "comment": "Short text label beside a finding marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High"
+          }
+        }
+      }
+    },
+    "short.finding.medium": {
+      "comment": "Short text label beside a finding marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        }
+      }
+    },
+    "short.finding.low": {
+      "comment": "Short text label beside a finding marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low"
+          }
+        }
+      }
+    },
+    "short.finding.info": {
+      "comment": "Short text label beside a finding marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
+          }
+        }
+      }
+    },
+    "short.reference.broken": {
+      "comment": "Short text label beside a broken-reference marker when Differentiate Without Color is on.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing"
+          }
+        }
+      }
+    },
+    "rotor.links": {
+      "comment": "VoiceOver rotor name: the links in the document.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Links"
+          }
+        }
+      }
+    },
+    "rotor.code": {
+      "comment": "rotor.code",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code Blocks"
+          }
+        }
+      }
+    },
+    "rotor.tables": {
+      "comment": "rotor.tables",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tables"
+          }
+        }
+      }
+    },
+    "rotor.diagrams": {
+      "comment": "rotor.diagrams",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagrams"
+          }
+        }
+      }
+    },
+    "block.code": {
+      "comment": "block.code",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code block %d"
+          }
+        }
+      }
+    },
+    "block.tables": {
+      "comment": "block.tables",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Table %d"
+          }
+        }
+      }
+    },
+    "block.diagrams": {
+      "comment": "block.diagrams",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagram %d"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

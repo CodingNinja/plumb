@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIPriority.json",
+  "title": "AIPriority",
+  "description": "Queue order: the first runs first.",
+  "type": "string",
+  "enum": [
+    "interactive",
+    "visible",
+    "inbox",
+    "agent_review",
+    "backfill",
+    "speculative"
+  ],
+  "x-enum-descriptions": {
+    "interactive": "The user is waiting for it.",
+    "visible": "It is on screen.",
+    "inbox": "A new change or finding.",
+    "agent_review": "An agent session under review.",
+    "backfill": "Older content, after what someone is waiting on.",
+    "speculative": "Work that may never be looked at."
+  }
+}

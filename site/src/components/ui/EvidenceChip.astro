@@ -1,0 +1,29 @@
+---
+// EvidenceChip (EvidenceChip README): points at the exact file, line or commit a statement rests on. The kind is a
+// word. Long paths truncate in the middle so the file name and line stay visible. Without `href` it is a picture
+// of a chip (inside an AppWindow) and is not a link.
+import Tip from "./Tip.astro";
+import { splitPath } from "../../lib/marks.ts";
+import { nextId } from "../../lib/ids.ts";
+
+type Props = {
+  /** "File", "Code", "Commit", "Test". */
+  kind: string;
+  text: string;
+  href?: string | undefined;
+  /** What the chip points at and what clicking does. */
+  help?: string | undefined;
+  align?: "start" | "end";
+} & ({ changed?: false; changedLabel?: undefined } | { changed: true; changedLabel: string });
+
+const { kind, text, href, help, align, changed, changedLabel } = Astro.props;
+const [dir, file] = splitPath(text);
+const tipId = help ? nextId("chip") : undefined;
+---
+<Tip text={help} align={align} focusable={!href} bubbleId={tipId}>
+  {href ? (
+    <a class="pl-chip" href={href} aria-describedby={tipId}><span class="pl-chip__kind">{kind}</span>{" "}<span class="pl-chip__text">{dir && <span class="pl-chip__dir">{dir}</span>}<span class="pl-chip__file">{file}</span></span>{changed && <span class="pl-chip__changed" aria-hidden="true"></span>}{changed && <span class="visually-hidden">{changedLabel}</span>}</a>
+  ) : (
+    <span class="pl-chip"><span class="pl-chip__kind">{kind}</span>{" "}<span class="pl-chip__text">{dir && <span class="pl-chip__dir">{dir}</span>}<span class="pl-chip__file">{file}</span></span>{changed && <span class="pl-chip__changed" aria-hidden="true"></span>}{changed && <span class="visually-hidden">{changedLabel}</span>}</span>
+  )}
+</Tip>

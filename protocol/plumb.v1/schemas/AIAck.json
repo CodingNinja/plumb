@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIAck.json",
+  "title": "AIAck",
+  "description": "Whether the daemon took the call.",
+  "type": "object",
+  "properties": {
+    "accepted": {
+      "type": "boolean",
+      "description": "False when the job or worker is gone (not an error: drop the work)."
+    }
+  },
+  "required": [
+    "accepted"
+  ]
+}

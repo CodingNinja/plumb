@@ -1,0 +1,40 @@
+/* The early-access form. Tokens only; the focus ring and buttons come from components.css. */
+.ea-lead { max-width: 34em; margin: var(--ds-space-xl) 0 var(--ds-space-xxl); color: var(--ds-label-secondary); }
+.ea-form { display: grid; gap: var(--ds-space-xl); max-width: 30rem; }
+.ea-field { display: grid; gap: var(--ds-space-s); margin: 0; padding: 0; border: 0; min-width: 0; }
+.ea-label { padding: 0; font: 600 15px/20px var(--font-sans); color: var(--ds-label-primary); }
+.ea-help { margin: 0; font-size: 14px; line-height: 21px; color: var(--ds-label-secondary); }
+.ea-input {
+  box-sizing: border-box; width: 100%; min-height: var(--ds-metric-rowRegular);
+  padding: 0 var(--ds-space-m); font: 400 17px/24px var(--font-sans);
+  color: var(--ds-label-primary); background: var(--ds-bg-content);
+  border: 1px solid var(--ds-separator-strong); border-radius: var(--ds-radius-m);
+  transition: border-color var(--ds-duration-quick);
+}
+.ea-input::placeholder { color: var(--ds-label-tertiary); opacity: 1; }
+.ea-input:focus-visible { outline: var(--ds-focus-ring-width) solid var(--ds-accent); outline-offset: var(--ds-focus-ring-outset); border-color: var(--ds-accent); }
+.ea-input[aria-invalid="true"] { border-color: var(--ds-signal-act); }
+.ea-options { display: grid; gap: 0; }
+.ea-option {
+  display: flex; align-items: center; gap: var(--ds-space-m); min-height: var(--ds-metric-rowRegular);
+  font-size: 17px; line-height: 24px; color: var(--ds-label-primary); cursor: pointer;
+}
+.ea-option input { width: 20px; height: 20px; margin: 0; flex: none; accent-color: var(--ds-accent); }
+.ea-option input:focus-visible { outline: var(--ds-focus-ring-width) solid var(--ds-accent); outline-offset: var(--ds-focus-ring-outset); }
+.ea-field > .ea-live:empty { margin-top: calc(-1 * var(--ds-space-s)); }
+.ea-form > .ea-live:empty { margin-top: calc(-1 * var(--ds-space-xl)); }
+.ea-problem { display: flex; align-items: flex-start; gap: var(--ds-space-s); margin: 0; font-size: 14px; line-height: 21px; color: var(--ds-label-primary); }
+.ea-problem .pl-mark { margin-top: 2px; }
+.ea-failed { display: grid; justify-items: start; gap: var(--ds-space-m); }
+.ea-actions { display: flex; }
+.ea-actions .pl-button { min-width: 12rem; }
+.ea-actions .pl-button[disabled], .ea-failed .pl-button[disabled] { opacity: 0.6; cursor: default; }
+.ea-note { margin: 0; color: var(--ds-label-secondary); }
+.ea-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.ea-done { margin-top: var(--ds-space-xxl); display: grid; justify-items: start; gap: var(--ds-space-l); max-width: 30rem; }
+.ea-done__title { margin: 0; }
+.ea-done__title:focus { outline: none; }
+.ea-done__body { margin: 0; color: var(--ds-label-secondary); overflow-wrap: anywhere; }
+.ea-done__email { color: var(--ds-label-primary); font-weight: 600; }
+@media (max-width: 734px) { .ea-actions .pl-button { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .ea-input { transition: none; } }

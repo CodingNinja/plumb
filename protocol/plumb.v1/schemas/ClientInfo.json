@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClientInfo.json",
+  "title": "ClientInfo",
+  "description": "Who the client is (session.hello client).",
+  "type": "object",
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "description": "Client name, for example plumb-mac or plumb-cli."},
+    "version": {"type": "string", "minLength": 1, "description": "Client marketing version."},
+    "platform": {"type": "string", "minLength": 1, "description": "Operating system and architecture, for example macos-arm64."},
+    "build": {"type": "string", "minLength": 1, "description": "Client build identifier."}
+  },
+  "required": ["name", "version", "platform", "build"]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessSignal.json",
+  "title": "FreshnessSignal",
+  "description": "A freshness penalty (APP_DESIGN 10.6).",
+  "type": "string",
+  "enum": ["churn", "missing", "links", "related", "age"],
+  "x-enum-descriptions": {
+    "churn": "P_churn: dependencies changed.",
+    "missing": "P_missing: referenced items gone.",
+    "links": "P_links: broken links and anchors.",
+    "related": "P_related: linked documents changed or were superseded.",
+    "age": "P_age: time since the baseline, damped by churn."
+  }
+}

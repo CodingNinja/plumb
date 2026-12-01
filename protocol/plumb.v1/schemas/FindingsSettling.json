@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingsSettling.json",
+  "title": "FindingsSettling",
+  "description": "One snapshot whose checks are running.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "snapshot": {"type": "string", "minLength": 1, "description": "The snapshot, as its view id: main, or the worktree or branch name."}
+  },
+  "required": ["repo_id", "snapshot"]
+}

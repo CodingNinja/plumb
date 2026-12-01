@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryMeta.json",
+  "title": "HistoryMeta",
+  "description": "How far back the history behind a result reaches (indexing-limits.md 7).",
+  "type": "object",
+  "properties": {
+    "since": {"type": "string", "format": "date-time", "description": "The date of the oldest change Plumb has read; absent when none has been read yet."},
+    "complete": {"type": "boolean", "description": "True when all of the repository's history has been read; false when older changes exist that Plumb has not read."}
+  },
+  "required": ["complete"]
+}

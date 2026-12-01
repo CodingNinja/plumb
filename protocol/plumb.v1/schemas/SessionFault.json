@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionFault.json",
+  "title": "SessionFault",
+  "description": "What went wrong with the knowledge behind the turn (APP_DESIGN 4.5.22 fault classes). Open: more classes may come; a client shows an unknown one generically.",
+  "type": "string",
+  "enum": [
+    "stale_doc",
+    "misread",
+    "missing_doc",
+    "proxy_inference",
+    "none"
+  ],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "stale_doc": "The agent read a document that has changed since, or was already out of date.",
+    "misread": "The source was hedged and the agent stated it as fact.",
+    "missing_doc": "The answer was in a document the agent never read, or in none.",
+    "proxy_inference": "The agent concluded from something related (a nearest relative, a similar part) as if it were the thing itself.",
+    "none": "The agent was right: what it relied on holds."
+  }
+}

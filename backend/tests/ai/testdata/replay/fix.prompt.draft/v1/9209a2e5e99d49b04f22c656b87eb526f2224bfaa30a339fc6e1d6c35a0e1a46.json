@@ -1,0 +1,1 @@
+{"title": "Fix the broken setup link", "sentences": [{"text": "The README links to docs/setup.md, which was deleted.", "sources": [0, 1]}], "acceptance_check": {"text": "The README no longer links to docs/setup.md.", "sources": [1]}}

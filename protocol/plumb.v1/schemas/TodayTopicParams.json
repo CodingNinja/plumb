@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayTopicParams.json",
+  "title": "TodayTopicParams",
+  "description": "Params for topic today.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "description": "One repository, or absent for all."}
+  }
+}

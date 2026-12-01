@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemDocument.json",
+  "title": "SystemDocument",
+  "description": "A document that belongs to a system (a member of kind doc).",
+  "type": "object",
+  "properties": {
+    "doc_uid": {
+      "type": "string",
+      "description": "The document's id.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "Repository-relative path in the scope; absent when the document has no path there."
+    },
+    "title": {
+      "type": "string",
+      "description": "The document's title: its first top-level heading; absent when it has none (show the file name)."
+    },
+    "tier": {
+      "type": "string",
+      "description": "How close the document is to the system, an open string (the member tier)."
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why it belongs, as a display string."
+    },
+    "intent": {
+      "type": "string",
+      "description": "The document's intent, an open string (architecture, specification, investigation, plan ...)."
+    },
+    "freshness": {
+      "type": "string",
+      "description": "Its freshness band, an open string."
+    },
+    "validity": {
+      "type": "string",
+      "description": "Its validity, an open string (verified_current, drifted, evidence_broken, unknown, suspected_inaccurate)."
+    },
+    "lifecycle": {
+      "type": "string",
+      "description": "Its lifecycle, an open string (active, completed, superseded, archived, historical ...)."
+    }
+  },
+  "required": [
+    "doc_uid",
+    "tier"
+  ]
+}

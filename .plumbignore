@@ -1,0 +1,14 @@
+# Plumb sees this repository as the project it is building, not as its own test data.
+# Gitignore syntax. Each line is a pattern; comments must be on their own line.
+
+# The demo world: a fake project with its own CLAUDE.md, ADRs and findings.
+fixtures-demo/
+
+# AI eval suites and injection fixtures.
+Evals/
+
+# Adapter and engine test inputs (ADRs, CLAUDE.md files, hostile text).
+**/testdata/
+
+# Already git-ignored; listed so a plain-folder scan skips it too.
+backups/

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CorrectionAction.json",
+  "title": "CorrectionAction",
+  "description": "One step of the copy-only correction plan. Open: a client shows an unknown one as text to copy.",
+  "type": "string",
+  "enum": [
+    "mark_out_of_date",
+    "add_known_non_fact",
+    "update_doc",
+    "add_to_instructions"
+  ],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "mark_out_of_date": "Mark the document out of date (documents.annotate).",
+    "add_known_non_fact": "Record that the statement is not true, so agents stop deriving it (refutations.record).",
+    "update_doc": "Change the document: text is the suggested wording, to copy.",
+    "add_to_instructions": "Add a line to the agent instructions (for example CLAUDE.md): text is the line, to copy."
+  }
+}

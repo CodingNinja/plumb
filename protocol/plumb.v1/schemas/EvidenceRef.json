@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EvidenceRef.json",
+  "title": "EvidenceRef",
+  "description": "An evidence chip (APP_DESIGN 5.7.1 EvidenceChip): what it points at and whether it changed since verification.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "EvidenceKind.json"},
+    "label": {"type": "string", "minLength": 1, "description": "Chip text, for example trim_broadcast.cpp:42."},
+    "basis": {"$ref": "Basis.json"},
+    "path": {"type": "string", "description": "Repository-relative path, for file, literal and document chips."},
+    "line_start": {"type": "integer", "minimum": 1, "description": "First line, 1-based, when the chip points at lines."},
+    "line_end": {"type": "integer", "minimum": 1, "description": "Last line, inclusive."},
+    "symbol": {"type": "string", "description": "Symbol name, for symbol chips."},
+    "commit": {"type": "string", "description": "Commit id, for commit chips and versioned evidence."},
+    "doc_uid": {"type": "string", "description": "Document id, for document chips."},
+    "session_id": {"type": "string", "description": "Agent session id, for session chips."},
+    "changed_since_verified": {"type": "boolean", "description": "True when the target changed since the document was verified (trailing watch dot)."}
+  },
+  "required": ["kind", "label", "basis"]
+}

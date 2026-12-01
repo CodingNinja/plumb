@@ -1,0 +1,39 @@
+{
+  "freshness": {
+    "score": 97,
+    "band": "fresh",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "09865e4",
+      "date": "2026-10-21",
+      "age_days": 10.1
+    },
+    "signals": [
+      {
+        "id": "related",
+        "points": 2.5,
+        "detail": "docs/decisions/0001-store-trip-logs-as-flat-files.md became superseded"
+      },
+      {
+        "id": "age",
+        "points": 0.23,
+        "detail": "10 days; readme half-life 180 d; nothing moved, so at most 6 points"
+      }
+    ],
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)",
+      "1 linked documents with no sections stored at the baseline"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "README.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

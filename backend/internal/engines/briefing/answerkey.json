@@ -1,0 +1,49 @@
+{
+  "repo": "fish-mfd",
+  "rules": {
+    "consistency.claim_value_conflict": {
+      "real": 0,
+      "total": 16
+    },
+    "decision.tripwire_hit": {
+      "real": 0,
+      "total": 118
+    },
+    "instructions.absolute_unscoped": {
+      "real": 0,
+      "total": 4
+    },
+    "instructions.agent_written_unreviewed": {
+      "real": 1,
+      "total": 1
+    },
+    "instructions.not_built_yet": {
+      "real": 0,
+      "total": 1
+    },
+    "integrity.broken_link": {
+      "real": 0,
+      "total": 2
+    },
+    "integrity.missing_reference": {
+      "real": 1,
+      "total": 10
+    },
+    "orphan.no_inbound": {
+      "real": 0,
+      "total": 154
+    },
+    "orphan.unreachable": {
+      "real": 0,
+      "total": 155
+    },
+    "provenance.claim_lost_evidence": {
+      "real": 0,
+      "total": 2
+    },
+    "staleness.freshness": {
+      "real": 0,
+      "total": 5
+    }
+  }
+}

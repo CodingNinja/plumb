@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationRevokeKind.json",
+  "title": "AnnotationRevokeKind",
+  "description": "What annotations.revoke removes.",
+  "type": "string",
+  "enum": [
+    "rule",
+    "refutation"
+  ],
+  "x-enum-descriptions": {
+    "rule": "A scope rule (ScopeRuleRow.id); its findings come back.",
+    "refutation": "A refutation (RefutationRow.id); agents may derive the statement again."
+  }
+}

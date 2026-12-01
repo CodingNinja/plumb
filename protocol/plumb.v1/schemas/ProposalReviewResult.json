@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalReviewResult.json",
+  "title": "ProposalReviewResult",
+  "description": "A proposal after a person reviewed it.",
+  "type": "object",
+  "properties": {
+    "proposal": {
+      "$ref": "Proposal.json"
+    },
+    "applied_path": {
+      "type": "string",
+      "description": "proposals.apply: the absolute path that was written."
+    },
+    "merge": {
+      "$ref": "ProposalMerge.json",
+      "description": "proposals.apply: how the change met a file that had moved on since the agent wrote it. Absent for other actions."
+    }
+  },
+  "required": [
+    "proposal"
+  ]
+}

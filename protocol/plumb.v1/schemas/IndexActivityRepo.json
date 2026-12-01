@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexActivityRepo.json",
+  "title": "IndexActivityRepo",
+  "description": "What one repository's index is doing now, or did last: the stage list of the latest run and the rolled-up log (at most 30 lines, oldest first).",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository."},
+    "name": {"type": "string", "description": "The repository's display name."},
+    "state": {"$ref": "IndexRunState.json"},
+    "reason": {"type": "string", "description": "Why the repository is paused, failed or offline, in plain words with what to do; absent otherwise."},
+    "started_at": {"type": "string", "format": "date-time", "description": "When the latest run began (UTC); absent if none ran since the daemon started."},
+    "finished_at": {"type": "string", "format": "date-time", "description": "When the latest run ended (UTC); absent while it runs."},
+    "last_indexed_at": {"type": "string", "format": "date-time", "description": "When the index was last brought up to date (UTC); absent if never."},
+    "large": {"type": "boolean", "description": "True when the latest run is a whole-index run (a first index or a full re-check): a client may show the stages inline instead of a slim bar."},
+    "stages": {"type": "array", "items": {"$ref": "IndexActivityStage.json"}, "description": "The latest run's stages, in order."},
+    "events": {"type": "array", "items": {"$ref": "IndexActivityEvent.json"}, "description": "The activity log, oldest first, at most 30 lines."}
+  },
+  "required": ["repo_id", "name", "state", "stages", "events"]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    {
+      "key": "package_manager",
+      "value": "yarn",
+      "line": 0,
+      "rule_id": "manifest.yarn-lock@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

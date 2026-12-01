@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeSessionGate.json",
+  "title": "KnowledgeSessionGate",
+  "description": "The documentation check of a session report.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "description": "not_checked until the documentation gate ships (APP_DESIGN 12.5).",
+      "minLength": 1
+    },
+    "message": {
+      "type": "string",
+      "description": "What the status means, in plain words.",
+      "minLength": 1
+    },
+    "impacted_docs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Documents the session's changes affect, when checked."
+    }
+  },
+  "required": [
+    "status",
+    "message",
+    "impacted_docs"
+  ]
+}

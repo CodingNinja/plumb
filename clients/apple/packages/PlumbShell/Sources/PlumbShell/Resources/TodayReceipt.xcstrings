@@ -1,0 +1,380 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "receipt.action.ack": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledge"
+          }
+        }
+      }
+    },
+    "receipt.action.ack.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark this session as reviewed. The receipt leaves Today; you can still find it on the Agents page."
+          }
+        }
+      }
+    },
+    "receipt.action.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Summary"
+          }
+        }
+      }
+    },
+    "receipt.action.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy this receipt as plain text you can paste into a message or a note."
+          }
+        }
+      }
+    },
+    "receipt.action.open": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Agents Page"
+          }
+        }
+      }
+    },
+    "receipt.action.open.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show this session on the Agents page, with every document it read and changed."
+          }
+        }
+      }
+    },
+    "receipt.added_changed %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld added, %lld changed."
+          }
+        }
+      }
+    },
+    "receipt.card.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session receipt"
+          }
+        }
+      }
+    },
+    "receipt.changed.many %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents changed"
+          }
+        }
+      }
+    },
+    "receipt.changed.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no documents changed"
+          }
+        }
+      }
+    },
+    "receipt.changed.one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 document changed"
+          }
+        }
+      }
+    },
+    "receipt.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing in your documents was read or changed in this session."
+          }
+        }
+      }
+    },
+    "receipt.gate.fail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents check did not pass."
+          }
+        }
+      }
+    },
+    "receipt.gate.pass": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents check passed."
+          }
+        }
+      }
+    },
+    "receipt.gate.warn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The documents check passed with warnings."
+          }
+        }
+      }
+    },
+    "receipt.git.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb compared what the agent said it changed with what git recorded. A mismatch means the agent's own account of its work may be incomplete."
+          }
+        }
+      }
+    },
+    "receipt.outofdate.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of date means a document that still describes something the code no longer does. The agent read it anyway, so its work may rest on old information. Open the Agents page to see which documents."
+          }
+        }
+      }
+    },
+    "receipt.outofdate.many %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld documents it read were out of date."
+          }
+        }
+      }
+    },
+    "receipt.outofdate.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None of the documents it read were out of date."
+          }
+        }
+      }
+    },
+    "receipt.outofdate.one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 document it read was out of date."
+          }
+        }
+      }
+    },
+    "receipt.read.many %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read %lld documents."
+          }
+        }
+      }
+    },
+    "receipt.read.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read no documents."
+          }
+        }
+      }
+    },
+    "receipt.read.one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read 1 document."
+          }
+        }
+      }
+    },
+    "receipt.state.acked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviewed. This receipt leaves Today; you can still find it on the Agents page."
+          }
+        }
+      }
+    },
+    "receipt.state.acking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marking this session as reviewed…"
+          }
+        }
+      }
+    },
+    "receipt.state.copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary copied."
+          }
+        }
+      }
+    },
+    "receipt.state.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not mark this session as reviewed. Nothing changed."
+          }
+        }
+      }
+    },
+    "receipt.state.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading this session's receipt…"
+          }
+        }
+      }
+    },
+    "receipt.state.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "receipt.title.finished %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ finished"
+          }
+        }
+      }
+    },
+    "receipt.title.working %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is still working"
+          }
+        }
+      }
+    },
+    "receipt.tools.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking the tools the agent used and what git recorded…"
+          }
+        }
+      }
+    },
+    "receipt.tools.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The tools it used and the git check are not available for this session yet."
+          }
+        }
+      }
+    },
+    "receipt.unverified.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent could not verify"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

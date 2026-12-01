@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderFootnoteRef.json",
+  "title": "RenderFootnoteRef",
+  "description": "A footnote reference.",
+  "type": "object",
+  "properties": {
+    "label": {"type": "string", "minLength": 1, "description": "Label."},
+    "block_id": {"type": "string", "description": "The footnote_definition block, when it exists."}
+  },
+  "required": ["label"]
+}

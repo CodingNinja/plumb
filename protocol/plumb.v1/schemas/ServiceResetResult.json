@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ServiceResetResult.json",
+  "title": "ServiceResetResult",
+  "description": "service.reset: what was removed. Repositories and documents are never touched.",
+  "type": "object",
+  "properties": {
+    "removed": {
+      "type": "array",
+      "items": {
+        "$ref": "ServiceResetKind.json"
+      },
+      "description": "What was removed."
+    },
+    "restart_needed": {
+      "type": "boolean",
+      "description": "True when Plumb has to restart to finish; the app says so and offers Restart."
+    }
+  },
+  "required": [
+    "removed",
+    "restart_needed"
+  ]
+}

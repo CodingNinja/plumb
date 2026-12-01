@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeBeforeCreateResult.json",
+  "title": "KnowledgeBeforeCreateResult",
+  "description": "Result of knowledge.beforeCreateDoc (MCP tool before_create_doc).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "verdict": {
+      "$ref": "KnowledgeCreateVerdict.json"
+    },
+    "existing": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeOverlapDoc.json"
+      },
+      "description": "Documents that already cover it, closest first."
+    },
+    "suggested_path": {
+      "type": "string",
+      "description": "Where to make the change: the document to update, else intended_path."
+    },
+    "message": {
+      "type": "string",
+      "description": "One sentence: what to do."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "verdict",
+    "existing",
+    "message",
+    "_meta"
+  ]
+}

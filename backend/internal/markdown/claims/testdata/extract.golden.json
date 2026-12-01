@@ -1,0 +1,205 @@
+{
+  "claims": [
+    {
+      "claim": {
+        "section_ordinal": 2,
+        "text": "The sensor samples at 10 Hz and the driver is SensorDriver.",
+        "masked_text": "the sensor samples at <num> hz and the driver is <id>",
+        "value_signature": "10\u001fSensorDriver",
+        "checkable_tokens": [
+          {
+            "kind": "number_unit",
+            "value": "10 Hz"
+          },
+          {
+            "kind": "identifier",
+            "value": "SensorDriver"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": " Maybe it is 0xFF?",
+        "range": {
+          "start_byte": 100,
+          "end_byte": 161,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 101
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      "key": "ae3c7914276320254f4a3fa4855fffa9bf6f49879c1f9fced98dbce31069919d",
+      "in_speculation_section": false
+    },
+    {
+      "claim": {
+        "section_ordinal": 2,
+        "text": "Maybe it is 0xFF?",
+        "masked_text": "maybe it is <hex>",
+        "value_signature": "0xFF",
+        "checkable_tokens": [
+          {
+            "kind": "hex",
+            "value": "0xFF"
+          }
+        ],
+        "assertion": "speculative",
+        "hedge_cues": [
+          "?"
+        ],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "and the driver is SensorDriver. ",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 162,
+          "end_byte": 179,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 163
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      "key": "2417be10dc94bc23655d053fef1b2d3e0e8fe8f85549381c356bc095f69e9af7",
+      "in_speculation_section": false
+    },
+    {
+      "claim": {
+        "section_ordinal": 2,
+        "text": "The sensor samples at 20 Hz and the driver is SensorDriver.",
+        "masked_text": "the sensor samples at <num> hz and the driver is <id>",
+        "value_signature": "20\u001fSensorDriver",
+        "checkable_tokens": [
+          {
+            "kind": "number_unit",
+            "value": "20 Hz"
+          },
+          {
+            "kind": "identifier",
+            "value": "SensorDriver"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 100,
+          "end_byte": 161,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 101
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      "key": "ae3c7914276320254f4a3fa4855fffa9bf6f49879c1f9fced98dbce31069919d",
+      "in_speculation_section": false
+    },
+    {
+      "claim": {
+        "section_ordinal": 3,
+        "text": "Probably set server.port in config/app.toml and run make test (see GET /api/items, v1.2.3, --verbose).",
+        "masked_text": "probably set server.port in config/app.toml and run make test (see get /api/items, <num>, --verbose)",
+        "value_signature": "v1.2.3",
+        "checkable_tokens": [
+          {
+            "kind": "config_key",
+            "value": "server.port"
+          },
+          {
+            "kind": "path",
+            "value": "config/app.toml"
+          },
+          {
+            "kind": "command",
+            "value": "make test"
+          },
+          {
+            "kind": "endpoint",
+            "value": "GET /api/items"
+          },
+          {
+            "kind": "version",
+            "value": "v1.2.3"
+          },
+          {
+            "kind": "flag",
+            "value": "--verbose"
+          }
+        ],
+        "assertion": "hedged",
+        "hedge_cues": [
+          "probably"
+        ],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 100,
+          "end_byte": 208,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 101
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      "key": "52cc2417ca85a53d14e4e827c49a96d1e2548a9999b8d531e77e213802dad25a",
+      "in_speculation_section": true
+    },
+    {
+      "claim": {
+        "section_ordinal": 3,
+        "text": "The cache is 85% full; nothing else to say.",
+        "masked_text": "the cache is <num>% full; nothing else to say",
+        "value_signature": "85",
+        "checkable_tokens": [
+          {
+            "kind": "number_unit",
+            "value": "85%"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 100,
+          "end_byte": 143,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 101
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      },
+      "key": "3e8def15ad7087475db4e8a9522153afa2fa239ce9d3dcebce553f3b053d77af",
+      "in_speculation_section": true
+    }
+  ],
+  "labels": [
+    {
+      "label": "INFERRED",
+      "form": "table_cell",
+      "Range": {
+        "start_byte": 101,
+        "end_byte": 109,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 102
+      }
+    }
+  ],
+  "hedge_density": 0.5
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CodeHighlight.json",
+  "title": "CodeHighlight",
+  "description": "A highlighted span of a code block's text.",
+  "type": "object",
+  "properties": {
+    "start": {"type": "integer", "minimum": 0, "description": "UTF-8 byte offset into text, inclusive."},
+    "end": {"type": "integer", "minimum": 0, "description": "UTF-8 byte offset into text, exclusive."},
+    "token": {"$ref": "SyntaxToken.json"}
+  },
+  "required": ["start", "end", "token"]
+}

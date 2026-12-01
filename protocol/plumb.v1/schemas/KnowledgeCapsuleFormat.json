@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeCapsuleFormat.json",
+  "title": "KnowledgeCapsuleFormat",
+  "description": "The form of a get_context capsule.",
+  "type": "string",
+  "enum": [
+    "markdown",
+    "json"
+  ],
+  "x-enum-descriptions": {
+    "markdown": "Markdown, ready to read or paste.",
+    "json": "The capsule's JSON form (sections as data)."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexIdle.json",
+  "title": "IndexIdle",
+  "description": "Indexing finished.",
+  "type": "object",
+  "properties": {
+    "repo_id": {"type": "string", "minLength": 1, "description": "The repository that went idle."}
+  },
+  "required": ["repo_id"]
+}

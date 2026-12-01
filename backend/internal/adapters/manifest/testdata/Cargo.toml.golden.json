@@ -1,0 +1,104 @@
+{
+  "facts": [
+    {
+      "key": "package_manager",
+      "value": "cargo",
+      "line": 0,
+      "rule_id": "manifest.cargo@1"
+    },
+    {
+      "key": "package.name",
+      "value": "gateway",
+      "line": 2,
+      "rule_id": "manifest.cargo@1"
+    },
+    {
+      "key": "rust.version",
+      "value": "1.78",
+      "line": 4,
+      "rule_id": "manifest.cargo@1"
+    },
+    {
+      "key": "rust.edition",
+      "value": "2021",
+      "line": 3,
+      "rule_id": "manifest.cargo@1"
+    },
+    {
+      "key": "module_root:crates/core",
+      "value": "crates/core",
+      "line": 7,
+      "rule_id": "manifest.cargo@1"
+    },
+    {
+      "key": "module_root:crates/cli",
+      "value": "crates/cli",
+      "line": 7,
+      "rule_id": "manifest.cargo@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "cargo:serde",
+      "name": "serde",
+      "value": "1.0",
+      "range": {
+        "start_byte": 135,
+        "end_byte": 185,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "rule_id": "manifest.cargo@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "cargo:tokio",
+      "name": "tokio",
+      "value": "1.37",
+      "range": {
+        "start_byte": 186,
+        "end_byte": 200,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 1
+      },
+      "rule_id": "manifest.cargo@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "cargo:local",
+      "name": "local",
+      "value": "",
+      "range": {
+        "start_byte": 201,
+        "end_byte": 230,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 1
+      },
+      "rule_id": "manifest.cargo@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "cargo:insta",
+      "name": "insta",
+      "value": "1.38",
+      "range": {
+        "start_byte": 251,
+        "end_byte": 265,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 1
+      },
+      "rule_id": "manifest.cargo@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

@@ -1,0 +1,14 @@
+# m6b-01: snapshot tests (PlumbSnapshotSupport)
+
+**Context.** Every M6b reader element and component needs a swift-snapshot-testing reference in four modes (APP_DESIGN §15.1, plan acceptance check 2), and agents must never re-record a reference to make a failing test pass.
+
+**Decision.**
+- `assertDSSnapshot(of:named:size:modes:)` for a SwiftUI view (hosted in NSHostingView) and for an AppKit view factory `(DSSnapshotMode) -> NSView`. Modes `DSSnapshotMode.allCases`: `light` (aqua), `dark` (darkAqua), `increaseContrast` (accessibilityHighContrastAqua + `dsOverrides.increaseContrast`), `reduceTransparency` (aqua + `dsOverrides.reduceTransparency`). The view is laid out in an offscreen borderless window with the mode's appearance (SwiftUI only draws inside a window); locale en_US_POSIX, UTC, Gregorian; `DSSnapshotEnvironment.now` = fixtures-demo's as_of (2026-10-23T09:00:00Z) for relative dates; precision 1, perceptual precision 0.98. References: `__Snapshots__/<TestFile>/<test>.<name>-<mode>.png` next to the test file.
+- **Record policy:** unset (or `never`) = a missing reference fails and nothing is written; `SNAPSHOT_TESTING_RECORD=missing` records only missing references; `all` and `failed` are refused with an Issue. To change a reference on purpose, delete it, record it as missing, and list it in the handoff for human approval.
+- `FixturesDemo.root/url/data` walks up from the test's `#filePath` to the checkout's `fixtures-demo/`; a missing file throws (fails), never skips.
+- **High contrast caveat (probed on macOS 26.6 / Xcode 26.6):** setting `NSAppearance(named: .accessibilityHighContrastAqua)` on a view or window resolves asset colours like plain aqua (the appearance reports `NSAppearanceNameAqua`), so the asset catalog's high-contrast variants never appear in a snapshot. The increaseContrast mode therefore differs only where PlumbDesign reads `dsAppearance.increaseContrast` (strokes, and colours if m6b-02 resolves the high-contrast variants itself).
+- **Limit of the references:** the increaseContrast and reduceTransparency references are near-identical to light (PNGs differ by about one byte), so they do not prove the modes differ and a component that ignores `dsOverrides` would still pass them. m6b-02 and later component tasks must therefore also assert, for each mode-sensitive component, that its rendering in the affected mode differs from light (for example comparing rendered bitmaps), and not rely on the reference files alone.
+
+**Why.** Recording only on request keeps CI and landing gates from silently writing references; refusing `all`/`failed` makes re-recording a visible, deliberate act. The window host was needed: without it every reference was blank.
+
+**Revisit if** a later macOS honours the high-contrast appearance per view (then the asset variants show up and references change), or swift-snapshot-testing adds a macOS SwiftUI strategy with traits.

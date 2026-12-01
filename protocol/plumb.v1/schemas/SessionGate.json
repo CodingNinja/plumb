@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionGate.json",
+  "title": "SessionGate",
+  "description": "The session's doc gate.",
+  "type": "object",
+  "properties": {
+    "result": {"$ref": "GateResult.json"},
+    "summary": {"type": "string", "minLength": 1, "description": "One line."}
+  },
+  "required": ["result", "summary"]
+}

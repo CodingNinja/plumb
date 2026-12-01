@@ -1,0 +1,68 @@
+{
+  "facts": [
+    {
+      "key": "cmake.minimum",
+      "value": "3.20",
+      "line": 1,
+      "rule_id": "manifest.cmake@1"
+    },
+    {
+      "key": "package.name",
+      "value": "Gateway",
+      "line": 2,
+      "rule_id": "manifest.cmake@1"
+    },
+    {
+      "key": "cxx.standard",
+      "value": "17",
+      "line": 4,
+      "rule_id": "manifest.cmake@1"
+    },
+    {
+      "key": "module_root:core",
+      "value": "native",
+      "line": 7,
+      "rule_id": "manifest.cmake@1"
+    },
+    {
+      "key": "module_root:gateway",
+      "value": "native",
+      "line": 9,
+      "rule_id": "manifest.cmake@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "cmake:Boost",
+      "name": "Boost",
+      "value": "1.80",
+      "range": {
+        "start_byte": 128,
+        "end_byte": 161,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "rule_id": "manifest.cmake@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "cmake:Threads",
+      "name": "Threads",
+      "value": "",
+      "range": {
+        "start_byte": 162,
+        "end_byte": 183,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "rule_id": "manifest.cmake@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

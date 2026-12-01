@@ -1,0 +1,1467 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "ann.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "ann.count.docOverrides %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld document with a role you chose"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld documents with a role you chose"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.count.findingStates %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld finding you've dealt with"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld findings you've dealt with"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.count.refutations %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld statement you've corrected"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld statements you've corrected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.count.suppressions %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rule you set"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rules you set"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.count.tripwires %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld decision Plumb watches for"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld decisions Plumb watches for"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.count.verifications %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld document you've checked against the code"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld documents you've checked against the code"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.counts.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything you have decided about this repository. Each one is a choice you made, and none of them changes your files."
+          }
+        }
+      }
+    },
+    "ann.counts.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved for %@"
+          }
+        }
+      }
+    },
+    "ann.counts.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing yet. Judgments you make will appear here."
+          }
+        }
+      }
+    },
+    "ann.diff.changed %@ %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes to %1$@. Lines added: %2$lld. Lines removed: %3$lld."
+          }
+        }
+      }
+    },
+    "ann.diff.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What would change in the shared file"
+          }
+        }
+      }
+    },
+    "ann.diff.line.added %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added: %@"
+          }
+        }
+      }
+    },
+    "ann.diff.line.removed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed: %@"
+          }
+        }
+      }
+    },
+    "ann.diff.line.same %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unchanged: %@"
+          }
+        }
+      }
+    },
+    "ann.diff.new %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ doesn't exist yet. Lines added: %2$lld."
+          }
+        }
+      }
+    },
+    "ann.diff.unchanged %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ already matches your judgments. Nothing to export."
+          }
+        }
+      }
+    },
+    "ann.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "ann.export.button": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export to Repository…"
+          }
+        }
+      }
+    },
+    "ann.export.button.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show what would be written to .plumb/annotations.json in this repository, then export it if you agree."
+          }
+        }
+      }
+    },
+    "ann.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't load your judgments."
+          }
+        }
+      }
+    },
+    "ann.kind.docOverrides": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "roles you chose"
+          }
+        }
+      }
+    },
+    "ann.kind.findingStates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "findings you've dealt with"
+          }
+        }
+      }
+    },
+    "ann.kind.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "other judgments"
+          }
+        }
+      }
+    },
+    "ann.kind.refutations": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "corrections"
+          }
+        }
+      }
+    },
+    "ann.kind.suppressions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rules"
+          }
+        }
+      }
+    },
+    "ann.kind.tripwires": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "watched decisions"
+          }
+        }
+      }
+    },
+    "ann.kind.verifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "checks against the code"
+          }
+        }
+      }
+    },
+    "ann.ledger.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking at the file. Nothing has been added yet…"
+          }
+        }
+      }
+    },
+    "ann.ledger.conflict.existing %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: the one already here was kept."
+          }
+        }
+      }
+    },
+    "ann.ledger.conflict.imported %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: the one from the file is newer, so it replaces the one here."
+          }
+        }
+      }
+    },
+    "ann.ledger.conflicts %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld judgment disagrees with one already here:"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld judgments disagree with ones already here:"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.ledger.export": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Ledger…"
+          }
+        }
+      }
+    },
+    "ann.ledger.export.filename": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb Judgments.jsonl"
+          }
+        }
+      }
+    },
+    "ann.ledger.export.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save all your judgments, for every repository, to a file you choose."
+          }
+        }
+      }
+    },
+    "ann.ledger.export.panel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Ledger"
+          }
+        }
+      }
+    },
+    "ann.ledger.export.panel.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose where to save your judgments."
+          }
+        }
+      }
+    },
+    "ann.ledger.exportFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't save your judgments to that file."
+          }
+        }
+      }
+    },
+    "ann.ledger.exported %lld %lld %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved. Judgments: %1$lld. Repositories: %2$lld. Size: %3$@."
+          }
+        }
+      }
+    },
+    "ann.ledger.exporting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving your judgments…"
+          }
+        }
+      }
+    },
+    "ann.ledger.import": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Ledger…"
+          }
+        }
+      }
+    },
+    "ann.ledger.import.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        }
+      }
+    },
+    "ann.ledger.import.confirm.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add these judgments to this Mac. Anything already here stays."
+          }
+        }
+      }
+    },
+    "ann.ledger.import.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read a file made by Export Ledger, on this Mac or another. Plumb shows what would change before it adds anything."
+          }
+        }
+      }
+    },
+    "ann.ledger.import.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is nothing new in this file, so there is nothing to import."
+          }
+        }
+      }
+    },
+    "ann.ledger.import.panel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Ledger"
+          }
+        }
+      }
+    },
+    "ann.ledger.import.panel.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a file made by Export Ledger."
+          }
+        }
+      }
+    },
+    "ann.ledger.importFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read or import that file."
+          }
+        }
+      }
+    },
+    "ann.ledger.imported %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported. Added: %1$lld. Already here: %2$lld."
+          }
+        }
+      }
+    },
+    "ann.ledger.importing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adding your judgments…"
+          }
+        }
+      }
+    },
+    "ann.ledger.preview %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to import. Would be added: %1$lld. Already here: %2$lld."
+          }
+        }
+      }
+    },
+    "ann.ledger.preview.nothing %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing new in this file. Already here: %lld."
+          }
+        }
+      }
+    },
+    "ann.ledger.size": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size"
+          }
+        }
+      }
+    },
+    "ann.ledger.size.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How much space the file takes up on this Mac."
+          }
+        }
+      }
+    },
+    "ann.ledger.unmatched %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not added on this Mac yet: %@. Add those repositories and import again to bring their judgments in."
+          }
+        }
+      }
+    },
+    "ann.ledger.waiting %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld judgment is about a document this Mac doesn't have yet. Plumb keeps it and attaches it when the document appears."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld judgments are about documents this Mac doesn't have yet. Plumb keeps them and attaches them when the documents appear."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.ledger.where": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File"
+          }
+        }
+      }
+    },
+    "ann.ledger.where.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file on this Mac where Plumb keeps your judgments. Back it up like any other document."
+          }
+        }
+      }
+    },
+    "ann.list.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read your rules and corrections."
+          }
+        }
+      }
+    },
+    "ann.list.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading your rules and corrections…"
+          }
+        }
+      }
+    },
+    "ann.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening your judgments…"
+          }
+        }
+      }
+    },
+    "ann.noRepos": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No repositories are added yet, so there is nothing to share with a team. You can still move your judgments to another Mac below."
+          }
+        }
+      }
+    },
+    "ann.plain.section.where.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything you decide in Plumb, such as marking a problem as fine, is saved in one file on this Mac, apart from your projects. Rebuilding or removing a project never deletes it."
+          }
+        }
+      }
+    },
+    "ann.problem %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "ann.refutation.correct %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instead: %@"
+          }
+        }
+      }
+    },
+    "ann.refutation.reason %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why: %@"
+          }
+        }
+      }
+    },
+    "ann.refutation.revoke.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoke the correction about %@"
+          }
+        }
+      }
+    },
+    "ann.refutation.title %@ %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%1$@ %2$@ %3$@” is wrong"
+          }
+        }
+      }
+    },
+    "ann.refutations.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No corrections yet. When you mark a statement as wrong, it appears here."
+          }
+        }
+      }
+    },
+    "ann.refutations.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrections can't be shown until your rules load."
+          }
+        }
+      }
+    },
+    "ann.repo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository"
+          }
+        }
+      }
+    },
+    "ann.repo.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your judgments are kept per repository. Pick the one you want to look at."
+          }
+        }
+      }
+    },
+    "ann.repo.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose which repository's judgments, rules and corrections this page shows."
+          }
+        }
+      }
+    },
+    "ann.revoke": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoke"
+          }
+        }
+      }
+    },
+    "ann.revoke.failed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't revoke it. %@"
+          }
+        }
+      }
+    },
+    "ann.revoke.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take this back. Plumb goes back to how it behaved before you set it."
+          }
+        }
+      }
+    },
+    "ann.revoke.refutation.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb may state this again. You can correct it again later."
+          }
+        }
+      }
+    },
+    "ann.revoke.refutation.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoke this correction?"
+          }
+        }
+      }
+    },
+    "ann.revoke.rule.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb will start raising these findings again. You can set the rule again later."
+          }
+        }
+      }
+    },
+    "ann.revoke.rule.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoke this rule?"
+          }
+        }
+      }
+    },
+    "ann.revoking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoking…"
+          }
+        }
+      }
+    },
+    "ann.rule.detail %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check: %1$@. Why: %2$@"
+          }
+        }
+      }
+    },
+    "ann.rule.revoke.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoke the rule for %@"
+          }
+        }
+      }
+    },
+    "ann.rule.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings are left alone for %@"
+          }
+        }
+      }
+    },
+    "ann.rules.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules yet. When you choose “this is fine for documents like this” on a finding, the rule appears here."
+          }
+        }
+      }
+    },
+    "ann.section.move": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move to another Mac"
+          }
+        }
+      }
+    },
+    "ann.section.move.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Ledger saves all your judgments, for every repository, into one file you can copy to another Mac. Import Ledger on that Mac reads it: Plumb first tells you what would change, and only then adds anything. If a judgment disagrees with one already there, you're told which was kept."
+          }
+        }
+      }
+    },
+    "ann.section.refutations": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statements you've corrected"
+          }
+        }
+      }
+    },
+    "ann.section.refutations.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When Plumb or an AI assistant stated something wrong, you said so. Plumb won't claim it again. Revoke a correction and it may."
+          }
+        }
+      }
+    },
+    "ann.section.rules": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules you've set"
+          }
+        }
+      }
+    },
+    "ann.section.rules.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A rule tells Plumb to stop raising one kind of finding for files like these. Revoke a rule and its findings come back."
+          }
+        }
+      }
+    },
+    "ann.section.share": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share with your team"
+          }
+        }
+      }
+    },
+    "ann.section.share.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export saves your judgments for this repository in a file inside it, .plumb/annotations.json, so your team can commit it. Teammates' copies of Plumb read it automatically, and where you and the file disagree, yours wins. Nothing is written until you have seen exactly what will change."
+          }
+        }
+      }
+    },
+    "ann.section.waiting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Judgments waiting for their document"
+          }
+        }
+      }
+    },
+    "ann.section.waiting.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sometimes you've made a judgment about a document this copy of Plumb can't find, for example on a new Mac before the repository is up to date. Plumb keeps it and never deletes it. It attaches itself the moment the document appears."
+          }
+        }
+      }
+    },
+    "ann.section.where": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where your judgments live"
+          }
+        }
+      }
+    },
+    "ann.section.where.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every decision you make in Plumb, such as marking a finding as fine, is saved in one file on this Mac, apart from your repositories. Rebuilding or removing a repository never deletes it."
+          }
+        }
+      }
+    },
+    "ann.share.hasFile %@ %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The shared file %1$@ is in this repository. Entries in it: %2$lld."
+          }
+        }
+      }
+    },
+    "ann.share.noFile %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This repository has no shared file yet. Exporting creates %@."
+          }
+        }
+      }
+    },
+    "ann.share.overridden %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld entry in it differs from what you decided; yours wins."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld entries in it differ from what you decided; yours win."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ann.sheet.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This writes .plumb/annotations.json inside the repository. Teammates' copies of Plumb read it automatically, and where you and the file disagree, yours wins. Added lines are green and start with +. Removed lines are red and start with −."
+          }
+        }
+      }
+    },
+    "ann.sheet.done %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exported to %1$@ (%2$@). Commit it to share it with your team."
+          }
+        }
+      }
+    },
+    "ann.sheet.export": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export"
+          }
+        }
+      }
+    },
+    "ann.sheet.export.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write exactly the lines shown to .plumb/annotations.json in this repository."
+          }
+        }
+      }
+    },
+    "ann.sheet.export.unchanged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file already matches your judgments, so there is nothing to export."
+          }
+        }
+      }
+    },
+    "ann.sheet.exportFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't write the file."
+          }
+        }
+      }
+    },
+    "ann.sheet.exporting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        }
+      }
+    },
+    "ann.sheet.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't work out what would change."
+          }
+        }
+      }
+    },
+    "ann.sheet.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working out what would change…"
+          }
+        }
+      }
+    },
+    "ann.sheet.stale": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file changed while you were looking. Try Again to see what would change now."
+          }
+        }
+      }
+    },
+    "ann.sheet.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export judgments to %@"
+          }
+        }
+      }
+    },
+    "ann.showAll %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show All %lld"
+          }
+        }
+      }
+    },
+    "ann.showFewer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Fewer"
+          }
+        }
+      }
+    },
+    "ann.showInFinder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "ann.showInFinder.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open a Finder window with this file selected."
+          }
+        }
+      }
+    },
+    "ann.status.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't read what it has saved for this repository."
+          }
+        }
+      }
+    },
+    "ann.status.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading what Plumb has saved…"
+          }
+        }
+      }
+    },
+    "ann.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "ann.tryAgain.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask Plumb again. Nothing has changed yet."
+          }
+        }
+      }
+    },
+    "ann.waiting.detail %lld %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is keeping %1$lld of your judgments for it: %2$@."
+          }
+        }
+      }
+    },
+    "ann.waiting.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing is waiting. Every judgment you've made belongs to a document Plumb can see."
+          }
+        }
+      }
+    },
+    "ann.waiting.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't find this document right now. Your judgments about it are safe and will attach themselves when it comes back or is restored."
+          }
+        }
+      }
+    },
+    "ann.waiting.since %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting since %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

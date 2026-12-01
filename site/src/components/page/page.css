@@ -1,0 +1,63 @@
+/* Page layout shared by every page's sections (BRIEF 4.1, 8.1). Every value is a token or a layout length. */
+
+/* ---- Grounds: full width, edge to edge ---- */
+.page-ground { padding-block: var(--web-space-section); }
+.page-ground--window { background: var(--ds-bg-window); }
+.page-ground--reader { background: var(--ds-bg-reader); }
+.page-ground--content { background: var(--ds-bg-content); }
+.page-ground + .page-ground:not(.site-band) { box-shadow: inset 0 1px 0 var(--ds-separator); }
+/* The navy band's own margins are for a page with one band among margins; here grounds meet edge to edge. */
+.page-ground.site-band { margin-block: 0; }
+/* A page that ends on a ground meets the footer with no empty strip between them; the hairline stays unless the last
+   ground is the navy band, whose own edge is the separation. */
+main:has(> .page-ground:last-child) + .site-footer { margin-top: 0; }
+main:has(> .site-band:last-child) + .site-footer { border-top: 0; }
+/* A page with only a notice (404, closed pages): the notice ground fills the window, so the footer sits at the bottom
+   and the words keep their place in the upper part of the screen. */
+main:has(> .page-ground--notice) { display: flex; flex-direction: column; }
+.page-ground--notice { flex: 1 0 auto; }
+
+/* ---- Two columns on wide screens: words (at most 480 px) beside the product, sides alternating ---- */
+.page-split {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+  column-gap: clamp(var(--ds-space-xxxl), 6vw, 80px);
+  align-items: center;
+}
+.page-split--flip { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); }
+.page-split--flip > .page-split__words { grid-column: 2; grid-row: 1; }
+.page-split--flip > .page-split__visual { grid-column: 1; grid-row: 1; }
+.page-split--top { align-items: start; }
+/* A wider words column, for a title that stands beside a short paragraph (closing bands, the questions). */
+.page-split--wide { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); }
+@media (max-width: 1023px) {
+  .page-split, .page-split--flip { grid-template-columns: minmax(0, 1fr); row-gap: var(--web-space-block); }
+  .page-split--flip > .page-split__words, .page-split--flip > .page-split__visual { grid-column: 1; grid-row: auto; }
+  .page-split__words { max-width: 640px; }
+}
+@media (max-width: 734px) { .page-split, .page-split--flip { row-gap: var(--ds-space-xxxl); } }
+
+/* ---- Words ---- */
+.page-title { color: var(--ds-label-primary); }
+.page-lead { margin-top: var(--ds-space-xl); color: var(--ds-label-secondary); }
+.page-body { margin-top: var(--ds-space-l); color: var(--ds-label-secondary); }
+.page-note {
+  margin-top: var(--ds-space-xl); padding-top: var(--ds-space-l);
+  border-top: 1px solid var(--ds-separator); color: var(--ds-label-secondary);
+}
+
+/* A list of plain sentences in large type, separated by hairlines. */
+.page-list { list-style: none; margin: 0; padding: 0; }
+.page-list > li { padding-block: var(--ds-space-xl); border-top: 1px solid var(--ds-separator); color: var(--ds-label-primary); }
+.page-list > li:last-child { border-bottom: 1px solid var(--ds-separator); }
+@media (max-width: 734px) { .page-list > li { padding-block: var(--ds-space-l); } }
+
+/* A product window's body with room around its content. */
+.page-window-body { padding: var(--ds-space-xl); }
+@media (max-width: 734px) { .page-window-body { padding: var(--ds-space-l); } }
+
+@media print {
+  .page-ground { padding-block: 0; background: none; box-shadow: none; }
+  .page-split, .page-split--flip { display: block; }
+  .page-split__visual { margin-top: 12pt; }
+}

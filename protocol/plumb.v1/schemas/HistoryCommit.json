@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryCommit.json",
+  "title": "HistoryCommit",
+  "description": "One commit that touched the document.",
+  "type": "object",
+  "properties": {
+    "commit": {"type": "string", "minLength": 1, "description": "Commit id."},
+    "short": {"type": "string", "minLength": 1, "description": "Short id."},
+    "at": {"type": "string", "format": "date-time", "description": "Commit time (UTC)."},
+    "actor": {"$ref": "ActorInfo.json"},
+    "agent": {"type": "string", "description": "Agent, when an agent made it."},
+    "session_id": {"type": "string", "description": "Agent session."},
+    "summary": {"type": "string", "description": "Change summary (first line or Change Report headline)."},
+    "change": {"$ref": "CommitChange.json"},
+    "from_path": {"type": "string", "description": "Old path, for renames."},
+    "lines_added": {"type": "integer", "minimum": 0, "description": "Lines added."},
+    "lines_removed": {"type": "integer", "minimum": 0, "description": "Lines removed."},
+    "sections": {"type": "array", "items": {"$ref": "SectionChange.json"}, "description": "The sections of the document this commit changed. Absent when not worked out for this commit."},
+    "facts": {"type": "array", "items": {"$ref": "ChangeFact.json"}, "description": "Plain statements of what the commit changed, such as a limit going from 5 to 8. Absent when not worked out for this commit."},
+    "headline": {"type": "string", "description": "One plain sentence saying what the commit did to the document, saved from an earlier check. Absent when there is none yet; summary is always there."}
+  },
+  "required": ["commit", "short", "at", "actor", "summary", "change", "lines_added", "lines_removed"]
+}

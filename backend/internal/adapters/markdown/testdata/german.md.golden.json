@@ -1,0 +1,130 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 161,
+      "line_count": 3,
+      "word_count": 25,
+      "title": "Gateway",
+      "title_source": "h1",
+      "first_paragraph": "Das Gateway liest die Konfiguration und startet den Dienst auf dem Port. Danach werden alle Sensoren abgefragt und die Werte an die Anzeige gesendet.",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "b5f42a4c4a04df5dbde11416cd51237d5d29796b2947f7a60906ff5090212fd2",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "de",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Gateway",
+        "anchor": "gateway",
+        "path": "Gateway",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 160,
+          "start_line": 1,
+          "end_line": 3,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 9,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 25,
+        "body_sha256": "accfe22d4171eaea48c7d3769353ca3882f45a48c6af3a453af15c2c31a07275",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  },
+  "minhash_sha256": "3218e63820afe1b147899bea61416aadbc7fa37109b8602ef06b53ca6cdc2099"
+}

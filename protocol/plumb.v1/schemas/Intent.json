@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Intent.json",
+  "title": "Intent",
+  "description": "What a document is (APP_DESIGN 9.2 snapshot_documents.intent).",
+  "type": "string",
+  "enum": ["readme", "architecture", "design_proposal", "decision", "specification", "api_reference", "guide_setup", "plan", "todo", "investigation", "session_notes", "agent_instructions", "changelog", "meeting_notes", "test_docs", "research", "policy", "generated_reference", "lfs_pointer", "other", "unknown"],
+  "x-enum-descriptions": {
+    "readme": "A README.",
+    "architecture": "Architecture description.",
+    "design_proposal": "Design proposal or RFC.",
+    "decision": "Decision record.",
+    "specification": "Specification.",
+    "api_reference": "API reference.",
+    "guide_setup": "Setup or how-to guide.",
+    "plan": "Plan.",
+    "todo": "To-do list.",
+    "investigation": "Investigation.",
+    "session_notes": "Agent or human session notes.",
+    "agent_instructions": "Agent instruction file (AGENTS.md, CLAUDE.md, rules).",
+    "changelog": "Changelog.",
+    "meeting_notes": "Meeting notes.",
+    "test_docs": "Test documentation.",
+    "research": "Research.",
+    "policy": "Policy.",
+    "generated_reference": "Generated reference.",
+    "lfs_pointer": "Git LFS pointer.",
+    "other": "Anything else.",
+    "unknown": "Not classified: the classification engine has not run."
+  }
+}

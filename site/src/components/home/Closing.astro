@@ -1,0 +1,64 @@
+---
+// Closing (BRIEF 8.2, 4.1 item 6): the second navy band. The icon's one large moment, with its brass plumb line
+// carried on below it, down through the band; then the title at display size, the sentence, the button, the note.
+import { Picture } from "astro:assets";
+import Section from "../page/Section.astro";
+import Button from "../ui/Button.astro";
+import { home } from "../../copy/home.ts";
+import { site } from "../../copy/site.ts";
+import icon from "../../../design-system/assets/plumb-icon-512.png";
+
+const c = home.closing;
+---
+<Section ground="navy" labelledby="closing-title" class="closing">
+  <div class="closing__grid">
+    <div class="closing__mark">
+      <Picture src={icon} width={208} height={208} densities={[1, 2]} formats={["avif"]} fallbackFormat="webp" alt={site.iconAlt} class="closing__icon" />
+      <span class="closing__line" aria-hidden="true"></span>
+    </div>
+    <div class="closing__words">
+      <h2 id="closing-title" class="t-web-display closing__title">{c.title}</h2>
+      <p class="t-web-lead closing__body">{c.body}</p>
+      <div class="site-actions pl-on-navy closing__actions">
+        <Button variant="prominent" href={c.primary.href}>{c.primary.label}</Button>
+      </div>
+      <p class="t-web-small closing__note">{c.note}</p>
+    </div>
+  </div>
+</Section>
+
+<style>
+  :global(.closing) { padding-bottom: 0; }
+  .closing__grid {
+    display: grid; grid-template-columns: 208px minmax(0, 720px);
+    column-gap: clamp(var(--ds-space-xxxl), 8vw, 128px); align-items: stretch;
+  }
+  /* The icon, then its plumb line carried on to the bottom edge of the band. */
+  .closing__mark { display: flex; flex-direction: column; align-items: center; }
+  .closing__icon { width: 208px; height: 208px; flex: none; }
+  /* It starts where the icon's rounded square ends (the art has a 10% clear margin), so it reads as one line. */
+  .closing__line { flex: 1; min-height: var(--web-space-section); width: 1px; margin-top: calc(-1 * var(--ds-space-lPlus)); background: var(--brand-brass); }
+  .closing__words { padding-block: var(--ds-space-xxl) var(--web-space-section); }
+  .closing__title { color: var(--brand-paper); }
+  .closing__body { margin-top: var(--ds-space-xl); max-width: 34em; color: color-mix(in srgb, var(--brand-paper) 82%, transparent); }
+  .closing__actions { margin-top: var(--ds-space-xxl); }
+  .closing__note { margin-top: var(--ds-space-m); color: color-mix(in srgb, var(--brand-paper) 72%, transparent); }
+  @media (max-width: 1023px) {
+    .closing__grid { grid-template-columns: 160px minmax(0, 1fr); }
+    .closing__icon { width: 160px; height: 160px; }
+  }
+  @media (max-width: 734px) {
+    .closing__grid { grid-template-columns: minmax(0, 1fr); }
+    .closing__mark { flex-direction: row; align-items: center; justify-content: flex-start; }
+    .closing__icon { width: 120px; height: 120px; }
+    .closing__line { display: none; }
+    .closing__words { padding-top: var(--ds-space-xl); }
+  }
+  @media print {
+    :global(.closing) { padding-bottom: 0; }
+    .closing__grid { display: block; }
+    .closing__line { display: none; }
+    .closing__icon { width: 64px; height: 64px; }
+    .closing__title, .closing__body, .closing__note { color: var(--ds-label-primary); }
+  }
+</style>

@@ -1,0 +1,11 @@
+# m6b-05: how first paint is measured
+
+**Context.** BUILD_PROMPT §6 M6: a 5k-line document reaches first paint in at most 150 ms. FirstPaintTests runs inside `swift test --parallel`, where many other suites share the process's main actor. Timed end to end, each `await` back onto the main actor waited behind other tests' main-actor work: alone the median was about 85 ms, in the full parallel PlumbKit run 147 ms (individual runs 85 to 188 ms, the first 1.3 s).
+
+**Decision.** First paint = decode the first `documents.render` page's JSON (LONG_DOC.md, 5,206 lines; page 0 = 400 blocks) -> `RenderService().build` (fresh service, no cache) -> `ReaderInstallableText.prepared` (bridging off the main actor) -> `install` -> `layoutViewport()`. Each stage is timed where it runs, including its actor hop; the test sums the stages. It does not count time a continuation spends waiting for the main actor while other tests in the same process hold it. 5 runs, every run counts (no warm-up), median <= 150 ms asserted. The test prints the summed median, the load average and the end-to-end wall-clock median next to each other. The reader view and its window exist before the clock starts (a window is open before a document opens).
+
+**Why.** The app's main actor is not busy running test suites when a document opens, so the wait caused by the test harness is not part of first paint. All the work itself (decode, build, bridge, install, layout) is still timed.
+
+**Revisit if** the gate runs this suite serialised or in its own process (then assert the wall-clock time), or the summed median comes within 20 ms of the budget (then the next step is m6b-04's note: build runs as NSAttributedString, or bridge the first screenful first).
+
+**Lead decision (2026-11-25, via ask).** Option (b): the stage-sum assert (<= 150 ms) stays and the printed line is labelled `first paint (work only, excludes main-actor queueing)`. M6 check 1 is NOT proven end to end by this test. The wall-clock median (about 230 ms under the parallel gate at load ~110, about 85 ms alone) is printed beside it. M6b's acceptance task must run FirstPaintTests alone (own process, no parallel gate) and assert the WALL median <= 150 ms. The threshold is unchanged.

@@ -1,0 +1,78 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "table.copyMarkdown": {
+      "comment": "Context menu item on a table in the reader: copies the table as GitHub-flavoured Markdown.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy as Markdown"
+          }
+        }
+      }
+    },
+    "table.copyTSV": {
+      "comment": "Context menu item on a table in the reader: copies the table as tab-separated values.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy as Tab-Separated Text"
+          }
+        }
+      }
+    },
+    "table.summary %lld %lld": {
+      "comment": "VoiceOver label of a whole table. First number: columns. Second: rows, the header row included.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Table, %1$lld columns, %2$lld rows"
+          }
+        }
+      }
+    },
+    "table.columnHeader %@ %lld": {
+      "comment": "VoiceOver label of a table's column header cell. First: the header text. Second: the column number, from 1.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, column header, column %2$lld"
+          }
+        }
+      }
+    },
+    "table.cell %@ %lld %@": {
+      "comment": "VoiceOver label of a table body cell. First: its column's header text. Second: its row number (the header is row 1). Third: the cell text.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, row %2$lld: %3$@"
+          }
+        }
+      }
+    },
+    "table.emptyCell": {
+      "comment": "VoiceOver value of an empty table cell.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "empty"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

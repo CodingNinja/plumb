@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LinkStatus.json",
+  "title": "LinkStatus",
+  "description": "How a link, wikilink, image or mention resolved (APP_DESIGN 10.5).",
+  "type": "string",
+  "enum": ["ok", "external_unchecked", "outside_repo", "ambiguous", "missing_anchor", "ok_not_checked_out", "case_mismatch", "ignored_target", "missing_file", "renamed", "missing_symbol", "missing_command"],
+  "x-enum-descriptions": {
+    "ok": "Resolves.",
+    "external_unchecked": "External URL; never fetched without consent.",
+    "outside_repo": "Escapes the repository root.",
+    "ambiguous": "A wikilink with several candidates.",
+    "missing_anchor": "The file exists, the anchor does not.",
+    "ok_not_checked_out": "In the tree but not on disk.",
+    "case_mismatch": "Matches only case-insensitively.",
+    "ignored_target": "Ignored by git but on disk.",
+    "missing_file": "No such file.",
+    "renamed": "The target was renamed; renamed_to has the new path.",
+    "missing_symbol": "A symbol mention that matches no symbol.",
+    "missing_command": "A command mention that matches no script or target."
+  }
+}

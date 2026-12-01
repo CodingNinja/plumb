@@ -1,0 +1,432 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 194,
+  "line_count": 18,
+  "word_count": 20,
+  "frontmatter": null,
+  "frontmatter_error": "",
+  "title": "Plan",
+  "title_source": "h1",
+  "first_paragraph": "No tasks here, but - [ ] in code and:",
+  "sections": [
+    {
+      "ordinal": 1,
+      "parent": -1,
+      "level": 1,
+      "heading": "Plan",
+      "anchor": "plan",
+      "path": "Plan",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 193,
+        "start_line": 1,
+        "end_line": 18,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 0,
+        "end_byte": 6,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "word_count": 5,
+      "body_sha256": "184741bc15d27197ba42412fa6c8109b8e4bcba70da366c78e2ee3d385af387c",
+      "simhash": 0,
+      "tasks": {
+        "total": 2,
+        "checked": 1
+      }
+    },
+    {
+      "ordinal": 2,
+      "parent": 1,
+      "level": 2,
+      "heading": "Next",
+      "anchor": "next",
+      "path": "Plan › Next",
+      "range": {
+        "start_byte": 41,
+        "end_byte": 112,
+        "start_line": 6,
+        "end_line": 10,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 41,
+        "end_byte": 48,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "word_count": 7,
+      "body_sha256": "57744725fc7ff24346eb3d87ce248ad5e0d3119da93ea9164b51774e4d2b16c6",
+      "simhash": 0,
+      "tasks": {
+        "total": 3,
+        "checked": 1
+      }
+    },
+    {
+      "ordinal": 3,
+      "parent": 1,
+      "level": 2,
+      "heading": "Later",
+      "anchor": "later",
+      "path": "Plan › Later",
+      "range": {
+        "start_byte": 114,
+        "end_byte": 193,
+        "start_line": 12,
+        "end_line": 18,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 114,
+        "end_byte": 122,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 1
+      },
+      "word_count": 8,
+      "body_sha256": "b8db2a8fcd88d8f6631247433d352fded5b3f5f20b6d154235eefee1a804dde6",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "slug": "plan",
+      "source": "heading",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 0,
+        "end_byte": 6,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "slug": "next",
+      "source": "heading",
+      "section_ordinal": 2,
+      "range": {
+        "start_byte": 41,
+        "end_byte": 48,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      }
+    },
+    {
+      "slug": "later",
+      "source": "heading",
+      "section_ordinal": 3,
+      "range": {
+        "start_byte": 114,
+        "end_byte": 122,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 1
+      }
+    }
+  ],
+  "links": [],
+  "code_blocks": [
+    {
+      "section_ordinal": 3,
+      "info": "",
+      "language": "",
+      "fenced": true,
+      "is_mermaid": false,
+      "text": "- [ ] inside a fence",
+      "range": {
+        "start_byte": 165,
+        "end_byte": 193,
+        "start_line": 16,
+        "end_line": 18,
+        "col": 1
+      },
+      "content_range": {
+        "start_byte": 169,
+        "end_byte": 189,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 1
+      }
+    }
+  ],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "heading",
+      "section_ordinal": 1,
+      "text": "Plan",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 4,
+          "kind": "text",
+          "source": {
+            "start_byte": 2,
+            "end_byte": 6,
+            "start_line": 1,
+            "end_line": 1,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 0,
+        "end_byte": 6,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 1,
+      "text": "done item",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 9,
+          "kind": "text",
+          "source": {
+            "start_byte": 14,
+            "end_byte": 23,
+            "start_line": 3,
+            "end_line": 3,
+            "col": 7
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 10,
+        "end_byte": 23,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 3
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 1,
+      "text": "open item",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 9,
+          "kind": "text",
+          "source": {
+            "start_byte": 30,
+            "end_byte": 39,
+            "start_line": 4,
+            "end_line": 4,
+            "col": 7
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 26,
+        "end_byte": 39,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 3
+      }
+    },
+    {
+      "kind": "heading",
+      "section_ordinal": 2,
+      "text": "Next",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 4,
+          "kind": "text",
+          "source": {
+            "start_byte": 44,
+            "end_byte": 48,
+            "start_line": 6,
+            "end_line": 6,
+            "col": 4
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 41,
+        "end_byte": 48,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 2,
+      "text": "numbered open",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 13,
+          "kind": "text",
+          "source": {
+            "start_byte": 57,
+            "end_byte": 70,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 8
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 53,
+        "end_byte": 70,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 4
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 2,
+      "text": "numbered done",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 13,
+          "kind": "text",
+          "source": {
+            "start_byte": 78,
+            "end_byte": 91,
+            "start_line": 9,
+            "end_line": 9,
+            "col": 8
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 74,
+        "end_byte": 91,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 4
+      }
+    },
+    {
+      "kind": "list_item",
+      "section_ordinal": 2,
+      "text": "nested open",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 11,
+          "kind": "text",
+          "source": {
+            "start_byte": 101,
+            "end_byte": 112,
+            "start_line": 10,
+            "end_line": 10,
+            "col": 10
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 97,
+        "end_byte": 112,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 6
+      }
+    },
+    {
+      "kind": "heading",
+      "section_ordinal": 3,
+      "text": "Later",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 5,
+          "kind": "text",
+          "source": {
+            "start_byte": 117,
+            "end_byte": 122,
+            "start_line": 12,
+            "end_line": 12,
+            "col": 4
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 114,
+        "end_byte": 122,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 3,
+      "text": "No tasks here, but - [ ] in code and:",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 19,
+          "kind": "text",
+          "source": {
+            "start_byte": 124,
+            "end_byte": 143,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 1
+          }
+        },
+        {
+          "text_start": 19,
+          "text_end": 32,
+          "kind": "code",
+          "source": {
+            "start_byte": 144,
+            "end_byte": 157,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 21
+          }
+        },
+        {
+          "text_start": 32,
+          "text_end": 37,
+          "kind": "text",
+          "source": {
+            "start_byte": 158,
+            "end_byte": 163,
+            "start_line": 14,
+            "end_line": 14,
+            "col": 35
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 124,
+        "end_byte": 163,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 1
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

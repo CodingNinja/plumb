@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LinkResolution.json",
+  "title": "LinkResolution",
+  "description": "Where a link, image, wikilink or mention points and whether it resolves.",
+  "type": "object",
+  "properties": {
+    "status": {"$ref": "LinkStatus.json"},
+    "doc_uid": {"type": "string", "description": "Target document, when it is one."},
+    "path": {"type": "string", "description": "Target path, repository-relative."},
+    "anchor": {"type": "string", "description": "Target anchor slug."},
+    "symbol": {"type": "string", "description": "Target symbol, for symbol mentions."},
+    "line": {"type": "integer", "minimum": 1, "description": "Target line, when the target is a line."},
+    "renamed_to": {"type": "string", "description": "New path, when status is renamed."},
+    "url": {"type": "string", "description": "The URL, for external links."},
+    "candidates": {"type": "array", "items": {"type": "string"}, "maxItems": 20, "description": "Candidate paths, when status is ambiguous."},
+    "probable": {"$ref": "LinkSuggestion.json", "description": "For a missing or ambiguous file link: the file it most probably means (b2-41). The reader draws a probable link when its confidence is high; links.suggest gives the alternatives."}
+  },
+  "required": ["status"]
+}

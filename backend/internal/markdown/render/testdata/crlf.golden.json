@@ -1,0 +1,211 @@
+{
+  "doc_uid": "doc_1",
+  "content_oid": "oid_1",
+  "renderer_version": "md-1",
+  "anchors": [
+    {
+      "slug": "crlf",
+      "block_id": "b6eabacfbd26d3b75",
+      "source": "heading"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b6eabacfbd26d3b75",
+      "kind": "heading",
+      "range": {
+        "start_line": 1,
+        "start_column": 1,
+        "end_line": 1,
+        "end_column": 7,
+        "start_offset": 0,
+        "end_offset": 6
+      },
+      "section_path": [
+        "CRLF"
+      ],
+      "data": {
+        "level": 1,
+        "inlines": [
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 1,
+              "start_column": 3,
+              "end_line": 1,
+              "end_column": 7,
+              "start_offset": 2,
+              "end_offset": 6
+            },
+            "data": {
+              "text": "CRLF"
+            }
+          }
+        ],
+        "anchor": "crlf"
+      }
+    },
+    {
+      "id": "b16be755d134fe988",
+      "kind": "paragraph",
+      "range": {
+        "start_line": 3,
+        "start_column": 1,
+        "end_line": 4,
+        "end_column": 27,
+        "start_offset": 10,
+        "end_offset": 46
+      },
+      "section_path": [
+        "CRLF"
+      ],
+      "data": {
+        "inlines": [
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 3,
+              "start_column": 1,
+              "end_line": 3,
+              "end_column": 9,
+              "start_offset": 10,
+              "end_offset": 18
+            },
+            "data": {
+              "text": "Line one"
+            }
+          },
+          {
+            "kind": "soft_break",
+            "range": {
+              "start_line": 3,
+              "start_column": 9,
+              "end_line": 4,
+              "end_column": 1,
+              "start_offset": 18,
+              "end_offset": 20
+            },
+            "data": {}
+          },
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 4,
+              "start_column": 1,
+              "end_line": 4,
+              "end_column": 10,
+              "start_offset": 20,
+              "end_offset": 29
+            },
+            "data": {
+              "text": "line two "
+            }
+          },
+          {
+            "kind": "code",
+            "range": {
+              "start_line": 4,
+              "start_column": 10,
+              "end_line": 4,
+              "end_column": 20,
+              "start_offset": 29,
+              "end_offset": 39
+            },
+            "data": {
+              "text": "code"
+            }
+          },
+          {
+            "kind": "text",
+            "range": {
+              "start_line": 4,
+              "start_column": 20,
+              "end_line": 4,
+              "end_column": 27,
+              "start_offset": 39,
+              "end_offset": 46
+            },
+            "data": {
+              "text": " été."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bae0916ec7f1d5f28",
+      "kind": "list",
+      "range": {
+        "start_line": 6,
+        "start_column": 1,
+        "end_line": 6,
+        "end_column": 11,
+        "start_offset": 50,
+        "end_offset": 60
+      },
+      "section_path": [
+        "CRLF"
+      ],
+      "data": {
+        "ordered": false,
+        "start": 1,
+        "tight": true,
+        "items": [
+          {
+            "task": "done",
+            "range": {
+              "start_line": 6,
+              "start_column": 1,
+              "end_line": 6,
+              "end_column": 11,
+              "start_offset": 50,
+              "end_offset": 60
+            },
+            "children": [
+              {
+                "id": "b86ae888d2b1d6905",
+                "kind": "paragraph",
+                "range": {
+                  "start_line": 6,
+                  "start_column": 3,
+                  "end_line": 6,
+                  "end_column": 11,
+                  "start_offset": 52,
+                  "end_offset": 60
+                },
+                "section_path": [
+                  "CRLF"
+                ],
+                "data": {
+                  "inlines": [
+                    {
+                      "kind": "text",
+                      "range": {
+                        "start_line": 6,
+                        "start_column": 7,
+                        "end_line": 6,
+                        "end_column": 11,
+                        "start_offset": 56,
+                        "end_offset": 60
+                      },
+                      "data": {
+                        "text": "item"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "total_blocks": 3,
+  "_meta": {
+    "snapshot_id": "snap_1",
+    "generation": 1,
+    "indexed_at": "2026-11-25T00:00:00Z",
+    "stale": false
+  }
+}

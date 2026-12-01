@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumb Icon Concepts</title>
+<style>
+:root { --bg:#F5F4F0; --card:#FFFFFF; --ink:#141A2E; --muted:#5B6075; --line:#E2E0D9; --brass:#B8861A; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0E1120; --card:#171B2E; --ink:#ECEAE4; --muted:#9A9FB5; --line:#262B44; --brass:#E3B341; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:40px 16px 64px; }
+h1 { font-size:28px; margin:0 0 6px; letter-spacing:-0.01em; }
+.lede { color:var(--muted); margin:0 0 28px; max-width:70ch; }
+.row { display:grid; grid-template-columns: 220px 256px 1fr auto; gap:28px; align-items:center; background:var(--card);
+  border:1px solid var(--line); border-radius:18px; padding:24px; margin-bottom:20px; }
+h2 { font-size:20px; margin:0 0 6px; }
+.meta p { margin:0; color:var(--muted); }
+.rec { font-size:12px; font-weight:600; color:var(--brass); border:1px solid currentColor; border-radius:99px; padding:1px 8px; margin-left:6px; vertical-align:middle; }
+figure { margin:0; text-align:center; }
+figcaption { font-size:12px; color:var(--muted); margin-top:4px; }
+img { display:block; margin:0 auto; }
+.ladder { display:flex; gap:18px; align-items:flex-end; justify-content:center; }
+.variants { display:flex; gap:12px; }
+.variants figure { padding:12px; border-radius:14px; }
+.ondark { background:#1E1E22; } .ondark figcaption { color:#AAA; }
+.ontint { background:linear-gradient(135deg,#2D5F9A,#5A3E8E); } .ontint figcaption { color:#E6E6F0; }
+@media (max-width: 980px) { .row { grid-template-columns:1fr; justify-items:center; text-align:center; } .hero img { width:200px; height:200px; } }
+</style></head>
+<body><main>
+<h1>Plumb app icon concepts</h1>
+<p class="lede">Five directions for the Plumb icon on the macOS icon grid (824 px body on a 1024 canvas). Each row shows the full-size icon, how it holds up at 256, 64, 32 and 16 px, and its dark and tinted (all white) versions. Hand-written SVG next to each PNG; regenerate with <code>python3 make_icons.py</code>.</p>
+<section class="row">
+  <div class="meta"><h2>Strata</h2><p>The brief as written: a glass plumb bob hangs dead still over three layers of knowledge, its brass tip just touching the newest layer.</p></div>
+  <figure class="hero"><img src="1-strata-light-1024.png" width="256" height="256" alt="Strata icon, light, 1024 px shown at 256"><figcaption>1024</figcaption></figure>
+  <div class="ladder">
+    <figure><img src="1-strata-light-256.png" width="128" height="128" alt="Strata at 256 px, shown half size"><figcaption>256</figcaption></figure>
+    <figure><img src="1-strata-light-64.png" width="64" height="64" alt="Strata at 64 px"><figcaption>64</figcaption></figure>
+    <figure><img src="1-strata-light-32.png" width="32" height="32" alt="Strata at 32 px"><figcaption>32</figcaption></figure>
+    <figure><img src="1-strata-light-16.png" width="16" height="16" alt="Strata at 16 px"><figcaption>16</figcaption></figure>
+  </div>
+  <div class="variants">
+    <figure class="ondark"><img src="1-strata-dark-256.png" width="128" height="128" alt="Strata, dark appearance"><figcaption>Dark</figcaption></figure>
+    <figure class="ontint"><img src="1-strata-mono-256.png" width="128" height="128" alt="Strata, tinted (all white)"><figcaption>Tinted</figcaption></figure>
+  </div>
+</section>
+<section class="row">
+  <div class="meta"><h2>Level</h2><p>The top layer of knowledge is itself a spirit level, and its bubble sits dead centre between the brass marks: your docs are level with your code.</p></div>
+  <figure class="hero"><img src="2-level-light-1024.png" width="256" height="256" alt="Level icon, light, 1024 px shown at 256"><figcaption>1024</figcaption></figure>
+  <div class="ladder">
+    <figure><img src="2-level-light-256.png" width="128" height="128" alt="Level at 256 px, shown half size"><figcaption>256</figcaption></figure>
+    <figure><img src="2-level-light-64.png" width="64" height="64" alt="Level at 64 px"><figcaption>64</figcaption></figure>
+    <figure><img src="2-level-light-32.png" width="32" height="32" alt="Level at 32 px"><figcaption>32</figcaption></figure>
+    <figure><img src="2-level-light-16.png" width="16" height="16" alt="Level at 16 px"><figcaption>16</figcaption></figure>
+  </div>
+  <div class="variants">
+    <figure class="ondark"><img src="2-level-dark-256.png" width="128" height="128" alt="Level, dark appearance"><figcaption>Dark</figcaption></figure>
+    <figure class="ontint"><img src="2-level-mono-256.png" width="128" height="128" alt="Level, tinted (all white)"><figcaption>Tinted</figcaption></figure>
+  </div>
+</section>
+<section class="row">
+  <div class="meta"><h2>Edge</h2><p>A stack of knowledge stands at the edge of a ledge, and the plumb line drops flush past its face: the edge is true all the way down.</p></div>
+  <figure class="hero"><img src="3-edge-light-1024.png" width="256" height="256" alt="Edge icon, light, 1024 px shown at 256"><figcaption>1024</figcaption></figure>
+  <div class="ladder">
+    <figure><img src="3-edge-light-256.png" width="128" height="128" alt="Edge at 256 px, shown half size"><figcaption>256</figcaption></figure>
+    <figure><img src="3-edge-light-64.png" width="64" height="64" alt="Edge at 64 px"><figcaption>64</figcaption></figure>
+    <figure><img src="3-edge-light-32.png" width="32" height="32" alt="Edge at 32 px"><figcaption>32</figcaption></figure>
+    <figure><img src="3-edge-light-16.png" width="16" height="16" alt="Edge at 16 px"><figcaption>16</figcaption></figure>
+  </div>
+  <div class="variants">
+    <figure class="ondark"><img src="3-edge-dark-256.png" width="128" height="128" alt="Edge, dark appearance"><figcaption>Dark</figcaption></figure>
+    <figure class="ontint"><img src="3-edge-mono-256.png" width="128" height="128" alt="Edge, tinted (all white)"><figcaption>Tinted</figcaption></figure>
+  </div>
+</section>
+<section class="row">
+  <div class="meta"><h2>Mirror</h2><p>A bob meets its own reflection tip to tip at the waterline: what is written (above) matches what is built (below).</p></div>
+  <figure class="hero"><img src="4-mirror-light-1024.png" width="256" height="256" alt="Mirror icon, light, 1024 px shown at 256"><figcaption>1024</figcaption></figure>
+  <div class="ladder">
+    <figure><img src="4-mirror-light-256.png" width="128" height="128" alt="Mirror at 256 px, shown half size"><figcaption>256</figcaption></figure>
+    <figure><img src="4-mirror-light-64.png" width="64" height="64" alt="Mirror at 64 px"><figcaption>64</figcaption></figure>
+    <figure><img src="4-mirror-light-32.png" width="32" height="32" alt="Mirror at 32 px"><figcaption>32</figcaption></figure>
+    <figure><img src="4-mirror-light-16.png" width="16" height="16" alt="Mirror at 16 px"><figcaption>16</figcaption></figure>
+  </div>
+  <div class="variants">
+    <figure class="ondark"><img src="4-mirror-dark-256.png" width="128" height="128" alt="Mirror, dark appearance"><figcaption>Dark</figcaption></figure>
+    <figure class="ontint"><img src="4-mirror-mono-256.png" width="128" height="128" alt="Mirror, tinted (all white)"><figcaption>Tinted</figcaption></figure>
+  </div>
+</section>
+<section class="row">
+  <div class="meta"><h2>Lens <span class="rec">Recommended</span></h2><p>Outside the glass bob the layers have drifted out of level; seen through it, they are perfectly true. Plumb shows you what is really there.</p></div>
+  <figure class="hero"><img src="5-lens-light-1024.png" width="256" height="256" alt="Lens icon, light, 1024 px shown at 256"><figcaption>1024</figcaption></figure>
+  <div class="ladder">
+    <figure><img src="5-lens-light-256.png" width="128" height="128" alt="Lens at 256 px, shown half size"><figcaption>256</figcaption></figure>
+    <figure><img src="5-lens-light-64.png" width="64" height="64" alt="Lens at 64 px"><figcaption>64</figcaption></figure>
+    <figure><img src="5-lens-light-32.png" width="32" height="32" alt="Lens at 32 px"><figcaption>32</figcaption></figure>
+    <figure><img src="5-lens-light-16.png" width="16" height="16" alt="Lens at 16 px"><figcaption>16</figcaption></figure>
+  </div>
+  <div class="variants">
+    <figure class="ondark"><img src="5-lens-dark-256.png" width="128" height="128" alt="Lens, dark appearance"><figcaption>Dark</figcaption></figure>
+    <figure class="ontint"><img src="5-lens-mono-256.png" width="128" height="128" alt="Lens, tinted (all white)"><figcaption>Tinted</figcaption></figure>
+  </div>
+</section>
+</main></body></html>

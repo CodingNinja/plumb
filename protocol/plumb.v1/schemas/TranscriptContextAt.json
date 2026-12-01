@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TranscriptContextAt.json",
+  "title": "TranscriptContextAt",
+  "description": "What the agent had read by a turn.",
+  "type": "object",
+  "properties": {
+    "turn": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Turn number."
+    },
+    "docs_read": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Distinct documents read up to and including this turn."
+    },
+    "approx_tokens": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Rough size of what it read, in tokens (characters / 4)."
+    }
+  },
+  "required": [
+    "turn",
+    "docs_read",
+    "approx_tokens"
+  ]
+}

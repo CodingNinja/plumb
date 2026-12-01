@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeReportConcept.json",
+  "title": "ChangeReportConcept",
+  "description": "One change in meaning, written by the on-device model (a hypothesis, not a fact).",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "$ref": "ChangeConceptKind.json"
+    },
+    "text": {
+      "type": "string",
+      "description": "The change in one plain sentence.",
+      "minLength": 1
+    },
+    "section": {
+      "type": "string",
+      "description": "Where it is, for example 3 paragraph 2."
+    }
+  },
+  "required": [
+    "kind",
+    "text"
+  ]
+}

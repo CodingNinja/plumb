@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalMerge.json",
+  "title": "ProposalMerge",
+  "description": "What happened when a change was applied to a file that may have changed since the agent wrote it.",
+  "type": "object",
+  "properties": {
+    "outcome": {
+      "$ref": "ProposalMergeOutcome.json"
+    },
+    "note": {
+      "type": "string",
+      "description": "One plain sentence for the person saying what happened and what to do next."
+    }
+  },
+  "required": [
+    "outcome",
+    "note"
+  ]
+}

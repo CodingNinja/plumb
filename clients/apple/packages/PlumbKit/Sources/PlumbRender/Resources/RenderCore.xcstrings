@@ -1,0 +1,54 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "overlay.kind.claim": {
+      "comment": "Overlay kind: a claim pin in the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claim"
+          }
+        }
+      }
+    },
+    "overlay.kind.reference": {
+      "comment": "Overlay kind: a living reference (link, wikilink or mention).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reference"
+          }
+        }
+      }
+    },
+    "overlay.kind.searchHit": {
+      "comment": "Overlay kind: a find-bar match in the reader.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search result"
+          }
+        }
+      }
+    },
+    "overlay.kind.diffHighlight": {
+      "comment": "Overlay kind: a highlighted change since the document was verified.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/GateResult.json",
+  "title": "GateResult",
+  "description": "Result of the session's doc gate.",
+  "type": "string",
+  "enum": ["pass", "warn", "fail"],
+  "x-enum-descriptions": {
+    "pass": "Pass.",
+    "warn": "Warn: doc debt.",
+    "fail": "Fail."
+  }
+}

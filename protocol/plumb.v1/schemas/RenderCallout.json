@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderCallout.json",
+  "title": "RenderCallout",
+  "description": "A block quote classified as a callout; clients never detect [!NOTE] themselves.",
+  "type": "object",
+  "properties": {
+    "callout_kind": {"$ref": "CalloutKind.json"},
+    "source": {"$ref": "CalloutSource.json"},
+    "raw_type": {"type": "string", "minLength": 1, "description": "The type as written, for example NOTE or faq."},
+    "title": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Custom title (Obsidian); empty for the default title."},
+    "children": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "description": "Body blocks."}
+  },
+  "required": ["callout_kind", "source", "raw_type", "title", "children"]
+}

@@ -1,0 +1,150 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "code.copy": {
+      "comment": "Tooltip and VoiceOver label of the copy button that appears on a code block in the reader when the pointer is over it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy code"
+          }
+        }
+      }
+    },
+    "code.copyFormatted": {
+      "comment": "Button and menu item on a code block showing its pretty-printed JSON: copies the formatted text (Copy code copies the text as written).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy formatted"
+          }
+        }
+      }
+    },
+    "code.asWritten": {
+      "comment": "Segment of the switch beside a code block language label: shows the code exactly as the document has it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As written"
+          }
+        }
+      }
+    },
+    "code.formatted": {
+      "comment": "Segment of the switch beside a code block language label: shows JSON pretty-printed (display only, the document is not changed).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formatted"
+          }
+        }
+      }
+    },
+    "code.formatSwitch": {
+      "comment": "VoiceOver label of the As written / Formatted switch on a JSON code block.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code display"
+          }
+        }
+      }
+    },
+    "code.wrapLines": {
+      "comment": "Context menu item on a code block: wraps long lines at spaces and after commas instead of scrolling them sideways.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wrap Lines"
+          }
+        }
+      }
+    },
+    "code.showFormatted": {
+      "comment": "Context menu item on a JSON code block: shows it pretty-printed.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Formatted"
+          }
+        }
+      }
+    },
+    "code.showAsWritten": {
+      "comment": "Context menu item on a JSON code block: shows it exactly as the document has it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show As Written"
+          }
+        }
+      }
+    },
+    "code.copyAsWritten": {
+      "comment": "Context menu item on a code block: copies the code exactly as written.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Code"
+          }
+        }
+      }
+    },
+    "code.copied": {
+      "comment": "VoiceOver announcement after a code block's code was copied to the clipboard.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "code.copyAction %@ %@": {
+      "comment": "VoiceOver action on the reader text: copies one code block. %1$@ is the language (for example Swift), %2$@ the start of its first line.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy %1$@ code starting “%2$@”"
+          }
+        }
+      }
+    },
+    "code.copyActionPlain %@": {
+      "comment": "VoiceOver action on the reader text: copies one code block that has no language. %@ is the start of its first line.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy code starting “%@”"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

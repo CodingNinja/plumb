@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LedgerConflictKept.json",
+  "title": "LedgerConflictKept",
+  "description": "Which judgment ledger.import kept when the file and this Mac's ledger disagree: always the newer one.",
+  "type": "string",
+  "enum": [
+    "existing",
+    "imported"
+  ],
+  "x-enum-descriptions": {
+    "existing": "This Mac's judgment is newer and stays.",
+    "imported": "The file's judgment is newer and replaced this Mac's."
+  }
+}

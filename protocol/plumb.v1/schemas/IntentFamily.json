@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IntentFamily.json",
+  "title": "IntentFamily",
+  "description": "Muted taxonomy family of an intent (APP_DESIGN 5.4.7).",
+  "type": "string",
+  "enum": ["reference", "guide", "decision", "exploration", "plan", "record", "agent", "other", "unknown"],
+  "x-enum-descriptions": {
+    "reference": "architecture, specification, api_reference, policy.",
+    "guide": "readme, guide_setup, test_docs.",
+    "decision": "decision.",
+    "exploration": "investigation, research, design_proposal, session_notes.",
+    "plan": "plan, todo.",
+    "record": "changelog, meeting_notes.",
+    "agent": "agent_instructions.",
+    "other": "Everything else.",
+    "unknown": "Not classified."
+  }
+}

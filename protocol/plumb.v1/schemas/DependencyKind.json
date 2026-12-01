@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DependencyKind.json",
+  "title": "DependencyKind",
+  "description": "What a lockfile entry locks.",
+  "type": "string",
+  "enum": ["file", "symbol", "literal"],
+  "x-enum-descriptions": {
+    "file": "A file's blob.",
+    "symbol": "A symbol's signature and body.",
+    "literal": "A literal string in a file."
+  }
+}

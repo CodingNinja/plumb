@@ -1,0 +1,13 @@
+title = "demo"
+
+[server]
+port = 8080
+
+[server.tls]
+cert = "c"
+
+[server.tls.deep]
+x = 1
+
+[[items]]
+name = "a"

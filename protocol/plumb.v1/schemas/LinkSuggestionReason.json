@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LinkSuggestionReason.json",
+  "title": "LinkSuggestionReason",
+  "description": "The strongest signal behind a link suggestion.",
+  "type": "string",
+  "enum": ["only_match", "same_folder", "nearest_above", "above", "below", "mentioned_nearby", "near_linked_files", "changed_together", "same_name", "case_differs", "similar_name"],
+  "x-enum-descriptions": {
+    "only_match": "The only file in the repository with this name.",
+    "same_folder": "In the document's own folder.",
+    "nearest_above": "The closest file of this name in a folder above the document.",
+    "above": "In a folder above the document, not the closest.",
+    "below": "In a folder below the document.",
+    "mentioned_nearby": "A folder in its path is named in the text around the link.",
+    "near_linked_files": "Next to files the document links to.",
+    "changed_together": "Often changed in the same commits as the document.",
+    "same_name": "Same name, elsewhere in the repository.",
+    "case_differs": "Same name with different capitalisation.",
+    "similar_name": "A similar name, not the same one."
+  }
+}

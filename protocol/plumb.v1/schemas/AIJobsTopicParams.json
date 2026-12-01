@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobsTopicParams.json",
+  "title": "AIJobsTopicParams",
+  "description": "Params for topic ai.jobs.",
+  "type": "object",
+  "properties": {
+    "worker_id": {
+      "type": "string",
+      "description": "The worker from ai.worker.register.",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "worker_id"
+  ]
+}

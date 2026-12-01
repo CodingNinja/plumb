@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SubscribeResult.json",
+  "title": "SubscribeResult",
+  "description": "The result of subscribe (AM1 5.5).",
+  "type": "object",
+  "properties": {
+    "sub": {"type": "string", "minLength": 1, "description": "The subscription id, unique within the session."},
+    "topic": {"$ref": "Topic.json"},
+    "cursor": {"type": "string", "minLength": 1, "description": "Durable position of the snapshot; resume from it."},
+    "snapshot": {"$ref": "TopicSnapshot.json"}
+  },
+  "required": ["sub", "topic", "cursor", "snapshot"]
+}

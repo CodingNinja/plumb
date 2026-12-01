@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ErrorData.json",
+  "title": "ErrorData",
+  "description": "Plumb detail in the JSON-RPC error.data member (AM1 5.4).",
+  "type": "object",
+  "properties": {
+    "plumb_code": {"$ref": "PlumbCode.json"},
+    "message_key": {"type": "string", "minLength": 1, "description": "Localisation key for the UI message."},
+    "retryable": {"type": "boolean", "description": "True when the same request may succeed later."},
+    "details": {"type": "object", "additionalProperties": {"type": "string"}, "description": "Evidence references and parameters for the message; never model prose."}
+  },
+  "required": ["plumb_code", "message_key", "retryable"]
+}

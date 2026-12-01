@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerifyResult.json",
+  "title": "VerifyResult",
+  "description": "Result of documents.verify: the judgment, the new lockfile and the new validity.",
+  "type": "object",
+  "properties": {
+    "judgment_id": {"type": "string", "minLength": 1, "description": "Opaque judgment id."},
+    "applied": {"type": "array", "items": {"$ref": "AppliedJudgment.json"}, "description": "What changed."},
+    "undo_until": {"type": "string", "format": "date-time", "description": "Undo possible until (UTC)."},
+    "lockfile": {"$ref": "Lockfile.json"},
+    "validity": {"$ref": "ValidityInfo.json"}
+  },
+  "required": ["judgment_id", "applied", "lockfile", "validity"]
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Proposal.json",
+  "title": "Proposal",
+  "description": "One proposal in the review queue (ledger proposals, APP_DESIGN 12.6). Everything in it was written by an agent: it is attested, never fact, until a person accepts or applies it.",
+  "type": "object",
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "description": "The proposal.",
+      "minLength": 1
+    },
+    "kind": {
+      "$ref": "ProposalKind.json"
+    },
+    "status": {
+      "$ref": "ProposalStatus.json"
+    },
+    "status_note": {
+      "type": "string",
+      "description": "Why the status is what it is, in a plain sentence (for example why it is out of date)."
+    },
+    "title": {
+      "type": "string",
+      "description": "A one-line title.",
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "description": "Why the agent proposes it, in its own words (attested)."
+    },
+    "body": {
+      "type": "string",
+      "description": "What is proposed, as plain text: the decision statement and options, the supersede reason, or the session summary."
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "$ref": "ProposalOption.json"
+      },
+      "description": "For a decision: the options the agent weighed, in the order it sent them. Absent when it sent none, and then the choice is accept or reject."
+    },
+    "chosen_option_id": {
+      "type": "string",
+      "description": "For an accepted decision: the option the person picked. Absent when they answered in their own words."
+    },
+    "own_words": {
+      "type": "string",
+      "description": "For an accepted decision: what the person decided in their own words instead of picking an option."
+    },
+    "path": {
+      "type": "string",
+      "description": "The file it changes or concerns, relative to the repository root."
+    },
+    "related_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Other files the agent named."
+    },
+    "client_name": {
+      "type": "string",
+      "description": "The agent that sent it (MCP clientInfo.name), when known."
+    },
+    "session_id": {
+      "type": "string",
+      "description": "The agent session, when given."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was submitted (UTC)."
+    },
+    "decided_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When a person decided (UTC)."
+    },
+    "decision_reason": {
+      "type": "string",
+      "description": "The reason a person gave when rejecting or deferring."
+    },
+    "applies_cleanly": {
+      "type": "boolean",
+      "description": "For a change: true when it fits the file as it is now."
+    },
+    "patch": {
+      "type": "string",
+      "description": "For a change: the unified diff to copy (proposals.get only)."
+    },
+    "authority_warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Plain warnings about the target document."
+    },
+    "prior_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgePriorMatch.json"
+      },
+      "description": "Rejected or deferred decisions it resembles."
+    },
+    "refuted_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeRefutedMatch.json"
+      },
+      "description": "Refuted inferences its text restates."
+    },
+    "can_apply": {
+      "type": "boolean",
+      "description": "True when Apply to Working Tree is offered."
+    },
+    "can_accept": {
+      "type": "boolean",
+      "description": "True when Accept is offered."
+    },
+    "can_undo": {
+      "type": "boolean",
+      "description": "True when Undo is offered: the change was applied and the file still holds exactly what Plumb wrote."
+    },
+    "applied_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When a person applied the change to the working tree (UTC). Absent until it is applied."
+    }
+  },
+  "required": [
+    "proposal_id",
+    "kind",
+    "status",
+    "title",
+    "created_at",
+    "applies_cleanly",
+    "authority_warnings",
+    "prior_matches",
+    "refuted_matches",
+    "can_apply",
+    "can_accept",
+    "can_undo"
+  ]
+}

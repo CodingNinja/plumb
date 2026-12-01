@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/BannerKind.json",
+  "title": "BannerKind",
+  "description": "A reader banner (APP_DESIGN 4.5.9).",
+  "type": "string",
+  "enum": ["superseded", "historical", "working_notes", "proposal", "deleted", "other_branch"],
+  "x-enum-descriptions": {
+    "superseded": "Superseded by successor.",
+    "historical": "Describes the past.",
+    "working_notes": "An investigation: hypotheses, not guidance.",
+    "proposal": "Describes intended behaviour.",
+    "deleted": "Deleted in commit; showing the last version.",
+    "other_branch": "Exists only on branch."
+  }
+}

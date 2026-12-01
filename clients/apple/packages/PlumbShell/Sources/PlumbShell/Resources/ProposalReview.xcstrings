@@ -1,0 +1,1040 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "proposals.action.accept": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept"
+          }
+        }
+      }
+    },
+    "proposals.action.accept.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Records this as accepted, by you (⌘↩). No file is changed; write it into a document when you're ready."
+          }
+        }
+      }
+    },
+    "proposals.action.accept.session.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marks the agent's report as read and fine (⌘↩). No file is changed."
+          }
+        }
+      }
+    },
+    "proposals.action.accept.supersede.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Records your judgment that the newer document replaces the older one (⌘↩). No file is changed."
+          }
+        }
+      }
+    },
+    "proposals.action.apply": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply Change"
+          }
+        }
+      }
+    },
+    "proposals.action.apply.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writes this change into %@ in the copy you're working in (⌘↩). Plumb doesn't stage or commit it, so you can review it in your editor first."
+          }
+        }
+      }
+    },
+    "proposals.action.apply.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This change no longer fits the file, so Plumb won't write it. Copy the patch, or ask the agent to send it again."
+          }
+        }
+      }
+    },
+    "proposals.action.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Patch"
+          }
+        }
+      }
+    },
+    "proposals.action.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the change as a patch (⇧⌘C) to paste into your editor or apply with Git. Nothing is written."
+          }
+        }
+      }
+    },
+    "proposals.action.defer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decide Later"
+          }
+        }
+      }
+    },
+    "proposals.action.defer.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sets this aside without deciding (⇧⌘L). It stays under Set Aside until you come back to it."
+          }
+        }
+      }
+    },
+    "proposals.action.reject": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reject…"
+          }
+        }
+      }
+    },
+    "proposals.action.reject.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turns this down with a short reason (⌘⌫). Nothing is written to your files."
+          }
+        }
+      }
+    },
+    "proposals.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "proposals.card.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the agent proposes"
+          }
+        }
+      }
+    },
+    "proposals.card.diff": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What would change"
+          }
+        }
+      }
+    },
+    "proposals.card.diff.truncated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Showing the first %lld lines. Copy Patch copies all of it."
+          }
+        }
+      }
+    },
+    "proposals.card.prior": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decided before"
+          }
+        }
+      }
+    },
+    "proposals.card.prior.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Earlier decisions with similar wording that were turned down, put off or replaced. Plumb compares the words only; it doesn't judge whether they're the same idea."
+          }
+        }
+      }
+    },
+    "proposals.card.prior.line": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%@)"
+          }
+        }
+      }
+    },
+    "proposals.card.refuted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Someone said this isn't true"
+          }
+        }
+      }
+    },
+    "proposals.card.refuted.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A person on this repository marked a statement like this as wrong. Check the agent has new evidence before you accept it."
+          }
+        }
+      }
+    },
+    "proposals.card.refuted.reason": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why: %@"
+          }
+        }
+      }
+    },
+    "proposals.card.related": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other files it mentions"
+          }
+        }
+      }
+    },
+    "proposals.card.similarity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%% similar wording"
+          }
+        }
+      }
+    },
+    "proposals.card.warnings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worth knowing"
+          }
+        }
+      }
+    },
+    "proposals.detail.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn't load this proposal."
+          }
+        }
+      }
+    },
+    "proposals.diff.added": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added: %@"
+          }
+        }
+      }
+    },
+    "proposals.diff.blank": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "blank line"
+          }
+        }
+      }
+    },
+    "proposals.diff.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent sent no change for this file."
+          }
+        }
+      }
+    },
+    "proposals.diff.removed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed: %@"
+          }
+        }
+      }
+    },
+    "proposals.diff.unchanged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unchanged: %@"
+          }
+        }
+      }
+    },
+    "proposals.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "proposals.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No agent has proposed anything that's waiting for you. When one suggests a change or a decision, it appears here."
+          }
+        }
+      }
+    },
+    "proposals.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to Review"
+          }
+        }
+      }
+    },
+    "proposals.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Load Proposals"
+          }
+        }
+      }
+    },
+    "proposals.fit.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired"
+          }
+        }
+      }
+    },
+    "proposals.fit.observed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already in the file"
+          }
+        }
+      }
+    },
+    "proposals.fit.ok": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fits the file as it is now"
+          }
+        }
+      }
+    },
+    "proposals.fit.ok.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file hasn't changed in a way that clashes with this change, so Plumb can apply it exactly as the agent wrote it."
+          }
+        }
+      }
+    },
+    "proposals.fit.outdated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of date"
+          }
+        }
+      }
+    },
+    "proposals.fit.outdated.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file changed after the agent wrote this, in a place the change touches, so Plumb could not merge the two. You can copy it, reject it or set it aside; ask the agent to send it again."
+          }
+        }
+      }
+    },
+    "proposals.from": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "from %@"
+          }
+        }
+      }
+    },
+    "proposals.from.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "from an agent"
+          }
+        }
+      }
+    },
+    "proposals.kind.change": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed change"
+          }
+        }
+      }
+    },
+    "proposals.kind.decision": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed decision"
+          }
+        }
+      }
+    },
+    "proposals.kind.idea": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed idea"
+          }
+        }
+      }
+    },
+    "proposals.kind.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposal"
+          }
+        }
+      }
+    },
+    "proposals.kind.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report of an agent's work"
+          }
+        }
+      }
+    },
+    "proposals.kind.supersede": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed replacement"
+          }
+        }
+      }
+    },
+    "proposals.kind.verification": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Says a document is checked"
+          }
+        }
+      }
+    },
+    "proposals.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading proposals…"
+          }
+        }
+      }
+    },
+    "proposals.loading.one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the proposal…"
+          }
+        }
+      }
+    },
+    "proposals.menu.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposal"
+          }
+        }
+      }
+    },
+    "proposals.menu.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open a proposal from Today to use this. Agents suggest changes; nothing is written until you choose."
+          }
+        }
+      }
+    },
+    "proposals.outcome.accepted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepted."
+          }
+        }
+      }
+    },
+    "proposals.outcome.applied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applied to %@. Nothing was staged or committed."
+          }
+        }
+      }
+    },
+    "proposals.outcome.changed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was written: this proposal changed since you opened it."
+          }
+        }
+      }
+    },
+    "proposals.outcome.copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patch copied."
+          }
+        }
+      }
+    },
+    "proposals.outcome.deferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set aside for later."
+          }
+        }
+      }
+    },
+    "proposals.outcome.rejected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rejected. Agents will see your reason the next time they propose something similar."
+          }
+        }
+      }
+    },
+    "proposals.outcome.undoConflict": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file has changed since this was applied, so it was left as it is. Nothing was lost."
+          }
+        }
+      }
+    },
+    "proposals.outcome.undone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undone. The file is back as it was."
+          }
+        }
+      }
+    },
+    "proposals.prior.abandoned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dropped"
+          }
+        }
+      }
+    },
+    "proposals.prior.deferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "put off"
+          }
+        }
+      }
+    },
+    "proposals.prior.rejected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "turned down"
+          }
+        }
+      }
+    },
+    "proposals.prior.reverted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "undone"
+          }
+        }
+      }
+    },
+    "proposals.prior.superseded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "replaced"
+          }
+        }
+      }
+    },
+    "proposals.reject.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reject"
+          }
+        }
+      }
+    },
+    "proposals.fit.outdated.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next: ask the agent to send it again, or copy the patch and apply it yourself."
+          }
+        }
+      }
+    },
+    "proposals.outcome.merged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file changed since. Plumb merged your proposal with those changes. Undo puts it back."
+          }
+        }
+      }
+    },
+    "proposals.outcome.notmerged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file changed in the same place, so Plumb didn't write anything. Ask the agent to send it again, or copy the patch."
+          }
+        }
+      }
+    },
+    "proposals.reject.footnote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents will see this the next time they propose something similar. Nothing is written to your files."
+          }
+        }
+      }
+    },
+    "proposals.reject.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why? One line is enough."
+          }
+        }
+      }
+    },
+    "proposals.reject.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reject This Proposal?"
+          }
+        }
+      }
+    },
+    "proposals.row": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld proposals from agents are waiting for your review"
+          }
+        }
+      }
+    },
+    "proposals.row.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coding agents can suggest changes to your documents and decisions, but they never change anything themselves. Open to apply, accept, reject or set each one aside."
+          }
+        }
+      }
+    },
+    "proposals.row.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the proposals for review."
+          }
+        }
+      }
+    },
+    "proposals.row.one": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 proposal from an agent is waiting for your review"
+          }
+        }
+      }
+    },
+    "proposals.section.set_aside": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set aside"
+          }
+        }
+      }
+    },
+    "proposals.section.waiting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for you"
+          }
+        }
+      }
+    },
+    "proposals.select": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a proposal to review it."
+          }
+        }
+      }
+    },
+    "proposals.session": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "session %@"
+          }
+        }
+      }
+    },
+    "proposals.session.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The agent's working session that sent this, so you can match it with what the agent told you."
+          }
+        }
+      }
+    },
+    "proposals.status.deferred": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set aside %@"
+          }
+        }
+      }
+    },
+    "proposals.subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing an agent proposes is written until you choose to. Agents only see what you decide."
+          }
+        }
+      }
+    },
+    "proposals.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposals from Agents"
+          }
+        }
+      }
+    },
+    "proposals.try_again": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "proposals.unavailable.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Plumb service this window is connected to can't show proposals from agents. Quit and reopen Plumb to update it."
+          }
+        }
+      }
+    },
+    "proposals.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposals Aren't Available"
+          }
+        }
+      }
+    },
+    "proposals.undo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "proposals.undo.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put the file back as it was before this change. Nothing else is touched."
+          }
+        }
+      }
+    },
+    "proposals.undo.menu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo Apply Change"
+          }
+        }
+      }
+    },
+    "proposals.working": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working…"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

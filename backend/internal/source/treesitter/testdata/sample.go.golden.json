@@ -1,0 +1,376 @@
+{
+  "language": "go",
+  "extractor": "ts:go@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.go::MaxTrim",
+      "name": "MaxTrim",
+      "qualified_name": "MaxTrim",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 99,
+        "end_byte": 111,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 7
+      },
+      "signature": "MaxTrim",
+      "signature_hash": "d2be2e869955b92864391872a7e591d94346f74047db6b01ce3ad1d745fc3587",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "MaxTrim is the largest trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Low",
+      "name": "Low",
+      "qualified_name": "Low",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 148,
+        "end_byte": 158,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 2
+      },
+      "signature": "Low",
+      "signature_hash": "f793de205ead5ac302c4a1627829dea41f176b1068b993a32373fc869918374b",
+      "body_hash": "9604832cb6e918585fe94b71b9aadb332f43e28a0fca596fbd262c8943f5f754",
+      "doc_comment": "Low is the low level.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::high",
+      "name": "high",
+      "qualified_name": "high",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 160,
+        "end_byte": 164,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 2
+      },
+      "signature": "high",
+      "signature_hash": "6ef7c9b15ecdd69083724b84cfdc2100351963488b51b4ea2fcbddf493fbec94",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.go::Engine",
+      "name": "Engine",
+      "qualified_name": "Engine",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 230,
+        "end_byte": 312,
+        "start_line": 18,
+        "end_line": 22,
+        "col": 6
+      },
+      "signature": "Engine struct",
+      "signature_hash": "65126029a92d6cb284cc577b06fbf243fed2c70684ada516089bca39ecf6774a",
+      "body_hash": "a6e89cf033726aef7abf321f034ec36a019b8dbde0e627c39ec1483a50cb60fc",
+      "doc_comment": "Engine trims things.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Engine.Level",
+      "name": "Level",
+      "qualified_name": "Engine.Level",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 279,
+        "end_byte": 288,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 2
+      },
+      "signature": "Level int",
+      "signature_hash": "6fae09801ee11b2b4f81620ff1e70908d470ee8ac25a62ab386c07e15c1b1521",
+      "body_hash": "",
+      "doc_comment": "Level is the current level.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Engine.cache",
+      "name": "cache",
+      "qualified_name": "Engine.cache",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 290,
+        "end_byte": 310,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 2
+      },
+      "signature": "cache map[string]int",
+      "signature_hash": "ee2188cc4f005b1f6d1d159e053da42e101560586057cbd23a59d23973923804",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.go::Trimmer",
+      "name": "Trimmer",
+      "qualified_name": "Trimmer",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 354,
+        "end_byte": 398,
+        "start_line": 25,
+        "end_line": 27,
+        "col": 6
+      },
+      "signature": "Trimmer interface { Apply(amount int) int }",
+      "signature_hash": "f25ad27faacb2b0d0c3e35a53abf23eca0861462a44dac144aee13ae3a7370fe",
+      "body_hash": "",
+      "doc_comment": "Trimmer is anything that trims.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Trimmer.Apply",
+      "name": "Apply",
+      "qualified_name": "Trimmer.Apply",
+      "kind": "method",
+      "container": "Trimmer",
+      "range": {
+        "start_byte": 375,
+        "end_byte": 396,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 2
+      },
+      "signature": "Apply(amount int) int",
+      "signature_hash": "783bd9a11c0bac5919f45e005ca7c0d9cca2a9035bee87d8a982f3c222902f77",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Level",
+      "name": "Level",
+      "qualified_name": "Level",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 431,
+        "end_byte": 440,
+        "start_line": 30,
+        "end_line": 30,
+        "col": 6
+      },
+      "signature": "Level int",
+      "signature_hash": "6fae09801ee11b2b4f81620ff1e70908d470ee8ac25a62ab386c07e15c1b1521",
+      "body_hash": "",
+      "doc_comment": "Level is a trim level.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::NewEngine",
+      "name": "NewEngine",
+      "qualified_name": "NewEngine",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 474,
+        "end_byte": 541,
+        "start_line": 33,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "func NewEngine(level int) *Engine",
+      "signature_hash": "5b0d53f912108604341e4c86a7ce219bcf1db34c77ef3b8402b4242bd2056ba5",
+      "body_hash": "c06522360286a476c2414a0e1accdb6bf79cbe209e8886ddf0e2b5d1f15648ac",
+      "doc_comment": "NewEngine returns an engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Engine.Apply",
+      "name": "Apply",
+      "qualified_name": "Engine.Apply",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 568,
+        "end_byte": 635,
+        "start_line": 38,
+        "end_line": 40,
+        "col": 1
+      },
+      "signature": "func (e *Engine) Apply(amount int) int",
+      "signature_hash": "7fb3ef3626154932320210e29d9dad313c0eabd881b2f3f692eea6054bd3d189",
+      "body_hash": "a822fe097e92905e7837c024e3cd6e8872def8d16a7f594157b7b0b2387ed874",
+      "doc_comment": "Apply applies a trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.go::Engine.reset",
+      "name": "reset",
+      "qualified_name": "Engine.reset",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 637,
+        "end_byte": 686,
+        "start_line": 42,
+        "end_line": 44,
+        "col": 1
+      },
+      "signature": "func (e Engine) reset()",
+      "signature_hash": "8fe72f336057f869e10899761f19e4060556e258f0c0bc2eb4952b18f19988ad",
+      "body_hash": "6fbc301c11311ccd93eada2cceb8c0f31f9baecca1289130f1b8cf492ebe8f47",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.go::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 730,
+        "end_byte": 768,
+        "start_line": 47,
+        "end_line": 47,
+        "col": 1
+      },
+      "signature": "func helper[T any](v T) T",
+      "signature_hash": "a6698d88e2727093d7f238f2f06605f7f762158253c4e252613f6c8728cb6340",
+      "body_hash": "e6df26f2b1695aeb5ccbc7a3fe0c7434600db0d9ecf86f0384bf81ab95a90a0f",
+      "doc_comment": "helper is a block-commented helper.",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "line",
+      "text": "Package sample is a sample.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 30,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "MaxTrim is the largest trim.",
+      "range": {
+        "start_byte": 61,
+        "end_byte": 92,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "documents": "MaxTrim"
+    },
+    {
+      "kind": "doc",
+      "text": "Low is the low level.",
+      "range": {
+        "start_byte": 122,
+        "end_byte": 146,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 2
+      },
+      "documents": "Low"
+    },
+    {
+      "kind": "doc",
+      "text": "Engine trims things.",
+      "range": {
+        "start_byte": 201,
+        "end_byte": 224,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 1
+      },
+      "documents": "Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "Level is the current level.",
+      "range": {
+        "start_byte": 247,
+        "end_byte": 277,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 2
+      },
+      "documents": "Engine.Level"
+    },
+    {
+      "kind": "doc",
+      "text": "Trimmer is anything that trims.",
+      "range": {
+        "start_byte": 314,
+        "end_byte": 348,
+        "start_line": 24,
+        "end_line": 24,
+        "col": 1
+      },
+      "documents": "Trimmer"
+    },
+    {
+      "kind": "doc",
+      "text": "Level is a trim level.",
+      "range": {
+        "start_byte": 400,
+        "end_byte": 425,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 1
+      },
+      "documents": "Level"
+    },
+    {
+      "kind": "doc",
+      "text": "NewEngine returns an engine.",
+      "range": {
+        "start_byte": 442,
+        "end_byte": 473,
+        "start_line": 32,
+        "end_line": 32,
+        "col": 1
+      },
+      "documents": "NewEngine"
+    },
+    {
+      "kind": "doc",
+      "text": "Apply applies a trim.",
+      "range": {
+        "start_byte": 543,
+        "end_byte": 567,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 1
+      },
+      "documents": "Engine.Apply"
+    },
+    {
+      "kind": "doc",
+      "text": "helper is a block-commented helper.",
+      "range": {
+        "start_byte": 688,
+        "end_byte": 729,
+        "start_line": 46,
+        "end_line": 46,
+        "col": 1
+      },
+      "documents": "helper"
+    }
+  ]
+}

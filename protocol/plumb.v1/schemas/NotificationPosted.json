@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NotificationPosted.json",
+  "title": "NotificationPosted",
+  "description": "A notification the daemon decided to post; the daemon applies the caps, the client delivers it (S49).",
+  "type": "object",
+  "properties": {
+    "notification_id": {"type": "string", "minLength": 1, "description": "Id, for deduplication across devices."},
+    "category": {"$ref": "NotificationCategory.json"},
+    "interruption": {"$ref": "Interruption.json"},
+    "title": {"type": "string", "minLength": 1, "description": "Deterministic title."},
+    "body": {"type": "string", "minLength": 1, "description": "Deterministic body."},
+    "target": {"$ref": "DeepLink.json"},
+    "repo_id": {"type": "string", "description": "Repository, when it is about one."},
+    "posted_at": {"type": "string", "format": "date-time", "description": "When (UTC)."}
+  },
+  "required": ["notification_id", "category", "interruption", "title", "body", "target", "posted_at"]
+}

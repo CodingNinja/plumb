@@ -1,0 +1,44 @@
+{
+  "explanation": {
+    "kind": "version_family",
+    "members": [
+      {
+        "doc": "docs/architecture-final-v2.md",
+        "path": "docs/architecture-final-v2.md",
+        "authority": 90,
+        "rank": 1,
+        "role": "canonical"
+      },
+      {
+        "doc": "docs/architecture-final.md",
+        "path": "docs/architecture-final.md",
+        "authority": 10,
+        "rank": 2,
+        "role": "superseded_candidate"
+      },
+      {
+        "doc": "docs/architecture-new.md",
+        "path": "docs/architecture-new.md",
+        "authority": 10,
+        "rank": 3,
+        "role": "superseded_candidate"
+      },
+      {
+        "doc": "docs/architecture.md",
+        "path": "docs/architecture.md",
+        "authority": 10,
+        "rank": 4,
+        "role": "superseded_candidate"
+      }
+    ],
+    "canonical": "docs/architecture-final-v2.md",
+    "authority_gap": 80,
+    "contested": false,
+    "source_of_truth_min_authority": 60,
+    "source_of_truth_min_gap": 15,
+    "members_not_listed": 0,
+    "why": "docs/architecture-final-v2.md has authority 90, at least 60, and leads docs/architecture-final.md by 80, at least 15: it is the source of truth"
+  },
+  "kind": "version_family",
+  "label": "Version family around docs/architecture-final-v2.md"
+}

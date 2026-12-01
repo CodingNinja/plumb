@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandTokenKind.json",
+  "title": "KnowledgeUnderstandTokenKind",
+  "description": "What a word of a typed question was read as by knowledge.understand. Open: later versions add more (a time phrase, an author), and a client shows a kind it does not know as plain text.",
+  "type": "string",
+  "enum": ["kind", "system", "state", "question"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "kind": "What sort of thing is asked about: ideas, decisions, findings or documents.",
+    "system": "One of the repository's systems, by its name, key, folder or a word only it uses.",
+    "state": "Where something stands: open, parked, accepted, rejected, dropped, implemented, superseded, reverted or stale.",
+    "question": "The way the question was asked: why, or what was decided."
+  }
+}

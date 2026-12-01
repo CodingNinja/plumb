@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(Gateway LANGUAGES CXX)
+# add_library(Hidden hidden.cpp)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Boost 1.80 REQUIRED)
+find_package(Threads)
+add_library(core src/core.cpp)
+add_library(ext IMPORTED)
+add_executable(gateway
+    src/main.cpp)

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HeadlineTemplate.json",
+  "title": "HeadlineTemplate",
+  "description": "Template of the deterministic Today headline (APP_DESIGN 4.5.3).",
+  "type": "string",
+  "enum": ["all_quiet", "mostly_in_plumb", "drifting", "since_away", "checks_incomplete", "unknown"],
+  "x-enum-descriptions": {
+    "all_quiet": "Nothing needs you today.",
+    "mostly_in_plumb": "N things need your judgment.",
+    "drifting": "N key documents mention code that was deleted.",
+    "since_away": "Since you were away (N days).",
+    "checks_incomplete": "Plumb couldn't finish checking <snapshot>. Used instead of all_quiet when nothing is queued but a check did not run (TodaySummary.checks_incomplete), so Today never claims nothing needs you on missing results.",
+    "unknown": "Not computed: the headline needs engine results that do not exist yet."
+  }
+}

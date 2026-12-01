@@ -1,0 +1,39 @@
+[
+ {"input": {"task": "doc.summarize", "repo_id": "r1", "subject": {"kind": "doc", "id": "d1"}, "evidence": [
+   {"ref": "doc:d1#S0", "text": "The indexer streams history in pages of 500 commits."},
+   {"ref": "doc:d1#S1", "text": "We might move to change events later."}]},
+  "recorded": {"one_liner": "The indexer streams history in pages; events might come later.", "key_sentences": [0, 1]}},
+ {"input": {"task": "change.explain", "repo_id": "r1", "subject": {"kind": "change", "id": "c1"}, "evidence": [
+   {"ref": "old#S0", "text": "Sync runs every 5 minutes.", "role": "old"},
+   {"ref": "new#S0", "text": "Sync runs when a file changes.", "role": "new"}]},
+  "recorded": {"changes": [{"kind": "changed_meaning", "concept": "sync trigger", "before": "Every 5 minutes", "after": "When a file changes", "old_sentences": [0], "new_sentences": [1]}]}},
+ {"input": {"task": "answer.cite", "repo_id": "r1", "subject": {"kind": "area", "id": "indexer"}, "payload": {"mode": "explain_area", "question": "How does the indexer work?"}, "evidence": [
+   {"ref": "doc:d1#S0", "text": "The indexer streams history in pages of 500 commits."},
+   {"ref": "doc:d2#S4", "text": "Facts are committed before AI jobs are queued."}]},
+  "recorded": {"sentences": [{"text": "It streams history in pages of 500 commits.", "sources": [0]}, {"text": "It commits facts before queueing AI work.", "sources": [1]}], "insufficient": false}},
+ {"input": {"task": "duplicate.adjudicate", "repo_id": "r1", "subject": {"kind": "finding", "id": "f1"}, "payload": {"candidates": 2}, "evidence": [
+   {"ref": "doc:a#S0", "text": "Setup: run make bootstrap.", "role": "0"},
+   {"ref": "doc:b#S0", "text": "Setup: run make bootstrap, then make gen.", "role": "1"}]},
+  "recorded": {"verdict": "same_content_keep_one", "likely_primary": 1, "divergences": ["B adds make gen"], "cited_evidence": [0, 1]}},
+ {"input": {"task": "contradiction.check", "repo_id": "r1", "subject": {"kind": "finding", "id": "f2"}, "evidence": [
+   {"ref": "doc:a#S2", "text": "Polling runs every 5 seconds.", "role": "a"},
+   {"ref": "doc:b#S7", "text": "We use push events and never poll.", "role": "b"}]},
+  "recorded": {"verdict": "contradict", "decisive_quote": "never poll", "cited_evidence": [0, 1]}},
+ {"input": {"task": "fix.prompt.draft", "repo_id": "r1", "subject": {"kind": "finding", "id": "f3"}, "evidence": [
+   {"ref": "finding:f3", "text": "README links to docs/setup.md, which was deleted."},
+   {"ref": "doc:readme#S3", "text": "See docs/setup.md for setup."}]},
+  "recorded": {"title": "Fix the broken setup link", "sentences": [{"text": "The README links to docs/setup.md, which was deleted.", "sources": [0, 1]}], "acceptance_check": {"text": "The README no longer links to docs/setup.md.", "sources": [1]}}},
+ {"input": {"task": "attribution.triage", "repo_id": "r1", "subject": {"kind": "system", "id": "system:weather#system.summary:system:weather"},
+   "payload": {"group": "Weather", "items": [{"kind": "system.summary", "subject_id": "system:weather", "subject": "Weather", "current": "doc:sources",
+     "candidates": [{"id": "doc:sources", "name": "data-sources.md"}, {"id": "doc:overview", "name": "overview.md"}], "evidence": [0, 1]}]},
+   "evidence": [
+   {"ref": "doc:sources#S0", "text": "This document lists the data sources."},
+   {"ref": "doc:overview#S0", "text": "Weather is the forecast service for the app."}]},
+  "recorded": {"answers": [{"item": 0, "verdict": "change", "target": "doc:overview", "confidence": 0.9, "quotes": [{"evidence": 1, "quote": "Weather is the forecast service"}], "reasoning": "The overview says what Weather is; the other document lists data sources."}]}},
+ {"input": {"task": "attribution.review", "repo_id": "r1", "subject": {"kind": "system", "id": "system:weather#doc.system:doc:notes"},
+   "payload": {"group": "Weather", "items": [{"kind": "doc.system", "subject_id": "doc:notes", "subject": "notes.md", "current": "system:weather",
+     "candidates": [{"id": "system:weather", "name": "Weather"}], "evidence": [0]}]},
+   "evidence": [
+   {"ref": "doc:notes#S0", "text": "Notes from the planning meeting."}]},
+  "recorded": {"answers": [{"item": 0, "verdict": "not_sure", "confidence": 0, "reasoning": "The notes don't say which part of the project they are about."}]}}
+]

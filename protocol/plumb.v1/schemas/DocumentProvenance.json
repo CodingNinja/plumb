@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentProvenance.json",
+  "title": "DocumentProvenance",
+  "description": "The About tab.",
+  "type": "object",
+  "properties": {
+    "created_by": {"$ref": "ActorInfo.json"},
+    "created_commit": {"type": "string", "description": "Creating commit."},
+    "created_at": {"type": "string", "format": "date-time", "description": "Creation (UTC)."},
+    "session_id": {"type": "string", "description": "Agent session that created it."},
+    "informed_by": {"type": "array", "items": {"$ref": "DocRef.json"}, "maxItems": 50, "description": "Documents it was informed by."},
+    "records_decisions": {"type": "array", "items": {"$ref": "DecisionRef.json"}, "maxItems": 50, "description": "Decisions it records."},
+    "verified": {"$ref": "VerificationStamp.json"},
+    "supersedes": {"type": "array", "items": {"$ref": "DocRef.json"}, "maxItems": 50, "description": "Documents it supersedes."},
+    "superseded_by": {"$ref": "DocRef.json"}
+  },
+  "required": ["informed_by", "records_decisions", "supersedes"]
+}

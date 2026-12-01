@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/VerifyProposal.json",
+  "title": "VerifyProposal",
+  "description": "The Verify sheet's content.",
+  "type": "object",
+  "properties": {
+    "head_commit": {"type": "string", "minLength": 1, "description": "The commit verification would lock (HEAD of the scope)."},
+    "branch": {"type": "string", "description": "Branch name."},
+    "dependencies": {"type": "array", "items": {"$ref": "VerifyDependency.json"}, "maxItems": 2000, "description": "Dependencies, direct first."},
+    "warnings": {"type": "array", "items": {"$ref": "VerifyWarning.json"}, "maxItems": 10, "description": "Warnings."}
+  },
+  "required": ["head_commit", "dependencies", "warnings"]
+}

@@ -1,0 +1,19 @@
+{
+  "facts": [
+    {
+      "key": "docker.base_image",
+      "value": "node:22-alpine",
+      "line": 3,
+      "rule_id": "manifest.dockerfile@1"
+    },
+    {
+      "key": "docker.stage:3",
+      "value": "nginx:1.27@sha256:abc",
+      "line": 7,
+      "rule_id": "manifest.dockerfile@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

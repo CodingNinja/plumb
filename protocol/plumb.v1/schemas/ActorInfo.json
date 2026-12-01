@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ActorInfo.json",
+  "title": "ActorInfo",
+  "description": "Who did something, for provenance, judgments and history.",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "ActorKind.json"},
+    "name": {"type": "string", "minLength": 1, "description": "Display name, for example 'Claude Code' or 'you'."},
+    "is_you": {"type": "boolean", "description": "True when the actor is the calling principal."}
+  },
+  "required": ["kind", "name"]
+}

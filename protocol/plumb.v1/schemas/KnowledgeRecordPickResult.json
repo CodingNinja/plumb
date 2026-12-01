@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRecordPickResult.json",
+  "title": "KnowledgeRecordPickResult",
+  "description": "Result of knowledge.recordPick.",
+  "type": "object",
+  "properties": {
+    "recorded": {"type": "boolean", "description": "False when this daemon keeps no search learning (the pick is dropped, not an error)."}
+  },
+  "required": ["recorded"]
+}

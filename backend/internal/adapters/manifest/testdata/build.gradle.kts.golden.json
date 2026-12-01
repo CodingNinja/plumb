@@ -1,0 +1,77 @@
+{
+  "facts": [
+    {
+      "key": "java.version",
+      "value": "21",
+      "line": 5,
+      "rule_id": "manifest.gradle@1"
+    },
+    {
+      "key": "kotlin.version",
+      "value": "1.9.24",
+      "line": 2,
+      "rule_id": "manifest.gradle@1"
+    },
+    {
+      "key": "module_root:app",
+      "value": "app",
+      "line": 11,
+      "rule_id": "manifest.gradle@1"
+    },
+    {
+      "key": "module_root:libs:util",
+      "value": "libs/util",
+      "line": 11,
+      "rule_id": "manifest.gradle@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "maven:org.springframework:spring-core",
+      "name": "org.springframework:spring-core",
+      "value": "6.1.5",
+      "range": {
+        "start_byte": 169,
+        "end_byte": 228,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      },
+      "rule_id": "manifest.gradle@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "maven:junit:junit",
+      "name": "junit:junit",
+      "value": "",
+      "range": {
+        "start_byte": 229,
+        "end_byte": 266,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "rule_id": "manifest.gradle@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "maven:com.google.guava:guava",
+      "name": "com.google.guava:guava",
+      "value": "33.0.0-jre",
+      "range": {
+        "start_byte": 267,
+        "end_byte": 310,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 1
+      },
+      "rule_id": "manifest.gradle@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

@@ -1,0 +1,391 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "integrations.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb has connected to this repository. You can take any of these out again; Plumb shows you exactly what will change before it does anything."
+          }
+        }
+      }
+    },
+    "integrations.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb hasn't added anything to this repository's files. When you connect an AI assistant or the command line, it will show up here."
+          }
+        }
+      }
+    },
+    "integrations.kind.hook": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistant hook: tells Plumb when an AI assistant starts or stops work."
+          }
+        }
+      }
+    },
+    "integrations.kind.mcp": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistant tools: lets AI assistants ask Plumb about this repository."
+          }
+        }
+      }
+    },
+    "integrations.kind.cli": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command line: the plumb command in Terminal."
+          }
+        }
+      }
+    },
+    "integrations.kind.prePush": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check before a push: runs before you send changes to a remote."
+          }
+        }
+      }
+    },
+    "integrations.kind.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A connection between Plumb and this repository."
+          }
+        }
+      }
+    },
+    "integrations.by.plumb": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installed by Plumb"
+          }
+        }
+      }
+    },
+    "integrations.by.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added by someone else. Plumb leaves it alone."
+          }
+        }
+      }
+    },
+    "integrations.remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove…"
+          }
+        }
+      }
+    },
+    "integrations.remove.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows the lines that will be taken out, then asks before changing anything."
+          }
+        }
+      }
+    },
+    "integrations.remove.help.cannot": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb can't take this out safely, so it's left in place."
+          }
+        }
+      }
+    },
+    "integrations.remove.help.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb didn't add this, so it won't remove it."
+          }
+        }
+      }
+    },
+    "integrations.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "integrations.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "integrations.sheet.previewing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working out what would change…"
+          }
+        }
+      }
+    },
+    "integrations.sheet.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These lines will be taken out. Nothing else in the file changes."
+          }
+        }
+      }
+    },
+    "integrations.sheet.nothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to take out. This connection is already gone."
+          }
+        }
+      }
+    },
+    "integrations.sheet.diff.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The lines that will be taken out"
+          }
+        }
+      }
+    },
+    "integrations.sheet.removing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removing…"
+          }
+        }
+      }
+    },
+    "integrations.sheet.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't remove this. Nothing was changed. You can close this and try again."
+          }
+        }
+      }
+    },
+    "integrations.facts.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb keeps for this repository"
+          }
+        }
+      }
+    },
+    "integrations.facts.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb stores its own notes on this Mac. Your repository's files are never changed by these."
+          }
+        }
+      }
+    },
+    "integrations.facts.snapshots": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved versions of your documents"
+          }
+        }
+      }
+    },
+    "integrations.facts.size": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk space Plumb uses"
+          }
+        }
+      }
+    },
+    "integrations.facts.checked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last checked against the folder"
+          }
+        }
+      }
+    },
+    "integrations.facts.asOf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's knowledge is up to date as of"
+          }
+        }
+      }
+    },
+    "integrations.facts.never": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not yet"
+          }
+        }
+      }
+    },
+    "integrations.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking at what Plumb has connected here…"
+          }
+        }
+      }
+    },
+    "integrations.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the connections"
+          }
+        }
+      }
+    },
+    "integrations.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "integrations.unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections aren't available here"
+          }
+        }
+      }
+    },
+    "integrations.unavailable.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This window isn't connected to Plumb's background service, so it can't list what Plumb has set up."
+          }
+        }
+      }
+    },
+    "integrations.norepo.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No repository open"
+          }
+        }
+      }
+    },
+    "integrations.norepo.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open a repository to see what Plumb has connected to it."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

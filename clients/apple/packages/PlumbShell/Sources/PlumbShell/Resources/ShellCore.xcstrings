@@ -1,0 +1,509 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "findings.filter.agent_files": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent files"
+          }
+        }
+      }
+    },
+    "findings.filter.conflicts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conflicts"
+          }
+        }
+      }
+    },
+    "findings.filter.held_by_quiet_start": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Held by quiet start"
+          }
+        }
+      }
+    },
+    "findings.filter.safe_to_archive": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safe to archive"
+          }
+        }
+      }
+    },
+    "shell.error.ambiguous_repo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Several repositories in Plumb match this. Say which one you mean and try again."
+          }
+        }
+      }
+    },
+    "shell.error.anchor_not_found": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That section is no longer in this document. Refresh the view to see what is current."
+          }
+        }
+      }
+    },
+    "shell.error.blob_unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb cannot read this content right now. Try again in a moment."
+          }
+        }
+      }
+    },
+    "shell.error.conflict": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This changed since you last looked. Review it again, then retry."
+          }
+        }
+      }
+    },
+    "shell.error.connection_lost": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The connection to Plumb's background service dropped. Try again once it reconnects."
+          }
+        }
+      }
+    },
+    "shell.error.deadline_exceeded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This took too long. Try again."
+          }
+        }
+      }
+    },
+    "shell.error.forbidden": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You do not have permission for this. Ask the repository's owner for access."
+          }
+        }
+      }
+    },
+    "shell.error.invalid_params": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong inside Plumb, not in your files. Try again; if it keeps happening, restart Plumb."
+          }
+        }
+      }
+    },
+    "shell.error.not_found": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That item is no longer there. Refresh the view to see what is current."
+          }
+        }
+      }
+    },
+    "shell.error.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong. Try again."
+          }
+        }
+      }
+    },
+    "shell.error.protocol_fault": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb and its background service are out of step. Quit Plumb and open it again."
+          }
+        }
+      }
+    },
+    "shell.error.rate_limited": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is busy. Try again in a moment."
+          }
+        }
+      }
+    },
+    "shell.error.repo_missing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb cannot find this repository's folder. Check that its disk is connected and the folder is still there."
+          }
+        }
+      }
+    },
+    "shell.error.repo_not_registered": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This repository isn't in Plumb yet. Add it to Plumb, then try again."
+          }
+        }
+      }
+    },
+    "shell.error.stale_snapshot": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This view is out of date. Refresh it and try again."
+          }
+        }
+      }
+    },
+    "shell.error.stopped": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is no longer connected to its background service. Quit and reopen Plumb."
+          }
+        }
+      }
+    },
+    "shell.error.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's background service cannot do this right now. Try again in a moment."
+          }
+        }
+      }
+    },
+    "sidebar.agent_context": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent Context"
+          }
+        }
+      }
+    },
+    "sidebar.agents": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents"
+          }
+        }
+      }
+    },
+    "sidebar.decisions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decisions"
+          }
+        }
+      }
+    },
+    "sidebar.documents": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents"
+          }
+        }
+      }
+    },
+    "sidebar.findings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findings"
+          }
+        }
+      }
+    },
+    "sidebar.ideas": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ideas"
+          }
+        }
+      }
+    },
+    "sidebar.section.activity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activity"
+          }
+        }
+      }
+    },
+    "sidebar.section.knowledge": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knowledge"
+          }
+        }
+      }
+    },
+    "sidebar.section.sources": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources"
+          }
+        }
+      }
+    },
+    "sidebar.systems": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systems"
+          }
+        }
+      }
+    },
+    "sidebar.timeline": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timeline"
+          }
+        }
+      }
+    },
+    "sidebar.today": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "shell.error.indexing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still indexing this repository. This appears when it’s done."
+          }
+        }
+      }
+    },
+    "sidebar.folder.root": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "sidebar.folder %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    },
+    "sidebar.plain.systems": {
+      "comment": "Sidebar row, reader wording: the named parts of the project (Systems in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project areas"
+          }
+        }
+      }
+    },
+    "sidebar.plain.agent_context": {
+      "comment": "Page name, reader wording: the instruction files AI agents read (Agent Context in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What AI assistants read"
+          }
+        }
+      }
+    },
+    "sidebar.plain.timeline": {
+      "comment": "Sidebar row, reader wording: what changed, day by day (Timeline in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent changes"
+          }
+        }
+      }
+    },
+    "sidebar.plain.agents": {
+      "comment": "Sidebar row, reader wording: the AI agents working in the project (Agents in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI assistants"
+          }
+        }
+      }
+    },
+    "sidebar.plain.findings": {
+      "comment": "Sidebar row, reader wording: what may be out of date or wrong (Findings in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things to check"
+          }
+        }
+      }
+    },
+    "findings.plain.filter.conflicts": {
+      "comment": "Saved view of Things to check, reader wording (Conflicts in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that disagree"
+          }
+        }
+      }
+    },
+    "findings.plain.filter.agent_files": {
+      "comment": "Saved view of Things to check, reader wording (Agent files in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instructions for AI assistants"
+          }
+        }
+      }
+    },
+    "findings.plain.filter.held_by_quiet_start": {
+      "comment": "Saved view of Things to check, reader wording (Held by quiet start in the developer wording).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Held back for now"
+          }
+        }
+      }
+    },
+    "shell.error.not_available": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This isn't available with the version of Plumb's background service that's running."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

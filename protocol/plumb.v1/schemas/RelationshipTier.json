@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RelationshipTier.json",
+  "title": "RelationshipTier",
+  "description": "Relationship tier; maps 1:1 to basis (APP_DESIGN 4.1.1).",
+  "type": "string",
+  "enum": ["direct", "structural", "semantic"],
+  "x-enum-descriptions": {
+    "direct": "Direct: observed.",
+    "structural": "Structural: inferred.",
+    "semantic": "Semantic: hypothesis."
+  }
+}

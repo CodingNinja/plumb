@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingsSnapshot.json",
+  "title": "SettingsSnapshot",
+  "description": "Snapshot of topic settings.changed: the service's settings.",
+  "type": "object",
+  "properties": {
+    "service": {
+      "$ref": "SettingsState.json",
+      "description": "The service's settings."
+    }
+  },
+  "required": [
+    "service"
+  ]
+}

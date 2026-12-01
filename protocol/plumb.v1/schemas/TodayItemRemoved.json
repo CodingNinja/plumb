@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayItemRemoved.json",
+  "title": "TodayItemRemoved",
+  "description": "A Today item left.",
+  "type": "object",
+  "properties": {
+    "item_id": {"type": "string", "minLength": 1, "description": "The item."},
+    "reason": {"$ref": "TodayRemovalReason.json"}
+  },
+  "required": ["item_id", "reason"]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationsRepoFile.json",
+  "title": "AnnotationsRepoFile",
+  "description": "The shared annotations file in the repository, .plumb/annotations.json (APP_DESIGN 9.5).",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Repository-relative path, always .plumb/annotations.json.",
+      "minLength": 1
+    },
+    "exists": {
+      "type": "boolean",
+      "description": "The file is in the repository's working copy."
+    },
+    "entries": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Judgments the file holds, all kinds together; 0 when it does not exist."
+    },
+    "in_use": {
+      "type": "boolean",
+      "description": "The indexer reads the file as an input (it exists and parses)."
+    },
+    "overridden_by_ledger": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Entries the ledger overrides because it holds a different judgment for the same thing (the ledger wins on conflict)."
+    }
+  },
+  "required": [
+    "path",
+    "exists",
+    "entries",
+    "in_use",
+    "overridden_by_ledger"
+  ]
+}

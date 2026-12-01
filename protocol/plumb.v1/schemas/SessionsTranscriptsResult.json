@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionsTranscriptsResult.json",
+  "title": "SessionsTranscriptsResult",
+  "description": "Result of sessions.transcripts: the repository's imported transcripts, newest first.",
+  "type": "object",
+  "properties": {
+    "transcripts": {
+      "type": "array",
+      "items": {
+        "$ref": "TranscriptSummary.json"
+      },
+      "description": "Imported transcripts, newest start first."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "transcripts",
+    "_meta"
+  ]
+}

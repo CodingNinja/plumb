@@ -1,0 +1,18 @@
+<!-- @dsCard group="Reader" height=520 subtitle="paper, 560px measure" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0;padding:20px;background:var(--ds-bg-window)}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:12px}.grid{display:grid;gap:12px}.note{font:400 11px/14px var(--font-sans);color:var(--ds-label-tertiary);margin:0}</style></head>
+<body class="pl-root">
+
+<div class="pl-paper" style="padding:24px 32px;border-radius:var(--ds-radius-l)"><div class="pl-prose">
+<h1>CAN protocol</h1>
+<p>The gateway broadcasts trim position at <code>10 Hz</code>. Each frame is parsed by <a href="#">the packet parser</a> before it reaches the controller.</p>
+<h2>Framing</h2>
+<blockquote><p>Decided 14 March: poll the sensor. Subscriptions are deferred until a capture shows the hardware supports them.</p></blockquote>
+<pre><span class="pl-tok-c">// one frame in, one reading out</span>
+<span class="pl-tok-k">func</span> <span class="pl-tok-f">parsePacket</span>(frame <span class="pl-tok-t">Frame</span>) (<span class="pl-tok-t">Reading</span>, <span class="pl-tok-t">error</span>) {
+    <span class="pl-tok-k">return</span> decode(frame, <span class="pl-tok-n">2</span>)
+}</pre>
+<table><thead><tr><th>Field</th><th>Bytes</th><th>Meaning</th></tr></thead><tbody><tr><td>id</td><td>2</td><td>Sender</td></tr><tr><td>trim</td><td>2</td><td>Position, tenths of a degree</td></tr></tbody></table>
+<hr>
+</div></div>
+</body></html>

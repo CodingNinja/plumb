@@ -1,0 +1,1296 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "repos.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading your repositories…"
+          }
+        }
+      }
+    },
+    "repos.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t list your repositories"
+          }
+        }
+      }
+    },
+    "repos.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No repositories yet"
+          }
+        }
+      }
+    },
+    "repos.empty.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a project folder and Plumb will read its documents and keep them in step with the code. You can also drop a folder here."
+          }
+        }
+      }
+    },
+    "repos.empty.message.cannotAdd": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of Plumb can’t add repositories. Add one from Plumb’s command-line tool, and it appears here."
+          }
+        }
+      }
+    },
+    "repos.add": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Repository…"
+          }
+        }
+      }
+    },
+    "repos.add.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project folder for Plumb to read and keep an eye on."
+          }
+        }
+      }
+    },
+    "repos.add.help.disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is already adding a repository, or can’t add one in this version."
+          }
+        }
+      }
+    },
+    "repos.noSelection": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a repository to see its settings."
+          }
+        }
+      }
+    },
+    "repos.list.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repositories"
+          }
+        }
+      }
+    },
+    "repos.list.paused": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused: not watching for changes"
+          }
+        }
+      }
+    },
+    "repos.list.removeItem %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove “%@”"
+          }
+        }
+      }
+    },
+    "repos.remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove…"
+          }
+        }
+      }
+    },
+    "repos.remove.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop watching the selected repository and delete Plumb’s index for it. The folder isn’t touched."
+          }
+        }
+      }
+    },
+    "repos.remove.help.disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of Plumb’s service can’t remove repositories. Restart Plumb to update it."
+          }
+        }
+      }
+    },
+    "repos.remove.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove “%@” from Plumb?"
+          }
+        }
+      }
+    },
+    "repos.remove.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb stops watching it and forgets what it has read from it. The folder and its files are not touched. Your marks and notes are kept."
+          }
+        }
+      }
+    },
+    "repos.remove.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "repos.remove.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "repos.remove.failed.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t remove “%@”"
+          }
+        }
+      }
+    },
+    "repos.remove.failed.message %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Nothing was deleted."
+          }
+        }
+      }
+    },
+    "repos.removing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removing…"
+          }
+        }
+      }
+    },
+    "repos.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "repos.tryAgain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "repos.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "repos.name.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The name Plumb shows in the sidebar and menus. Renaming here doesn’t rename the folder. Press Return to save, or Esc to undo."
+          }
+        }
+      }
+    },
+    "repos.name.help.disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of Plumb’s service can’t rename repositories. Restart Plumb to update it."
+          }
+        }
+      }
+    },
+    "repos.name.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A repository needs a name, so Plumb kept the old one."
+          }
+        }
+      }
+    },
+    "repos.name.tooLong %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Names can be at most %lld characters, so Plumb kept the old one."
+          }
+        }
+      }
+    },
+    "repos.location": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder"
+          }
+        }
+      }
+    },
+    "repos.location.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where the repository is on this Mac."
+          }
+        }
+      }
+    },
+    "repos.showInFinder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "repos.showInFinder.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this repository’s folder in Finder."
+          }
+        }
+      }
+    },
+    "repos.status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "repos.status.ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to date"
+          }
+        }
+      }
+    },
+    "repos.status.indexing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading changes…"
+          }
+        }
+      }
+    },
+    "repos.status.stale": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catching up with recent changes"
+          }
+        }
+      }
+    },
+    "repos.status.missing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder not found. It may have been moved, renamed or deleted."
+          }
+        }
+      }
+    },
+    "repos.status.paused": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused: Plumb isn’t watching for changes"
+          }
+        }
+      }
+    },
+    "repos.status.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        }
+      }
+    },
+    "repos.status.lastRead %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last read %@"
+          }
+        }
+      }
+    },
+    "repos.watching": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch for changes"
+          }
+        }
+      }
+    },
+    "repos.watching.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When this is off, Plumb doesn’t notice edits until you turn it back on."
+          }
+        }
+      }
+    },
+    "repos.watching.pause": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause Watching"
+          }
+        }
+      }
+    },
+    "repos.watching.resume": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume Watching"
+          }
+        }
+      }
+    },
+    "repos.section.indexes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Plumb indexes"
+          }
+        }
+      }
+    },
+    "repos.section.files": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files"
+          }
+        }
+      }
+    },
+    "repos.section.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "repos.section.actions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actions"
+          }
+        }
+      }
+    },
+    "repos.settings.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading this repository’s settings…"
+          }
+        }
+      }
+    },
+    "repos.settings.failed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t read this repository’s settings. %@"
+          }
+        }
+      }
+    },
+    "repos.worktrees": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working copies"
+          }
+        }
+      }
+    },
+    "repos.worktrees.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other folders where this project is checked out, such as separate copies of it."
+          }
+        }
+      }
+    },
+    "repos.worktrees.recent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recently active"
+          }
+        }
+      }
+    },
+    "repos.worktrees.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "repos.worktrees.current": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the one I’m in"
+          }
+        }
+      }
+    },
+    "repos.worktrees.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "repos.branches": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branches"
+          }
+        }
+      }
+    },
+    "repos.branches.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which branches Plumb reads besides the one you’re on."
+          }
+        }
+      }
+    },
+    "repos.branches.recent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recently active"
+          }
+        }
+      }
+    },
+    "repos.branches.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "repos.branches.default": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main branch only"
+          }
+        }
+      }
+    },
+    "repos.recentDays %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Changed in the last %lld day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Changed in the last %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "repos.recentMax %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "At most %lld of each"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "At most %lld of each"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "repos.pinned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always index"
+          }
+        }
+      }
+    },
+    "repos.pinned.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branches or working copies Plumb reads even when they’re not recently active."
+          }
+        }
+      }
+    },
+    "repos.pinned.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch or folder name, then Return"
+          }
+        }
+      }
+    },
+    "repos.others": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything else"
+          }
+        }
+      }
+    },
+    "repos.others.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branches and working copies left out above."
+          }
+        }
+      }
+    },
+    "repos.others.onDemand": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Index when I pick it"
+          }
+        }
+      }
+    },
+    "repos.others.never": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never"
+          }
+        }
+      }
+    },
+    "repos.skip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folders to skip"
+          }
+        }
+      }
+    },
+    "repos.skip.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patterns as in a .gitignore file. Plumb also reads any .plumbignore files in the repository."
+          }
+        }
+      }
+    },
+    "repos.skip.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder or pattern, like build/, then Return"
+          }
+        }
+      }
+    },
+    "repos.maxKnowledge": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largest document"
+          }
+        }
+      }
+    },
+    "repos.maxSource": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largest other file"
+          }
+        }
+      }
+    },
+    "repos.megabytes %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld MB"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld MB"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "repos.checkNow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Changes Now"
+          }
+        }
+      }
+    },
+    "repos.checkNow.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look for edits Plumb hasn’t noticed yet. It takes a moment."
+          }
+        }
+      }
+    },
+    "repos.rebuild": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rebuild Index"
+          }
+        }
+      }
+    },
+    "repos.rebuild.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the whole repository again from scratch, in the background. Use this if something looks wrong."
+          }
+        }
+      }
+    },
+    "repos.note.reindex": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb will update its index in the background."
+          }
+        }
+      }
+    },
+    "repos.note.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is checking this repository for changes."
+          }
+        }
+      }
+    },
+    "repos.note.rebuilding": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is rebuilding the index in the background. You can keep working."
+          }
+        }
+      }
+    },
+    "repos.note.settingFailed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That change wasn’t saved. %@"
+          }
+        }
+      }
+    },
+    "repos.note.watchingFailed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t change watching. %@"
+          }
+        }
+      }
+    },
+    "repos.note.actionFailed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That didn’t start. %@"
+          }
+        }
+      }
+    },
+    "repos.locked.policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set by your organisation"
+          }
+        }
+      }
+    },
+    "repos.locked.policy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your organisation’s policy sets this, so it can’t be changed here."
+          }
+        }
+      }
+    },
+    "repos.locked.launch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set when Plumb was started"
+          }
+        }
+      }
+    },
+    "repos.locked.launch.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An option given when Plumb’s service started sets this. Start it without that option to change it here."
+          }
+        }
+      }
+    },
+    "repos.name.failed %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t rename it to “%1$@”. %2$@"
+          }
+        }
+      }
+    },
+    "repos.section.agents": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent sessions"
+          }
+        }
+      }
+    },
+    "repos.sessions.discover": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find recent Claude Code sessions"
+          }
+        }
+      }
+    },
+    "repos.sessions.discover.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lets Review Agent Session… list this repository's recent Claude Code sessions. Plumb only lists file names on this Mac and reads none until you pick one."
+          }
+        }
+      }
+    },
+    "repos.note.confidentialFailed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't change Confidential: %@"
+          }
+        }
+      }
+    },
+    "repos.privacy.confidential": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidential"
+          }
+        }
+      }
+    },
+    "repos.privacy.confidential.about.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on for client or private work. Nothing about this repository will leave this Mac."
+          }
+        }
+      }
+    },
+    "repos.privacy.confidential.about.on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents and on-device AI only: nothing about this repository leaves this Mac."
+          }
+        }
+      }
+    },
+    "repos.privacy.confidential.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When on, Plumb keeps this repository's text away from every outside service. Your own agents and the AI on this Mac still work."
+          }
+        }
+      }
+    },
+    "repos.privacy.confidential.help.disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb's service can't change this right now. Reconnect and try again."
+          }
+        }
+      }
+    },
+    "repos.privacy.agents": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What your agents may do"
+          }
+        }
+      }
+    },
+    "repos.privacy.agents.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents you run, like Claude Code, reach this repository through Plumb."
+          }
+        }
+      }
+    },
+    "repos.privacy.agents.readPropose": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look things up and suggest changes"
+          }
+        }
+      }
+    },
+    "repos.privacy.agents.readOnly": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look things up only"
+          }
+        }
+      }
+    },
+    "repos.privacy.agents.hidden": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See nothing"
+          }
+        }
+      }
+    },
+    "repos.privacy.onDevice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep AI on this Mac"
+          }
+        }
+      }
+    },
+    "repos.privacy.onDevice.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every AI task runs on this Mac, so your documents never leave it. Plumb has no other kind of AI today."
+          }
+        }
+      }
+    },
+    "repos.privacy.links": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check that web links still open"
+          }
+        }
+      }
+    },
+    "repos.privacy.links.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off: Plumb never contacts a website. On: it visits each link and sends nothing else about you or your files."
+          }
+        }
+      }
+    },
+    "repos.privacy.images": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show pictures from the web"
+          }
+        }
+      }
+    },
+    "repos.privacy.images.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off: they appear as a placeholder, so no website learns that you opened the document."
+          }
+        }
+      }
+    },
+    "repos.privacy.private": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private mode"
+          }
+        }
+      }
+    },
+    "repos.privacy.private.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Plumb keeping a record of what it and your agents did here. Your documents and decisions are not affected."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

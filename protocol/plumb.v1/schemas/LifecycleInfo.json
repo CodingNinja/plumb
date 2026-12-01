@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LifecycleInfo.json",
+  "title": "LifecycleInfo",
+  "description": "A document's lifecycle.",
+  "type": "object",
+  "properties": {
+    "lifecycle": {"$ref": "Lifecycle.json"},
+    "basis": {"$ref": "Basis.json"},
+    "progress": {"$ref": "TaskProgress.json", "description": "Plan progress."}
+  },
+  "required": ["lifecycle", "basis"]
+}

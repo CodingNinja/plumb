@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobClaimResult.json",
+  "title": "AIJobClaimResult",
+  "description": "Result of ai.job.claim.",
+  "type": "object",
+  "properties": {
+    "claimed": {
+      "type": "boolean",
+      "description": "True when this worker now holds the job; false when another worker took it or it is gone."
+    },
+    "job": {
+      "$ref": "AIJobOffer.json",
+      "description": "The job, when claimed."
+    }
+  },
+  "required": [
+    "claimed"
+  ]
+}

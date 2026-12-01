@@ -1,0 +1,79 @@
+/* The live example (BRIEF 8.3). Tokens only; the pl- classes come from src/styles/components.css. */
+.td__title { max-width: 20em; text-wrap: balance; }
+.td__intro { max-width: 34em; margin: var(--ds-space-l) 0 var(--ds-space-xxl); color: var(--ds-label-secondary); }
+
+/* Two columns when the window is wide enough, stacked otherwise: measured on the window, not the screen. */
+.td-body { container-type: inline-size; padding: var(--ds-space-xl); }
+.td-grid { display: grid; gap: var(--ds-space-xxl); }
+@container (min-width: 760px) {
+  .td-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: var(--ds-space-xl); align-items: start; }
+}
+@media (max-width: 734px) { .td-body { padding: var(--ds-space-l); } }
+
+.td-work { display: flex; flex-direction: column; gap: var(--ds-space-xl); min-width: 0; }
+.td-label, .td-sublabel { margin: 0 0 var(--ds-space-s); font: 600 12px/16px var(--font-sans); color: var(--ds-label-secondary); }
+.td-sublabel { margin-top: var(--ds-space-m); }
+.td-path { font: 400 11px/16px var(--font-mono); color: var(--ds-label-tertiary); overflow-wrap: anywhere; }
+.td-label .td-path { margin-left: var(--ds-space-xs); }
+
+/* The document, on paper. */
+.td-doc { padding: var(--ds-space-l) var(--ds-space-xl) var(--ds-space-m); border-radius: var(--ds-radius-l); box-shadow: 0 0 0 1px var(--ds-separator); }
+.td-doc__head { display: flex; align-items: center; gap: var(--ds-space-s); min-height: 20px; margin-bottom: var(--ds-space-m); }
+.td-doc__head .pl-spacer { flex: 1; }
+.td-doc__title { margin: 0 0 var(--ds-space-s); font: 600 20px/26px var(--font-serif); color: var(--ds-label-primary); text-wrap: balance; }
+.td-doc__line { margin: 0 0 var(--ds-space-s); font: 400 15px/24px var(--font-sans); color: var(--ds-reader-text); }
+.td-doc__line code { font: 400 0.88em var(--font-mono); background: var(--ds-bg-sunken); padding: 2px 4px; border-radius: var(--ds-radius-xs); overflow-wrap: anywhere; }
+@media (max-width: 734px) { .td-doc { padding-inline: var(--ds-space-l); } }
+
+/* A cited part, in the document and in the code: underlined in the urgency colour, as the card's well marks it. */
+.td-cite { background: none; color: inherit; box-shadow: inset 0 -1.5px 0 var(--pl-sev, var(--ds-signal-act)); }
+
+/* The code and the files. */
+.td-code { font: 400 12px/18px var(--font-mono); }
+.td-files { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--ds-space-xs) var(--ds-space-l); font: 400 12px/18px var(--font-mono); color: var(--ds-label-secondary); }
+
+/* The changes. */
+.td-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-space-s); }
+.td-change, .td-reset { font-size: 15px; line-height: 20px; }
+.td-change { padding: 0 var(--ds-space-l); }
+.td-reset { padding-inline: var(--ds-space-s); }
+.td-note { min-height: 16px; margin: var(--ds-space-s) 0 0; font: 400 12px/16px var(--font-sans); color: var(--ds-label-secondary); }
+.td-noscript { display: none; margin: 0; font: 400 13px/18px var(--font-sans); color: var(--ds-label-secondary); max-width: 34em; }
+/* With script off nothing can change, so the buttons go and the sentence that says so shows. */
+@media (scripting: none) {
+  .td-changes, .td-empty__next { display: none; }
+  .td-noscript { display: block; }
+}
+
+/* The Today list. */
+.td-today { min-width: 0; }
+.td-today:focus { outline: none; }
+.td-today__head { display: flex; align-items: center; min-height: 20px; margin: 0 0 var(--ds-space-m); font: 600 13px/17px var(--font-sans); color: var(--ds-label-primary); }
+.td-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--ds-space-m); }
+.td-empty { padding-block: var(--ds-space-xxl); }
+/* The cited sentence wraps inside the card's well, hanging under its line number (3ch + 1.5ch). */
+.td-card .pl-well { white-space: pre-wrap; overflow-wrap: anywhere; padding-left: calc(var(--ds-space-m) + 4.5ch); text-indent: -4.5ch; }
+.td-fix { padding-inline: 0; font-size: 13px; line-height: 17px; }
+
+/* Cards arrive; a fixed line is read, then leaves. Motion answers a press only. */
+.td-card { animation: td-in var(--ds-duration-standard) ease-out both; }
+.td-fixed {
+  display: flex; align-items: center; gap: var(--ds-space-s); margin: 0;
+  padding: var(--ds-space-m) var(--ds-space-l); border-radius: var(--ds-radius-l); box-shadow: 0 0 0 1px var(--ds-separator);
+  font: 400 13px/17px var(--font-sans); color: var(--ds-label-secondary);
+  animation: td-in var(--ds-duration-standard) ease-out both, td-leave var(--ds-duration-standard) ease-in 2.4s forwards;
+}
+.td-fixed:focus { outline: none; }
+.td-fixed:focus-visible { outline: var(--ds-focus-ring-width) solid var(--ds-accent); outline-offset: var(--ds-focus-ring-outset); }
+@keyframes td-in { from { opacity: 0; transform: translateY(4px); } }
+@keyframes td-fade { from { opacity: 0; } }
+@keyframes td-leave { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .td-card { animation-name: td-fade; }
+  .td-fixed { animation-name: td-fade, td-leave; }
+}
+
+@media print {
+  .td-changes, .td-noscript { display: none; }
+}
+@media (max-width: 734px) { .td-empty { padding-block: var(--ds-space-l); } }

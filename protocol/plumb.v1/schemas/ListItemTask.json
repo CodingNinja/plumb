@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ListItemTask.json",
+  "title": "ListItemTask",
+  "description": "Task-list state of a list item.",
+  "type": "string",
+  "enum": ["none", "open", "done"],
+  "x-enum-descriptions": {
+    "none": "Not a task.",
+    "open": "- [ ] unchecked.",
+    "done": "- [x] checked."
+  }
+}

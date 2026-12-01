@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TabCounts.json",
+  "title": "TabCounts",
+  "description": "Counts of the inspector tabs and reader sections.",
+  "type": "object",
+  "properties": {
+    "links": {"type": "integer", "minimum": 0, "description": "Connections."},
+    "history": {"type": "integer", "minimum": 0, "description": "Commits."},
+    "findings": {"type": "integer", "minimum": 0, "description": "Open findings."},
+    "lock": {"type": "integer", "minimum": 0, "description": "Lockfile entries."},
+    "claims": {"type": "integer", "minimum": 0, "description": "Claims."},
+    "claims_supported": {"type": "integer", "minimum": 0, "description": "Supported claims (Claims 27/30)."},
+    "implementation": {"type": "integer", "minimum": 0, "description": "Implementation items."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["links", "history", "findings", "lock", "claims", "claims_supported", "implementation"]
+}

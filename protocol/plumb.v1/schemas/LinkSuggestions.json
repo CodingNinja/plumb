@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LinkSuggestions.json",
+  "title": "LinkSuggestions",
+  "description": "The files an unresolved link probably means: the best first, then up to four alternatives.",
+  "type": "object",
+  "properties": {
+    "target": {"type": "string", "description": "The target as asked, without its anchor."},
+    "probable": {"$ref": "LinkSuggestion.json", "description": "The best candidate; absent when no file comes close."},
+    "alternatives": {"type": "array", "items": {"$ref": "LinkSuggestion.json"}, "maxItems": 4, "description": "Next best candidates, best first."},
+    "high_confidence": {"type": "boolean", "description": "True when the probable file is sure enough to open on click without asking."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["target", "alternatives", "high_confidence", "_meta"]
+}

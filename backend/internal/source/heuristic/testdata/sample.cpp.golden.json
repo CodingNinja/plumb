@@ -1,0 +1,273 @@
+{
+  "language": "cpp",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.cpp::trim.Engine",
+      "name": "Engine",
+      "qualified_name": "trim.Engine",
+      "kind": "class",
+      "container": "trim",
+      "range": {
+        "start_byte": 78,
+        "end_byte": 494,
+        "start_line": 7,
+        "end_line": 25,
+        "col": 1
+      },
+      "signature": "class Engine : public Base",
+      "signature_hash": "1772630c4c50056ce029cd324bf65380d1925aba141733772128f1264f5e162e",
+      "body_hash": "fce98ab30b790a02021ca0ad1e5e0e60011d63c8368153b6cb85478a012ddc88",
+      "doc_comment": "Applies trimming rules.",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.Engine",
+      "name": "Engine",
+      "qualified_name": "trim.Engine.Engine",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 119,
+        "end_byte": 155,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 5
+      },
+      "signature": "Engine(int depth) : depth_(depth)",
+      "signature_hash": "d59b67e8481ee4c3819f0fcb0041210883fbe3a978aecb0535610898841215fe",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.~Engine",
+      "name": "~Engine",
+      "qualified_name": "trim.Engine.~Engine",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 160,
+        "end_byte": 170,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 5
+      },
+      "signature": "~Engine()",
+      "signature_hash": "9278693f26b3850c8d8b7c0918025a7d81a4055bc224dd2f18493ccc827da552",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.apply#506794fb",
+      "name": "apply",
+      "qualified_name": "trim.Engine.apply",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 198,
+        "end_byte": 271,
+        "start_line": 13,
+        "end_line": 15,
+        "col": 5
+      },
+      "signature": "std::string apply(const std::string &in) const",
+      "signature_hash": "506794fbe0feec88e6bef21df9f1de82b362235bd128725b47b9d6974e9d2324",
+      "body_hash": "01fa5f9826e354218bcb568db059adfcdb6838089190c93b49b57f93800ce647",
+      "doc_comment": "Applies once.",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.apply#012e46e3",
+      "name": "apply",
+      "qualified_name": "trim.Engine.apply",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 276,
+        "end_byte": 330,
+        "start_line": 16,
+        "end_line": 16,
+        "col": 5
+      },
+      "signature": "std::string apply(const std::string &in, int n) const",
+      "signature_hash": "012e46e3f6f8360f05635ca0574ffc3a35d242cc08f9301f5baf5d10bb16a227",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.get",
+      "name": "get",
+      "qualified_name": "trim.Engine.get",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 362,
+        "end_byte": 391,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 5
+      },
+      "signature": "T get() const",
+      "signature_hash": "542751e9a6ec95449dbe8da1a1a2afdfce38c6b0fac8b9bd196c76202ce0f751",
+      "body_hash": "6e26d79fb2415bf9ddaa6647ec18ae71f596831adcf00be4a9e7fdf269ed2a6c",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.operator==",
+      "name": "operator==",
+      "qualified_name": "trim.Engine.operator==",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 397,
+        "end_byte": 466,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 5
+      },
+      "signature": "bool operator==(const Engine &o) const",
+      "signature_hash": "cfce875c3dc717ce2ec03497f45c764b18d8f82d5d11e1de244d23dd59fb685c",
+      "body_hash": "327fa87e2257c5921c51867183855aa09246ea4bb586e8b7f174342c54ee27df",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Pair",
+      "name": "Pair",
+      "qualified_name": "trim.Pair",
+      "kind": "struct",
+      "container": "trim",
+      "range": {
+        "start_byte": 497,
+        "end_byte": 526,
+        "start_line": 27,
+        "end_line": 27,
+        "col": 1
+      },
+      "signature": "struct Pair",
+      "signature_hash": "51b157a689806162858d5128e5f2219dfdcdb049f221ee1b94e4637cfef6606b",
+      "body_hash": "b972f36db19b1915ea091624649abbc5da9f8518b56bf5f8cf6e031781604a9a",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Mode",
+      "name": "Mode",
+      "qualified_name": "trim.Mode",
+      "kind": "enum",
+      "container": "trim",
+      "range": {
+        "start_byte": 529,
+        "end_byte": 565,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 1
+      },
+      "signature": "enum class Mode : int",
+      "signature_hash": "a7a538224a3b21e8699ffbb41553d6db8d38469518d790dc1727ff05dc166ae1",
+      "body_hash": "7ab3ed9cb692990a440991638303bc0547e42a3f930c25eda26acc666a8fbbd6",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Handler",
+      "name": "Handler",
+      "qualified_name": "trim.Handler",
+      "kind": "type",
+      "container": "trim",
+      "range": {
+        "start_byte": 568,
+        "end_byte": 598,
+        "start_line": 31,
+        "end_line": 31,
+        "col": 1
+      },
+      "signature": "using Handler = void (*)(int)",
+      "signature_hash": "0ba00ad161b31a9d86d84634108e47aaecfdfdb2c73cf9bbadc351b27d209776",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::trim.Engine.apply#e2e0e0c2",
+      "name": "apply",
+      "qualified_name": "trim.Engine.apply",
+      "kind": "method",
+      "container": "trim.Engine",
+      "range": {
+        "start_byte": 622,
+        "end_byte": 718,
+        "start_line": 35,
+        "end_line": 37,
+        "col": 1
+      },
+      "signature": "std::string trim::Engine::apply(const std::string &in, int n) const",
+      "signature_hash": "e2e0e0c2761ae9c9bbf3b2a55ea447beec8320f54743e34e5ca3c183d4253bfc",
+      "body_hash": "57e089c5929bd413303c6baffa6be71422fdcde4bd26c272aa697501449c2fc0",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.cpp::main",
+      "name": "main",
+      "qualified_name": "main",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 720,
+        "end_byte": 795,
+        "start_line": 39,
+        "end_line": 42,
+        "col": 1
+      },
+      "signature": "int main(int argc, char **argv)",
+      "signature_hash": "44de64d638d1c5f9f45a6c806486ea45bae32e1142834e7f51dd2529dfe6b3a4",
+      "body_hash": "1cd6b3eb74ff8be5e76863ad0263379f2a7e3984df3e3e9f294f32547d27f4bc",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Applies trimming rules.",
+      "range": {
+        "start_byte": 50,
+        "end_byte": 77,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "documents": "trim.Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies once.",
+      "range": {
+        "start_byte": 176,
+        "end_byte": 193,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 5
+      },
+      "documents": "trim.Engine.apply"
+    },
+    {
+      "kind": "line",
+      "text": "namespace trim",
+      "range": {
+        "start_byte": 603,
+        "end_byte": 620,
+        "start_line": 33,
+        "end_line": 33,
+        "col": 4
+      },
+      "documents": ""
+    }
+  ]
+}

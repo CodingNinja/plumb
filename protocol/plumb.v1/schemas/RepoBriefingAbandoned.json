@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingAbandoned.json",
+  "title": "RepoBriefingAbandoned",
+  "description": "Documents nobody has touched or referred to for a long time.",
+  "type": "object",
+  "properties": {
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many."
+    },
+    "sample": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "A few of them, as file paths."
+    }
+  },
+  "required": [
+    "count",
+    "sample"
+  ]
+}

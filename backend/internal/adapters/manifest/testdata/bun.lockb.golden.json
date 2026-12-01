@@ -1,0 +1,13 @@
+{
+  "facts": [
+    {
+      "key": "package_manager",
+      "value": "bun",
+      "line": 0,
+      "rule_id": "manifest.bun-lockb@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

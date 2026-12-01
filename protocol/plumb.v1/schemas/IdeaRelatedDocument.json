@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IdeaRelatedDocument.json",
+  "title": "IdeaRelatedDocument",
+  "description": "A document in the repository that an idea's line links to.",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "description": "Repository-relative path of the document.", "minLength": 1},
+    "title": {"type": "string", "description": "The link's text on the idea's line (what the idea calls the document)."},
+    "role": {"type": "string", "description": "An open string. written_up_in: the document writes the idea up (the line says 'Written up in/for'); relates_to: any other link."},
+    "doc_uid": {"type": "string", "description": "The document's id, so a client can open it."}
+  },
+  "required": ["path", "role", "doc_uid"]
+}

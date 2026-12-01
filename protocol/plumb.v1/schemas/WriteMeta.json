@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WriteMeta.json",
+  "title": "WriteMeta",
+  "description": "Request metadata of an idempotent write op (AM1 5.4, S20): RequestMeta with idempotency_key required. A repeat with the same key within 24 h returns the first result.",
+  "type": "object",
+  "properties": {
+    "org_id": {"type": "string", "description": "Target org; absent means the principal's default org."},
+    "repo_id": {"type": "string", "description": "Target repository, for ops that act on one."},
+    "deadline_ms": {"type": "integer", "minimum": 0, "description": "Milliseconds the caller will wait; 0 or absent means the server default."},
+    "idempotency_key": {"type": "string", "minLength": 1, "maxLength": 128, "description": "Caller-chosen key, unique per intended write; the server keeps keys for 24 h and returns the first result for a repeat."},
+    "trace_id": {"type": "string", "maxLength": 128, "description": "Caller-chosen id that ties logs across processes."}
+  },
+  "required": ["idempotency_key"]
+}

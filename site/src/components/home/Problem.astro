@@ -1,0 +1,26 @@
+---
+// The problem (BRIEF 8.2): the title, the paragraph, and the three examples as plain sentences: a list, no icons,
+// no cards. Words on the left, the examples beside them in large type.
+import Section from "../page/Section.astro";
+import { home } from "../../copy/home.ts";
+
+const p = home.problem;
+---
+<Section ground="window" labelledby="problem-title">
+  <div class="page-split page-split--top">
+    <div class="page-split__words">
+      <h2 id="problem-title" class="t-web-h2 page-title">{p.title}</h2>
+      <p class="t-web-lead page-lead">{p.body}</p>
+    </div>
+    <ul class="page-list page-split__visual problem__examples">
+      {p.examples.map((e) => <li class="t-web-h3">{e}</li>)}
+    </ul>
+  </div>
+</Section>
+
+<style>
+  .problem__examples > li { font-size: 28px; line-height: 36px; padding-block: var(--ds-space-xxl); }
+  @media (max-width: 734px) {
+    .problem__examples > li { font-size: 21px; line-height: 28px; padding-block: var(--ds-space-l); }
+  }
+</style>

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ClaimStatus.json",
+  "title": "ClaimStatus",
+  "description": "A claim marker (APP_DESIGN 5.7.6).",
+  "type": "string",
+  "enum": ["supported", "evidence_changed", "contradicted", "unsupported", "ai_unchecked", "certainty_escalation", "refuted"],
+  "x-enum-descriptions": {
+    "supported": "● supported.",
+    "evidence_changed": "◐ evidence changed.",
+    "contradicted": "○ contradicted.",
+    "unsupported": "◌ unsupported.",
+    "ai_unchecked": "✦ AI-extracted, unchecked.",
+    "certainty_escalation": "↑ certainty escalation.",
+    "refuted": "✕ refuted."
+  }
+}

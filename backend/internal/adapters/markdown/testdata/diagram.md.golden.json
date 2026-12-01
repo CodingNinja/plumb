@@ -1,0 +1,258 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 182,
+      "line_count": 15,
+      "word_count": 11,
+      "title": "Flow",
+      "title_source": "h1",
+      "first_paragraph": "Intro text for the diagram.",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "692c1f79dd2801b54820091921a95ab4c2dc2c232fc19dc8ab1f0f25c5c10beb",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": true,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 2
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 1
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 1
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Flow",
+        "anchor": "flow",
+        "path": "Flow",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 181,
+          "start_line": 1,
+          "end_line": 15,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 6,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 11,
+        "body_sha256": "e66f023d800d6e354b5381cb9380abdbc6ec56db73d8fa988390ff4e249b05d9",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "kind": "command_mention",
+        "section_ordinal": 1,
+        "raw": "make test",
+        "destination": "make test",
+        "text": "",
+        "target_path": "",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 128,
+          "end_byte": 137,
+          "start_line": 12,
+          "end_line": 12,
+          "col": 1
+        }
+      },
+      {
+        "kind": "symbol_mention",
+        "section_ordinal": 1,
+        "raw": "diagram:node:A",
+        "destination": "A",
+        "text": "Sensors",
+        "target_path": "",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 59,
+          "end_byte": 60,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 3
+        }
+      },
+      {
+        "kind": "symbol_mention",
+        "section_ordinal": 1,
+        "raw": "diagram:edge:reads",
+        "destination": "reads",
+        "text": "reads",
+        "target_path": "",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 74,
+          "end_byte": 79,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 18
+        }
+      },
+      {
+        "kind": "symbol_mention",
+        "section_ordinal": 1,
+        "raw": "diagram:node:B",
+        "destination": "B",
+        "text": "Gateway",
+        "target_path": "",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 81,
+          "end_byte": 82,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 25
+        }
+      },
+      {
+        "kind": "symbol_mention",
+        "section_ordinal": 1,
+        "raw": "diagram:node:C",
+        "destination": "C",
+        "text": "HelmDisplay",
+        "target_path": "",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 100,
+          "end_byte": 101,
+          "start_line": 8,
+          "end_line": 8,
+          "col": 9
+        }
+      }
+    ],
+    "symbols": [],
+    "entities": [],
+    "claims": [
+      {
+        "section_ordinal": 1,
+        "text": "POST /v1/trim is documented elsewhere.",
+        "masked_text": "post /v1/trim is documented elsewhere",
+        "value_signature": "",
+        "checkable_tokens": [
+          {
+            "kind": "endpoint",
+            "value": "POST /v1/trim"
+          }
+        ],
+        "assertion": "asserted",
+        "hedge_cues": [],
+        "assertion_source": "lexicon",
+        "epistemic_label": "",
+        "quote_prefix": "",
+        "quote_suffix": "",
+        "range": {
+          "start_byte": 143,
+          "end_byte": 181,
+          "start_line": 15,
+          "end_line": 15,
+          "col": 1
+        },
+        "extractor": "rule:checkable-sentence@1",
+        "basis": "observed"
+      }
+    ],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "rule:checkable-sentence",
+        "version": 1
+      },
+      {
+        "name": "mermaid",
+        "version": 1
+      }
+    ]
+  },
+  "minhash_sha256": "c3873a8aaed38009a7722b4efe22f4dfecb7ff9099cb4a264e5af42f30ed1b96"
+}

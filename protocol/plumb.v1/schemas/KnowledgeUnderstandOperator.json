@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandOperator.json",
+  "title": "KnowledgeUnderstandOperator",
+  "description": "What knowledge.understand did with the words. Open.",
+  "type": "string",
+  "enum": ["list", "find", "why"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "list": "A kind with a system or state: the matching ideas or decisions, counted.",
+    "find": "A kind with words to look for: the ideas or decisions that match the words.",
+    "why": "A why question: the decision about the subject, with its recorded reason."
+  }
+}

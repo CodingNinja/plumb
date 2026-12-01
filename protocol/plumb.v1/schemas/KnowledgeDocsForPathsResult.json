@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDocsForPathsResult.json",
+  "title": "KnowledgeDocsForPathsResult",
+  "description": "Result of knowledge.docsForPaths (MCP tool docs_for_paths).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgePathDocs.json"
+      },
+      "description": "One per target that has documentation."
+    },
+    "undocumented": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Targets no document points at."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "items",
+    "undocumented",
+    "_meta"
+  ]
+}

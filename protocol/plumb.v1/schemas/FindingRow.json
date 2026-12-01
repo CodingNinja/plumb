@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingRow.json",
+  "title": "FindingRow",
+  "description": "A finding in a list.",
+  "type": "object",
+  "properties": {
+    "finding_id": {"type": "string", "minLength": 1, "description": "Opaque finding id."},
+    "rule_id": {"type": "string", "minLength": 1, "description": "Rule, for example integrity.broken_link."},
+    "rule_version": {"type": "integer", "minimum": 1, "description": "Rule version."},
+    "category": {"$ref": "FindingCategory.json"},
+    "severity": {"$ref": "Severity.json"},
+    "state": {"$ref": "FindingState.json"},
+    "state_actor": {"$ref": "StateActor.json", "description": "Who set the displayed state; absent for system defaults."},
+    "state_reason": {"type": "string", "description": "Reason given with the state."},
+    "basis": {"$ref": "Basis.json"},
+    "title": {"type": "string", "minLength": 1, "description": "Template title."},
+    "subject": {"$ref": "DocRef.json"},
+    "line": {"type": "integer", "minimum": 1, "description": "Line in the subject."},
+    "strongest_evidence": {"$ref": "EvidenceLine.json"},
+    "detected_at": {"type": "string", "format": "date-time", "description": "First detection (UTC)."},
+    "evidence_changed": {"type": "boolean", "description": "True when it reopened because its evidence changed ('evidence changed' badge)."},
+    "attested": {"$ref": "AttestedState.json"},
+    "held_by_quiet_start": {"type": "boolean", "description": "True when the repository's quiet start (its first 7 days) is holding this finding back from Today; it will arrive there gradually. Absent when it is not held."}
+  },
+  "required": ["finding_id", "rule_id", "rule_version", "category", "severity", "state", "basis", "title", "strongest_evidence", "detected_at", "evidence_changed"]
+}

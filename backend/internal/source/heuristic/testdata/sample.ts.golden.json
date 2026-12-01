@@ -1,0 +1,387 @@
+{
+  "language": "typescript",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.ts::TrimOptions",
+      "name": "TrimOptions",
+      "qualified_name": "TrimOptions",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 32,
+        "end_byte": 122,
+        "start_line": 2,
+        "end_line": 5,
+        "col": 1
+      },
+      "signature": "export interface TrimOptions",
+      "signature_hash": "2ad87577da1c38821b6c4b487ba7755d82d7dbd5ec9e5f8d57de04398c73226c",
+      "body_hash": "bcdf003b3bf5f13fd199c7e3d260e6673ab2b71258d9d88841c29fc558f50515",
+      "doc_comment": "Options for the trimmer.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::TrimOptions.depth",
+      "name": "depth",
+      "qualified_name": "TrimOptions.depth",
+      "kind": "field",
+      "container": "TrimOptions",
+      "range": {
+        "start_byte": 65,
+        "end_byte": 88,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 3
+      },
+      "signature": "readonly depth: number",
+      "signature_hash": "23e165e99c77ce51a33ec3a805929b742e7326bbff1574c2155ebfb71ea11480",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::TrimOptions.apply",
+      "name": "apply",
+      "qualified_name": "TrimOptions.apply",
+      "kind": "method",
+      "container": "TrimOptions",
+      "range": {
+        "start_byte": 91,
+        "end_byte": 120,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 3
+      },
+      "signature": "apply(input: string): string",
+      "signature_hash": "574f653e420bf28135861d189707736004072a3c1bc1979a7e7cdf122a430c90",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 124,
+        "end_byte": 159,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      },
+      "signature": "export type Mode = 'fast' | 'slow'",
+      "signature_hash": "4f188e35b8847e7ec4b133dae9f0c914cb7a272cafae68416901ee64e02542c6",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Level",
+      "name": "Level",
+      "qualified_name": "Level",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 161,
+        "end_byte": 192,
+        "start_line": 9,
+        "end_line": 9,
+        "col": 1
+      },
+      "signature": "export enum Level",
+      "signature_hash": "ab90aad61d83824083f049a298889ef2ebb8e1e93f2d1d426b6f8fa6e4ced263",
+      "body_hash": "bb1b31ab14f4fde9551e0c2df0ae53f4be96643bb58b7e51c461852aa7832eee",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::trim",
+      "name": "trim",
+      "qualified_name": "trim",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 214,
+        "end_byte": 385,
+        "start_line": 12,
+        "end_line": 16,
+        "col": 1
+      },
+      "signature": "export async function trim(input: string, opts: { depth: number }): Promise<string>",
+      "signature_hash": "db691145d824e24b891098727cfe72a6ed70b31b3f69ca0487699f16e2638299",
+      "body_hash": "eac8eba7123a2a9703272cae67c653681855a45b4cf41626912d99c31acc3fc7",
+      "doc_comment": "Trims input.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::double",
+      "name": "double",
+      "qualified_name": "double",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 387,
+        "end_byte": 438,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 1
+      },
+      "signature": "export const double = (x: number): number",
+      "signature_hash": "36ae7261c799a47fdde68d30d53a6f4c20ccf7e1a98520c3f235581541044dc2",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::handler",
+      "name": "handler",
+      "qualified_name": "handler",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 439,
+        "end_byte": 518,
+        "start_line": 19,
+        "end_line": 21,
+        "col": 1
+      },
+      "signature": "export const handler = async (req: Request)",
+      "signature_hash": "5e2efc0d6d2a5ef8188d5a032d3146d664a98b6db2f071616b9a5870b349d420",
+      "body_hash": "8b2fe472e4a1663b821a57b3641832b3dec89190bd9406cd6237c62c5e9d793a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::MAX_DEPTH",
+      "name": "MAX_DEPTH",
+      "qualified_name": "MAX_DEPTH",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 520,
+        "end_byte": 547,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "export const MAX_DEPTH = 8",
+      "signature_hash": "5a1cb8cb8bbc1434d87bea93ba0c8d1c78d826a411ba4cabf62ca67e34877ca9",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine",
+      "name": "Engine",
+      "qualified_name": "Engine",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 549,
+        "end_byte": 961,
+        "start_line": 24,
+        "end_line": 39,
+        "col": 1
+      },
+      "signature": "export abstract class Engine implements TrimOptions",
+      "signature_hash": "d4282e5740e474ca8df60b495aaba9ff1d5d924b50cc000d592c3884e8b0c435",
+      "body_hash": "1c6c7abf8e74f0f3080a5cec2d9a68594de09551862ef4230f51c169d92fe6f3",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine.VERSION",
+      "name": "VERSION",
+      "qualified_name": "Engine.VERSION",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 605,
+        "end_byte": 633,
+        "start_line": 25,
+        "end_line": 25,
+        "col": 3
+      },
+      "signature": "static readonly VERSION = 3",
+      "signature_hash": "bd6d736bb8631a9e4afe3d92eb44fc352e8e7003750d0de9c1026e19dcee034e",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine.cache",
+      "name": "cache",
+      "qualified_name": "Engine.cache",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 636,
+        "end_byte": 683,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 3
+      },
+      "signature": "private cache: Map<string, string> = new Map()",
+      "signature_hash": "61734ad43e0c07859976bb1f23bdefee060b998a5219713d701b0b476997e68c",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::Engine.depth",
+      "name": "depth",
+      "qualified_name": "Engine.depth",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 686,
+        "end_byte": 705,
+        "start_line": 27,
+        "end_line": 27,
+        "col": 3
+      },
+      "signature": "readonly depth = 1",
+      "signature_hash": "4784df4ea62168ce99256d0f61669e74873623c8c3f1cd5bc0b698ec649f1275",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine.constructor",
+      "name": "constructor",
+      "qualified_name": "Engine.constructor",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 709,
+        "end_byte": 754,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 3
+      },
+      "signature": "constructor(private readonly name: string)",
+      "signature_hash": "baaa54b682451f71597d504b095d178c04be09968292980ec15eb944ce54f36c",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine.apply",
+      "name": "apply",
+      "qualified_name": "Engine.apply",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 786,
+        "end_byte": 875,
+        "start_line": 32,
+        "end_line": 35,
+        "col": 3
+      },
+      "signature": "public apply(input: string): string",
+      "signature_hash": "835d398988cbdff5a6ca4d2b012cd093cb5c5893527f6ef21bf8760b8c227c7b",
+      "body_hash": "c2fb34180edb2690e23e292bab0cac71b1faab20031855c66393f1313414eb65",
+      "doc_comment": "Applies the rules.",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Engine.run",
+      "name": "run",
+      "qualified_name": "Engine.run",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 879,
+        "end_byte": 910,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 3
+      },
+      "signature": "protected abstract run(): void",
+      "signature_hash": "2373e1fb9e6bcf5fb9e308547eccfee391028ace5bfb1533e13ba93914e0e0dd",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.ts::Engine.size",
+      "name": "size",
+      "qualified_name": "Engine.size",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 913,
+        "end_byte": 959,
+        "start_line": 38,
+        "end_line": 38,
+        "col": 3
+      },
+      "signature": "get size(): number",
+      "signature_hash": "65ca0b16495258db47b7ac3fb25d273cafa044ee1e92f8e18933803b9e38fe65",
+      "body_hash": "24899990ebfee7fb8e37ec45eb73443518b3e328312a2c926b67cce8e86b8f32",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.ts::Util.helper",
+      "name": "helper",
+      "qualified_name": "Util.helper",
+      "kind": "function",
+      "container": "Util",
+      "range": {
+        "start_byte": 982,
+        "end_byte": 1009,
+        "start_line": 42,
+        "end_line": 42,
+        "col": 3
+      },
+      "signature": "export function helper()",
+      "signature_hash": "936b1bb328ddd12fe61e7226ce5c3f8a9338f1df1da93962315a000ca10a99b8",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Options for the trimmer.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 31,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": "TrimOptions"
+    },
+    {
+      "kind": "doc",
+      "text": "Trims input.",
+      "range": {
+        "start_byte": 194,
+        "end_byte": 213,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 1
+      },
+      "documents": "trim"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies the rules.",
+      "range": {
+        "start_byte": 758,
+        "end_byte": 783,
+        "start_line": 31,
+        "end_line": 31,
+        "col": 3
+      },
+      "documents": "Engine.apply"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AckMode.json",
+  "title": "AckMode",
+  "description": "How today.ack acknowledges items.",
+  "type": "string",
+  "enum": ["done", "snooze", "session_reviewed"],
+  "x-enum-descriptions": {
+    "done": "Done: leaves Today.",
+    "snooze": "Snooze until until.",
+    "session_reviewed": "Mark session reviewed."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingsState.json",
+  "title": "SettingsState",
+  "description": "The resolved settings of one scope target: the service, or one repository.",
+  "type": "object",
+  "properties": {
+    "scope": {
+      "$ref": "SettingScope.json",
+      "description": "What the key applies to."
+    },
+    "repo_id": {
+      "type": "string",
+      "description": "The repository, for scope repo."
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The stored values' revision; pass it as settings.update's if_revision."
+    },
+    "values": {
+      "type": "array",
+      "items": {
+        "$ref": "SettingValue.json"
+      },
+      "description": "Every key of the scope, in schema order."
+    },
+    "index_location": {
+      "type": "string",
+      "description": "Scope service: the folder the service keeps its index and data in (read only)."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness (AM1 5.4). Settings are not indexed state: snapshot_id names the settings revision, generation is 0 and stale is false."
+    }
+  },
+  "required": [
+    "scope",
+    "revision",
+    "values",
+    "_meta"
+  ]
+}

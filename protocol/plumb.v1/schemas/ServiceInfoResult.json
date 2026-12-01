@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ServiceInfoResult.json",
+  "title": "ServiceInfoResult",
+  "description": "service.info: where Plumb keeps its data and how big it is (Settings › Advanced). Paths are for showing and for Reveal in Finder.",
+  "type": "object",
+  "properties": {
+    "data_dir": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Folder where Plumb keeps its data."
+    },
+    "index_location": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Folder of the index (the part Plumb can rebuild from the repositories)."
+    },
+    "log_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The service's log file."
+    },
+    "index_bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size of the index in bytes."
+    },
+    "ledger_bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size of the ledger in bytes: the judgments and decisions the person made, which cannot be rebuilt."
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Plumb's version, for example 1.0.0."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of what this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "data_dir",
+    "index_location",
+    "log_path",
+    "index_bytes",
+    "ledger_bytes",
+    "version",
+    "_meta"
+  ]
+}

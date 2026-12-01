@@ -1,0 +1,14 @@
+---
+// ReaderProse (ReaderProse README): long-form text on paper, 560px measure. Put semantic HTML in the slot.
+interface Props {
+  /** Sit on the warm paper ground (ds-bg-reader). True by default; false when the parent is already paper. */
+  paper?: boolean;
+  class?: string;
+}
+const { paper = true, class: cls } = Astro.props;
+---
+{paper ? (
+  <div class:list={["pl-paper", "site-paper", cls]}><div class="pl-prose"><slot /></div></div>
+) : (
+  <div class:list={["pl-prose", cls]}><slot /></div>
+)}

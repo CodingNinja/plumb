@@ -1,0 +1,134 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 115,
+  "line_count": 8,
+  "word_count": 8,
+  "frontmatter": {
+    "format": "toml",
+    "range": {
+      "start_byte": 0,
+      "end_byte": 70,
+      "start_line": 1,
+      "end_line": 7,
+      "col": 1
+    },
+    "fields": [
+      {
+        "key": "title",
+        "value": {
+          "kind": "string",
+          "text": "TOML Title",
+          "items": [],
+          "fields": []
+        },
+        "line": 2
+      },
+      {
+        "key": "owner",
+        "value": {
+          "kind": "string",
+          "text": "team-docs",
+          "items": [],
+          "fields": []
+        },
+        "line": 3
+      },
+      {
+        "key": "extra",
+        "value": {
+          "kind": "map",
+          "text": "",
+          "items": [],
+          "fields": [
+            {
+              "key": "answer",
+              "value": {
+                "kind": "int",
+                "text": "42",
+                "items": [],
+                "fields": []
+              },
+              "line": 6
+            }
+          ]
+        },
+        "line": 5
+      }
+    ]
+  },
+  "frontmatter_error": "",
+  "title": "TOML Title",
+  "title_source": "frontmatter",
+  "first_paragraph": "Body right after the fence, no heading here.",
+  "sections": [
+    {
+      "ordinal": 0,
+      "parent": -1,
+      "level": 0,
+      "heading": "",
+      "anchor": "",
+      "path": "",
+      "range": {
+        "start_byte": 70,
+        "end_byte": 114,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 0,
+        "end_byte": 0,
+        "start_line": 0,
+        "end_line": 0,
+        "col": 0
+      },
+      "word_count": 8,
+      "body_sha256": "39c109dc8af84d6db76f6b276bf99a9d904aaad61bca097d8130b1ea55e70d32",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [],
+  "links": [],
+  "code_blocks": [],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "paragraph",
+      "section_ordinal": 0,
+      "text": "Body right after the fence, no heading here.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 44,
+          "kind": "text",
+          "source": {
+            "start_byte": 70,
+            "end_byte": 114,
+            "start_line": 8,
+            "end_line": 8,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 70,
+        "end_byte": 114,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

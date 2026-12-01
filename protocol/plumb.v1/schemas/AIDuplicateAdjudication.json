@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIDuplicateAdjudication.json",
+  "title": "AIDuplicateAdjudication",
+  "description": "duplicate.adjudicate output.",
+  "type": "object",
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "description": "same_content_keep_one, same_topic_different_conclusions, complementary or not_duplicates."
+    },
+    "likely_primary": {
+      "type": "integer",
+      "description": "Candidate that looks most current and complete, or -1.",
+      "minimum": -1
+    },
+    "divergences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Where they differ, at most 3."
+    },
+    "cited_evidence": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Evidence positions."
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Why, at most 2 sentences."
+    }
+  },
+  "required": [
+    "verdict",
+    "likely_primary",
+    "cited_evidence"
+  ]
+}

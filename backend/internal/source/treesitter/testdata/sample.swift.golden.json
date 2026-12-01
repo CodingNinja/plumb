@@ -1,0 +1,459 @@
+{
+  "language": "swift",
+  "extractor": "ts:swift@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.swift::maxTrim",
+      "name": "maxTrim",
+      "qualified_name": "maxTrim",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 60,
+        "end_byte": 83,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      },
+      "signature": "public let maxTrim",
+      "signature_hash": "6707a24b64135698afcb8926315c17920c40575a2b0a5a4ff5dc1d6c3f2aa837",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "The largest trim the engine accepts.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine",
+      "name": "TrimEngine",
+      "qualified_name": "TrimEngine",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 142,
+        "end_byte": 626,
+        "start_line": 9,
+        "end_line": 31,
+        "col": 1
+      },
+      "signature": "public final class TrimEngine: Engine",
+      "signature_hash": "6ad0f633f2c91908deb8f8dc10e461e4dd0039290a13e1110bca5064c4e0beec",
+      "body_hash": "0d43269c0ea678eca4f2afd1f36bc7b15067b721c48712a31b6579d24035dabd",
+      "doc_comment": "A trim engine.\n\nIt keeps state between calls.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine.level",
+      "name": "level",
+      "qualified_name": "TrimEngine.level",
+      "kind": "field",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 213,
+        "end_byte": 238,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 5
+      },
+      "signature": "public var level: Int",
+      "signature_hash": "16d6007e041f8ecef46922d2d41bb08bdce5152728933fbf6b6f2c5b1b579621",
+      "body_hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "doc_comment": "The current level.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine.cache",
+      "name": "cache",
+      "qualified_name": "TrimEngine.cache",
+      "kind": "field",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 243,
+        "end_byte": 281,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 5
+      },
+      "signature": "private var cache: [String: Int]",
+      "signature_hash": "733870fe22318b3bc22c5f0ed4f16673254c92b653707f95c7b0063ce1413c60",
+      "body_hash": "63a16f606760eb49b28f1621777b52b569de9cacb5cda7118f53be7c9a53b122",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::TrimEngine.init",
+      "name": "init",
+      "qualified_name": "TrimEngine.init",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 287,
+        "end_byte": 345,
+        "start_line": 14,
+        "end_line": 16,
+        "col": 5
+      },
+      "signature": "public init(level: Int)",
+      "signature_hash": "16dc47cc4f7da14fdb2366cc63edcdf3eade862df7be63ffff2adad105f40726",
+      "body_hash": "8d3540c40add3c60db7c6fc85e01a3bb526e430c0592053d39b86cb4025663bf",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine.apply#f096c03f",
+      "name": "apply",
+      "qualified_name": "TrimEngine.apply",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 385,
+        "end_byte": 460,
+        "start_line": 19,
+        "end_line": 21,
+        "col": 5
+      },
+      "signature": "public func apply(amount: Int) -> Int",
+      "signature_hash": "f096c03fc4222931383d4f79147695b2ae2e4baa9e2fe130fa6e2bd83587f468",
+      "body_hash": "86b580b47a7680899432438e584d25faacbcd6350da6928f33bbdfd30c2e51f3",
+      "doc_comment": "Applies a trim by amount.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine.apply#e81083b5",
+      "name": "apply",
+      "qualified_name": "TrimEngine.apply",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 496,
+        "end_byte": 580,
+        "start_line": 24,
+        "end_line": 26,
+        "col": 5
+      },
+      "signature": "public func apply(named name: String) -> Int",
+      "signature_hash": "e81083b531f9e16a74fb41c4ef74db9e47424fe607471470fdcbf573daf97f2d",
+      "body_hash": "6e20c668f7461275f6dae740419a974df2cfb61f79b54aff7812d5e08b4235c4",
+      "doc_comment": "Applies a named trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::TrimEngine.reset",
+      "name": "reset",
+      "qualified_name": "TrimEngine.reset",
+      "kind": "method",
+      "container": "TrimEngine",
+      "range": {
+        "start_byte": 586,
+        "end_byte": 624,
+        "start_line": 28,
+        "end_line": 30,
+        "col": 5
+      },
+      "signature": "func reset()",
+      "signature_hash": "792a0ef0c93bd3d63c86a94eacd3092bfdfe914e9d72f41f2f4c749219de3488",
+      "body_hash": "ada4b48d8eeca00654cc05fa94a343a812892fead7ea15f1e7191ad5118de446",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Point",
+      "name": "Point",
+      "qualified_name": "Point",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 667,
+        "end_byte": 820,
+        "start_line": 34,
+        "end_line": 42,
+        "col": 1
+      },
+      "signature": "struct Point",
+      "signature_hash": "e368b95d8219535f8cdac40d314348f3545ee9779bdd4e39e539160b2c5d08ce",
+      "body_hash": "022a727026bfe023bfd9cc9e5ff015998ffda9878e8c3c822b91d5bbde4626bf",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Point.x",
+      "name": "x",
+      "qualified_name": "Point.x",
+      "kind": "field",
+      "container": "Point",
+      "range": {
+        "start_byte": 686,
+        "end_byte": 699,
+        "start_line": 35,
+        "end_line": 35,
+        "col": 5
+      },
+      "signature": "var x: Double",
+      "signature_hash": "9c82514a95748c8b7d4c77400c4f07987b4c716e6e16db0780b27416398d04a3",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Point.y",
+      "name": "y",
+      "qualified_name": "Point.y",
+      "kind": "field",
+      "container": "Point",
+      "range": {
+        "start_byte": 704,
+        "end_byte": 717,
+        "start_line": 36,
+        "end_line": 36,
+        "col": 5
+      },
+      "signature": "var y: Double",
+      "signature_hash": "cdfefd16ea37e9fc499807ee3ef1952546a5b835d17278686cffb1131ef8a056",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Point.distance",
+      "name": "distance",
+      "qualified_name": "Point.distance",
+      "kind": "method",
+      "container": "Point",
+      "range": {
+        "start_byte": 723,
+        "end_byte": 818,
+        "start_line": 38,
+        "end_line": 41,
+        "col": 5
+      },
+      "signature": "func distance(to other: Point) -> Double",
+      "signature_hash": "a37767b52a6a9314f522289399ec724d7710b42c08907b6785fd683d5309cf9c",
+      "body_hash": "9fcdcc7d033a6c68a601bc13ebc748a5dbac19650d734edfca345a686e8d2337",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 822,
+        "end_byte": 863,
+        "start_line": 44,
+        "end_line": 47,
+        "col": 1
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "649107fae482818a7074ed255de35701f7c30380e33a9021a5da7bfb77b7cce5",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Engine",
+      "name": "Engine",
+      "qualified_name": "Engine",
+      "kind": "protocol",
+      "container": "",
+      "range": {
+        "start_byte": 897,
+        "end_byte": 958,
+        "start_line": 50,
+        "end_line": 52,
+        "col": 1
+      },
+      "signature": "public protocol Engine",
+      "signature_hash": "5bc216c76e5c024261f87692285d229f46c75e87f15b3b2837b48564aed95918",
+      "body_hash": "2c64e80b200c37b0b3380ddd6be153e9fd4f4c41f230ba56e1ac680655cb4472",
+      "doc_comment": "Things that can be engines.",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::Engine.apply",
+      "name": "apply",
+      "qualified_name": "Engine.apply",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 926,
+        "end_byte": 956,
+        "start_line": 51,
+        "end_line": 51,
+        "col": 5
+      },
+      "signature": "func apply(amount: Int) -> Int",
+      "signature_hash": "9692587c302aabe1d55328e86ce1bf28694adb7891d0296113c9c5e506aa49bc",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.swift::Point.origin",
+      "name": "origin",
+      "qualified_name": "Point.origin",
+      "kind": "method",
+      "container": "Point",
+      "range": {
+        "start_byte": 1002,
+        "end_byte": 1053,
+        "start_line": 56,
+        "end_line": 56,
+        "col": 5
+      },
+      "signature": "static func origin() -> Point",
+      "signature_hash": "30ca62edea8562a111b5ec1d5d79275adc09727bcca502a9b4a51109ed203017",
+      "body_hash": "c6a023875a8ff5a4350cd6f0307645c8766dec77030b8f5b0422490e5dd741ab",
+      "doc_comment": "The origin.",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::Level",
+      "name": "Level",
+      "qualified_name": "Level",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 1057,
+        "end_byte": 1078,
+        "start_line": 59,
+        "end_line": 59,
+        "col": 1
+      },
+      "signature": "typealias Level = Int",
+      "signature_hash": "f4fe11f8bf7e2e19a471f1f787591fa73c282890529ee7f1bc433348a3274087",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.swift::helper",
+      "name": "helper",
+      "qualified_name": "helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 1121,
+        "end_byte": 1145,
+        "start_line": 63,
+        "end_line": 63,
+        "col": 1
+      },
+      "signature": "private func helper()",
+      "signature_hash": "5b27f3c47bd0dd2c8f3b66cc6ef0f8887d751c51f985aeeb2d9d56dfb29b8548",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "The largest trim the engine accepts.",
+      "range": {
+        "start_byte": 19,
+        "end_byte": 59,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "maxTrim"
+    },
+    {
+      "kind": "doc",
+      "text": "A trim engine.\n\nIt keeps state between calls.",
+      "range": {
+        "start_byte": 85,
+        "end_byte": 141,
+        "start_line": 6,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": "TrimEngine"
+    },
+    {
+      "kind": "doc",
+      "text": "The current level.",
+      "range": {
+        "start_byte": 186,
+        "end_byte": 208,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 5
+      },
+      "documents": "TrimEngine.level"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a trim by amount.",
+      "range": {
+        "start_byte": 351,
+        "end_byte": 380,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 5
+      },
+      "documents": "TrimEngine.apply"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a named trim.",
+      "range": {
+        "start_byte": 466,
+        "end_byte": 491,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 5
+      },
+      "documents": "TrimEngine.apply"
+    },
+    {
+      "kind": "line",
+      "text": "A plain comment, not documentation.",
+      "range": {
+        "start_byte": 628,
+        "end_byte": 666,
+        "start_line": 33,
+        "end_line": 33,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Things that can be engines.",
+      "range": {
+        "start_byte": 865,
+        "end_byte": 896,
+        "start_line": 49,
+        "end_line": 49,
+        "col": 1
+      },
+      "documents": "Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "The origin.",
+      "range": {
+        "start_byte": 982,
+        "end_byte": 997,
+        "start_line": 55,
+        "end_line": 55,
+        "col": 5
+      },
+      "documents": "Point.origin"
+    },
+    {
+      "kind": "block",
+      "text": "A block comment\nover two lines.",
+      "range": {
+        "start_byte": 1080,
+        "end_byte": 1120,
+        "start_line": 61,
+        "end_line": 62,
+        "col": 1
+      },
+      "documents": ""
+    }
+  ]
+}

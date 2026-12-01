@@ -1,0 +1,5 @@
+### m1-03-orphans-and-session-artifacts · 2026-11-13 · M1 · What counts as an orphan in the doc fixtures
+Context: §15.4 wants "3 orphan findings" but the five agentBurst artifacts, which must have no inbound links to be session artifacts (§10.7), also have in-degree 0; orphan.unreachable@1 also holds for the 3 orphans and the island.
+Decision: `expected_findings` lists orphan.no_inbound@1 for the 3 planted orphans only and orphan.unreachable@1 for the 3 orphans plus the 4 island documents. The burst artifacts are described by the doc_burst cluster and `is_session_artifact` entries; a matcher must treat expected findings as a subset of what the engines emit. The near-duplicate pair, setup-copy and the other planted docs are all linked from the README fragment or a guide so they are not orphans. A negative expectation records that lifecycle.temporary_never_finalised@1 does not fire for the burst (20 days old, rule needs more than 30).
+Why: Keeps both spec statements true without inventing a link to session artifacts.
+Revisit if: M5 decides session artifacts are exempt from orphan.no_inbound.

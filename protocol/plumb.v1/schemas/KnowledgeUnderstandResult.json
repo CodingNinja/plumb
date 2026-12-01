@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeUnderstandResult.json",
+  "title": "KnowledgeUnderstandResult",
+  "description": "Result of knowledge.understand: what was read from the question, the one answer, and the rows that fit. Deterministic: the same words and the same repository state always read the same way; no AI.",
+  "type": "object",
+  "properties": {
+    "index": {"$ref": "KnowledgeIndexInfo.json"},
+    "trust": {"type": "string", "minLength": 1, "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2)."},
+    "understood": {"type": "boolean", "description": "True when at least one kind, state or question word was recognised. False: the tokens, answer and rows are empty and the query is plain text."},
+    "operator": {"$ref": "KnowledgeUnderstandOperator.json", "description": "Absent when not understood."},
+    "tokens": {"type": "array", "items": {"$ref": "KnowledgeUnderstandToken.json"}, "maxItems": 12, "description": "What was recognised, in the order typed."},
+    "leftover": {"type": "string", "description": "The words not placed (the subject of the question), in order, single spaces."},
+    "read_back": {"type": "string", "description": "The understanding in one plain English line, for agents and logs (the app writes its own, localised, from the counts)."},
+    "matched": {"type": "integer", "minimum": 0, "description": "How many ideas or decisions fit every token and the leftover words."},
+    "of": {"type": "integer", "minimum": 0, "description": "How many there are of that kind in the chosen system (or the whole repository) before the state and leftover words narrow them."},
+    "breakdown": {"type": "array", "items": {"$ref": "KnowledgeUnderstandCount.json"}, "maxItems": 12, "description": "Of the ideas or decisions in the chosen system or repository, how many are in each state; empty when a state or words already narrowed them."},
+    "answer": {"$ref": "KnowledgeUnderstandAnswer.json", "description": "The first row, with its reason; absent when nothing fits."},
+    "no_reason_for": {"type": "string", "description": "A why question the repository has no recorded reason for: the subject asked about. Set when no decision matched, or the best match records no rationale."},
+    "rows": {"type": "array", "items": {"$ref": "KnowledgeUnderstandRow.json"}, "maxItems": 25, "description": "The ideas or decisions that fit, best first, answer included."},
+    "partial": {"type": "boolean", "description": "True when a list was cut at its cap (5,000 ideas or decisions) or could not be read, so counts may be low."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["index", "trust", "understood", "tokens", "leftover", "read_back", "matched", "of", "breakdown", "rows", "partial", "_meta"]
+}

@@ -1,0 +1,9 @@
+### m3a-13-diagram-mentions · 2026-11-25 · M3a · How diagram labels are represented
+Context: APP_DESIGN §10.3/§10.4 want Mermaid node and edge labels as mentions. `doc.Link` (a contract type this task cannot edit) has no origin field, and m3a-24 must match the expected `diagram_mention:<node>` keys (fixtures/entropy-small, scenario nonMarkdown: Gateway, HelmDisplay, LinkSession, TrimGovernor).
+Decision: each mention is a `doc.Link` with `Kind = symbol_mention`, `SectionOrdinal` = the enclosing section (markdown) or `NoSection` (.mmd files), `Range` over the id token (edge: the label text) in the original bytes, and:
+- `Raw = "diagram:<role>:<destination>"`. The `diagram:` prefix (`mermaid.OriginPrefix`) is the origin; `<role>` is `node`, `participant` or `edge`.
+- `Destination` = the node or participant id as written; for an edge, the label text.
+- `Text` = the display label (`A[Start here]` gives id A, text "Start here"; "" when the id is its own label).
+Each node or participant appears once (first occurrence, first label given); every edge label appears once per edge. m3a-24: the expected key is `diagram_mention:` + `Destination` of the links with role `node` (or `participant`); the fixture also yields `Sensors`, which the expectations do not list, so m3a-24 filters by the symbols the repo defines. Only flowchart/graph and sequenceDiagram are read; any other kind, and any line not understood, gives no links and no error. The markdown adapter calls `mermaid.Parse` on the normalised content of each `IsMermaid` code block and `mermaid.ToLinks` with a range function that adds the block's ContentRange start (see markdown/mermaid/fixture_test.go).
+Why: reuses the existing link row with no contract change; the origin is recoverable from Raw without a schema change.
+Revisit if: doc.Link gains an origin column (then Raw can go back to the source text), or mentions need a kind of their own.

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RPCError.json",
+  "title": "RPCError",
+  "description": "The JSON-RPC 2.0 error object.",
+  "type": "object",
+  "properties": {
+    "code": {"type": "integer", "description": "-32700 to -32603 for protocol faults, -32000 for application errors."},
+    "message": {"type": "string", "description": "Short English description for logs."},
+    "data": {"$ref": "ErrorData.json"}
+  },
+  "required": ["code", "message"]
+}

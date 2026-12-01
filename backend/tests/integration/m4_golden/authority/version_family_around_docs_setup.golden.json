@@ -1,0 +1,30 @@
+{
+  "explanation": {
+    "kind": "version_family",
+    "members": [
+      {
+        "doc": "docs/setup.md",
+        "path": "docs/setup.md",
+        "authority": 75,
+        "rank": 1,
+        "role": "canonical"
+      },
+      {
+        "doc": "docs/setup-copy.md",
+        "path": "docs/setup-copy.md",
+        "authority": 45,
+        "rank": 2,
+        "role": "member"
+      }
+    ],
+    "canonical": "docs/setup.md",
+    "authority_gap": 30,
+    "contested": false,
+    "source_of_truth_min_authority": 60,
+    "source_of_truth_min_gap": 15,
+    "members_not_listed": 0,
+    "why": "docs/setup.md has authority 75, at least 60, and leads docs/setup-copy.md by 30, at least 15: it is the source of truth"
+  },
+  "kind": "version_family",
+  "label": "Version family around docs/setup.md"
+}

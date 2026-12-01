@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIWorkerRegistration.json",
+  "title": "AIWorkerRegistration",
+  "description": "Result of ai.worker.register. Subscribe to topic ai.jobs with worker_id to receive offers; the worker ends when that subscription ends.",
+  "type": "object",
+  "properties": {
+    "worker_id": {
+      "type": "string",
+      "description": "The worker's id for this daemon run."
+    },
+    "lease_seconds": {
+      "type": "integer",
+      "description": "How long a claim holds without ai.job.progress."
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "$ref": "AITaskInfo.json"
+      },
+      "description": "The tasks it will be offered."
+    }
+  },
+  "required": [
+    "worker_id",
+    "lease_seconds",
+    "tasks"
+  ]
+}

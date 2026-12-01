@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Basis.json",
+  "title": "Basis",
+  "description": "How a statement is known (APP_DESIGN 4.1.1): every relationship, finding, score, summary and claim carries exactly one.",
+  "type": "string",
+  "enum": ["observed", "inferred", "hypothesis", "judged", "attested", "unknown"],
+  "x-enum-descriptions": {
+    "observed": "Deterministic fact from files or git.",
+    "inferred": "Stated heuristic rule with a confidence.",
+    "hypothesis": "AI interpretation; carries model, prompt version, input hash and date.",
+    "judged": "Human decision in the ledger.",
+    "attested": "Asserted by an agent; re-checked deterministically.",
+    "unknown": "Not computed yet: no engine has produced this value."
+  }
+}

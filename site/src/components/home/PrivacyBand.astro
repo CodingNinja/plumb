@@ -1,0 +1,40 @@
+---
+// The privacy band (BRIEF 8.2), the first of the page's two navy bands: the title large, the four points in two
+// columns, the link to the full promise. Text in brand paper.
+import Section from "../page/Section.astro";
+import { home } from "../../copy/home.ts";
+
+const p = home.privacy;
+---
+<Section ground="navy" labelledby="privacy-title">
+  <div class="page-split page-split--top">
+    <div class="page-split__words">
+      <h2 id="privacy-title" class="t-web-h2 privacy__title">{p.title}</h2>
+      <p class="t-web-lead privacy__body">{p.body}</p>
+      <p class="t-web-body privacy__link"><a href={p.link.href}>{p.link.label}</a></p>
+    </div>
+    <ul class="page-split__visual privacy__points">
+      {p.points.map((x) => <li class="t-web-h3">{x}</li>)}
+    </ul>
+  </div>
+</Section>
+
+<style>
+  .privacy__title { color: var(--brand-paper); }
+  .privacy__body { margin-top: var(--ds-space-xl); color: color-mix(in srgb, var(--brand-paper) 82%, transparent); }
+  .privacy__link { margin-top: var(--ds-space-xl); }
+  .privacy__points {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--ds-space-xxxl);
+  }
+  .privacy__points > li {
+    padding-block: var(--ds-space-xl) var(--ds-space-xxl);
+    border-top: 1px solid color-mix(in srgb, var(--brand-paper) 28%, transparent);
+    color: var(--brand-paper); font-size: 28px; line-height: 36px;
+  }
+  @media (max-width: 734px) {
+    .privacy__points { grid-template-columns: minmax(0, 1fr); }
+    .privacy__points > li { font-size: 21px; line-height: 28px; padding-block: var(--ds-space-l); }
+  }
+  @media print { .privacy__title, .privacy__body, .privacy__points > li { color: var(--ds-label-primary); } }
+</style>

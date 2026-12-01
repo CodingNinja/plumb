@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingPurpose.json",
+  "title": "RepoBriefingPurpose",
+  "description": "What the repository says it is for, in its own words.",
+  "type": "object",
+  "properties": {
+    "quote": {
+      "type": "string",
+      "description": "A sentence copied from the repository."
+    },
+    "source_path": {
+      "type": "string",
+      "description": "The file the sentence came from."
+    }
+  },
+  "required": [
+    "quote",
+    "source_path"
+  ]
+}

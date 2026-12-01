@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingValue.json",
+  "title": "SettingValue",
+  "description": "One resolved setting.",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The setting's key, for example index.worktrees."
+    },
+    "value": {
+      "$ref": "SettingData.json",
+      "description": "The value."
+    },
+    "source": {
+      "$ref": "SettingSource.json",
+      "description": "The layer it comes from."
+    },
+    "locked": {
+      "type": "boolean",
+      "description": "A layer above the user's sets it (environment, flag or policy): the app shows it as set elsewhere and cannot change it."
+    }
+  },
+  "required": [
+    "key",
+    "value",
+    "source",
+    "locked"
+  ]
+}

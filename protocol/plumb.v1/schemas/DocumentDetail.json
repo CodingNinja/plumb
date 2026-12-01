@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentDetail.json",
+  "title": "DocumentDetail",
+  "description": "Everything the reader header, banners, clocks and inspector need; also the snapshot of topic documents.detail.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "path": {"type": "string", "minLength": 1, "description": "Repository-relative path in the scope."},
+    "scope": {"$ref": "Scope.json", "description": "The scope as resolved."},
+    "content_oid": {"type": "string", "description": "Blob id of the content documents.render serves; absent when unreadable."},
+    "header": {"$ref": "DocumentHeader.json"},
+    "clocks": {"$ref": "DocumentClocks.json"},
+    "banners": {"type": "array", "items": {"$ref": "Banner.json"}, "maxItems": 6, "description": "Banners, most important first."},
+    "provenance": {"$ref": "DocumentProvenance.json"},
+    "tab_counts": {"$ref": "TabCounts.json"},
+    "size_bytes": {"type": "integer", "minimum": 0, "description": "Size of the raw file."},
+    "mode_limit": {"$ref": "ModeLimit.json"},
+    "read_problem": {"$ref": "ReadProblem.json"},
+    "empty": {"type": "boolean", "description": "True for an empty file."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["doc_uid", "path", "scope", "header", "clocks", "banners", "provenance", "tab_counts", "size_bytes", "mode_limit", "empty", "_meta"]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AnnotationsExportResult.json",
+  "title": "AnnotationsExportResult",
+  "description": "annotations.export: the file written.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Repository-relative path written, always .plumb/annotations.json.",
+      "minLength": 1
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size of the file written, in bytes."
+    }
+  },
+  "required": [
+    "path",
+    "bytes"
+  ]
+}

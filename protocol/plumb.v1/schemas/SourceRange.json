@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SourceRange.json",
+  "title": "SourceRange",
+  "description": "A span of the raw file: 1-based line and column, and UTF-8 byte offsets (decisions/m6a-01-render-tree.md). Columns count UTF-8 bytes from 1; end is exclusive.",
+  "type": "object",
+  "properties": {
+    "start_line": {"type": "integer", "minimum": 1, "description": "Line of the first byte."},
+    "start_column": {"type": "integer", "minimum": 1, "description": "Byte column of the first byte, from 1."},
+    "end_line": {"type": "integer", "minimum": 1, "description": "Line of the end position."},
+    "end_column": {"type": "integer", "minimum": 1, "description": "Byte column of the end position (exclusive), from 1."},
+    "start_offset": {"type": "integer", "minimum": 0, "description": "Byte offset of the first byte from the start of the file."},
+    "end_offset": {"type": "integer", "minimum": 0, "description": "Byte offset just past the last byte (exclusive)."}
+  },
+  "required": ["start_line", "start_column", "end_line", "end_column", "start_offset", "end_offset"]
+}

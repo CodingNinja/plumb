@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingsTopicParams.json",
+  "title": "SettingsTopicParams",
+  "description": "Params for topic settings.changed.",
+  "type": "object",
+  "properties": {
+    "scope": {
+      "$ref": "SettingScope.json",
+      "description": "Only this scope; absent for both."
+    },
+    "repo_id": {
+      "type": "string",
+      "description": "Only this repository; absent for all."
+    }
+  }
+}

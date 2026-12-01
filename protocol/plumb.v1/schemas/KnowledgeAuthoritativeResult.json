@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeAuthoritativeResult.json",
+  "title": "KnowledgeAuthoritativeResult",
+  "description": "Result of knowledge.getAuthoritative (MCP tool get_authoritative).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "source_of_truth": {
+      "$ref": "KnowledgeDocRef.json",
+      "description": "The document to trust on this topic; absent when none stands out (see contested and candidates)."
+    },
+    "contested": {
+      "type": "boolean",
+      "description": "True when two or more documents claim the topic and none clearly wins."
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeAuthorityCandidate.json"
+      },
+      "description": "Current documents on the topic, most authoritative first."
+    },
+    "superseded": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeDocRef.json"
+      },
+      "description": "Documents a newer one replaced."
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeAvoidDoc.json"
+      },
+      "description": "Documents not to build on (superseded, archived or historical), with the reason."
+    },
+    "message": {
+      "type": "string",
+      "description": "One sentence: the answer, or why there is none."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "contested",
+    "candidates",
+    "superseded",
+    "avoid",
+    "message",
+    "_meta"
+  ]
+}

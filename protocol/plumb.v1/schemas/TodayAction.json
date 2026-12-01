@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayAction.json",
+  "title": "TodayAction",
+  "description": "A quick action a Today card allows (keys of APP_DESIGN 4.5.3).",
+  "type": "string",
+  "enum": ["confirm", "verified_correct", "historical", "intentional", "dismiss", "suspected", "fix_prompt", "keep", "mark_working_notes", "mark_superseded_by", "archive_candidate", "mark_session_reviewed", "mark_doc_historical", "finding_only", "done", "snooze"],
+  "x-enum-descriptions": {
+    "confirm": "C Confirm problem.",
+    "verified_correct": "V Mark verified.",
+    "historical": "H Mark as history.",
+    "intentional": "E Mark intentional.",
+    "dismiss": "X Dismiss.",
+    "suspected": "S back to possible.",
+    "fix_prompt": "P Copy fix for an AI agent.",
+    "keep": "Keep (accept classification).",
+    "mark_working_notes": "Mark Working notes.",
+    "mark_superseded_by": "Mark superseded by…",
+    "archive_candidate": "Archive candidate.",
+    "mark_session_reviewed": "Mark session reviewed.",
+    "mark_doc_historical": "Mark the doc Historical (Confirm from iPhone).",
+    "finding_only": "Finding only (Confirm from iPhone).",
+    "done": "Done (acknowledge).",
+    "snooze": "Snooze."
+  }
+}

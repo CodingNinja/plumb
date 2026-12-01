@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderParagraph.json",
+  "title": "RenderParagraph",
+  "description": "A paragraph.",
+  "type": "object",
+  "properties": {
+    "inlines": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Paragraph text."}
+  },
+  "required": ["inlines"]
+}

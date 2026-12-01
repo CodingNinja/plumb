@@ -1,0 +1,570 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "undo.batch.archive_candidate %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item as an archive candidate"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items as archive candidates"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.confirm %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Confirm %lld item as a problem"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Confirm %lld items as problems"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.dismiss %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dismiss %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dismiss %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.doc_historical %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld document as history"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld documents as history"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.done %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item done"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items done"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.historical %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item as history"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items as history"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.intentional %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item intentional"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items intentional"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.keep %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Keep the classification of %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Keep the classification of %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.other %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Answer %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Answer %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.session_reviewed %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld session reviewed"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld sessions reviewed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.snooze %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Snooze %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Snooze %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.superseded_by %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item as replaced"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items as replaced"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.suspected %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Reopen %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Reopen %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.verified_correct %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item verified"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items verified"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.batch.working_notes %lld": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo for a batch; %lld is the number of items.",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld item as working notes"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Mark %lld items as working notes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "undo.name.archive_candidate": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive Candidate"
+          }
+        }
+      }
+    },
+    "undo.name.confirm": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm Problem"
+          }
+        }
+      }
+    },
+    "undo.name.dismiss": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss"
+          }
+        }
+      }
+    },
+    "undo.name.doc_historical": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Document as History"
+          }
+        }
+      }
+    },
+    "undo.name.done": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "undo.name.historical": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark as History"
+          }
+        }
+      }
+    },
+    "undo.name.intentional": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Intentional"
+          }
+        }
+      }
+    },
+    "undo.name.keep": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Classification"
+          }
+        }
+      }
+    },
+    "undo.name.other": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Judgment"
+          }
+        }
+      }
+    },
+    "undo.name.session_reviewed": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session Reviewed"
+          }
+        }
+      }
+    },
+    "undo.name.snooze": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snooze"
+          }
+        }
+      }
+    },
+    "undo.name.superseded_by": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Superseded"
+          }
+        }
+      }
+    },
+    "undo.name.suspected": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Possible"
+          }
+        }
+      }
+    },
+    "undo.name.verified_correct": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Verified"
+          }
+        }
+      }
+    },
+    "undo.name.working_notes": {
+      "extractionState": "manual",
+      "comment": "Name after Undo/Redo in the Edit menu for one judged item.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark Working Notes"
+          }
+        }
+      }
+    },
+    "undo.notice.expired": {
+      "extractionState": "manual",
+      "comment": "One line when a judgment's undo window has passed.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That can no longer be undone."
+          }
+        }
+      }
+    },
+    "undo.toast.undo": {
+      "extractionState": "manual",
+      "comment": "Button on the batch toast.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

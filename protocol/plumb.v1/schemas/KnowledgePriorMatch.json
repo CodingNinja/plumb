@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgePriorMatch.json",
+  "title": "KnowledgePriorMatch",
+  "description": "One earlier decision or idea a proposal resembles (APP_DESIGN 12.2 PriorMatch, 10.10). Retrieval, never a verdict.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "description": "decision or idea (option is reserved for a rejected option matched on its own).",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "description": "Decision or idea key.",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "description": "Its status: rejected, deferred, superseded, reverted, abandoned.",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "description": "Its title."
+    },
+    "similarity": {
+      "type": "number",
+      "description": "Lexical similarity, 0 to 1.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "original_reasoning": {
+      "type": "string",
+      "description": "Why it was turned down, in the source's words (untrusted text)."
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeDecisionOption.json"
+      },
+      "description": "The options that decision weighed."
+    },
+    "revisit_condition": {
+      "type": "string",
+      "description": "When the source says to look again."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeSource.json"
+      },
+      "description": "Where it is written down."
+    },
+    "tripwire_hit": {
+      "type": "string",
+      "description": "The tripwire the proposal hit, when one did."
+    },
+    "match_basis": {
+      "type": "string",
+      "description": "Always: lexical+semantic similarity (not an AI verdict).",
+      "minLength": 1
+    },
+    "guidance": {
+      "type": "string",
+      "description": "Static guidance for the agent.",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "kind",
+    "id",
+    "status",
+    "title",
+    "similarity",
+    "original_reasoning",
+    "sources",
+    "match_basis",
+    "guidance"
+  ]
+}

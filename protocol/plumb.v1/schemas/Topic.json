@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Topic.json",
+  "title": "Topic",
+  "description": "A subscription topic; each one is an entry in the catalogue's x-topics.",
+  "type": "string",
+  "enum": ["system.ticks", "account.changes", "repos", "repos.summary", "index.progress", "settings.changed", "proposals", "today", "agents.activity", "notifications", "documents.detail", "documents.list", "repo.changes", "findings.settled", "ai.jobs"],
+  "x-enum-descriptions": {
+    "system.ticks": "A counter that ticks at a fixed interval; for transport and resume tests.",
+    "account.changes": "The principal's Account; the snapshot is account.get's result.",
+    "repos": "Repository rows; the snapshot is the first page of repos.list.",
+    "repos.summary": "Sidebar counts for a scope; the snapshot is repos.summary's result.",
+    "index.progress": "Index runs and their progress.",
+    "settings.changed": "Service and repository settings changes, so every window stays in step.",
+    "proposals": "Proposals waiting for review: how many wait in each repository, and which proposal just arrived or changed.",
+    "today": "Today's items and header; the snapshot is today.get's result.",
+    "agents.activity": "Agent sessions starting, progressing and ending.",
+    "notifications": "Notifications the daemon decided to post after applying the caps of APP_DESIGN 4.12; the client only delivers them (S49).",
+    "documents.detail": "One document's detail; the snapshot is documents.get's result.",
+    "documents.list": "The Documents list; the snapshot is the first page of documents.list.",
+    "repo.changes": "Commits and working-tree changes that touch documents; the snapshot is the first page of timeline.list.",
+    "findings.settled": "A snapshot's checks finished and its findings were published together; one event per settled snapshot, coalesced per repository.",
+    "ai.jobs": "Job offers for one registered AI worker; the worker ends when the subscription ends."
+  }
+}

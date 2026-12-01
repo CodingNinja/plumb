@@ -1,0 +1,18 @@
+---
+// Pill (Pill README): a small capsule for a state that is an exception. The outline style is meaning: solid means
+// read directly, dotted worked out, dashed a belief about the future, hypothesis suggested by AI and not checked.
+// The label is the slot; `help` is the tooltip that says what it means and what to do.
+import Mark from "./Mark.astro";
+import Tip from "./Tip.astro";
+import type { PillVariant } from "../../lib/marks.ts";
+
+interface Props {
+  variant?: PillVariant;
+  compact?: boolean;
+  help?: string | undefined;
+  align?: "start" | "end";
+}
+const { variant = "outline", compact = false, help, align } = Astro.props;
+const classes = ["pl-pill", variant !== "outline" && `pl-pill--${variant}`, compact && "pl-pill--compact"].filter(Boolean).join(" ");
+---
+<Tip text={help} align={align} class={classes}>{variant === "hypothesis" && <Mark name="suggested" tone={false} />}<slot /></Tip>

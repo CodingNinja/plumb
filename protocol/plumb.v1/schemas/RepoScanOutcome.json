@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoScanOutcome.json",
+  "title": "RepoScanOutcome",
+  "description": "What a folder turned out to be.",
+  "type": "string",
+  "enum": [
+    "repository",
+    "folder_of_repositories",
+    "not_a_repository",
+    "git_missing"
+  ],
+  "x-enum-descriptions": {
+    "repository": "The folder is a git repository.",
+    "folder_of_repositories": "The folder holds one or more repositories (looked at up to three levels down).",
+    "not_a_repository": "The folder has no git repository in it. It can still be added as a plain folder of documents.",
+    "git_missing": "Git is not installed or can't be run, so Plumb can't look for repositories."
+  }
+}

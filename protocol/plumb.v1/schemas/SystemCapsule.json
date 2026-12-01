@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemCapsule.json",
+  "title": "SystemCapsule",
+  "description": "What an agent receives about a system (the get_context Markdown).",
+  "type": "object",
+  "properties": {
+    "markdown": {
+      "type": "string",
+      "description": "The Markdown, exactly as get_context returns it.",
+      "minLength": 1
+    },
+    "token_estimate": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "About how many tokens it is."
+    },
+    "built_at": {
+      "type": "string",
+      "description": "When the index run stored it (UTC); absent when it was built for this answer.",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "markdown",
+    "token_estimate"
+  ]
+}

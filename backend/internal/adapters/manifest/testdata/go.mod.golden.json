@@ -1,0 +1,77 @@
+{
+  "facts": [
+    {
+      "key": "go.module",
+      "value": "example.com/plumb",
+      "line": 1,
+      "rule_id": "manifest.go-mod@1"
+    },
+    {
+      "key": "module_root:example.com/plumb",
+      "value": ".",
+      "line": 1,
+      "rule_id": "manifest.go-mod@1"
+    },
+    {
+      "key": "go.version",
+      "value": "1.22",
+      "line": 3,
+      "rule_id": "manifest.go-mod@1"
+    },
+    {
+      "key": "go.toolchain",
+      "value": "1.22.3",
+      "line": 5,
+      "rule_id": "manifest.go-mod@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "go:github.com/a/b",
+      "name": "github.com/a/b",
+      "value": "v1.2.3",
+      "range": {
+        "start_byte": 70,
+        "end_byte": 99,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      },
+      "rule_id": "manifest.go-mod@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "go:github.com/c/d",
+      "name": "github.com/c/d",
+      "value": "v0.4.0",
+      "range": {
+        "start_byte": 111,
+        "end_byte": 133,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "rule_id": "manifest.go-mod@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "go:github.com/e/f",
+      "name": "github.com/e/f",
+      "value": "v2.0.0+incompatible",
+      "range": {
+        "start_byte": 134,
+        "end_byte": 181,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 1
+      },
+      "rule_id": "manifest.go-mod@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

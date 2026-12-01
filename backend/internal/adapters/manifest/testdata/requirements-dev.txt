@@ -1,0 +1,8 @@
+# dev tools
+-r requirements.txt
+pytest>=8.0
+Black[jupyter]==24.3.0 ; python_version >= "3.9"
+my_pkg.utils ~= 1.2  # trailing
+git+https://github.com/x/y.git
+-e ./local
+requests

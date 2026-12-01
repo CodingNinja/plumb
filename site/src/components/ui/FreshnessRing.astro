@@ -1,0 +1,22 @@
+---
+// FreshnessRing (FreshnessRing README): arc length is a document's health score. The number inside (56px only) is
+// never coloured; the state word sits beside the ring, and the arithmetic is one step away. No score: a dashed track
+// and "Not checked yet". The ring is drawn, never animated on its own.
+import { ringGeometry, type Tone } from "../../lib/marks.ts";
+
+interface Props {
+  size: 16 | 28 | 56;
+  score: number | null;
+  tone: Extract<Tone, "ok" | "watch" | "act" | "neutral">;
+  /** In words: "May be out of date, 64 of 100". */
+  label: string;
+}
+const { size, score, tone, label } = Astro.props;
+const g = ringGeometry(size, score);
+const c = g.c.toFixed(1);
+---
+<svg class={`pl-ring pl-tone-${tone}`} width={size} height={size} viewBox={`0 0 ${size} ${size}`} role="img" aria-label={label}>
+  <circle class="track" cx={c} cy={c} r={g.r} stroke-width={g.line} stroke-dasharray={g.arc == null ? "3 3" : undefined} />
+  {g.arc != null && <circle class="arc" cx={c} cy={c} r={g.r} stroke-width={g.line} stroke-dasharray={`${g.arc.toFixed(2)} ${g.circumference.toFixed(2)}`} transform={`rotate(-90 ${c} ${c})`} />}
+  {size === 56 && score != null && <text x={c} y={c} text-anchor="middle" dominant-baseline="central" aria-hidden="true">{Math.round(score)}</text>}
+</svg>

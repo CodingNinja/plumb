@@ -1,0 +1,1 @@
+{"changes": [{"kind": "changed_meaning", "concept": "sync trigger", "before": "Every 5 minutes", "after": "When a file changes", "old_sentences": [0], "new_sentences": [1]}]}

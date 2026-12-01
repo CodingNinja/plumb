@@ -1,0 +1,85 @@
+Document
+  Paragraph
+    Text [0,4)"See "
+    WikiLink full=[4,12)"[[Page]]" inner=[6,10)"Page" target="Page"
+    Text [12,17)" and "
+    WikiLink full=[17,33)"[[Page#Heading]]" inner=[19,31)"Page#Heading" target="Page" heading="Heading"@[24,31)"Heading"
+    Text [33,38)" and "
+    WikiLink full=[38,52)"[[Page|alias]]" inner=[40,50)"Page|alias" target="Page" alias="alias"@[45,50)"alias"
+    Text [52,57)" and "
+    WikiLink full=[57,73)"[[Page#H|alias]]" inner=[59,71)"Page#H|alias" target="Page" heading="H"@[64,65)"H" alias="alias"@[66,71)"alias"
+    Text [73,74)"."
+  Paragraph
+    Text [76,86)"Same doc: "
+    WikiLink full=[86,96)"[[#Local]]" inner=[88,94)"#Local" target="" heading="Local"@[89,94)"Local"
+    Text [96,108)" and spaced "
+    WikiLink full=[108,145)"[[ Page One # Sub Head | the alias ]]" inner=[110,143)" Page One # Sub Head | the alias " target="Page One" heading="Sub Head"@[122,130)"Sub Head" alias="the alias"@[133,142)"the alias"
+    Text [145,146)"."
+  Paragraph
+    Text [148,160)"Not links: ["
+    Text [160,169)"[]] and ["
+    Text [169,170)"["
+    Text [170,180)"|a]] and ["
+    Text [180,181)"["
+    Text [181,191)"a|]] and ["
+    Text [191,192)"["
+    Text [192,202)"a#]] and ["
+    Text [202,203)"["
+    Text [203,205)"a["
+    Text [205,217)"b]]] and \\[["
+    Text [217,231)"escaped]] and "
+    Text [231,232)"["
+    Text [232,233)"["
+    Text [233,242)"unclosed."
+  Paragraph
+    Text [244,258)"Code is safe: "
+    CodeSpan
+      Text [259,270)"[[in code]]"
+    Text [271,275)" and"
+  CodeBlock
+  FencedCodeBlock
+  Paragraph
+    RawHTML
+    WikiLink full=[326,337)"[[in html]]" inner=[328,335)"in html" target="in html"
+    RawHTML
+  Paragraph
+    Text [346,348)"A "
+    Link
+      Text [349,360)"link with ["
+      Text [360,361)"["
+      Text [361,375)"inside]] label"
+    Text [391,396)" and "
+    Image
+      Text [398,403)"img ["
+      Text [403,404)"["
+      Text [404,409)"alt]]"
+    Text [417,418)"."
+  Paragraph
+    Emphasis
+      Text [422,427)"bold "
+      WikiLink full=[427,438)"[[in bold]]" inner=[429,436)"in bold" target="in bold"
+    Text [440,450)" and line "
+    WikiLink full=[450,457)"[[one]]" inner=[452,455)"one" target="one"
+    Text [457,457)"" soft
+    WikiLink full=[458,465)"[[two]]" inner=[460,463)"two" target="two"
+    Text [465,485)" after a soft break."
+  Table
+    TableHeader
+      TableCell
+        Text [489,490)"a"
+      TableCell
+        Text [493,494)"b"
+    TableRow
+      TableCell
+        WikiLink full=[509,517)"[[cell]]" inner=[511,515)"cell" target="cell"
+      TableCell
+        Text [520,521)"x"
+  List
+    ListItem
+      TextBlock
+        Text [527,532)"item "
+        WikiLink full=[532,543)"[[in list]]" inner=[534,541)"in list" target="in list"
+  Blockquote
+    Paragraph
+      Text [546,552)"quote "
+      WikiLink full=[552,564)"[[in quote]]" inner=[554,562)"in quote" target="in quote"

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TranscriptToolCall.json",
+  "title": "TranscriptToolCall",
+  "description": "A tool call in a turn; reads carry the file and lines it saw.",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Tool name, for example Read, Edit, Grep or Bash.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "File it touched, repository-relative; absent when it named none."
+    },
+    "line_start": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "First line read (1-based), when the call read a range."
+    },
+    "line_end": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Last line read, when the call read a range."
+    },
+    "rev": {
+      "type": "string",
+      "description": "Commit of the file's version when the agent read it; absent when it cannot be known."
+    },
+    "current_rev": {
+      "type": "string",
+      "description": "Commit of the file's version now."
+    },
+    "out_of_date": {
+      "type": "boolean",
+      "description": "The file has changed since the agent read it."
+    }
+  },
+  "required": [
+    "name",
+    "out_of_date"
+  ]
+}

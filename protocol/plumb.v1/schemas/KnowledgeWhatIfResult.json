@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeWhatIfResult.json",
+  "title": "KnowledgeWhatIfResult",
+  "description": "knowledge.whatIf: the documents a change would affect, found by trying it on a copy of the index. Nothing is saved or changed.",
+  "type": "object",
+  "properties": {
+    "affected": {"type": "array", "items": {"$ref": "WhatIfAffected.json"}, "maxItems": 200, "description": "The documents hit, most certain first, at most limit."},
+    "summary": {"type": "string", "minLength": 1, "description": "One plain sentence for the person, for example 2 documents would break if you delete this file."},
+    "total": {"type": "integer", "minimum": 0, "description": "How many documents are hit in all, which may be more than affected holds."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["affected", "summary", "total", "_meta"]
+}

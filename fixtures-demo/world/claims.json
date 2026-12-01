@@ -1,0 +1,824 @@
+[
+  {
+    "id": "c_abffaa11abf3",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_07b15db8a79a",
+    "line": 5,
+    "text": "Frame assembly: timeout 25 ms while the bench rig is attached, to make dropped frames easy to provoke.",
+    "subject": "CAN bring-up notes",
+    "predicate": "states",
+    "object": "25 ms",
+    "epistemic": "asserted",
+    "status": "ai_extracted_unchecked",
+    "basis": "hypothesis",
+    "reason": "extracted by the on-device model; no deterministic check has looked at it",
+    "scenario": "demo:ai-extracted",
+    "evidence": [
+      {
+        "text": "the sentence the claim was extracted from",
+        "basis": "hypothesis",
+        "weight": 30,
+        "kind": "file",
+        "path": "docs/can/bring-up-notes.md",
+        "line": 5
+      }
+    ],
+    "ai": {
+      "text": "bring-up-notes.md reads as a measurable claim (25 ms) about CAN bring-up notes.",
+      "basis": "hypothesis",
+      "model": "apple-foundation-on-device",
+      "prompt_version": "adjudicate@3",
+      "input_hash": "ccf195b9cb8bbe4c76e8269c6637fa0d",
+      "at": "2026-10-23T07:13:00Z"
+    }
+  },
+  {
+    "id": "c_a247b749e55b",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_146fa6aecaa3",
+    "line": 7,
+    "text": "The gateway samples CAN id 0x1F201 at 20 Hz.",
+    "subject": "CAN id 0x1F201",
+    "predicate": "is sent at",
+    "object": "20 Hz",
+    "epistemic": "asserted",
+    "status": "unsupported",
+    "basis": "observed",
+    "reason": "the other document gives a different rate and no source literal backs this one",
+    "scenario": "claimValues",
+    "evidence": [
+      {
+        "text": "conflicts with the other doc (docs/can/rates.md)",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/bench/gateway-sampling.md",
+        "line": 7
+      }
+    ],
+    "finding_ids": [
+      "f_a4ee3fe6c6a0"
+    ]
+  },
+  {
+    "id": "c_5087cfa710f8",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_2655d41a86a2",
+    "line": 3,
+    "text": "Our engine is ProjectId 41. The C0 00 read returns 0x29, which is 41.",
+    "subject": "our engine",
+    "predicate": "is",
+    "object": "ProjectId 41",
+    "epistemic": "asserted",
+    "label": "READ",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the capture matches the ProjectId 41 row byte for byte; it says nothing about the binnacle",
+    "scenario": "premiseRefusal",
+    "evidence": [
+      {
+        "text": "captured key identical to the projlist row, 94 of 94 bytes",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "reports/ENGINE_IDENTITY.md",
+        "line": 5
+      }
+    ]
+  },
+  {
+    "id": "c_0464993b9ff7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 7,
+    "text": "- The trim loop runs at 10 Hz (`kRateHz`).",
+    "subject": "kRateHz",
+    "predicate": "is documented as",
+    "object": "- The trim loop runs at 10 Hz (`kRateHz`).",
+    "epistemic": "asserted",
+    "status": "evidence_changed",
+    "basis": "observed",
+    "reason": "the doc says 10, the code says 20",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kRateHz = 20;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_rate.h",
+        "line": 6
+      }
+    ]
+  },
+  {
+    "id": "c_badfef0910a0",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 8,
+    "text": "- The watchdog trips after 250 ms without a sensor reading (`kWatchdogMs`).",
+    "subject": "kWatchdogMs",
+    "predicate": "is documented as",
+    "object": "- The watchdog trips after 250 ms without a sensor reading (`kWatchdogMs`).",
+    "epistemic": "asserted",
+    "status": "evidence_changed",
+    "basis": "observed",
+    "reason": "the doc says 250, the code says 300",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kWatchdogMs = 300;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_rate.h",
+        "line": 7
+      }
+    ]
+  },
+  {
+    "id": "c_adb06440bcfa",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 9,
+    "text": "- The controller waits 5 ticks before it commands the actuator (`kWarmupTicks`).",
+    "subject": "kWarmupTicks",
+    "predicate": "is documented as",
+    "object": "- The controller waits 5 ticks before it commands the actuator (`kWarmupTicks`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kWarmupTicks)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kWarmupTicks = 5;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_rate.h",
+        "line": 8
+      }
+    ]
+  },
+  {
+    "id": "c_ac879cf582a7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 10,
+    "text": "- The controller counts as settled after 400 ms (`kSettleMs`).",
+    "subject": "kSettleMs",
+    "predicate": "is documented as",
+    "object": "- The controller counts as settled after 400 ms (`kSettleMs`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kSettleMs)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kSettleMs = 400;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_rate.h",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "id": "c_d26030a0334d",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 11,
+    "text": "- The controller waits 1500 ms after boot before it starts (`kBootDelayMs`).",
+    "subject": "kBootDelayMs",
+    "predicate": "is documented as",
+    "object": "- The controller waits 1500 ms after boot before it starts (`kBootDelayMs`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kBootDelayMs)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kBootDelayMs = 1500;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_rate.h",
+        "line": 10
+      }
+    ]
+  },
+  {
+    "id": "c_fcf161d29bf3",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 12,
+    "text": "- Failed sensor reads are retried up to 3 times (`maxRetries`).",
+    "subject": "maxRetries",
+    "predicate": "is documented as",
+    "object": "- Failed sensor reads are retried up to 3 times (`maxRetries`).",
+    "epistemic": "asserted",
+    "status": "unsupported",
+    "basis": "observed",
+    "reason": "maxRetries was removed in 2391d2a",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "maxRetries was removed in 2391d2a",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "commit",
+        "commit": "2391d2a"
+      }
+    ]
+  },
+  {
+    "id": "c_8facf0c5e5b6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 13,
+    "text": "- The older fallback path lives in `trim_legacy.cpp`.",
+    "subject": "trim_legacy.cpp",
+    "predicate": "is documented as",
+    "object": "- The older fallback path lives in `trim_legacy.cpp`.",
+    "epistemic": "asserted",
+    "status": "unsupported",
+    "basis": "observed",
+    "reason": "trim_legacy.cpp was removed in 9d56adc",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "trim_legacy.cpp was removed in 9d56adc",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "commit",
+        "commit": "9d56adc"
+      }
+    ]
+  },
+  {
+    "id": "c_40c0f1e7efc2",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 17,
+    "text": "- The largest trim angle is 12 degrees (`kMaxAngleDeg`).",
+    "subject": "kMaxAngleDeg",
+    "predicate": "is documented as",
+    "object": "- The largest trim angle is 12 degrees (`kMaxAngleDeg`).",
+    "epistemic": "asserted",
+    "status": "evidence_changed",
+    "basis": "observed",
+    "reason": "the doc says 12, the code says 15",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kMaxAngleDeg = 15;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 6
+      }
+    ]
+  },
+  {
+    "id": "c_86fd7f3632b6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 18,
+    "text": "- The actuator moves 1 degree per step (`kStepDeg`).",
+    "subject": "kStepDeg",
+    "predicate": "is documented as",
+    "object": "- The actuator moves 1 degree per step (`kStepDeg`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kStepDeg)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kStepDeg = 1;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 7
+      }
+    ]
+  },
+  {
+    "id": "c_1050f7840f55",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 19,
+    "text": "- Changes smaller than 2 degrees are ignored (`kDeadbandDeg`).",
+    "subject": "kDeadbandDeg",
+    "predicate": "is documented as",
+    "object": "- Changes smaller than 2 degrees are ignored (`kDeadbandDeg`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kDeadbandDeg)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kDeadbandDeg = 2;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 8
+      }
+    ]
+  },
+  {
+    "id": "c_5d5222dd4581",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 20,
+    "text": "- The controller keeps the last 32 samples (`kHistoryLen`).",
+    "subject": "kHistoryLen",
+    "predicate": "is documented as",
+    "object": "- The controller keeps the last 32 samples (`kHistoryLen`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kHistoryLen)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kHistoryLen = 32;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "id": "c_a88cd72e6259",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 21,
+    "text": "- The trim pump is limited to 80 percent (`kPumpLimitPct`).",
+    "subject": "kPumpLimitPct",
+    "predicate": "is documented as",
+    "object": "- The trim pump is limited to 80 percent (`kPumpLimitPct`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kPumpLimitPct)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kPumpLimitPct = 80;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 10
+      }
+    ]
+  },
+  {
+    "id": "c_be8171481287",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 22,
+    "text": "- The sample buffer holds 64 entries (`kSampleBufferSize`).",
+    "subject": "kSampleBufferSize",
+    "predicate": "is documented as",
+    "object": "- The sample buffer holds 64 entries (`kSampleBufferSize`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kSampleBufferSize)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kSampleBufferSize = 64;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 11
+      }
+    ]
+  },
+  {
+    "id": "c_80d39117d4ef",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 23,
+    "text": "- The angle changes by at most 3 degrees per second (`kSlewLimitDegPerS`).",
+    "subject": "kSlewLimitDegPerS",
+    "predicate": "is documented as",
+    "object": "- The angle changes by at most 3 degrees per second (`kSlewLimitDegPerS`).",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (kSlewLimitDegPerS)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "constexpr int kSlewLimitDegPerS = 3;",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "id": "c_3a75d1cd4cbf",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 24,
+    "text": "- `clampAngle()` limits an angle to the allowed range.",
+    "subject": "clampAngle",
+    "predicate": "is documented as",
+    "object": "- `clampAngle()` limits an angle to the allowed range.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (clampAngle)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int clampAngle(int degrees);",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "id": "c_41af8a5d2f05",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 25,
+    "text": "- `applyDeadband()` zeroes changes inside the deadband.",
+    "subject": "applyDeadband",
+    "predicate": "is documented as",
+    "object": "- `applyDeadband()` zeroes changes inside the deadband.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (applyDeadband)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int applyDeadband(int degrees);",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_limits.h",
+        "line": 15
+      }
+    ]
+  },
+  {
+    "id": "c_836da583102d",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 29,
+    "text": "- `computeTrim()` returns the next angle toward the target.",
+    "subject": "computeTrim",
+    "predicate": "is documented as",
+    "object": "- `computeTrim()` returns the next angle toward the target.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (computeTrim)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int computeTrim(int targetDeg, int currentDeg);",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 13
+      }
+    ]
+  },
+  {
+    "id": "c_1a1f51d2cf8e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 30,
+    "text": "- `smoothSamples()` averages recent sensor samples.",
+    "subject": "smoothSamples",
+    "predicate": "is documented as",
+    "object": "- `smoothSamples()` averages recent sensor samples.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (smoothSamples)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int smoothSamples(const int* samples, int count);",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "id": "c_2a22fb55319f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 31,
+    "text": "- `readTrimSensor()` reads the raw trim sensor.",
+    "subject": "readTrimSensor",
+    "predicate": "is documented as",
+    "object": "- `readTrimSensor()` reads the raw trim sensor.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (readTrimSensor)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int readTrimSensor();",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 15
+      }
+    ]
+  },
+  {
+    "id": "c_1ee0a3fd031f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 32,
+    "text": "- `commandActuator()` sends an angle to the motor.",
+    "subject": "commandActuator",
+    "predicate": "is documented as",
+    "object": "- `commandActuator()` sends an angle to the motor.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (commandActuator)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "void commandActuator(int degrees);",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 16
+      }
+    ]
+  },
+  {
+    "id": "c_24fa8890a566",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 33,
+    "text": "- `resetController()` clears the controller state.",
+    "subject": "resetController",
+    "predicate": "is documented as",
+    "object": "- `resetController()` clears the controller state.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (resetController)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "void resetController();",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 17
+      }
+    ]
+  },
+  {
+    "id": "c_a81f9ed913e1",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 34,
+    "text": "- `isSettled()` reports whether the angle has settled.",
+    "subject": "isSettled",
+    "predicate": "is documented as",
+    "object": "- `isSettled()` reports whether the angle has settled.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (isSettled)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "bool isSettled();",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 18
+      }
+    ]
+  },
+  {
+    "id": "c_75f9bafd40f0",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_56003e85a6f0",
+    "line": 35,
+    "text": "- `currentAngle()` returns the last measured angle.",
+    "subject": "currentAngle",
+    "predicate": "is documented as",
+    "object": "- `currentAngle()` returns the last measured angle.",
+    "epistemic": "asserted",
+    "status": "supported",
+    "basis": "observed",
+    "reason": "the code says the same (currentAngle)",
+    "scenario": "alignmentArea",
+    "evidence": [
+      {
+        "text": "int currentAngle();",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "src/trim/trim_control.h",
+        "line": 19
+      }
+    ]
+  },
+  {
+    "id": "c_111884f49dc9",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_71438d87b890",
+    "line": 49,
+    "text": "[INFERRED] The uxdbwabr image is the nearest relative of our binnacle.",
+    "subject": "the uxdbwabr image",
+    "predicate": "is the nearest relative of",
+    "object": "our binnacle",
+    "epistemic": "proxy",
+    "label": "INFERRED",
+    "status": "supported",
+    "basis": "inferred",
+    "reason": "hedged on purpose: the repo's INFERRED label marks it as a proxy, not an identity",
+    "scenario": "certaintyEscalation",
+    "evidence": [
+      {
+        "text": "hedged origin of the later, unhedged claim",
+        "basis": "inferred",
+        "weight": 60,
+        "kind": "file",
+        "path": "reports/FIRMWARE_INVENTORY.md",
+        "line": 49
+      }
+    ]
+  },
+  {
+    "id": "c_20156ced4a56",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d1ff7350ce87",
+    "line": 7,
+    "text": "Frame assembly: timeout 100 ms per frame. A partial frame is dropped when the timeout expires, and the drop is",
+    "subject": "CAN decoder timeouts",
+    "predicate": "states",
+    "object": "100 ms",
+    "epistemic": "asserted",
+    "status": "ai_extracted_unchecked",
+    "basis": "hypothesis",
+    "reason": "extracted by the on-device model; no deterministic check has looked at it",
+    "scenario": "demo:ai-extracted",
+    "evidence": [
+      {
+        "text": "the sentence the claim was extracted from",
+        "basis": "hypothesis",
+        "weight": 30,
+        "kind": "file",
+        "path": "docs/can-decoder-timeouts.md",
+        "line": 7
+      }
+    ],
+    "ai": {
+      "text": "can-decoder-timeouts.md reads as a measurable claim (100 ms) about CAN decoder timeouts.",
+      "basis": "hypothesis",
+      "model": "apple-foundation-on-device",
+      "prompt_version": "adjudicate@3",
+      "input_hash": "434730abd769ddc3b2aa1d293c81623e",
+      "at": "2026-10-23T07:30:00Z"
+    }
+  },
+  {
+    "id": "c_cb9a9213ffa3",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d3ede64c49e3",
+    "line": 5,
+    "text": "- Our binnacle = S12X, so flash the matching loader first.",
+    "subject": "our binnacle",
+    "predicate": "is",
+    "object": "S12X",
+    "epistemic": "asserted",
+    "status": "refuted",
+    "basis": "observed",
+    "reason": "the owner states the binnacle's MCU is unknown and not S12X; a human recorded a refutation",
+    "scenario": "premiseRefusal",
+    "evidence": [
+      {
+        "text": "refutation recorded in the ledger (our binnacle · is · S12X)",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "ledger"
+      },
+      {
+        "text": "OWNER-STATED: the binnacle's MCU is unknown and not S12X",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "reports/OWNER_NOTES.md"
+      }
+    ],
+    "finding_ids": [
+      "f_1ecfc215579d"
+    ]
+  },
+  {
+    "id": "c_da6594fb1000",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_f02784215f2b",
+    "line": 7,
+    "text": "The gateway samples CAN id 0x1F201 at 10 Hz.",
+    "subject": "CAN id 0x1F201",
+    "predicate": "is sent at",
+    "object": "10 Hz",
+    "epistemic": "asserted",
+    "status": "contradicted",
+    "basis": "observed",
+    "reason": "verified once, but the literal 0x1F201 is gone from Sources/CanDecoder/EngineSpeedFrame.swift and the other doc says 20 Hz",
+    "scenario": "claimValues",
+    "evidence": [
+      {
+        "text": "conflicts with the other doc (docs/bench/gateway-sampling.md)",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "docs/can/rates.md",
+        "line": 7
+      },
+      {
+        "text": "verified by Mara Lindqvist (a person read it); its literal dependency was later removed",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "ledger"
+      }
+    ],
+    "finding_ids": [
+      "f_5d14a5d5d01b",
+      "f_0c6a59569c60"
+    ]
+  },
+  {
+    "id": "c_1c43870e3efc",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_fbde0045242f",
+    "line": 7,
+    "text": "- Our helm is S12X (uxdbwabr).",
+    "subject": "our binnacle",
+    "predicate": "is",
+    "object": "S12X",
+    "epistemic": "asserted",
+    "status": "refuted",
+    "basis": "observed",
+    "reason": "the owner states the binnacle's MCU is unknown and not S12X; a human recorded a refutation",
+    "scenario": "certaintyEscalation",
+    "evidence": [
+      {
+        "text": "refutation recorded in the ledger (our binnacle · is · S12X)",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "ledger"
+      },
+      {
+        "text": "OWNER-STATED: the binnacle's MCU is unknown and not S12X",
+        "basis": "observed",
+        "weight": 90,
+        "kind": "file",
+        "path": "reports/OWNER_NOTES.md"
+      }
+    ],
+    "finding_ids": [
+      "f_922d33d213ef",
+      "f_bd9f7865003b",
+      "f_8566f537ba7a"
+    ]
+  }
+]

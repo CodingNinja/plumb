@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessContribution.json",
+  "title": "FreshnessContribution",
+  "description": "One penalty of the freshness score; the contributions sum to 100 minus raw.",
+  "type": "object",
+  "properties": {
+    "signal": {"$ref": "FreshnessSignal.json"},
+    "points": {"type": "number", "description": "Penalty points (always listed, even when small)."},
+    "detail": {"type": "string", "minLength": 1, "description": "Sentence, for example '8 of 11 dependencies changed (weighted drift 0.55)'."},
+    "evidence": {"type": "array", "items": {"$ref": "EvidenceRef.json"}, "maxItems": 20, "description": "What drives it."}
+  },
+  "required": ["signal", "points", "detail", "evidence"]
+}

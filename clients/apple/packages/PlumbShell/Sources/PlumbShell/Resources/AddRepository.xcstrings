@@ -1,0 +1,204 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "addrepo.panel.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Repository"
+          }
+        }
+      }
+    },
+    "addrepo.panel.prompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "addrepo.panel.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the folder of a project. Plumb will read its documents and tell you what needs your attention."
+          }
+        }
+      }
+    },
+    "addrepo.adding %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adding “%@”…"
+          }
+        }
+      }
+    },
+    "addrepo.adding.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is reading its documents. This can take a moment."
+          }
+        }
+      }
+    },
+    "addrepo.adding.a11y %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adding %@. Plumb is reading its documents."
+          }
+        }
+      }
+    },
+    "addrepo.failed.title %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t add “%@”"
+          }
+        }
+      }
+    },
+    "addrepo.failed.not_a_repository %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” isn’t a git repository, so Plumb has nothing to read there. Choose the folder your project lives in."
+          }
+        }
+      }
+    },
+    "addrepo.failed.not_a_folder %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” isn’t a folder, or it has moved. Choose another folder."
+          }
+        }
+      }
+    },
+    "addrepo.failed.no_access %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS isn’t letting Plumb read “%@”. Choose another folder, or allow Plumb access in System Settings, under Privacy & Security, then Files & Folders."
+          }
+        }
+      }
+    },
+    "addrepo.failed.not_running": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t reach its background service. Try again in a moment."
+          }
+        }
+      }
+    },
+    "addrepo.failed.cannot_add": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This copy of Plumb’s background service can’t add repositories. Quit and reopen Plumb, then try again."
+          }
+        }
+      }
+    },
+    "addrepo.failed.other %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong adding “%@”. Try again, or choose another folder."
+          }
+        }
+      }
+    },
+    "addrepo.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "addrepo.choose_another": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Another Folder…"
+          }
+        }
+      }
+    },
+    "addrepo.try_again": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "addrepo.drop.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop a folder to add it to Plumb"
+          }
+        }
+      }
+    },
+    "addrepo.drop.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop a folder to add it to Plumb"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

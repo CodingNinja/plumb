@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/BaselineKind.json",
+  "title": "BaselineKind",
+  "description": "What the freshness baseline is.",
+  "type": "string",
+  "enum": ["verification", "last_change", "creation"],
+  "x-enum-descriptions": {
+    "verification": "The newest verification.",
+    "last_change": "The last change.",
+    "creation": "Creation."
+  }
+}

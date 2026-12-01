@@ -1,0 +1,39 @@
+<!-- @dsCard group="Cards" height=560 subtitle="checked (solid) and possible (dashed)" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0;padding:20px;background:var(--ds-bg-window)}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:12px}.grid{display:grid;gap:12px}.note{font:400 11px/14px var(--font-sans);color:var(--ds-label-tertiary);margin:0}</style></head>
+<body class="pl-root">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="m-up-to-date" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/></symbol>
+<symbol id="m-may-be-out-of-date" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2a6 6 0 0 0 0 12z"/></symbol>
+<symbol id="m-needs-a-look" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="m-not-checked-yet" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.2 1.9"/></symbol>
+<symbol id="m-kept-as-record" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.6V8l2.3 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="m-fix-now" viewBox="0 0 16 16"><path d="M5.3 1.5h5.4l3.8 3.8v5.4l-3.8 3.8H5.3l-3.8-3.8V5.3z"/><path class="knock" d="M7.25 4.3h1.5v4.6h-1.5z" stroke-width="0"/><circle class="knock" cx="8" cy="11.1" r=".95" stroke-width="0"/></symbol>
+<symbol id="m-fix-soon" viewBox="0 0 16 16"><path d="M8 2.2 14.6 13.6H1.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path class="knock" d="M7.3 6h1.4v3.9H7.3z" stroke-width="0"/><circle class="knock" cx="8" cy="11.9" r=".9" stroke-width="0"/></symbol>
+<symbol id="m-worth-fixing" viewBox="0 0 16 16"><path d="M8 1.6 14.4 8 8 14.4 1.6 8z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path class="knock" d="M7.3 4.8h1.4v4H7.3z" stroke-width="0"/><circle class="knock" cx="8" cy="10.9" r=".9" stroke-width="0"/></symbol>
+<symbol id="m-minor" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4"/></symbol>
+<symbol id="m-just-noting" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.3 7.2h1.4v4H7.3z"/><circle cx="8" cy="5.3" r=".9"/></symbol>
+<symbol id="m-verified" viewBox="0 0 16 16"><rect x="2.7" y="2.7" width="10.6" height="10.6" rx="2.4"/><rect x="2.7" y="2.7" width="10.6" height="10.6" rx="2.4" transform="rotate(45 8 8)"/><path class="knock" d="m5.3 8.2 1.9 1.9 3.6-4" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="fill:none"/></symbol>
+<symbol id="m-suggested" viewBox="0 0 16 16"><path d="M8 1c.6 4 3 6.4 7 7-4 .6-6.4 3-7 7-.6-4-3-6.4-7-7 4-.6 6.4-3 7-7z"/></symbol>
+<symbol id="m-doc" viewBox="0 0 16 16"><path d="M4 1.5h5.2L12.5 4.8v9.7h-8.5z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M6 8h4.5M6 10.6h4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+<symbol id="m-plumb" viewBox="0 0 16 16"><path d="M8 1v14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="8" r="2.2"/></symbol>
+</defs></svg>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:start">
+<article class="pl-card pl-finding" style="--pl-sev:var(--ds-signal-act)">
+<div class="pl-finding__head"><span class="pl-signal" title="How much this matters: important. People or AI agents will be misled if it stays."><span class="pl-tone-act"><svg class="pl-mark pl-mark--12" aria-hidden="true"><use href="#m-fix-soon"/></svg></span>Fix soon</span><span class="pl-spacer"></span><span class="pl-pill" title="Plumb checked this directly in your files. It is not a guess.">Checked</span></div>
+<h3 class="pl-finding__title">SMARTCRAFT.md mentions a function that was removed</h3>
+<p class="pl-finding__body">Line 142 tells readers to call <code class="pl-mono">parse_packet_v1()</code>. It was removed on 4 March; the code now uses <code class="pl-mono">parse_packet_v2()</code>. Anyone following it, a person or an AI agent, hits a dead end.</p>
+<p class="pl-finding__done">Update or remove the mention. This card closes by itself.</p>
+<div class="pl-finding__evidence"><a class="pl-chip" href="#"><span class="pl-chip__kind">File</span><span class="pl-chip__text">SMARTCRAFT.md:142</span></a><a class="pl-chip" href="#"><span class="pl-chip__kind">Commit</span><span class="pl-chip__text">4c19e02</span></a></div>
+<pre class="pl-well"><span class="ln">142</span>Call <mark>parse_packet_v1()</mark> for each frame.</pre>
+<div class="pl-finding__actions"><a class="pl-link" href="#">Show in document</a><a class="pl-link" href="#">Copy fix for an AI agent</a><span class="pl-finding__when">Found yesterday</span></div>
+</article>
+<article class="pl-card pl-card--possible pl-finding">
+<div class="pl-finding__head"><span class="pl-signal"><span class="pl-tone-watch"><svg class="pl-mark pl-mark--12" aria-hidden="true"><use href="#m-worth-fixing"/></svg></span>Worth fixing</span><span class="pl-spacer"></span><span class="pl-pill pl-pill--hypothesis" title="Plumb suspects this is a problem but could not check it directly. Take a look before acting on it."><svg class="pl-mark " aria-hidden="true"><use href="#m-suggested"/></svg> Possible</span></div>
+<h3 class="pl-finding__title">TRIM_NOTES.md may repeat TRIM_ARCHITECTURE.md</h3>
+<p class="pl-finding__body">Possibly the same explanation written twice. Two documents that describe one thing drift apart, and readers can't tell which to trust.</p>
+<p class="pl-finding__done">Keep one and link to it from the other, or say they are different on purpose.</p>
+<div class="pl-finding__evidence"><a class="pl-chip" href="#"><span class="pl-chip__kind">File</span><span class="pl-chip__text">TRIM_NOTES.md</span></a><a class="pl-chip" href="#"><span class="pl-chip__kind">File</span><span class="pl-chip__text">TRIM_ARCHITECTURE.md</span></a></div>
+<div class="pl-finding__actions"><a class="pl-link" href="#">Show in document</a><a class="pl-link" href="#">They differ on purpose</a><span class="pl-finding__when">Found 3 days ago</span></div>
+</article></div>
+</body></html>

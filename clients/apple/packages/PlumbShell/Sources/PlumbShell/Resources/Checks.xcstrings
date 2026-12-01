@@ -1,0 +1,407 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "checks.basis.inferred.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb works this out with a stated rule instead of reading it directly, so take a look before acting on it."
+          }
+        }
+      }
+    },
+    "checks.basis.observed.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb reads this directly from your files, so it is a fact, not a guess."
+          }
+        }
+      }
+    },
+    "checks.basis.other.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Plumb knows what this check reports."
+          }
+        }
+      }
+    },
+    "checks.empty.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb has nothing to look for, so it can't raise findings. Quit and reopen Plumb, then try again."
+          }
+        }
+      },
+      "comment": "Settings > Checks, empty state."
+    },
+    "checks.empty.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "checks.empty.retry.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asks Plumb for its list of checks again."
+          }
+        }
+      }
+    },
+    "checks.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No checks are installed"
+          }
+        }
+      },
+      "comment": "Settings > Checks when Plumb answered with no packs at all."
+    },
+    "checks.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't load the checks"
+          }
+        }
+      },
+      "comment": "Title of the failed state in Settings > Checks; the sentence under it says what to do."
+    },
+    "checks.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb raises a finding when one of these checks notices a problem. Urgency is where a check starts; Plumb may raise it for some files, such as instruction files for AI agents."
+          }
+        }
+      },
+      "comment": "Under the pack's name in Settings > Checks."
+    },
+    "checks.list.count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld check"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld checks"
+                }
+              }
+            }
+          }
+        }
+      },
+      "comment": "Under a pack's name: how many checks it holds."
+    },
+    "checks.list.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Packs of checks"
+          }
+        }
+      },
+      "comment": "VoiceOver label of the list of packs on the left of Settings > Checks."
+    },
+    "checks.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the checks…"
+          }
+        }
+      },
+      "comment": "Shown while Settings > Checks asks Plumb for its list of checks."
+    },
+    "checks.pack.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This pack has no checks."
+          }
+        }
+      }
+    },
+    "checks.rule.knows %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Plumb knows: %@"
+          }
+        }
+      },
+      "comment": "How a check knows; the argument is the word Findings uses, such as Read from your files."
+    },
+    "checks.rule.languages %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads %@ documents only"
+          }
+        }
+      },
+      "comment": "A check that works in some languages only; the argument is a list of language names."
+    },
+    "checks.rule.urgency %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urgency: %@"
+          }
+        }
+      },
+      "comment": "A check's starting urgency; the argument is the word Findings uses, such as Fix soon."
+    },
+    "checks.rules.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks in %@"
+          }
+        }
+      },
+      "comment": "VoiceOver label of the list of checks on the right; the argument is the pack's name."
+    },
+    "checks.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the check behind this"
+          }
+        }
+      },
+      "comment": "Link in a finding's Why? area that opens Settings > Checks on the check that raised the finding."
+    },
+    "checks.show.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens Settings and shows what this check looks for and how urgent it usually is."
+          }
+        }
+      }
+    },
+    "checks.restart.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart Plumb to see its checks"
+          }
+        }
+      },
+      "comment": "Settings > Checks, when Plumb's background service is older than the app."
+    },
+    "checks.restart.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb is connected, but its background service was started before this version of the app and can't list its checks yet. Quit Plumb and open it again to update it."
+          }
+        }
+      },
+      "comment": "Says what is wrong and the one thing to do."
+    },
+    "checks.restart.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      },
+      "comment": "Button in the restart state: asks the service again, for after Plumb was restarted."
+    },
+    "checks.restart.retry.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asks Plumb for its checks again."
+          }
+        }
+      },
+      "comment": "Tooltip of Check Again."
+    },
+    "checks.rule.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turned off"
+          }
+        }
+      },
+      "comment": "Words in a check's row when its switch is off."
+    },
+    "checks.rule.off.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb won't raise findings for this. Turn it back on any time."
+          }
+        }
+      },
+      "comment": "Tooltip of 'Turned off'."
+    },
+    "checks.switch.reading.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading which checks are on."
+          }
+        }
+      },
+      "comment": "Tooltip of a dimmed switch while the setting loads."
+    },
+    "checks.switch.restart.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart Plumb to turn checks off. Its background service is older than this app."
+          }
+        }
+      },
+      "comment": "Tooltip of a dimmed switch when the service has no checks.off setting."
+    },
+    "checks.switch.locked.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which checks are on is set outside Plumb, so it can't be changed here."
+          }
+        }
+      },
+      "comment": "Tooltip of a dimmed switch when the setting is locked by policy, environment or launch option."
+    },
+    "checks.switch.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for %@"
+          }
+        }
+      },
+      "comment": "VoiceOver label of a check's switch; %@ is the check's name."
+    },
+    "checks.switch.on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "on"
+          }
+        }
+      },
+      "comment": "VoiceOver value of a switch."
+    },
+    "checks.switch.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "off"
+          }
+        }
+      },
+      "comment": "VoiceOver value of a switch."
+    },
+    "checks.switch.help.turnOff %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off to stop Plumb raising findings for “%@”. Findings it has already raised go away too."
+          }
+        }
+      },
+      "comment": "Tooltip of an on switch."
+    },
+    "checks.switch.help.turnOn %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on to start raising findings for “%@” again."
+          }
+        }
+      },
+      "comment": "Tooltip of an off switch."
+    }
+  },
+  "version": "1.0"
+}

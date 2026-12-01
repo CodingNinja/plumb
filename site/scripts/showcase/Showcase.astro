@@ -1,0 +1,129 @@
+---
+// Every component and variant from design-system/components/*/preview.html, for the proof renders (BRIEF 10).
+// Dev tooling only: injected at /showcase when SITE_SHOWCASE=1 (npm run render), never in the real build. The
+// sample words mirror the design-system previews and the home page's sample data.
+import Page from "../../src/layouts/Page.astro";
+import Button from "../../src/components/ui/Button.astro";
+import Pill from "../../src/components/ui/Pill.astro";
+import Signal from "../../src/components/ui/Signal.astro";
+import EvidenceChip from "../../src/components/ui/EvidenceChip.astro";
+import FindingCard from "../../src/components/ui/FindingCard.astro";
+import KnowledgeCard from "../../src/components/ui/KnowledgeCard.astro";
+import DocumentRow from "../../src/components/ui/DocumentRow.astro";
+import EmptyState from "../../src/components/ui/EmptyState.astro";
+import AppWindow from "../../src/components/ui/AppWindow.astro";
+import FreshnessRing from "../../src/components/ui/FreshnessRing.astro";
+import Prose from "../../src/components/ui/Prose.astro";
+import Mark from "../../src/components/ui/Mark.astro";
+import { home } from "../../src/copy/home.ts";
+
+const finds = home.does.items[0].sample;
+const rows = home.does.items[1].rows;
+const card = home.does.items[2].card;
+const health = [
+  ["up-to-date", "Up to date", "What it is based on hasn't changed since Plumb last checked. Nothing to do."],
+  ["may-be-out-of-date", "May be out of date", "Some of what it is based on has changed. Open it to see what changed."],
+  ["needs-a-look", "Needs a look", "Something here may no longer be true, and a person should decide."],
+  ["not-checked-yet", "Not checked yet", "Plumb hasn't compared this yet. Nothing to do; Plumb will check it."],
+  ["kept-as-record", "Kept as a record", "A record of the past, so Plumb never marks it out of date."],
+] as const;
+const urgency = [["fix-now", "Fix now"], ["fix-soon", "Fix soon"], ["worth-fixing", "Worth fixing"], ["minor", "Minor"], ["just-noting", "Just noting"]] as const;
+---
+<Page title="Components" description="Every Plumb web component and variant." noindex>
+  <div class="site-width site-section site-section--first sc">
+    <h1 class="t-web-h1">Components</h1>
+
+    <h2 class="t-web-h3">Button</h2>
+    <div class="site-actions"><Button variant="prominent" href="/">Get early access</Button><Button href="/">See how it works</Button><Button variant="plain" href="/">Read the privacy promise</Button></div>
+    <div class="site-actions"><Button variant="prominent" compact>Sign in</Button><Button compact>Try Again</Button><Button variant="prominent" compact disabled>Sending…</Button></div>
+    <div class="site-actions pl-on-navy sc-navy"><Button variant="prominent" href="/">Get early access</Button><Button href="/">See how it works</Button><Button variant="plain" href="/">Read the privacy promise</Button></div>
+
+    <h2 class="t-web-h3">Pill</h2>
+    <div class="site-actions">
+      <Pill variant="filled" help="The main document for this topic.">Source of truth</Pill><Pill>Current</Pill><Pill variant="dashed">Proposal</Pill><Pill variant="dotted">Inferred</Pill><Pill variant="text">Superseded → CAN_PROTOCOL_V2.md</Pill>
+      <Pill variant="hypothesis">Hypothesis</Pill><Pill variant="act">Contested</Pill><Pill variant="historical">Historical</Pill><Pill compact>Working notes</Pill>
+    </div>
+
+    <h2 class="t-web-h3">Marks</h2>
+    <div class="sc-grid3">
+      <div class="sc-col">{health.map(([m, w, h]) => <Signal mark={m} word={w} help={h} knockout="var(--ds-bg-window)" />)}</div>
+      <div class="sc-col">{urgency.map(([m, w]) => <Signal mark={m} word={w} knockout="var(--ds-bg-window)" />)}</div>
+      <div class="sc-col"><Signal mark="verified" word="Verified" knockout="var(--ds-bg-window)" /><Signal mark="suggested" word="Hypothesis" /><span class="pl-signal"><span class="sc-brand"><Mark name="plumb" tone={false} /></span>The plumb line (brand)</span></div>
+    </div>
+
+    <h2 class="t-web-h3">Evidence chip</h2>
+    <div class="site-actions">
+      <EvidenceChip kind="File" text="SMARTCRAFT.md:142" href="#chips" help="Evidence this document cites. Click to open it at the exact line." />
+      <EvidenceChip kind="Commit" text="4c19e02" />
+      <EvidenceChip kind="Code" text="src/can/protocol/parsers/parser.c:88" changed changedLabel="Changed since verified" help="It has changed since the document was last checked." />
+    </div>
+    <div id="chips" class="sc-narrow"><EvidenceChip kind="Code" text="src/can/protocol/parsers/very/deep/folder/parser.c:88" /></div>
+
+    <h2 class="t-web-h3">Finding card</h2>
+    <div class="sc-cards">
+      <FindingCard {...finds} quote={{ line: 18, text: "Edit config/trim.toml to set the trim limits.", mark: "config/trim.toml" }} />
+      <FindingCard urgency="Worth fixing" state="Possible" stateHelp="Plumb suspects this is a problem but could not check it directly. Take a look before acting on it." title="TRIM_NOTES.md may repeat TRIM_ARCHITECTURE.md" body="Possibly the same explanation written twice. Two documents that describe one thing drift apart, and readers can't tell which to trust." done="Keep one and link to it from the other, or say they are different on purpose." evidence={[{ kind: "File", text: "TRIM_NOTES.md" }, { kind: "File", text: "TRIM_ARCHITECTURE.md" }]} actions={["Show in document", "They differ on purpose"]} when="Found 3 days ago" />
+      <FindingCard urgency="Fix now" state="Checked" title="README.md links to a page that is gone" body="The install link returns nothing." done="Update the link. This card closes by itself." evidence={[{ kind: "File", text: "README.md:4" }]} when="Found today" />
+    </div>
+
+    <h2 class="t-web-h3">Knowledge card</h2>
+    <div class="sc-kcards">
+      <KnowledgeCard category="Architecture" intent="reference" title="Engine architecture" summary="How the engine controller, gateway and trim service talk to each other over CAN." health="May be out of date" healthHelp="May be out of date. Some of what it is based on has changed." verified={{ label: "Verified" }} pills={[{ label: "Source of truth" }, { label: "Replaces 1 older document", variant: "text" }]} meta="12 mentions · changed 3 weeks ago" interactive />
+      <KnowledgeCard {...card} />
+    </div>
+
+    <h2 class="t-web-h3">Document rows in a window</h2>
+    <AppWindow title="Documents" label="Example: three documents in Plumb">
+      <div class="sc-pad">{rows.map((r) => <DocumentRow {...r} />)}<DocumentRow title="Instructions for AI agents" path="CLAUDE.md" kind="Agent instructions" health="Not checked yet" age="yesterday" compact /></div>
+    </AppWindow>
+
+    <h2 class="t-web-h3">Today window</h2>
+    <AppWindow title="Today" class="sc-today">
+      <div class="sc-today__body"><p class="pl-serif sc-head">Two things need you today.</p>
+        <div class="pl-row pl-row--static"><Mark name="fix-soon" knockout="var(--ds-bg-content)" /><div class="pl-row__text"><div class="pl-row__title">SMARTCRAFT.md mentions a function that was removed</div><div class="pl-row__path">Fix soon · Found yesterday</div></div></div>
+        <div class="pl-row pl-row--static"><Mark name="worth-fixing" knockout="var(--ds-bg-content)" /><div class="pl-row__text"><div class="pl-row__title">TRIM_NOTES.md may repeat TRIM_ARCHITECTURE.md</div><div class="pl-row__path">Worth fixing · Found 3 days ago</div></div></div>
+      </div>
+    </AppWindow>
+
+    <h2 class="t-web-h3">Empty state and rings</h2>
+    <div class="sc-cards">
+      <div class="sc-surface"><EmptyState mark="up-to-date" tone="ok" title="Nothing needs you right now" message="Plumb checked 214 documents against your code a minute ago. New things appear here by themselves." action={{ label: "Show what was checked" }} /></div>
+      <div class="sc-col">
+        <div class="site-actions"><FreshnessRing size={56} score={92} tone="ok" label="Up to date, 92 of 100" /><span>Up to date</span></div>
+        <div class="site-actions"><FreshnessRing size={56} score={64} tone="watch" label="May be out of date, 64 of 100" /><span>May be out of date · 100 − 18 − 12 − 6 = 64</span></div>
+        <div class="site-actions"><FreshnessRing size={28} score={31} tone="act" label="Needs a look, 31 of 100" /><FreshnessRing size={28} score={null} tone="neutral" label="Not checked yet" /><FreshnessRing size={16} score={92} tone="ok" label="Up to date, 92 of 100" /><FreshnessRing size={16} score={64} tone="watch" label="May be out of date, 64 of 100" /></div>
+      </div>
+    </div>
+
+    <h2 class="t-web-h3">Reader prose</h2>
+    <Prose>
+      <h1>CAN protocol</h1>
+      <p>The gateway broadcasts trim position at <code>10 Hz</code>. Each frame is parsed by <a href="#chips">the packet parser</a> before it reaches the controller.</p>
+      <h2>Framing</h2>
+      <blockquote><p>Decided 14 March: poll the sensor. Subscriptions are deferred until a capture shows the hardware supports them.</p></blockquote>
+      <pre><span class="pl-tok-c">// one frame in, one reading out</span>
+<span class="pl-tok-k">func</span> <span class="pl-tok-f">parsePacket</span>(frame <span class="pl-tok-t">Frame</span>) (<span class="pl-tok-t">Reading</span>, <span class="pl-tok-t">error</span>) {"{"}
+    <span class="pl-tok-k">return</span> decode(frame, <span class="pl-tok-n">2</span>)
+{"}"}</pre>
+      <table><thead><tr><th>Field</th><th>Bytes</th><th>Meaning</th></tr></thead><tbody><tr><td>id</td><td>2</td><td>Sender</td></tr><tr><td>trim</td><td>2</td><td>Position, tenths of a degree</td></tr></tbody></table>
+      <hr />
+    </Prose>
+  </div>
+</Page>
+
+<style>
+  .sc > h2 { margin: var(--ds-space-xxxl) 0 var(--ds-space-m); }
+  .sc .site-actions + .site-actions { margin-top: var(--ds-space-m); }
+  .sc-navy { background: var(--brand-navy); padding: var(--ds-space-l); border-radius: var(--ds-radius-l); }
+  .sc-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--ds-space-xl) var(--ds-space-xxl); }
+  .sc-col { display: flex; flex-direction: column; gap: var(--ds-space-s); align-items: flex-start; }
+  .sc-brand { color: var(--brand-brass); background: var(--brand-navy); border-radius: var(--ds-radius-xs); display: inline-flex; }
+  .sc-narrow { width: 220px; margin-top: var(--ds-space-m); }
+  .sc-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--ds-space-m); align-items: start; }
+  .sc-kcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 320px)); gap: var(--ds-space-m); }
+  .sc-pad { padding: var(--ds-space-xs); }
+  .sc-today { max-width: 640px; }
+  .sc-today__body { padding: 20px 24px 24px; }
+  .sc-head { font-size: 20px; line-height: 26px; margin: 0 0 14px; }
+  .sc-surface { background: var(--ds-bg-content); border-radius: var(--ds-radius-l); }
+</style>

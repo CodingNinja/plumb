@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessScore.json",
+  "title": "FreshnessScore",
+  "description": "The 0-100 freshness number: shown only in the Why? popover.",
+  "type": "object",
+  "properties": {
+    "value": {"type": "integer", "minimum": 0, "maximum": 100, "description": "Rounded score."},
+    "raw": {"type": "number", "description": "Unrounded score: 100 minus the sum of the contributions."},
+    "rule": {"type": "string", "minLength": 1, "description": "Formula version, for example freshness@3."}
+  },
+  "required": ["value", "raw", "rule"]
+}

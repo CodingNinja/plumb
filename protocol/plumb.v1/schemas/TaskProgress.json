@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TaskProgress.json",
+  "title": "TaskProgress",
+  "description": "Task-list progress of a plan (Plan · 9/11 done).",
+  "type": "object",
+  "properties": {
+    "done": {"type": "integer", "minimum": 0, "description": "Checked tasks."},
+    "total": {"type": "integer", "minimum": 0, "description": "All tasks."}
+  },
+  "required": ["done", "total"]
+}

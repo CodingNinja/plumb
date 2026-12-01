@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AISubject.json",
+  "title": "AISubject",
+  "description": "What a result is about.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "description": "doc, change, finding, area or briefing (an open set).",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "id": {
+      "type": "string",
+      "description": "The subject's id.",
+      "minLength": 1,
+      "maxLength": 1024
+    }
+  },
+  "required": [
+    "kind",
+    "id"
+  ]
+}

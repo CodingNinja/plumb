@@ -1,0 +1,290 @@
+diff --git a/clients/apple/packages/PlumbShell/Sources/PlumbShell/Components/HealthWords.swift b/clients/apple/packages/PlumbShell/Sources/PlumbShell/Components/HealthWords.swift
+index 64a8d9e6..8653c7a1 100644
+--- a/clients/apple/packages/PlumbShell/Sources/PlumbShell/Components/HealthWords.swift
++++ b/clients/apple/packages/PlumbShell/Sources/PlumbShell/Components/HealthWords.swift
+@@ -32,29 +32,35 @@ public enum HealthPhrase: String, CaseIterable, Sendable, Hashable {
+     /// The five phrases of the shared vocabulary, in the order people read them.
+     public static let shared: [HealthPhrase] = [.upToDate, .mayBeOutOfDate, .needsALook, .notCheckedYet, .checking]
+ 
+-    public var title: LocalizedStringResource {
++    /// The words come from PlumbDesign (`DSHealthPhrase`), the one source, so the freshness dot, the validity seal and
++    /// every page here say the same thing; this type adds the symbol and colour.
++    public var words: DSHealthPhrase {
+         switch self {
+-        case .upToDate: ShellText.health("health.up_to_date")
+-        case .mayBeOutOfDate: ShellText.health("health.may_be_out_of_date")
+-        case .needsALook: ShellText.health("health.needs_a_look")
+-        case .notCheckedYet: ShellText.health("health.not_checked_yet")
+-        case .checking: ShellText.health("health.checking")
+-        case .keptAsRecord: ShellText.health("health.kept_as_record")
++        case .upToDate: .upToDate
++        case .mayBeOutOfDate: .mayBeOutOfDate
++        case .needsALook: .needsALook
++        case .notCheckedYet: .notCheckedYet
++        case .checking: .checking
++        case .keptAsRecord: .keptAsRecord
+         }
+     }
+ 
+-    /// What it means and what to do, in plain words.
+-    public var help: LocalizedStringResource {
+-        switch self {
+-        case .upToDate: ShellText.health("health.up_to_date.help")
+-        case .mayBeOutOfDate: ShellText.health("health.may_be_out_of_date.help")
+-        case .needsALook: ShellText.health("health.needs_a_look.help")
+-        case .notCheckedYet: ShellText.health("health.not_checked_yet.help")
+-        case .checking: ShellText.health("health.checking.help")
+-        case .keptAsRecord: ShellText.health("health.kept_as_record.help")
++    public init(_ words: DSHealthPhrase) {
++        switch words {
++        case .upToDate: self = .upToDate
++        case .mayBeOutOfDate: self = .mayBeOutOfDate
++        case .needsALook: self = .needsALook
++        case .notCheckedYet: self = .notCheckedYet
++        case .checking: self = .checking
++        case .keptAsRecord: self = .keptAsRecord
+         }
+     }
+ 
++    public var title: LocalizedStringResource { ShellText.health("health.words \(words.title)") }
++
++    /// What it means and what to do, in plain words.
++    public var help: LocalizedStringResource { ShellText.health("health.words \(words.help)") }
++
+     /// The tooltip: the phrase, then what it means and what to do.
+     public var tooltip: LocalizedStringResource {
+         ShellText.health("health.tooltip \(String(localized: title)) \(String(localized: help))")
+@@ -97,26 +103,14 @@ public enum HealthWords {
+     /// A document or system's freshness band. Freshness "Stale" is much of what it cites changing: a person should
+     /// decide, so it needs a look; "Drifting" is some of it changing. The band "unknown" is "not checked yet".
+     public static func phrase(freshness band: DSFreshnessBand) -> HealthPhrase {
+-        switch band {
+-        case .fresh: .upToDate
+-        case .drifting: .mayBeOutOfDate
+-        case .stale: .needsALook
+-        case .unknown: .notCheckedYet
+-        case .exempt: .keptAsRecord
+-        }
++        HealthPhrase(band.phrase)
+     }
+ 
+     /// A document's one health line: freshness, worsened by a seal that says the evidence is broken or doubted or
+     /// that its claims changed since checked. A seal that is merely "never verified" adds nothing (freshness
+     /// already says whether Plumb has checked it); "not checked yet" is never rounded up.
+     public static func phrase(freshness band: DSFreshnessBand, validity: DSValidity?) -> HealthPhrase {
+-        let base = phrase(freshness: band)
+-        guard base != .keptAsRecord else { return base }
+-        switch validity {
+-        case .evidenceBroken?, .suspectedInaccurate?: return .needsALook
+-        case .drifted?: return base == .upToDate ? .mayBeOutOfDate : base
+-        default: return base
+-        }
++        HealthPhrase(.combined(freshness: band, validity: validity))
+     }
+ 
+     /// A repository's state: its health first, then what its index is doing. Paused, lost access, folder missing
+diff --git a/clients/apple/packages/PlumbShell/Sources/PlumbShell/Resources/Health.xcstrings b/clients/apple/packages/PlumbShell/Sources/PlumbShell/Resources/Health.xcstrings
+index 50b144e4..b301051d 100644
+--- a/clients/apple/packages/PlumbShell/Sources/PlumbShell/Resources/Health.xcstrings
++++ b/clients/apple/packages/PlumbShell/Sources/PlumbShell/Resources/Health.xcstrings
+@@ -2,155 +2,17 @@
+   "sourceLanguage": "en",
+   "version": "1.0",
+   "strings": {
+-    "health.up_to_date": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Up to date"
+-          }
+-        }
+-      },
+-      "comment": "Shared health phrase 1 of 5. Never say 'fresh' or 'in sync' instead."
+-    },
+-    "health.up_to_date.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "What it is based on hasn't changed since Plumb last checked. Nothing to do."
+-          }
+-        }
+-      }
+-    },
+-    "health.may_be_out_of_date": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "May be out of date"
+-          }
+-        }
+-      },
+-      "comment": "Shared health phrase 2 of 5. Replaces Drifting, Stale and Out of date."
+-    },
+-    "health.may_be_out_of_date.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Some of what it is based on has changed since Plumb last checked. Open it to see what changed."
+-          }
+-        }
+-      }
+-    },
+-    "health.needs_a_look": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Needs a look"
+-          }
+-        }
+-      },
+-      "comment": "Shared health phrase 3 of 5. Someone should decide. Replaces Needs you, Needs attention and Worth your judgment in counts."
+-    },
+-    "health.needs_a_look.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Something here may no longer be true, and a person should decide. Open it to see what, then update it or say it still holds."
+-          }
+-        }
+-      }
+-    },
+-    "health.not_checked_yet": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Not checked yet"
+-          }
+-        }
+-      },
+-      "comment": "Shared health phrase 4 of 5. Never rounded up to Up to date."
+-    },
+-    "health.not_checked_yet.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Plumb hasn't compared this with what it is based on yet, so it can't say whether it is up to date. Nothing to do; Plumb will check it."
+-          }
+-        }
+-      }
+-    },
+-    "health.checking": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Checking…"
+-          }
+-        }
+-      },
+-      "comment": "Shared health phrase 5 of 5."
+-    },
+-    "health.checking.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Plumb is comparing this with what it is based on. The answer appears here when it's done."
+-          }
+-        }
+-      }
+-    },
+-    "health.kept_as_record": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Kept as a record"
+-          }
+-        }
+-      },
+-      "comment": "Not a health claim: a document exempt from checking (a record of the past)."
+-    },
+-    "health.kept_as_record.help": {
+-      "extractionState": "manual",
+-      "localizations": {
+-        "en": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Kept as a record of the past, so Plumb never marks it out of date. Nothing to do."
+-          }
+-        }
+-      }
+-    },
+-    "health.tooltip %@ %@": {
++    "health.card_spoken %@ %@": {
+       "extractionState": "manual",
+       "localizations": {
+         "en": {
+           "stringUnit": {
+             "state": "translated",
+-            "value": "%1$@. %2$@"
++            "value": "%1$@, %2$@"
+           }
+         }
+       },
+-      "comment": "Tooltip: the phrase, then what it means and what to do."
++      "comment": "VoiceOver for a document card: the card's sentence, then its health phrase."
+     },
+     "health.count.need_a_look %lld": {
+       "extractionState": "manual",
+@@ -176,6 +38,18 @@
+       },
+       "comment": "The count form of the shared vocabulary."
+     },
++    "health.tooltip %@ %@": {
++      "extractionState": "manual",
++      "localizations": {
++        "en": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "%1$@. %2$@"
++          }
++        }
++      },
++      "comment": "Tooltip: the phrase, then what it means and what to do."
++    },
+     "health.with_kind %@ %@": {
+       "extractionState": "manual",
+       "localizations": {
+@@ -188,17 +62,16 @@
+       },
+       "comment": "Developer register: the phrase, then the kind (for example a conflict)."
+     },
+-    "health.card_spoken %@ %@": {
++    "health.words %@": {
+       "extractionState": "manual",
+       "localizations": {
+         "en": {
+           "stringUnit": {
+             "state": "translated",
+-            "value": "%1$@, %2$@"
++            "value": "%@"
+           }
+         }
+-      },
+-      "comment": "VoiceOver for a document card: the card's sentence, then its health phrase."
++      }
+     }
+   }
+-}
++}
+\ No newline at end of file

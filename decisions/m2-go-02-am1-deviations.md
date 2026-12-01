@@ -1,0 +1,5 @@
+### m2-go-02-am1-deviations · 2026-11-25 · M2-go · Three AM1 deviations from the section 9 SQL
+Context: The Go core embeds the section 9 SQL as v1 migrations. The spec block is copied with sed (index lines 3093-3793, cache 3799-3836, activity 4182-4246); it needs no SQLite fix, so there are no column-order deviations. AM1 changes three things, each marked `-- DEVIATION (AM1 ...)` in the .sql file.
+Decision: (a) index `repositories.volume_kind` CHECK adds `cloud_files`, `watch_mode` adds `inotify` and `rdcw` (a test inserts every core/repo constant, so the lists cannot drift). (b) activity: nullable `principal_id TEXT` on `agent_events`, `device_commands` and `router_activity` (AM1 6.2), added last so the spec column order is kept. (c) `egress_payloads.payload BLOB NOT NULL` becomes `payload_key TEXT NOT NULL`, a BlobStore content-hash key (S6); the BlobStore arrives with its first writer.
+Why: AM1 4.5 (cross-platform volumes), 6.2 (principals on events) and S6 (blobs live in a BlobStore, not in rows).
+Revisit if: AM1 is folded into APP_DESIGN (then the markers can go and the spec copy becomes exact), or the BlobStore key format changes.

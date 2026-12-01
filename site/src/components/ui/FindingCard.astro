@@ -1,0 +1,79 @@
+---
+// FindingCard (FindingCard README): one thing that needs a person. In order: urgency and who checked, the title (a
+// sentence, subject first), the body, the done line, the evidence, the cited line, then actions and when it was
+// found. Checked is solid; Possible is dashed in the hypothesis colour with the sparkle, and its body starts with
+// "Possibly". The props match the sample objects in src/copy, so a sample can be spread in: <FindingCard {...sample} />.
+import Signal from "./Signal.astro";
+import Pill from "./Pill.astro";
+import EvidenceChip from "./EvidenceChip.astro";
+import { toneColour, urgencyMark, urgencyTone } from "../../lib/marks.ts";
+
+export interface Evidence {
+  kind: string;
+  text: string;
+  href?: string;
+  help?: string;
+  changed?: boolean;
+  changedLabel?: string;
+}
+export type Action = string | { label: string; href?: string };
+
+interface Props {
+  /** "Fix now", "Fix soon", "Worth fixing", "Minor" or "Just noting". */
+  urgency: string;
+  urgencyHelp?: string;
+  /** "Checked" or "Possible", the words from the copy. */
+  state: string;
+  stateHelp?: string;
+  /** True draws the card as a suggestion. Defaults to state === "Possible". */
+  possible?: boolean;
+  title: string;
+  /** Plain text; use the "body" slot instead for inline code. */
+  body?: string;
+  done: string;
+  /** At least one chip: a finding without evidence is not shown. */
+  evidence: readonly Evidence[];
+  /** The cited line in a sunken well; `mark` is the part to underline in the urgency colour. */
+  quote?: { line: number | string; text: string; mark?: string };
+  /** Up to three verbs. A string, or a label with an href; without an href it is a picture of the action. */
+  actions?: readonly Action[];
+  /** "Found yesterday". */
+  when?: string;
+  headingLevel?: 2 | 3 | 4;
+  class?: string;
+}
+
+const { urgency, urgencyHelp, state, stateHelp, title, body, done, evidence, quote, actions = [], when, headingLevel = 3, class: cls } = Astro.props;
+if (evidence.length === 0) throw new Error(`FindingCard "${title}" has no evidence; a finding without evidence is not shown.`);
+if (actions.length > 3) throw new Error(`FindingCard "${title}" has ${actions.length} actions; at most three.`);
+const possible = Astro.props.possible ?? state === "Possible";
+const sev = toneColour(urgencyTone(urgency));
+const H = `h${headingLevel}` as "h2" | "h3" | "h4";
+const q = quote && quote.mark ? quote.text.split(quote.mark) : null;
+---
+<article class:list={["pl-card", "pl-finding", possible && "pl-card--possible", cls]} style={possible ? undefined : `--pl-sev:${sev}`}>
+  <div class="pl-finding__head">
+    <Signal mark={urgencyMark(urgency)} word={urgency} help={urgencyHelp} size={12} />
+    <span class="pl-spacer"></span>
+    <Pill variant={possible ? "hypothesis" : "outline"} help={stateHelp} align="end">{state}</Pill>
+  </div>
+  <H class="pl-finding__title">{title}</H>
+  {Astro.slots.has("body") ? <p class="pl-finding__body"><slot name="body" /></p> : body && <p class="pl-finding__body">{body}</p>}
+  <p class="pl-finding__done">{done}</p>
+  <div class="pl-finding__evidence">
+    {evidence.map((e) => e.changed ? <EvidenceChip kind={e.kind} text={e.text} href={e.href} help={e.help} changed={true} changedLabel={e.changedLabel ?? ""} /> : <EvidenceChip kind={e.kind} text={e.text} href={e.href} help={e.help} />)}
+  </div>
+  {quote && (
+    <pre class="pl-well pl-well--quote" style={possible ? undefined : `--pl-sev:${sev}`}><span class="ln" aria-hidden="true">{quote.line}</span>{q ? <>{q[0]}<mark>{quote.mark}</mark>{q.slice(1).join(quote.mark)}</> : quote.text}</pre>
+  )}
+  {(actions.length > 0 || when) && (
+    <div class="pl-finding__actions">
+      {actions.map((a) => {
+        const label = typeof a === "string" ? a : a.label;
+        const href = typeof a === "string" ? undefined : a.href;
+        return href ? <a class="pl-link" href={href}>{label}</a> : <span class="pl-link">{label}</span>;
+      })}
+      {when && <span class="pl-finding__when">{when}</span>}
+    </div>
+  )}
+</article>

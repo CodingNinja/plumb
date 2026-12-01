@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalMergeOutcome.json",
+  "title": "ProposalMergeOutcome",
+  "description": "clean: the file had not changed and the change was applied as written. merged: the file had changed elsewhere, and Plumb applied the change around those edits. outdated: the file changed where the change was meant to go, so nothing was written.",
+  "type": "string",
+  "enum": [
+    "clean",
+    "merged",
+    "outdated"
+  ],
+  "x-enum-descriptions": {
+    "clean": "The file had not changed; the change was applied as written.",
+    "merged": "The file had changed elsewhere; the change was applied around those edits.",
+    "outdated": "The file changed where the change was meant to go; nothing was written."
+  }
+}

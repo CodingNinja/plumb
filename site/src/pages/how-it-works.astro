@@ -1,0 +1,76 @@
+---
+// How it works (BRIEF 8.4, 4.1). Words from src/copy/how.ts. Top to bottom, each on its own full-width ground: the
+// title and lead; the five steps, each beside a large product window; "What it looks for" and "What Plumb doesn't do"
+// side by side on paper; the questions; the closing band.
+import Page from "../layouts/Page.astro";
+import Section from "../components/page/Section.astro";
+import ClosingBand from "../components/page/ClosingBand.astro";
+import Steps from "../components/how/Steps.astro";
+import Questions from "../components/how/Questions.astro";
+import { how } from "../copy/how.ts";
+---
+<Page title={how.meta.title} description={how.meta.description}>
+  <Section ground="window" labelledby="how-title" class="how-intro">
+    <div class="page-split page-split--wide how__intro">
+      <h1 id="how-title" class="t-web-display page-title page-split__words how__title">{how.title}</h1>
+      <p class="page-split__visual how__lead">{how.lead}</p>
+    </div>
+  </Section>
+
+  <Section ground="content">
+    <Steps />
+  </Section>
+
+  <Section ground="reader">
+    <div class="how__lists">
+      <div aria-labelledby="how-checks" role="group">
+        <h2 id="how-checks" class="t-web-h2 page-title">{how.checks.title}</h2>
+        <ul class="page-list how__list">
+          {how.checks.items.map((item) => <li class="t-web-h3">{item}</li>)}
+        </ul>
+      </div>
+      <div aria-labelledby="how-not" role="group">
+        <h2 id="how-not" class="t-web-h2 page-title">{how.not.title}</h2>
+        <ul class="page-list how__list">
+          {how.not.items.map((item) => (
+            <li><span class="t-web-h3 how__not-title">{item.title}</span>{" "}<span class="t-web-body how__not-body">{item.body}</span></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </Section>
+
+  <Section ground="window" labelledby="how-faq">
+    <div class="page-split page-split--wide page-split--top">
+      <h2 id="how-faq" class="t-web-h2 page-title page-split__words">{how.faq.title}</h2>
+      <div class="page-split__visual"><Questions /></div>
+    </div>
+  </Section>
+
+  <ClosingBand id="how-closing" title={how.closing.title} body={how.closing.body} primary={how.closing.primary} />
+</Page>
+
+<style>
+  .how__intro { align-items: end; row-gap: var(--ds-space-xl); }
+  .how__lead { max-width: 30em; font: 400 24px/34px var(--font-sans); color: var(--ds-label-secondary); }
+  .how__lists {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(var(--ds-space-xxxl), 6vw, 96px); row-gap: var(--web-space-block);
+  }
+  .how__list { margin-top: var(--ds-space-xxl); }
+  .how__list > li { padding-block: var(--ds-space-l); }
+  .how__not-title { display: block; color: var(--ds-label-primary); }
+  .how__not-body { display: block; margin-top: var(--ds-space-xs); color: var(--ds-label-secondary); }
+  @media (max-width: 1023px) {
+    .how__lists { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 734px) {
+    .how__lead { font: 400 18px/28px var(--font-sans); }
+    .how__list { margin-top: var(--ds-space-xl); }
+  }
+  @media print {
+    .how__lead { margin-top: 8pt; font-size: 13pt; line-height: 1.4; }
+    .how__lists { display: block; }
+    .how__lists > * + * { margin-top: 24pt; }
+  }
+</style>

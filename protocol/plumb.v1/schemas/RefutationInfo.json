@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefutationInfo.json",
+  "title": "RefutationInfo",
+  "description": "A recorded refutation.",
+  "type": "object",
+  "properties": {
+    "reason": {"type": "string", "minLength": 1, "description": "Reason."},
+    "correct_statement": {"type": "string", "description": "Correct statement."},
+    "by": {"$ref": "ActorInfo.json"},
+    "at": {"type": "string", "format": "date-time", "description": "When (UTC)."}
+  },
+  "required": ["reason", "by", "at"]
+}

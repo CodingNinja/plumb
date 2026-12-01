@@ -1,0 +1,27 @@
+{
+  "freshness": {
+    "score": null,
+    "band": "unknown",
+    "rule": "freshness@4",
+    "baseline": {
+      "kind": "last_change",
+      "commit": "e77be06",
+      "date": "2026-10-02",
+      "age_days": 29.4
+    },
+    "reason": "no dependencies and no links",
+    "not_considered": [
+      "semantic relationships (AI-derived; never scored)"
+    ],
+    "validity": {
+      "state": "unknown",
+      "reason": "no human verification applies"
+    }
+  },
+  "path": "GATEWAY_ANALYSIS.md",
+  "validity": {
+    "rule": "validity@2",
+    "state": "unknown",
+    "reason": "no human verification applies"
+  }
+}

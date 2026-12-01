@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIUnavailableReason.json",
+  "title": "AIUnavailableReason",
+  "description": "Why AI hypotheses are off.",
+  "type": "string",
+  "enum": ["unsupported_device", "disabled", "model_not_ready", "on_device_only"],
+  "x-enum-descriptions": {
+    "unsupported_device": "This Mac cannot run Apple Intelligence.",
+    "disabled": "AI is turned off in Settings.",
+    "model_not_ready": "The model is downloading or not ready.",
+    "on_device_only": "The repository allows on-device AI only and none is available."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HtmlInlineTag.json",
+  "title": "HtmlInlineTag",
+  "description": "Inline HTML of the safe subset.",
+  "type": "string",
+  "enum": ["kbd", "sup", "sub", "br"],
+  "x-enum-descriptions": {
+    "kbd": "<kbd>: a keycap.",
+    "sup": "<sup>.",
+    "sub": "<sub>.",
+    "br": "<br>: a line break."
+  }
+}

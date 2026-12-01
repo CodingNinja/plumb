@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReconcileResult.json",
+  "title": "ReconcileResult",
+  "description": "repos.reconcile started (or found running) a reconcile job.",
+  "type": "object",
+  "properties": {
+    "job_id": {"type": "string", "minLength": 1, "description": "Opaque job id; progress arrives on topic index.progress."}
+  },
+  "required": ["job_id"]
+}

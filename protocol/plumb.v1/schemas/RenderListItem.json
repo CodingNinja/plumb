@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderListItem.json",
+  "title": "RenderListItem",
+  "description": "One list item.",
+  "type": "object",
+  "properties": {
+    "task": {"$ref": "ListItemTask.json"},
+    "range": {"$ref": "SourceRange.json"},
+    "children": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "description": "The item's blocks."}
+  },
+  "required": ["task", "range", "children"]
+}

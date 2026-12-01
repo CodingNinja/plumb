@@ -1,0 +1,26 @@
+{
+  "files.exclude": {
+    "**/.worktrees": true,
+    "**/.claude/worktrees": true,
+    "**/.build": true,
+    "**/DerivedData": true,
+    "**/node_modules": true
+  },
+  "search.exclude": {
+    "**/.worktrees": true,
+    "**/.claude/worktrees": true,
+    "**/.build": true,
+    "**/DerivedData": true
+  },
+  "search.followSymlinks": false,
+  "files.watcherExclude": {
+    "**/.worktrees/**": true,
+    "**/.claude/worktrees/**": true,
+    "**/.build/**": true,
+    "**/DerivedData/**": true,
+    "**/node_modules/**": true
+  },
+  "typescript.tsserver.watchOptions": {
+    "excludeDirectories": ["**/.worktrees", "**/.claude/worktrees", "**/.build", "**/DerivedData", "**/node_modules"]
+  }
+}

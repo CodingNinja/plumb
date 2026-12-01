@@ -1,0 +1,271 @@
+/* Plumb website: base styles, layout and the page shell. Load after tokens.css and components.css.
+   Every value is a token (BRIEF section 3). Phones are max-width: 734px, the same breakpoint tokens.css uses. */
+
+/* ---- Reset ---- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ds-bg-window);
+  color: var(--ds-label-primary);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 27px;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote, dl, dd { margin: 0; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+img, svg, video { display: block; max-width: 100%; }
+img { height: auto; }
+.pl-mark, .pl-ring { display: inline-block; }
+button, input, select, textarea { font: inherit; color: inherit; }
+::selection { background: color-mix(in srgb, var(--ds-accent) 24%, transparent); }
+
+a { color: var(--ds-accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.pl-button:hover { text-decoration: none; }
+
+/* Keyboard focus: the design system's solid accent ring on every control and every surface. */
+:focus-visible { outline: var(--ds-focus-ring-width) solid var(--ds-accent); outline-offset: var(--ds-focus-ring-outset); }
+:focus:not(:focus-visible) { outline: none; }
+main:focus { outline: none; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+/* ---- Type helpers (the type styles themselves are the .t-* classes in tokens.css) ---- */
+.site-serif { font-family: var(--font-serif); }
+.site-secondary { color: var(--ds-label-secondary); }
+.site-tertiary { color: var(--ds-label-tertiary); }
+.site-measure { max-width: var(--ds-reader-measure); }
+
+/* ---- Visual direction, revision 2 (BRIEF 4.1): the page is wider and the headings have presence ----
+   These override the design-system snapshot for the web only; tokens.css stays an exact copy of tokens.json.
+   web-page-max: 1120 -> 1200 px (item 2). web-display: 80/84 wide, 56/60 from 735 to 1023 px, 40/44 on phones, with
+   -1.5 px tracking; web-h2: 48/54 wide, 40/46 between, 32/38 on phones (item 5). */
+:root { --web-page-max: 1200px; }
+.t-web-display { font-size: 80px; line-height: 84px; letter-spacing: -1.5px; }
+.t-web-h2 { font-size: 48px; line-height: 54px; letter-spacing: -0.5px; }
+@media (max-width: 1023px) {
+  .t-web-display { font-size: 56px; line-height: 60px; letter-spacing: -1px; }
+  .t-web-h2 { font-size: 40px; line-height: 46px; }
+}
+@media (max-width: 734px) {
+  .t-web-display { font-size: 40px; line-height: 44px; letter-spacing: -0.5px; }
+  .t-web-h2 { font-size: 32px; line-height: 38px; letter-spacing: -0.2px; }
+}
+
+/* ---- Layout ---- */
+/* The widest row of a page: web-page-max, with a side gutter of at least ds-space-l. */
+.site-width {
+  width: 100%;
+  max-width: calc(var(--web-page-max) + 2 * var(--ds-space-xxl));
+  margin-inline: auto;
+  padding-inline: var(--ds-space-xxl);
+}
+@media (max-width: 734px) { .site-width { padding-inline: var(--ds-space-lPlus); } }
+@media (max-width: 359px) { .site-width { padding-inline: var(--ds-space-l); } }
+
+main { flex: 1 0 auto; }
+/* Sections are separated by web-space-section; their margins collapse into one gap. */
+.site-section { margin-block: var(--web-space-section); }
+.site-section--first { margin-top: var(--ds-space-xxxl); }
+.site-block + .site-block { margin-top: var(--web-space-block); }
+.site-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-space-m); }
+
+/* The one deep band a page may have (brand-navy to brand-indigo-ink, the icon's own ground). Text is brand-paper. */
+.site-band {
+  background: linear-gradient(135deg, var(--brand-navy), var(--brand-indigo-ink));
+  color: var(--brand-paper);
+  padding-block: var(--web-space-section);
+  margin-block: var(--web-space-section);
+}
+.site-band a:not(.pl-button) { color: var(--brand-paper); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.site-band :focus-visible, .pl-on-navy :focus-visible { outline-color: var(--brand-paper); }
+
+/* ---- Tooltip (Tip.astro): on hover and on keyboard focus, dismissed with Esc; never the only place a meaning lives ---- */
+.pl-tip { position: relative; display: inline-flex; align-items: center; border-radius: var(--ds-radius-xs); cursor: default; }
+.pl-tip__bubble {
+  display: none; position: absolute; z-index: 20; bottom: calc(100% + var(--ds-space-xs)); left: 0;
+  width: max-content; max-width: min(18rem, calc(100vw - 2 * var(--ds-space-l)));
+  padding: var(--ds-space-xs) var(--ds-space-s); border-radius: var(--ds-radius-s);
+  background: var(--ds-bg-raised); color: var(--ds-label-primary); box-shadow: 0 0 0 1px var(--ds-separator), var(--ds-elevation-e2);
+  font: 400 12px/16px var(--font-sans); text-align: left; white-space: normal; letter-spacing: 0; text-transform: none;
+  pointer-events: none;
+}
+.pl-tip--end > .pl-tip__bubble { left: auto; right: 0; }
+.pl-tip--below > .pl-tip__bubble { bottom: auto; top: calc(100% + var(--ds-space-xs)); }
+.pl-tip:hover > .pl-tip__bubble, .pl-tip:focus-visible > .pl-tip__bubble, .pl-tip:has(:focus-visible) > .pl-tip__bubble { display: block; }
+.pl-tip[data-dismissed] > .pl-tip__bubble { display: none; }
+
+/* ---- Site additions to the components ---- */
+/* Mark cut-outs: the sprite's .knock shapes live in a <use> shadow tree, where `.pl-mark .knock` never matches.
+   Match the shapes themselves; --pl-knockout still inherits from each <svg>, so each mark keeps its own surface. */
+.knock { fill: var(--pl-knockout, var(--ds-bg-raised)); stroke: var(--pl-knockout, var(--ds-bg-raised)); }
+.pl-empty__art { fill: currentColor; }
+/* Evidence chip: the path truncates in the middle so the file name and line stay visible. */
+.pl-chip__text { display: inline-flex; min-width: 0; }
+.pl-chip__dir { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 0 1 auto; }
+.pl-chip__file { white-space: nowrap; flex: none; }
+span.pl-chip, span.pl-chip:hover { cursor: default; background: var(--ds-bg-sunken); }
+/* Rows and links shown inside a picture of the app do nothing, so they don't pretend to. */
+.pl-row--static:hover { background: none; }
+.pl-row--static:hover + .pl-row--static, .pl-row--static + .pl-row--static:hover { box-shadow: 0 -1px 0 var(--ds-separator); }
+.pl-row--compact { min-height: var(--ds-metric-rowCompact); padding-block: var(--ds-space-xs); }
+.pl-row--dimmed .pl-row__title { color: var(--ds-label-secondary); }
+span.pl-link { cursor: default; }
+span.pl-link:hover { text-decoration: none; }
+.pl-window { color: var(--ds-label-primary); }
+.pl-window__title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Paper blocks (Prose.astro) get the reader's padding. */
+.site-paper { padding: var(--ds-space-xl) var(--ds-space-xxl); border-radius: var(--ds-radius-l); }
+@media (max-width: 734px) { .site-paper { padding: var(--ds-space-l) var(--ds-space-lPlus); } }
+/* A plain button is still a 44px target. */
+.pl-button--plain { min-height: var(--ds-metric-rowRegular); }
+.pl-button--plain.pl-button--compact { min-height: 32px; }
+
+/* ---- Skip link ---- */
+.site-skip {
+  position: absolute; left: var(--ds-space-l); top: var(--ds-space-s); z-index: 100;
+  transform: translateY(-200%);
+}
+.site-skip:focus-visible, .site-skip:focus { transform: none; }
+
+/* ---- Header ---- */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--ds-bg-window);
+  box-shadow: 0 1px 0 var(--ds-separator);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header {
+    background: color-mix(in srgb, var(--ds-bg-window) 78%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+}
+/* The hairline appears once the page has scrolled (where scroll timelines exist; elsewhere it is always there). */
+@supports (animation-timeline: scroll()) {
+  .site-header { animation: site-hairline linear both; animation-timeline: scroll(root block); animation-range: 0 24px; }
+}
+@keyframes site-hairline { from { box-shadow: 0 1px 0 transparent; } to { box-shadow: 0 1px 0 var(--ds-separator); } }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .site-header { background: var(--ds-bg-window); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+.site-header__inner { display: flex; align-items: center; gap: var(--ds-space-xl); min-height: 56px; }
+.site-brand {
+  display: inline-flex; align-items: center; gap: var(--ds-space-s); min-height: var(--ds-metric-rowRegular);
+  color: var(--ds-label-primary); font: 600 20px/24px var(--font-serif); border-radius: var(--ds-radius-s);
+}
+.site-brand:hover { text-decoration: none; }
+.site-brand img { width: 28px; height: 28px; }
+.site-nav { margin-left: auto; }
+.site-nav ul, .site-menu__panel ul, .site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-nav ul { display: flex; align-items: center; gap: var(--ds-space-xl); }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: var(--ds-metric-rowRegular);
+  padding-inline: var(--ds-space-xs); margin-inline: calc(-1 * var(--ds-space-xs));
+  color: var(--ds-label-secondary); font-size: 14px; line-height: 21px; border-radius: var(--ds-radius-s);
+  transition: color var(--ds-duration-instant) linear;
+}
+.site-nav a:hover { color: var(--ds-label-primary); text-decoration: none; }
+.site-nav a[aria-current="page"], .site-nav a[aria-current="true"] { color: var(--ds-label-primary); font-weight: 600; }
+.site-nav__github { gap: var(--ds-space-xs); }
+.site-nav__github svg { width: 16px; height: 16px; flex: none; fill: currentColor; }
+.site-menu__panel .site-nav__github { gap: var(--ds-space-s); }
+.site-menu__panel .site-nav__github svg { width: 20px; height: 20px; }
+.site-header__cta { flex: none; }
+
+/* Phone menu: a details element, so it works without script. */
+.site-menu { display: none; }
+.site-menu > summary { list-style: none; }
+.site-menu > summary::-webkit-details-marker { display: none; }
+.site-menu__toggle {
+  display: inline-grid; place-items: center; width: var(--ds-metric-rowRegular); height: var(--ds-metric-rowRegular);
+  margin-right: calc(-1 * var(--ds-space-s)); border-radius: var(--ds-radius-capsule); cursor: pointer; color: var(--ds-label-primary);
+}
+.site-menu__toggle:hover { background: var(--ds-bg-hover); }
+.site-menu__toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+.site-menu .site-menu__shut, .site-menu[open] .site-menu__opened { display: none; }
+.site-menu[open] .site-menu__shut { display: inline; }
+.site-menu__panel {
+  position: absolute; left: 0; right: 0; top: 100%;
+  background: var(--ds-bg-window); box-shadow: 0 1px 0 var(--ds-separator), var(--ds-elevation-e2);
+  padding-block: var(--ds-space-s) var(--ds-space-l);
+}
+.site-menu__panel a {
+  display: flex; align-items: center; min-height: var(--ds-metric-rowRegular);
+  color: var(--ds-label-primary); font: 600 21px/28px var(--font-serif); border-radius: var(--ds-radius-s);
+}
+.site-menu__panel li + li { box-shadow: 0 -1px 0 var(--ds-separator); }
+.site-menu__panel a[aria-current="page"], .site-menu__panel a[aria-current="true"] { color: var(--ds-accent); }
+
+@media (max-width: 734px) {
+  .site-header__inner { gap: var(--ds-space-m); min-height: 52px; }
+  .site-nav { display: none; }
+  .site-header__cta { margin-left: auto; }
+  .site-menu { display: block; }
+}
+@media (max-width: 359px) {
+  .site-brand__name { display: none; }
+}
+
+/* ---- Footer ---- */
+.site-footer {
+  margin-top: var(--web-space-section);
+  border-top: 1px solid var(--ds-separator);
+  padding-block: var(--ds-space-xxl) var(--ds-space-xxxl);
+  font-size: 14px; line-height: 21px; color: var(--ds-label-secondary);
+}
+.site-footer__inner {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  column-gap: var(--ds-space-xxl); row-gap: var(--ds-space-s);
+}
+.site-footer__inner > nav { grid-column: 2; grid-row: 1; }
+.site-footer__legal { grid-column: 1 / -1; }
+@media (max-width: 734px) {
+  .site-footer__inner { grid-template-columns: minmax(0, 1fr); row-gap: var(--ds-space-m); }
+  .site-footer__inner > nav { grid-column: 1; grid-row: auto; }
+}
+.site-footer ul { display: flex; flex-wrap: wrap; column-gap: var(--ds-space-xl); }
+.site-footer a {
+  display: inline-flex; align-items: center; min-height: var(--ds-metric-rowRegular);
+  padding-inline: var(--ds-space-xs); margin-inline: calc(-1 * var(--ds-space-xs));
+  color: var(--ds-label-secondary); border-radius: var(--ds-radius-xs);
+}
+.site-footer a:hover { color: var(--ds-label-primary); }
+.site-footer__legal { color: var(--ds-label-tertiary); }
+
+/* ---- Motion: nothing moves on its own; under Reduce Motion, transforms become cross-fades ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+
+/* ---- Print: paper, no header, no buttons ---- */
+@media print {
+  @page { margin: 18mm 16mm; }
+  body { background: none; color: var(--ds-label-primary); font-size: 11pt; line-height: 1.5; display: block; }
+  .site-header, .site-skip, .site-menu, .site-footer nav, .pl-button, .site-actions, .pl-tip__bubble, astro-island button { display: none !important; }
+  .site-width { max-width: none; padding-inline: 0; }
+  .site-section { margin-block: 0 24pt; }
+  .site-band { background: none; color: var(--ds-label-primary); padding-block: 0; margin-block: 0 24pt; }
+  .site-band a:not(.pl-button) { color: var(--ds-label-primary); }
+  .site-footer { margin-top: 24pt; padding-block: 12pt 0; }
+  .pl-card, .pl-window, .pl-row, figure, pre, table, blockquote { break-inside: avoid; }
+  .pl-window { box-shadow: 0 0 0 1px var(--ds-separator); }
+  .pl-card--interactive:hover { box-shadow: 0 0 0 1px var(--ds-separator); }
+  h1, h2, h3 { break-after: avoid; }
+  /* Paper sizes for the web headings: a printed page is read at arm's length, not across a room. */
+  .t-web-display { font-size: 30pt; line-height: 1.1; letter-spacing: 0; }
+  .t-web-h1, .t-web-h2 { font-size: 18pt; line-height: 1.2; letter-spacing: 0; }
+  .t-web-h3, .t-web-lead { font-size: 13pt; line-height: 1.4; }
+  main a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: var(--ds-label-secondary); overflow-wrap: anywhere; }
+}

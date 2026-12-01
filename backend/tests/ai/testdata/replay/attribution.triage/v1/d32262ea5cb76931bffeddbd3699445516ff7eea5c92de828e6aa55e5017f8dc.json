@@ -1,0 +1,1 @@
+{"answers": [{"item": 0, "verdict": "change", "target": "doc:overview", "confidence": 0.9, "quotes": [{"evidence": 1, "quote": "Weather is the forecast service"}], "reasoning": "The overview says what Weather is; the other document lists data sources."}]}

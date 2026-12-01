@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefutationPrefill.json",
+  "title": "RefutationPrefill",
+  "description": "Prefill of the Record as refuted sheet.",
+  "type": "object",
+  "properties": {
+    "subject": {"type": "string", "description": "Subject."},
+    "predicate": {"type": "string", "description": "Predicate."},
+    "object": {"type": "string", "description": "Object."}
+  },
+  "required": ["subject", "predicate", "object"]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EgressKind.json",
+  "title": "EgressKind",
+  "description": "What a piece of data sent from this Mac was for (Settings › Privacy). Open: a client shows a value it does not know generically, with the destination.",
+  "type": "string",
+  "enum": [
+    "link_check",
+    "remote_image",
+    "other"
+  ],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "link_check": "Plumb opened a web link in a document to see whether it still works.",
+    "remote_image": "A document showed a picture from the web.",
+    "other": "Anything else that left this Mac."
+  }
+}

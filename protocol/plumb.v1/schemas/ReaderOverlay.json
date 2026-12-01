@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ReaderOverlay.json",
+  "title": "ReaderOverlay",
+  "description": "A pin or living reference over the rendered text, anchored by block id and range.",
+  "type": "object",
+  "properties": {
+    "overlay_kind": {"$ref": "OverlayKind.json"},
+    "block_id": {"type": "string", "minLength": 1, "description": "The block it attaches to."},
+    "range": {"$ref": "SourceRange.json", "description": "The span (sentence, link or code run)."},
+    "basis": {"$ref": "Basis.json"},
+    "claim_id": {"type": "string", "description": "For claim pins."},
+    "claim_status": {"$ref": "ClaimStatus.json", "description": "For claim pins."},
+    "finding_id": {"type": "string", "description": "For finding pins."},
+    "severity": {"$ref": "Severity.json", "description": "For finding pins."},
+    "resolution": {"$ref": "LinkResolution.json", "description": "For references."},
+    "resolved": {"type": "boolean", "description": "For references: true when the target exists (dotted underline), false when it is gone (dashed act underline and a gutter dot)."},
+    "label": {"type": "string", "description": "Short text for VoiceOver."}
+  },
+  "required": ["overlay_kind", "block_id", "range", "basis", "resolved"]
+}

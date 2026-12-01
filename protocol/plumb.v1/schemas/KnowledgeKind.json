@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeKind.json",
+  "title": "KnowledgeKind",
+  "description": "What a knowledge.search may look for (APP_DESIGN 12.2.1 search kinds; later milestones only add values).",
+  "type": "string",
+  "enum": ["doc", "section", "system", "decision", "idea"],
+  "x-enum-descriptions": {
+    "doc": "A whole document.",
+    "section": "One section of a document, by heading.",
+    "system": "A system (subsystem) of the repository, by name.",
+    "decision": "A decision, by title.",
+    "idea": "An idea, by title."
+  }
+}

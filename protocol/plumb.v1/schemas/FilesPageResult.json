@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FilesPageResult.json",
+  "title": "FilesPageResult",
+  "description": "What the index knows about one file of a scope: whether it is there and the documents that link to or mention it.",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "minLength": 1, "description": "The file's repository-relative path."},
+    "known": {"type": "boolean", "description": "True when the scope's snapshot holds the file."},
+    "language": {"type": "string", "description": "The file's language, when it is code."},
+    "is_document": {"type": "boolean", "description": "True when the file is a document (it opens in the reader)."},
+    "documents": {"type": "array", "items": {"$ref": "FilePageDocument.json"}, "x-page-items": true, "description": "Documents that link to or mention the file, by path."},
+    "last_changed": {"$ref": "FileLastChange.json", "description": "The last change that touched the file; absent when the file is new, not committed or its history is not known."},
+    "docs_about": {"type": "integer", "minimum": 0, "description": "How many documents link to or mention the file in all, which may be more than one page of documents."},
+    "next_cursor": {"type": "string", "description": "Cursor of the next page; absent on the last page (S9)."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["path", "known", "is_document", "documents", "_meta"]
+}

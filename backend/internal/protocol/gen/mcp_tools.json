@@ -1,0 +1,5104 @@
+{
+  "generated": "by plumb-protogen from protocol/plumb.v1 (plumb.v1.7, catalogue 1.7.0); do not edit",
+  "protocol": "plumb.v1.7",
+  "tools": [
+    {
+      "method": "system.ping",
+      "tool": {
+        "name": "system_ping",
+        "description": "Round trip to the daemon; echoes the nonce.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "nonce": {
+              "type": "string",
+              "maxLength": 128,
+              "description": "Any string; the result echoes it."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "SystemPingResult",
+          "description": "The result of system.ping.",
+          "type": "object",
+          "properties": {
+            "nonce": {
+              "type": "string",
+              "description": "The nonce from the request, echoed."
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "account.get",
+      "tool": {
+        "name": "account_get",
+        "description": "The principal's Account: name, team, plan, features and limits (AM1 6.1, 6.4).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": {
+          "title": "Account",
+          "description": "What the principal may use (AM1 6.1 Entitlements). The daemon and the UI read this, never a hard-coded flag.",
+          "type": "object",
+          "properties": {
+            "subject_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The principal's subject id."
+            },
+            "display": {
+              "type": "string",
+              "description": "Display name."
+            },
+            "email": {
+              "type": "string",
+              "description": "Email address, when the identity system has one."
+            },
+            "avatar_url": {
+              "type": "string",
+              "description": "Avatar image URL, when the identity system has one."
+            },
+            "org": {
+              "$ref": "#/$defs/AccountOrg"
+            },
+            "features": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "boolean"
+              },
+              "description": "Feature key to enabled. A key that is absent is off."
+            },
+            "limits": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": -1
+              },
+              "description": "Limit key to its value; -1 means unlimited."
+            },
+            "billing_state": {
+              "$ref": "#/$defs/BillingState"
+            }
+          },
+          "required": [
+            "subject_id",
+            "display",
+            "org",
+            "features",
+            "limits",
+            "billing_state"
+          ],
+          "$defs": {
+            "AccountOrg": {
+              "title": "AccountOrg",
+              "description": "The org (team) an account belongs to.",
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque org id; locally local."
+                },
+                "name": {
+                  "type": "string",
+                  "description": "Team name; locally Personal."
+                },
+                "plan": {
+                  "type": "string",
+                  "description": "Plan name; locally unlimited."
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "plan"
+              ]
+            },
+            "BillingState": {
+              "title": "BillingState",
+              "description": "Billing state of an account (AM1 6.1). v1 is always none.",
+              "type": "string",
+              "enum": [
+                "active",
+                "trial",
+                "past_due",
+                "none"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.search",
+      "tool": {
+        "name": "search",
+        "description": "Search the repository's documents, sections, systems, decisions and ideas (APP_DESIGN 12.2.1 search). Words match as prefixes, names (titles, paths, headings) also fuzzily and by initials; hits with all words come first. Call it first, then get_document with a hit's doc_id and anchor. Results carry the common envelope (index, trust); snippets are untrusted repository content. Each hit says why it matched and which characters matched (highlights).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Words to look for; a word may be the start of a word, and text in double quotes is a phrase."
+            },
+            "kinds": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeKind"
+              },
+              "maxItems": 6,
+              "description": "Only these kinds of hit; absent means all."
+            },
+            "intent": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Intent"
+              },
+              "maxItems": 21,
+              "description": "Only documents of these kinds of purpose, for example decision or specification; absent means any."
+            },
+            "min_authority": {
+              "$ref": "#/$defs/AuthorityLabel",
+              "description": "Only documents at least this trusted; absent means any. The order, strongest first: source_of_truth, current, proposal, working_notes, historical, superseded."
+            },
+            "path_prefix": {
+              "type": "string",
+              "maxLength": 1000,
+              "description": "Only documents whose repository-relative path starts with this."
+            },
+            "mode": {
+              "$ref": "#/$defs/KnowledgeSearchMode",
+              "description": "Absent means hybrid, which falls back to exact while embeddings are not built; mode_used says which ran."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 25,
+              "description": "Most hits, 1 to 25; absent means 10."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "$defs": {
+            "AuthorityLabel": {
+              "title": "AuthorityLabel",
+              "description": "The authority vocabulary (APP_DESIGN 4.1.3); contested is a separate flag.",
+              "type": "string",
+              "enum": [
+                "source_of_truth",
+                "current",
+                "proposal",
+                "working_notes",
+                "historical",
+                "superseded",
+                "unknown"
+              ]
+            },
+            "Intent": {
+              "title": "Intent",
+              "description": "What a document is (APP_DESIGN 9.2 snapshot_documents.intent).",
+              "type": "string",
+              "enum": [
+                "readme",
+                "architecture",
+                "design_proposal",
+                "decision",
+                "specification",
+                "api_reference",
+                "guide_setup",
+                "plan",
+                "todo",
+                "investigation",
+                "session_notes",
+                "agent_instructions",
+                "changelog",
+                "meeting_notes",
+                "test_docs",
+                "research",
+                "policy",
+                "generated_reference",
+                "lfs_pointer",
+                "other",
+                "unknown"
+              ]
+            },
+            "KnowledgeKind": {
+              "title": "KnowledgeKind",
+              "description": "What a knowledge.search may look for (APP_DESIGN 12.2.1 search kinds; later milestones only add values).",
+              "type": "string",
+              "enum": [
+                "doc",
+                "section",
+                "system",
+                "decision",
+                "idea"
+              ]
+            },
+            "KnowledgeSearchMode": {
+              "title": "KnowledgeSearchMode",
+              "description": "How knowledge.search matches (APP_DESIGN 12.2.1).",
+              "type": "string",
+              "enum": [
+                "exact",
+                "hybrid"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeSearchResult",
+          "description": "Result of knowledge.search (MCP tool search).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2)."
+            },
+            "mode_used": {
+              "$ref": "#/$defs/KnowledgeSearchMode",
+              "description": "The mode that ran; exact when hybrid fell back."
+            },
+            "results": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeSearchHit"
+              },
+              "maxItems": 25,
+              "description": "Hits, best first."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "mode_used",
+            "results"
+          ],
+          "$defs": {
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeHighlights": {
+              "title": "KnowledgeHighlights",
+              "description": "Which characters of a knowledge.search hit matched the query, for highlighting. Ranges are sorted and do not overlap; a text without a match has none.",
+              "type": "object",
+              "properties": {
+                "heading": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeRange"
+                  },
+                  "maxItems": 64,
+                  "description": "Ranges in the hit's heading."
+                },
+                "title": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeRange"
+                  },
+                  "maxItems": 64,
+                  "description": "Ranges in doc.title."
+                },
+                "path": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeRange"
+                  },
+                  "maxItems": 64,
+                  "description": "Ranges in doc.path."
+                },
+                "snippet": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeRange"
+                  },
+                  "maxItems": 64,
+                  "description": "Ranges in the snippet."
+                }
+              },
+              "required": [
+                "heading",
+                "title",
+                "path",
+                "snippet"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeRange": {
+              "title": "KnowledgeRange",
+              "description": "Matched characters of a text: start inclusive, end exclusive, counted in Unicode scalar values (code points) from the text's start.",
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "First matched code point."
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "The code point after the last matched one."
+                }
+              },
+              "required": [
+                "start",
+                "end"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeResultKind": {
+              "title": "KnowledgeResultKind",
+              "description": "What a knowledge.search hit is. Open: later milestones add symbol and claim, and a client shows a kind it does not know generically.",
+              "type": "string",
+              "enum": [
+                "doc",
+                "section",
+                "system",
+                "decision",
+                "idea"
+              ]
+            },
+            "KnowledgeSearchHit": {
+              "title": "KnowledgeSearchHit",
+              "description": "One knowledge.search hit (APP_DESIGN 12.2.1 search results, subset).",
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "$ref": "#/$defs/KnowledgeResultKind"
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Hit id: the doc id, the doc id and anchor for a section, or the key of a system, decision or idea."
+                },
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef",
+                  "description": "The document the hit is in; absent for kinds that are not in a document."
+                },
+                "anchor": {
+                  "type": "string",
+                  "description": "Section anchor; pass it as get_document section."
+                },
+                "heading": {
+                  "type": "string",
+                  "description": "Section heading text, or the title of a system, decision or idea."
+                },
+                "snippet": {
+                  "type": "string",
+                  "description": "Matching text, untrusted repository content."
+                },
+                "line": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "1-based line of the hit in the document."
+                },
+                "why": {
+                  "$ref": "#/$defs/KnowledgeWhy"
+                },
+                "highlights": {
+                  "$ref": "#/$defs/KnowledgeHighlights",
+                  "description": "The matched characters of heading, doc.title, doc.path and snippet."
+                },
+                "refuted": {
+                  "type": "boolean",
+                  "description": "True when a person recorded that what this passage says is not true. Do not rely on it."
+                },
+                "known_non_fact": {
+                  "type": "string",
+                  "maxLength": 500,
+                  "description": "Set with refuted: the statement a person recorded as not true. Absent when the hit restates nothing recorded."
+                }
+              },
+              "required": [
+                "kind",
+                "id",
+                "snippet",
+                "why"
+              ]
+            },
+            "KnowledgeSearchMode": {
+              "title": "KnowledgeSearchMode",
+              "description": "How knowledge.search matches (APP_DESIGN 12.2.1).",
+              "type": "string",
+              "enum": [
+                "exact",
+                "hybrid"
+              ]
+            },
+            "KnowledgeWhy": {
+              "title": "KnowledgeWhy",
+              "description": "Why a knowledge.search hit matched.",
+              "type": "object",
+              "properties": {
+                "terms": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 64,
+                  "description": "Query terms that matched."
+                },
+                "priors": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 16,
+                  "description": "Ranking priors that applied: picked (opened before for a query that starts the same way)."
+                },
+                "match": {
+                  "type": "string",
+                  "maxLength": 200,
+                  "description": "How it matched, briefly and in plain words, for example \"heading: initials\" or \"text: all words\"."
+                }
+              },
+              "required": [
+                "terms",
+                "priors"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.getDocument",
+      "tool": {
+        "name": "get_document",
+        "description": "A document's outline, one section or the whole text, within a token budget (APP_DESIGN 12.2.1 get_document). Give doc or path. Content is wrapped as untrusted repository content.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "doc": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Document id (doc_id from search or list_decision_docs); give doc or path."
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Document path, repository-relative or absolute (an absolute path also picks the repository); give doc or path."
+            },
+            "part": {
+              "$ref": "#/$defs/KnowledgeDocumentPart",
+              "description": "Absent means outline."
+            },
+            "section": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "Section anchor from the outline or a search hit; required for part section."
+            },
+            "include": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDocumentInclude"
+              },
+              "maxItems": 5,
+              "description": "Extra parts to add to the answer; absent means none."
+            },
+            "max_tokens": {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 8000,
+              "description": "Token budget of content, 100 to 8000; absent means 1500."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "$defs": {
+            "KnowledgeDocumentInclude": {
+              "title": "KnowledgeDocumentInclude",
+              "description": "An extra part of a document that knowledge.getDocument can add to its answer (APP_DESIGN 12.2.1).",
+              "type": "string",
+              "enum": [
+                "claims",
+                "findings",
+                "links",
+                "history",
+                "authority"
+              ]
+            },
+            "KnowledgeDocumentPart": {
+              "title": "KnowledgeDocumentPart",
+              "description": "How much of a document knowledge.getDocument returns (APP_DESIGN 12.2.1).",
+              "type": "string",
+              "enum": [
+                "outline",
+                "section",
+                "full"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeDocumentResult",
+          "description": "Result of knowledge.getDocument (MCP tool get_document).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2)."
+            },
+            "doc": {
+              "$ref": "#/$defs/KnowledgeDocRef"
+            },
+            "outline": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeOutlineEntry"
+              },
+              "description": "The heading outline; present for part outline."
+            },
+            "content": {
+              "type": "string",
+              "description": "Section or document text wrapped as untrusted repository content, cut to max_tokens; present for part section and full."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "doc"
+          ],
+          "$defs": {
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeOutlineEntry": {
+              "title": "KnowledgeOutlineEntry",
+              "description": "One heading of a document outline.",
+              "type": "object",
+              "properties": {
+                "anchor": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Section anchor; pass it as get_document section."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Heading text."
+                },
+                "line": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "1-based line of the heading."
+                }
+              },
+              "required": [
+                "anchor",
+                "title",
+                "line"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.decisionDocs",
+      "tool": {
+        "name": "list_decision_docs",
+        "description": "A page of the repository's decision documents (files under decisions/ at any depth, or ADRs) with title, path, date and status when present. Call it before re-deciding something. A document listing, not find_decisions: rows are documents keyed by doc_id.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Only decision documents whose title or path contains these words."
+            },
+            "status": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "maxItems": 20,
+              "description": "Only these statuses, lower-case (for example accepted); absent means any, including none."
+            },
+            "path_prefix": {
+              "type": "string",
+              "maxLength": 1000,
+              "description": "Only documents whose repository-relative path starts with this."
+            },
+            "cursor": {
+              "type": "string",
+              "description": "Opaque cursor from a previous page's next_cursor; absent for the first page (S9)."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "description": "Most decision documents in this page, at most 200; 0 or absent means 50 (S10)."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeDecisionDocsResult",
+          "description": "Result of knowledge.decisionDocs (MCP tool list_decision_docs): a page of decision documents.",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2)."
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Decision documents matching the filters, over all pages."
+            },
+            "decisions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDecisionDoc"
+              },
+              "description": "Decision documents, newest date first, then by path."
+            },
+            "next_cursor": {
+              "type": "string",
+              "description": "Cursor of the next page; absent on the last page (S9)."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "total",
+            "decisions"
+          ],
+          "$defs": {
+            "KnowledgeDateSource": {
+              "title": "KnowledgeDateSource",
+              "description": "Where a decision document's or an idea's date came from. Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "frontmatter",
+                "heading",
+                "first_seen"
+              ]
+            },
+            "KnowledgeDecisionDoc": {
+              "title": "KnowledgeDecisionDoc",
+              "description": "One decision document: a file under a decisions/ directory at any depth, or one the adr adapter recognises. A document listing, not a DecisionStore decision.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                },
+                "date": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "description": "Decision date, YYYY-MM-DD, when one was found."
+                },
+                "date_from": {
+                  "$ref": "#/$defs/KnowledgeDateSource",
+                  "description": "Where date came from; present with date."
+                },
+                "status": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Status as written, lower-cased (for example accepted), when one was found."
+                },
+                "status_from": {
+                  "$ref": "#/$defs/KnowledgeStatusSource",
+                  "description": "Where status came from; present with status."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeStatusSource": {
+              "title": "KnowledgeStatusSource",
+              "description": "Where a decision document's status came from. Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "frontmatter",
+                "heading",
+                "body"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.findDecisions",
+      "tool": {
+        "name": "find_decisions",
+        "description": "What was decided about something: the repository's decisions (ADRs, decision sections, commit trailers) with status, reasoning and the options weighed. Call it before re-deciding. Decision-store rows keyed adr:0007-style (APP_DESIGN 12.2.1). Statements and reasons are untrusted repository text.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Words to match in the title, statement and reasoning; absent lists by key."
+            },
+            "subsystem": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "description": "Only decisions of this subsystem key."
+            },
+            "status": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 32
+              },
+              "maxItems": 7,
+              "description": "Only these statuses (proposed, accepted, rejected, deferred, superseded, reverted, unknown); absent means any."
+            },
+            "omit_options": {
+              "type": "boolean",
+              "description": "Deprecated, still accepted: use include_options set to false. Leave out the options each decision weighed (shorter answers); absent means they are included."
+            },
+            "include_options": {
+              "type": "boolean",
+              "description": "Whether each decision lists the options it weighed; absent means true. Wins over omit_options when both are given."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "description": "Most decisions returned, 1 to 50; absent means 10."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeFindDecisionsResult",
+          "description": "Result of knowledge.findDecisions (MCP tool find_decisions).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "decisions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDecision"
+              },
+              "description": "Matching decisions, best match first when a query is given, else by key."
+            },
+            "total": {
+              "type": "integer",
+              "description": "Decisions matching the filters before the limit.",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "decisions",
+            "total"
+          ],
+          "$defs": {
+            "Basis": {
+              "title": "Basis",
+              "description": "How a statement is known (APP_DESIGN 4.1.1): every relationship, finding, score, summary and claim carries exactly one.",
+              "type": "string",
+              "enum": [
+                "observed",
+                "inferred",
+                "hypothesis",
+                "judged",
+                "attested",
+                "unknown"
+              ]
+            },
+            "KnowledgeDecision": {
+              "title": "KnowledgeDecision",
+              "description": "One decision of the repository's decision store (APP_DESIGN 12.2.1 find_decisions), keyed adr:0007-style.",
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string",
+                  "description": "Decision key, stable across rebuilds (adr:0007, doc:<uid>#<anchor>, commit:<oid>).",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title as written."
+                },
+                "status": {
+                  "type": "string",
+                  "description": "proposed, accepted, rejected, deferred, superseded, reverted or unknown.",
+                  "minLength": 1
+                },
+                "decided_at": {
+                  "type": "string",
+                  "description": "When it was decided (UTC); absent when the source gives no date.",
+                  "format": "date-time"
+                },
+                "basis": {
+                  "$ref": "#/$defs/Basis",
+                  "description": "How Plumb knows it: observed (an ADR or a decision section) or inferred (a pattern); never an AI verdict."
+                },
+                "statement": {
+                  "type": "string",
+                  "description": "What was decided, in the source's words (untrusted text)."
+                },
+                "rationale_quote": {
+                  "type": "string",
+                  "description": "Why, quoted from the source (untrusted text)."
+                },
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeDecisionOption"
+                  },
+                  "description": "The options weighed; absent when omit_options is true or none were recorded."
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeSource"
+                  },
+                  "description": "Where the decision is written down."
+                },
+                "subsystem": {
+                  "type": "string",
+                  "description": "Subsystem key it belongs to, when known."
+                },
+                "superseded_by": {
+                  "type": "string",
+                  "description": "Key of the decision that replaced it."
+                }
+              },
+              "required": [
+                "key",
+                "title",
+                "status",
+                "basis",
+                "sources"
+              ]
+            },
+            "KnowledgeDecisionOption": {
+              "title": "KnowledgeDecisionOption",
+              "description": "One option a decision weighed and what happened to it.",
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The option, as written.",
+                  "minLength": 1
+                },
+                "outcome": {
+                  "type": "string",
+                  "description": "chosen, rejected or deferred (as recorded; an unknown value means the source did not say).",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why, in the source's words."
+                }
+              },
+              "required": [
+                "title",
+                "outcome"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSource": {
+              "title": "KnowledgeSource",
+              "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Repository-relative path of the source file."
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in that file.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "Commit the knowledge was recorded in."
+                },
+                "date": {
+                  "type": "string",
+                  "description": "When it was decided or recorded (UTC).",
+                  "format": "date-time"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.checkPriorDecisions",
+      "tool": {
+        "name": "check_prior_decisions",
+        "description": "Has this been tried or turned down before? Compares a proposal with rejected, deferred and superseded decisions and abandoned ideas, and returns the original reasoning. Deterministic lexical retrieval (APP_DESIGN 10.10, 12.4), never an AI verdict. If you proceed against a match, say what changed.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "proposal": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000,
+              "description": "What you are about to do, in a sentence or two."
+            },
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Files the proposal touches."
+            },
+            "dependencies": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "maxItems": 50,
+              "description": "Libraries or services the proposal adds."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "proposal"
+          ]
+        },
+        "outputSchema": {
+          "title": "KnowledgeCheckPriorResult",
+          "description": "Result of knowledge.checkPriorDecisions (MCP tool check_prior_decisions).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "prior_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgePriorMatch"
+              },
+              "description": "At most three, best first."
+            },
+            "none_found": {
+              "type": "boolean",
+              "description": "True when nothing resembles the proposal."
+            },
+            "truncated": {
+              "type": "boolean",
+              "description": "True when the repository holds more rejected knowledge than one check reads (the first 500 of each kind were compared)."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "prior_matches",
+            "none_found"
+          ],
+          "$defs": {
+            "KnowledgeDecisionOption": {
+              "title": "KnowledgeDecisionOption",
+              "description": "One option a decision weighed and what happened to it.",
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The option, as written.",
+                  "minLength": 1
+                },
+                "outcome": {
+                  "type": "string",
+                  "description": "chosen, rejected or deferred (as recorded; an unknown value means the source did not say).",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why, in the source's words."
+                }
+              },
+              "required": [
+                "title",
+                "outcome"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgePriorMatch": {
+              "title": "KnowledgePriorMatch",
+              "description": "One earlier decision or idea a proposal resembles (APP_DESIGN 12.2 PriorMatch, 10.10). Retrieval, never a verdict.",
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "description": "decision or idea (option is reserved for a rejected option matched on its own).",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "description": "Decision or idea key.",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "description": "Its status: rejected, deferred, superseded, reverted, abandoned.",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Its title."
+                },
+                "similarity": {
+                  "type": "number",
+                  "description": "Lexical similarity, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "original_reasoning": {
+                  "type": "string",
+                  "description": "Why it was turned down, in the source's words (untrusted text)."
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeDecisionOption"
+                  },
+                  "description": "The options that decision weighed."
+                },
+                "revisit_condition": {
+                  "type": "string",
+                  "description": "When the source says to look again."
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeSource"
+                  },
+                  "description": "Where it is written down."
+                },
+                "tripwire_hit": {
+                  "type": "string",
+                  "description": "The tripwire the proposal hit, when one did."
+                },
+                "match_basis": {
+                  "type": "string",
+                  "description": "Always: lexical+semantic similarity (not an AI verdict).",
+                  "minLength": 1
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance for the agent.",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind",
+                "id",
+                "status",
+                "title",
+                "similarity",
+                "original_reasoning",
+                "sources",
+                "match_basis",
+                "guidance"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSource": {
+              "title": "KnowledgeSource",
+              "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Repository-relative path of the source file."
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in that file.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "Commit the knowledge was recorded in."
+                },
+                "date": {
+                  "type": "string",
+                  "description": "When it was decided or recorded (UTC).",
+                  "format": "date-time"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.impactOfChanges",
+      "tool": {
+        "name": "impact_of_changes",
+        "description": "Which documents does my change affect? From the working tree's uncommitted changes, a commit range or given paths, the documents that point at what changed. Follows the link graph (direct and structural tiers; semantic needs AI). Read before reporting work done.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "range": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 400,
+              "description": "A commit range base..tip, for example main..HEAD."
+            },
+            "working_tree": {
+              "type": "boolean",
+              "description": "Include the worktree's uncommitted changes; absent means true when neither range nor paths is given."
+            },
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Changed files, repository-relative."
+            },
+            "min_tier": {
+              "$ref": "#/$defs/RelationshipTier",
+              "description": "Weakest tier to return; absent means structural."
+            },
+            "depth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3,
+              "description": "Document-to-document hops, 1 to 3; absent means 2."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "description": "Most documents, 1 to 100; absent means 30."
+            },
+            "session_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "description": "Your agent session id: the result then carries gate, the documentation check for that session's changes (the one its receipt shows)."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "$defs": {
+            "RelationshipTier": {
+              "title": "RelationshipTier",
+              "description": "Relationship tier; maps 1:1 to basis (APP_DESIGN 4.1.1).",
+              "type": "string",
+              "enum": [
+                "direct",
+                "structural",
+                "semantic"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeImpactResult",
+          "description": "Result of knowledge.impactOfChanges (MCP tool impact_of_changes).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "changed": {
+              "$ref": "#/$defs/KnowledgeChangedPaths"
+            },
+            "impacted": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeImpactedDoc"
+              },
+              "description": "Documents the change reaches, strongest tier first, then by rank."
+            },
+            "gate": {
+              "$ref": "#/$defs/DocGate",
+              "description": "With session_id: the documentation gate for that session's changes, the same one its receipt shows. Absent without session_id."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "changed",
+            "impacted"
+          ],
+          "$defs": {
+            "DocGate": {
+              "title": "DocGate",
+              "description": "The documentation gate (APP_DESIGN 12.5, 12.8): whether a session's changes left documents behind. The same shape on receipts and on impact_of_changes with a session_id.",
+              "type": "object",
+              "properties": {
+                "status": {
+                  "$ref": "#/$defs/DocGateStatus"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "What the status means for this session, in one plain sentence.",
+                  "minLength": 1
+                },
+                "docs": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/DocGateDoc"
+                  },
+                  "description": "Documents to look at, strongest first; empty unless status is warn.",
+                  "maxItems": 50
+                }
+              },
+              "required": [
+                "status",
+                "message",
+                "docs"
+              ]
+            },
+            "DocGateDoc": {
+              "title": "DocGateDoc",
+              "description": "One document the documentation gate flagged.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Document, repository-relative.",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why it needs a look, in plain words, for example \"describes internal/can/decoder.go, which this session changed\".",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "path",
+                "reason"
+              ]
+            },
+            "DocGateStatus": {
+              "title": "DocGateStatus",
+              "description": "Result of the documentation gate: did the session leave documents its changes affect out of date? Warn-only; it never blocks.",
+              "type": "string",
+              "enum": [
+                "pass",
+                "warn",
+                "not_checked"
+              ]
+            },
+            "KnowledgeChangedPaths": {
+              "title": "KnowledgeChangedPaths",
+              "description": "What a change touched, split into source files and documents.",
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Changed files that are not documents."
+                },
+                "docs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Changed documents."
+                }
+              },
+              "required": [
+                "source",
+                "docs"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeImpactedDoc": {
+              "title": "KnowledgeImpactedDoc",
+              "description": "One document a change reaches (APP_DESIGN 12.2.1 impact_of_changes).",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "tier": {
+                  "$ref": "#/$defs/RelationshipTier"
+                },
+                "confidence": {
+                  "type": "number",
+                  "description": "Propagation score, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "via": {
+                  "type": "string",
+                  "description": "The edge path, for example docs/x.md -references-> src/a.go."
+                },
+                "lines": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "description": "Lines of the document that point at the change, when known."
+                },
+                "excerpt": {
+                  "type": "string",
+                  "description": "The referencing line's text (untrusted)."
+                },
+                "updated_in_change": {
+                  "type": "boolean",
+                  "description": "True when the change also edits this document."
+                }
+              },
+              "required": [
+                "doc",
+                "tier",
+                "confidence",
+                "via",
+                "updated_in_change"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "RelationshipTier": {
+              "title": "RelationshipTier",
+              "description": "Relationship tier; maps 1:1 to basis (APP_DESIGN 4.1.1).",
+              "type": "string",
+              "enum": [
+                "direct",
+                "structural",
+                "semantic"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.docsForPaths",
+      "tool": {
+        "name": "docs_for_paths",
+        "description": "Show me its documentation: the documents that point at these files or symbols, with the lines that mention them. Reverse links only (no doc-to-doc hops). Targets with no document are listed in undocumented.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Files, repository-relative."
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "A line number, counted from 1, to narrow the files to the documents that mention that line. It applies to every path in this request."
+            },
+            "symbols": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "maxItems": 50,
+              "description": "Symbol names, for example pkg.Func."
+            },
+            "min_tier": {
+              "$ref": "#/$defs/RelationshipTier",
+              "description": "Weakest tier to return; absent means structural."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "description": "Most documents per target, 1 to 50; absent means 20."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "$defs": {
+            "RelationshipTier": {
+              "title": "RelationshipTier",
+              "description": "Relationship tier; maps 1:1 to basis (APP_DESIGN 4.1.1).",
+              "type": "string",
+              "enum": [
+                "direct",
+                "structural",
+                "semantic"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeDocsForPathsResult",
+          "description": "Result of knowledge.docsForPaths (MCP tool docs_for_paths).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgePathDocs"
+              },
+              "description": "One per target that has documentation."
+            },
+            "undocumented": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Targets no document points at."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "items",
+            "undocumented"
+          ],
+          "$defs": {
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeMention": {
+              "title": "KnowledgeMention",
+              "description": "Where a document points at a file or symbol.",
+              "type": "object",
+              "properties": {
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in the document.",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "description": "That line's text (untrusted)."
+                }
+              },
+              "required": [
+                "line"
+              ]
+            },
+            "KnowledgePathDoc": {
+              "title": "KnowledgePathDoc",
+              "description": "One document about a path or symbol.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "tier": {
+                  "$ref": "#/$defs/RelationshipTier"
+                },
+                "confidence": {
+                  "type": "number",
+                  "description": "Link strength, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "mentions": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeMention"
+                  },
+                  "description": "Where it points at the target."
+                }
+              },
+              "required": [
+                "doc",
+                "tier",
+                "confidence",
+                "mentions"
+              ]
+            },
+            "KnowledgePathDocs": {
+              "title": "KnowledgePathDocs",
+              "description": "The documents about one target.",
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string",
+                  "description": "The path or symbol asked about.",
+                  "minLength": 1
+                },
+                "docs": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgePathDoc"
+                  },
+                  "description": "Strongest first."
+                }
+              },
+              "required": [
+                "target",
+                "docs"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "RelationshipTier": {
+              "title": "RelationshipTier",
+              "description": "Relationship tier; maps 1:1 to basis (APP_DESIGN 4.1.1).",
+              "type": "string",
+              "enum": [
+                "direct",
+                "structural",
+                "semantic"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.getAuthoritative",
+      "tool": {
+        "name": "get_authoritative",
+        "description": "Which document is real: the source of truth on a topic, subsystem or file, or an honest 'unsure' with the candidates. Also says which documents to avoid. Ranked by the authority engine (APP_DESIGN 12.2.1). One of topic, subsystem or path is needed.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "topic": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "Words naming the topic."
+            },
+            "subsystem": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "description": "A subsystem key."
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "A file or document path, repository-relative or absolute."
+            },
+            "intent": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "What you are about to do; its words help pick candidates."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20,
+              "description": "Most candidates, 1 to 20; absent means 5."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeAuthoritativeResult",
+          "description": "Result of knowledge.getAuthoritative (MCP tool get_authoritative).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "source_of_truth": {
+              "$ref": "#/$defs/KnowledgeDocRef",
+              "description": "The document to trust on this topic; absent when none stands out (see contested and candidates)."
+            },
+            "contested": {
+              "type": "boolean",
+              "description": "True when two or more documents claim the topic and none clearly wins."
+            },
+            "candidates": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeAuthorityCandidate"
+              },
+              "description": "Current documents on the topic, most authoritative first."
+            },
+            "superseded": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDocRef"
+              },
+              "description": "Documents a newer one replaced."
+            },
+            "avoid": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeAvoidDoc"
+              },
+              "description": "Documents not to build on (superseded, archived or historical), with the reason."
+            },
+            "message": {
+              "type": "string",
+              "description": "One sentence: the answer, or why there is none."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "contested",
+            "candidates",
+            "superseded",
+            "avoid",
+            "message"
+          ],
+          "$defs": {
+            "AuthorityLabel": {
+              "title": "AuthorityLabel",
+              "description": "The authority vocabulary (APP_DESIGN 4.1.3); contested is a separate flag.",
+              "type": "string",
+              "enum": [
+                "source_of_truth",
+                "current",
+                "proposal",
+                "working_notes",
+                "historical",
+                "superseded",
+                "unknown"
+              ]
+            },
+            "FreshnessBand": {
+              "title": "FreshnessBand",
+              "description": "Freshness band (APP_DESIGN 5.4.3).",
+              "type": "string",
+              "enum": [
+                "fresh",
+                "drifting",
+                "stale",
+                "unknown",
+                "exempt"
+              ]
+            },
+            "KnowledgeAuthorityCandidate": {
+              "title": "KnowledgeAuthorityCandidate",
+              "description": "One document that could be the authority on a topic.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "score": {
+                  "type": "integer",
+                  "description": "Authority, 0 to 100.",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "label": {
+                  "$ref": "#/$defs/AuthorityLabel",
+                  "description": "The authority label the engines gave it."
+                },
+                "freshness": {
+                  "$ref": "#/$defs/FreshnessBand",
+                  "description": "How up to date it is."
+                },
+                "why": {
+                  "type": "string",
+                  "description": "Why it ranks here, in plain words."
+                }
+              },
+              "required": [
+                "doc",
+                "score",
+                "label",
+                "freshness",
+                "why"
+              ]
+            },
+            "KnowledgeAvoidDoc": {
+              "title": "KnowledgeAvoidDoc",
+              "description": "A document not to build on, and why.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why to avoid it, in plain words."
+                }
+              },
+              "required": [
+                "doc",
+                "reason"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.checkFreshness",
+      "tool": {
+        "name": "check_freshness",
+        "description": "Is this document still up to date: age, freshness band, the signals behind it and whether the code it describes has drifted. Reads the stored scores. With no docs or paths, lists the least fresh documents.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "docs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "maxItems": 50,
+              "description": "Document ids."
+            },
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 50,
+              "description": "Document paths, repository-relative or absolute."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "description": "Most documents when none are named, 1 to 50; absent means 20."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeFreshnessResult",
+          "description": "Result of knowledge.checkFreshness (MCP tool check_freshness).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDocFreshness"
+              },
+              "description": "One per document asked about; with none asked, the least fresh documents first."
+            },
+            "unknown": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Ids or paths that are not documents of this snapshot."
+            },
+            "not_scored": {
+              "type": "boolean",
+              "description": "True when the scores are not built yet for this snapshot: every band is unknown."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "items",
+            "unknown",
+            "not_scored"
+          ],
+          "$defs": {
+            "FreshnessBand": {
+              "title": "FreshnessBand",
+              "description": "Freshness band (APP_DESIGN 5.4.3).",
+              "type": "string",
+              "enum": [
+                "fresh",
+                "drifting",
+                "stale",
+                "unknown",
+                "exempt"
+              ]
+            },
+            "KnowledgeDocFreshness": {
+              "title": "KnowledgeDocFreshness",
+              "description": "How up to date one document is.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "band": {
+                  "$ref": "#/$defs/FreshnessBand"
+                },
+                "score": {
+                  "type": "integer",
+                  "description": "Freshness, 0 to 100; absent when exempt or unknown.",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "age_days": {
+                  "type": "number",
+                  "description": "Days since the change it is measured from.",
+                  "minimum": 0
+                },
+                "validity": {
+                  "$ref": "#/$defs/ValidityState",
+                  "description": "Whether what it describes still matches the code (lockfile drift shows here as drifted)."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "The main reason, in plain words."
+                },
+                "signals": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "The signals that moved the score, strongest first."
+                },
+                "last_changed": {
+                  "type": "string",
+                  "description": "Commit that last changed it in this snapshot."
+                }
+              },
+              "required": [
+                "doc",
+                "band",
+                "age_days",
+                "validity",
+                "reason",
+                "signals"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "ValidityState": {
+              "title": "ValidityState",
+              "description": "Verification state (APP_DESIGN 5.4.5, 10.6).",
+              "type": "string",
+              "enum": [
+                "verified_current",
+                "drifted",
+                "evidence_broken",
+                "suspected_inaccurate",
+                "unknown"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.getContext",
+      "tool": {
+        "name": "get_context",
+        "description": "Everything an agent should know before changing a subsystem, in one token-budgeted capsule: sources of truth, known non-facts, constraints, decisions, entry points and open issues. The memory capsule of APP_DESIGN 12.4. One of subsystem, paths or topic is needed; paths pick the subsystem that owns them.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "subsystem": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "description": "A subsystem key."
+            },
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 50,
+              "description": "Files; the subsystem of the first one that has one is used."
+            },
+            "topic": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "Words matching a subsystem key or title."
+            },
+            "budget_tokens": {
+              "type": "integer",
+              "minimum": 300,
+              "maximum": 8000,
+              "description": "Token budget, 300 to 8000; absent means 1500."
+            },
+            "format": {
+              "$ref": "#/$defs/KnowledgeCapsuleFormat",
+              "description": "markdown or json; absent means markdown."
+            },
+            "sections": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeContextSection"
+              },
+              "maxItems": 9,
+              "description": "Only these sections of the capsule; absent means all of them."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "$defs": {
+            "KnowledgeCapsuleFormat": {
+              "title": "KnowledgeCapsuleFormat",
+              "description": "The form of a get_context capsule.",
+              "type": "string",
+              "enum": [
+                "markdown",
+                "json"
+              ]
+            },
+            "KnowledgeContextSection": {
+              "title": "KnowledgeContextSection",
+              "description": "A section of the memory capsule that knowledge.getContext can be limited to (APP_DESIGN 12.4). The ids match KnowledgeOmittedSection.section.",
+              "type": "string",
+              "enum": [
+                "source_of_truth",
+                "known_non_facts",
+                "constraints",
+                "decisions",
+                "entry_points",
+                "instructions",
+                "known_issues",
+                "open_questions",
+                "recent_changes"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeContextResult",
+          "description": "Result of knowledge.getContext (MCP tool get_context): the memory capsule of one subsystem (APP_DESIGN 12.4).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "capsule_id": {
+              "type": "string",
+              "description": "The capsule's id: subsystem key at snapshot."
+            },
+            "capsule_hash": {
+              "type": "string",
+              "description": "Hash over the capsule's inputs and budget: the same hash means the same capsule."
+            },
+            "subsystem": {
+              "type": "string",
+              "description": "The subsystem key the capsule describes."
+            },
+            "as_of": {
+              "type": "string",
+              "format": "date-time",
+              "description": "The capsule's header time."
+            },
+            "token_estimate": {
+              "type": "integer",
+              "description": "Estimated tokens of content.",
+              "minimum": 0
+            },
+            "format": {
+              "$ref": "#/$defs/KnowledgeCapsuleFormat"
+            },
+            "content": {
+              "type": "string",
+              "description": "The capsule, in the format asked for."
+            },
+            "omitted": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeOmittedSection"
+              },
+              "description": "Sections cut to fit the budget."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "capsule_id",
+            "capsule_hash",
+            "subsystem",
+            "as_of",
+            "token_estimate",
+            "format",
+            "content",
+            "omitted"
+          ],
+          "$defs": {
+            "KnowledgeCapsuleFormat": {
+              "title": "KnowledgeCapsuleFormat",
+              "description": "The form of a get_context capsule.",
+              "type": "string",
+              "enum": [
+                "markdown",
+                "json"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeOmittedSection": {
+              "title": "KnowledgeOmittedSection",
+              "description": "A capsule section cut to fit the budget.",
+              "type": "object",
+              "properties": {
+                "section": {
+                  "type": "string",
+                  "description": "Section id; pass it in a later call to read more."
+                },
+                "count": {
+                  "type": "integer",
+                  "description": "Entries left out.",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "section",
+                "count"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.beforeCreateDoc",
+      "tool": {
+        "name": "before_create_doc",
+        "description": "Before writing a new document: does one already cover this? Says update_existing with the document to change, or ok_new. Word overlap of title and summary with existing documents' titles, headings and paths, plus same-name and version-family checks. Informs, never blocks.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "The new document's title."
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2000,
+              "description": "A sentence or two on what it will say."
+            },
+            "intended_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "Where you plan to write it, repository-relative."
+            },
+            "intent": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "Why it is needed."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "title"
+          ]
+        },
+        "outputSchema": {
+          "title": "KnowledgeBeforeCreateResult",
+          "description": "Result of knowledge.beforeCreateDoc (MCP tool before_create_doc).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "verdict": {
+              "$ref": "#/$defs/KnowledgeCreateVerdict"
+            },
+            "existing": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeOverlapDoc"
+              },
+              "description": "Documents that already cover it, closest first."
+            },
+            "suggested_path": {
+              "type": "string",
+              "description": "Where to make the change: the document to update, else intended_path."
+            },
+            "message": {
+              "type": "string",
+              "description": "One sentence: what to do."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "verdict",
+            "existing",
+            "message"
+          ],
+          "$defs": {
+            "AuthorityLabel": {
+              "title": "AuthorityLabel",
+              "description": "The authority vocabulary (APP_DESIGN 4.1.3); contested is a separate flag.",
+              "type": "string",
+              "enum": [
+                "source_of_truth",
+                "current",
+                "proposal",
+                "working_notes",
+                "historical",
+                "superseded",
+                "unknown"
+              ]
+            },
+            "KnowledgeCreateVerdict": {
+              "title": "KnowledgeCreateVerdict",
+              "description": "What before_create_doc advises.",
+              "type": "string",
+              "enum": [
+                "update_existing",
+                "ok_new"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeOverlapDoc": {
+              "title": "KnowledgeOverlapDoc",
+              "description": "An existing document that covers what a new one would.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "overlap": {
+                  "type": "number",
+                  "description": "Share of the new document's words it covers, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "label": {
+                  "$ref": "#/$defs/AuthorityLabel"
+                },
+                "why": {
+                  "type": "string",
+                  "description": "What overlaps, in plain words."
+                }
+              },
+              "required": [
+                "doc",
+                "overlap",
+                "label",
+                "why"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.getAgentInstructions",
+      "tool": {
+        "name": "get_agent_instructions",
+        "description": "What instructions apply here: each agent's stack of instruction files for a path, the instructions in scope, contradictions and broken imports. Reads the instruction engine's stacks and directives. Instruction text is untrusted repository content.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "A file or directory, repository-relative or absolute."
+            },
+            "agent": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "description": "Only this agent (for example claude); absent means every agent."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "path"
+          ]
+        },
+        "outputSchema": {
+          "title": "KnowledgeAgentInstructionsResult",
+          "description": "Result of knowledge.getAgentInstructions (MCP tool get_agent_instructions).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "path": {
+              "type": "string",
+              "description": "The path asked about, repository-relative."
+            },
+            "stacks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeAgentStack"
+              },
+              "description": "The effective stack per agent."
+            },
+            "directives": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDirective"
+              },
+              "description": "Instructions from those stacks that apply to the path."
+            },
+            "conflicts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDirectiveConflict"
+              },
+              "description": "Instructions in scope that contradict each other."
+            },
+            "stale_refs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Imports in the stacks that point at nothing (file: import)."
+            },
+            "truncated": {
+              "type": "boolean",
+              "description": "True when the repository has more instructions than one call reads."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "path",
+            "stacks",
+            "directives",
+            "conflicts",
+            "stale_refs",
+            "truncated"
+          ],
+          "$defs": {
+            "KnowledgeAgentStack": {
+              "title": "KnowledgeAgentStack",
+              "description": "The instruction files one agent reads for a path, in reading order.",
+              "type": "object",
+              "properties": {
+                "agent": {
+                  "type": "string",
+                  "description": "Agent id, for example claude or cursor."
+                },
+                "directory": {
+                  "type": "string",
+                  "description": "The directory the stack is for; empty for the repository root."
+                },
+                "tokens_est": {
+                  "type": "integer",
+                  "description": "Estimated tokens of the whole stack.",
+                  "minimum": 0
+                },
+                "files": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeStackFile"
+                  },
+                  "description": "In the order the agent reads them."
+                }
+              },
+              "required": [
+                "agent",
+                "directory",
+                "tokens_est",
+                "files"
+              ]
+            },
+            "KnowledgeDirective": {
+              "title": "KnowledgeDirective",
+              "description": "One instruction in scope. The text is untrusted repository content.",
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "description": "The instruction as written."
+                },
+                "modality": {
+                  "type": "string",
+                  "description": "must, must_not, should, prefer, avoid or info."
+                },
+                "subject": {
+                  "type": "string",
+                  "description": "What it is about, when known."
+                },
+                "agents": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Agents it applies to; * for all."
+                },
+                "scope_glob": {
+                  "type": "string",
+                  "description": "Files it is limited to, when limited."
+                },
+                "source": {
+                  "$ref": "#/$defs/KnowledgeSource"
+                }
+              },
+              "required": [
+                "text",
+                "modality",
+                "agents",
+                "source"
+              ]
+            },
+            "KnowledgeDirectiveConflict": {
+              "title": "KnowledgeDirectiveConflict",
+              "description": "Two instructions in scope that say opposite things about one subject.",
+              "type": "object",
+              "properties": {
+                "subject": {
+                  "type": "string",
+                  "description": "What they disagree about."
+                },
+                "a": {
+                  "$ref": "#/$defs/KnowledgeDirective"
+                },
+                "b": {
+                  "$ref": "#/$defs/KnowledgeDirective"
+                },
+                "why": {
+                  "type": "string",
+                  "description": "The disagreement, in plain words."
+                }
+              },
+              "required": [
+                "subject",
+                "a",
+                "b",
+                "why"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSource": {
+              "title": "KnowledgeSource",
+              "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Repository-relative path of the source file."
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in that file.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "Commit the knowledge was recorded in."
+                },
+                "date": {
+                  "type": "string",
+                  "description": "When it was decided or recorded (UTC).",
+                  "format": "date-time"
+                }
+              },
+              "required": []
+            },
+            "KnowledgeStackFile": {
+              "title": "KnowledgeStackFile",
+              "description": "One instruction file of an agent's stack.",
+              "type": "object",
+              "properties": {
+                "doc": {
+                  "$ref": "#/$defs/KnowledgeDocRef"
+                },
+                "tokens_est": {
+                  "type": "integer",
+                  "description": "Estimated tokens it costs the agent.",
+                  "minimum": 0
+                },
+                "broken_imports": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Imports it names that do not exist."
+                }
+              },
+              "required": [
+                "doc",
+                "tokens_est",
+                "broken_imports"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.getHistory",
+      "tool": {
+        "name": "get_history",
+        "description": "How a document changed: the commits that touched it, newest first, with who made each (person or agent) and the size of the change. One of doc or path is needed. since and until bound the commit time.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "doc": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "description": "Document id."
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "Document path, repository-relative or absolute."
+            },
+            "since": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Only commits at or after this time."
+            },
+            "until": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Only commits at or before this time."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "description": "Most commits, 1 to 100; absent means 20."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeHistoryResult",
+          "description": "Result of knowledge.getHistory (MCP tool get_history).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "doc": {
+              "$ref": "#/$defs/KnowledgeDocRef"
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/HistoryCommit"
+              },
+              "description": "Commits that changed the document, newest first."
+            },
+            "more": {
+              "type": "boolean",
+              "description": "True when older matching commits exist beyond limit."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "doc",
+            "events",
+            "more"
+          ],
+          "$defs": {
+            "ActorInfo": {
+              "title": "ActorInfo",
+              "description": "Who did something, for provenance, judgments and history.",
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "$ref": "#/$defs/ActorKind"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Display name, for example 'Claude Code' or 'you'."
+                },
+                "is_you": {
+                  "type": "boolean",
+                  "description": "True when the actor is the calling principal."
+                }
+              },
+              "required": [
+                "kind",
+                "name"
+              ]
+            },
+            "ActorKind": {
+              "title": "ActorKind",
+              "description": "Who did something.",
+              "type": "string",
+              "enum": [
+                "human",
+                "agent",
+                "companion",
+                "system"
+              ]
+            },
+            "Basis": {
+              "title": "Basis",
+              "description": "How a statement is known (APP_DESIGN 4.1.1): every relationship, finding, score, summary and claim carries exactly one.",
+              "type": "string",
+              "enum": [
+                "observed",
+                "inferred",
+                "hypothesis",
+                "judged",
+                "attested",
+                "unknown"
+              ]
+            },
+            "ChangeFact": {
+              "title": "ChangeFact",
+              "description": "A deterministic or semantic change fact (retry limit 5 → 8).",
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "The fact sentence."
+                },
+                "basis": {
+                  "$ref": "#/$defs/Basis"
+                },
+                "was": {
+                  "type": "string",
+                  "description": "Old value, when the fact is a value change."
+                },
+                "now": {
+                  "type": "string",
+                  "description": "New value."
+                }
+              },
+              "required": [
+                "text",
+                "basis"
+              ]
+            },
+            "CommitChange": {
+              "title": "CommitChange",
+              "description": "What a commit did to the document.",
+              "type": "string",
+              "enum": [
+                "added",
+                "modified",
+                "renamed",
+                "deleted"
+              ]
+            },
+            "HistoryCommit": {
+              "title": "HistoryCommit",
+              "description": "One commit that touched the document.",
+              "type": "object",
+              "properties": {
+                "commit": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Commit id."
+                },
+                "short": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Short id."
+                },
+                "at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "Commit time (UTC)."
+                },
+                "actor": {
+                  "$ref": "#/$defs/ActorInfo"
+                },
+                "agent": {
+                  "type": "string",
+                  "description": "Agent, when an agent made it."
+                },
+                "session_id": {
+                  "type": "string",
+                  "description": "Agent session."
+                },
+                "summary": {
+                  "type": "string",
+                  "description": "Change summary (first line or Change Report headline)."
+                },
+                "change": {
+                  "$ref": "#/$defs/CommitChange"
+                },
+                "from_path": {
+                  "type": "string",
+                  "description": "Old path, for renames."
+                },
+                "lines_added": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Lines added."
+                },
+                "lines_removed": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Lines removed."
+                },
+                "sections": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/SectionChange"
+                  },
+                  "description": "The sections of the document this commit changed. Absent when not worked out for this commit."
+                },
+                "facts": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/ChangeFact"
+                  },
+                  "description": "Plain statements of what the commit changed, such as a limit going from 5 to 8. Absent when not worked out for this commit."
+                },
+                "headline": {
+                  "type": "string",
+                  "description": "One plain sentence saying what the commit did to the document, saved from an earlier check. Absent when there is none yet; summary is always there."
+                }
+              },
+              "required": [
+                "commit",
+                "short",
+                "at",
+                "actor",
+                "summary",
+                "change",
+                "lines_added",
+                "lines_removed"
+              ]
+            },
+            "KnowledgeDocRef": {
+              "title": "KnowledgeDocRef",
+              "description": "A document reference in knowledge results: the subset of APP_DESIGN 12.2 DocRef served now. Later members (authority, freshness and more) are added as optional members.",
+              "type": "object",
+              "properties": {
+                "doc_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Opaque document id, stable across renames; pass it as get_document doc."
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository-relative path."
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Title: the first heading, else the file name."
+                }
+              },
+              "required": [
+                "doc_id",
+                "path",
+                "title"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "SectionChange": {
+              "title": "SectionChange",
+              "description": "One changed section.",
+              "type": "object",
+              "properties": {
+                "change": {
+                  "$ref": "#/$defs/SectionChangeKind"
+                },
+                "section_path": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Heading titles, outermost first."
+                },
+                "heading": {
+                  "type": "string",
+                  "description": "The section heading; empty for the preamble."
+                },
+                "text": {
+                  "type": "string",
+                  "description": "The section's new text (added, changed)."
+                },
+                "old_text": {
+                  "type": "string",
+                  "description": "The section's old text (changed, removed)."
+                },
+                "block_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Blocks of the new text in the current render tree."
+                }
+              },
+              "required": [
+                "change",
+                "section_path",
+                "heading",
+                "block_ids"
+              ]
+            },
+            "SectionChangeKind": {
+              "title": "SectionChangeKind",
+              "description": "How a section changed.",
+              "type": "string",
+              "enum": [
+                "added",
+                "changed",
+                "removed"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.proposeChange",
+      "tool": {
+        "name": "propose_change",
+        "description": "Propose a change to one file for a person to review. Nothing is written: it waits in Plumb's review queue. Give exactly one of patch (a unified diff) or new_content. Returns prior matches, refuted matches and authority warnings at once (APP_DESIGN 12.2.2, 12.6). Agents may propose; only a person applies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "The file to change, relative to the repository root (or absolute inside it)."
+            },
+            "base_blob": {
+              "type": "string",
+              "maxLength": 64,
+              "description": "The git blob id of the file the change was written against."
+            },
+            "patch": {
+              "type": "string",
+              "maxLength": 204800,
+              "description": "A unified diff of the change."
+            },
+            "new_content": {
+              "type": "string",
+              "maxLength": 204800,
+              "description": "The whole new content of the file."
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000,
+              "description": "Why: one or two sentences a person reads before deciding."
+            },
+            "related_paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Other files involved."
+            },
+            "related_commits": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "maxItems": 50,
+              "description": "Commits involved."
+            },
+            "session_id": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The agent session this belongs to, if known."
+            },
+            "idempotency_key": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "description": "Caller-chosen key: a repeat with the same key returns the first proposal instead of queuing another."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "path",
+            "rationale"
+          ]
+        },
+        "outputSchema": {
+          "title": "KnowledgeProposeChangeResult",
+          "description": "Result of knowledge.proposeChange (MCP tool propose_change): the change is queued for a person to review; nothing was written.",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "proposal_id": {
+              "type": "string",
+              "description": "The queued proposal.",
+              "minLength": 1
+            },
+            "status": {
+              "type": "string",
+              "description": "Always queued_for_review.",
+              "minLength": 1
+            },
+            "review_url": {
+              "type": "string",
+              "description": "plumb://proposal/<id>: where a person reviews it."
+            },
+            "applies_cleanly": {
+              "type": "boolean",
+              "description": "True when the change fits the file as it is in the working tree now."
+            },
+            "authority_warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Plain warnings about the target document (superseded, historical, working notes)."
+            },
+            "prior_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgePriorMatch"
+              },
+              "description": "Rejected or deferred decisions the change resembles (at most three)."
+            },
+            "refuted_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeRefutedMatch"
+              },
+              "description": "Refuted inferences the rationale restates."
+            },
+            "duplicate": {
+              "type": "boolean",
+              "description": "True when the idempotency_key was seen before: the first proposal is returned."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "proposal_id",
+            "status",
+            "review_url",
+            "applies_cleanly",
+            "authority_warnings",
+            "prior_matches",
+            "refuted_matches"
+          ],
+          "$defs": {
+            "KnowledgeDecisionOption": {
+              "title": "KnowledgeDecisionOption",
+              "description": "One option a decision weighed and what happened to it.",
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The option, as written.",
+                  "minLength": 1
+                },
+                "outcome": {
+                  "type": "string",
+                  "description": "chosen, rejected or deferred (as recorded; an unknown value means the source did not say).",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why, in the source's words."
+                }
+              },
+              "required": [
+                "title",
+                "outcome"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgePriorMatch": {
+              "title": "KnowledgePriorMatch",
+              "description": "One earlier decision or idea a proposal resembles (APP_DESIGN 12.2 PriorMatch, 10.10). Retrieval, never a verdict.",
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "description": "decision or idea (option is reserved for a rejected option matched on its own).",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "description": "Decision or idea key.",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "description": "Its status: rejected, deferred, superseded, reverted, abandoned.",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Its title."
+                },
+                "similarity": {
+                  "type": "number",
+                  "description": "Lexical similarity, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "original_reasoning": {
+                  "type": "string",
+                  "description": "Why it was turned down, in the source's words (untrusted text)."
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeDecisionOption"
+                  },
+                  "description": "The options that decision weighed."
+                },
+                "revisit_condition": {
+                  "type": "string",
+                  "description": "When the source says to look again."
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeSource"
+                  },
+                  "description": "Where it is written down."
+                },
+                "tripwire_hit": {
+                  "type": "string",
+                  "description": "The tripwire the proposal hit, when one did."
+                },
+                "match_basis": {
+                  "type": "string",
+                  "description": "Always: lexical+semantic similarity (not an AI verdict).",
+                  "minLength": 1
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance for the agent.",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind",
+                "id",
+                "status",
+                "title",
+                "similarity",
+                "original_reasoning",
+                "sources",
+                "match_basis",
+                "guidance"
+              ]
+            },
+            "KnowledgeRefutedMatch": {
+              "title": "KnowledgeRefutedMatch",
+              "description": "An active human refutation that a submitted text restates (refuted_matches, APP_DESIGN 12.4, 10.19). It informs and never blocks.",
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "description": "The refuted inference as a person recorded it.",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why it was refuted."
+                },
+                "correct_statement": {
+                  "type": "string",
+                  "description": "The correct statement the person recorded, if any."
+                },
+                "at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When it was refuted (UTC)."
+                },
+                "by": {
+                  "type": "string",
+                  "description": "Who refuted it: always human."
+                },
+                "match": {
+                  "type": "string",
+                  "description": "How the text matched: pattern_key or subject_object."
+                },
+                "sentence": {
+                  "type": "string",
+                  "description": "The sentence of the submitted text that matched."
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance: don't state it as fact without new evidence."
+                }
+              },
+              "required": [
+                "statement",
+                "reason",
+                "at",
+                "by",
+                "match",
+                "guidance"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSource": {
+              "title": "KnowledgeSource",
+              "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Repository-relative path of the source file."
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in that file.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "Commit the knowledge was recorded in."
+                },
+                "date": {
+                  "type": "string",
+                  "description": "When it was decided or recorded (UTC).",
+                  "format": "date-time"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.registerDecision",
+      "tool": {
+        "name": "register_decision",
+        "description": "Record a decision for a person to review. It counts as a decision only once a person accepts it. Returns prior matches (decisions turned down before), refuted matches and duplicates waiting for review (APP_DESIGN 12.2.2, 12.4).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300,
+              "description": "Short title."
+            },
+            "statement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000,
+              "description": "The decision in one or two sentences."
+            },
+            "status": {
+              "$ref": "#/$defs/KnowledgeRegisterStatus",
+              "description": "proposed or accepted (what the agent believes; a person still reviews it)."
+            },
+            "question": {
+              "type": "string",
+              "maxLength": 2000,
+              "description": "The question it answers."
+            },
+            "options": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeDecisionOptionInput"
+              },
+              "maxItems": 20,
+              "description": "The options weighed."
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000,
+              "description": "Why."
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 20,
+              "description": "Assumptions it rests on."
+            },
+            "subsystem": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The part of the code it concerns."
+            },
+            "related_paths": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Files it concerns."
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeEvidenceInput"
+              },
+              "maxItems": 20,
+              "description": "Evidence for the decision: files, lines, commits or quotes a person can check when they review it."
+            },
+            "supersedes": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The key of a decision this one replaces."
+            },
+            "session_id": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The agent session this belongs to, if known."
+            },
+            "idempotency_key": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "description": "Caller-chosen key: a repeat with the same key returns the first proposal instead of queuing another."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "title",
+            "statement",
+            "status",
+            "rationale"
+          ],
+          "$defs": {
+            "KnowledgeDecisionOptionInput": {
+              "title": "KnowledgeDecisionOptionInput",
+              "description": "One option an agent weighed in register_decision.",
+              "type": "object",
+              "properties": {
+                "option": {
+                  "type": "string",
+                  "description": "The option.",
+                  "minLength": 1,
+                  "maxLength": 500
+                },
+                "outcome": {
+                  "$ref": "#/$defs/KnowledgeOptionOutcome"
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why.",
+                  "maxLength": 2000
+                }
+              },
+              "required": [
+                "option",
+                "outcome"
+              ]
+            },
+            "KnowledgeEvidenceInput": {
+              "title": "KnowledgeEvidenceInput",
+              "description": "One piece of evidence an agent gives for a decision in register_decision: a file, optionally a line, a commit or a quote. A person sees it next to the decision when they review it.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "The file the evidence is in, relative to the repository root.",
+                  "minLength": 1,
+                  "maxLength": 1000
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "The line in that file, counted from 1.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "The commit the evidence comes from.",
+                  "minLength": 1,
+                  "maxLength": 64
+                },
+                "quote": {
+                  "type": "string",
+                  "description": "The words that show it, copied from the file or commit.",
+                  "maxLength": 1000
+                }
+              },
+              "required": [
+                "path"
+              ]
+            },
+            "KnowledgeOptionOutcome": {
+              "title": "KnowledgeOptionOutcome",
+              "description": "What became of an option an agent weighed.",
+              "type": "string",
+              "enum": [
+                "chosen",
+                "rejected",
+                "deferred"
+              ]
+            },
+            "KnowledgeRegisterStatus": {
+              "title": "KnowledgeRegisterStatus",
+              "description": "The status an agent gives a decision it registers; a person still reviews it.",
+              "type": "string",
+              "enum": [
+                "proposed",
+                "accepted"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeRegisterDecisionResult",
+          "description": "Result of knowledge.registerDecision (MCP tool register_decision): the decision is queued for review; it counts only once a person accepts it.",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "proposal_id": {
+              "type": "string",
+              "description": "The queued proposal.",
+              "minLength": 1
+            },
+            "decision_key": {
+              "type": "string",
+              "description": "The key the decision gets once accepted.",
+              "minLength": 1
+            },
+            "status": {
+              "type": "string",
+              "description": "Always queued_for_review.",
+              "minLength": 1
+            },
+            "basis": {
+              "type": "string",
+              "description": "Always attested: an agent said it; no person has judged it yet.",
+              "minLength": 1
+            },
+            "prior_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgePriorMatch"
+              },
+              "description": "Rejected or deferred decisions it resembles (at most three)."
+            },
+            "refuted_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeRefutedMatch"
+              },
+              "description": "Refuted inferences the text restates."
+            },
+            "duplicates": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ProposalRef"
+              },
+              "description": "Decisions with the same title already waiting for review."
+            },
+            "duplicate": {
+              "type": "boolean",
+              "description": "True when the idempotency_key was seen before: the first proposal is returned."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "proposal_id",
+            "decision_key",
+            "status",
+            "basis",
+            "prior_matches",
+            "refuted_matches",
+            "duplicates"
+          ],
+          "$defs": {
+            "KnowledgeDecisionOption": {
+              "title": "KnowledgeDecisionOption",
+              "description": "One option a decision weighed and what happened to it.",
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The option, as written.",
+                  "minLength": 1
+                },
+                "outcome": {
+                  "type": "string",
+                  "description": "chosen, rejected or deferred (as recorded; an unknown value means the source did not say).",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why, in the source's words."
+                }
+              },
+              "required": [
+                "title",
+                "outcome"
+              ]
+            },
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgePriorMatch": {
+              "title": "KnowledgePriorMatch",
+              "description": "One earlier decision or idea a proposal resembles (APP_DESIGN 12.2 PriorMatch, 10.10). Retrieval, never a verdict.",
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "description": "decision or idea (option is reserved for a rejected option matched on its own).",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "description": "Decision or idea key.",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "description": "Its status: rejected, deferred, superseded, reverted, abandoned.",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Its title."
+                },
+                "similarity": {
+                  "type": "number",
+                  "description": "Lexical similarity, 0 to 1.",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "original_reasoning": {
+                  "type": "string",
+                  "description": "Why it was turned down, in the source's words (untrusted text)."
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeDecisionOption"
+                  },
+                  "description": "The options that decision weighed."
+                },
+                "revisit_condition": {
+                  "type": "string",
+                  "description": "When the source says to look again."
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/KnowledgeSource"
+                  },
+                  "description": "Where it is written down."
+                },
+                "tripwire_hit": {
+                  "type": "string",
+                  "description": "The tripwire the proposal hit, when one did."
+                },
+                "match_basis": {
+                  "type": "string",
+                  "description": "Always: lexical+semantic similarity (not an AI verdict).",
+                  "minLength": 1
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance for the agent.",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind",
+                "id",
+                "status",
+                "title",
+                "similarity",
+                "original_reasoning",
+                "sources",
+                "match_basis",
+                "guidance"
+              ]
+            },
+            "KnowledgeRefutedMatch": {
+              "title": "KnowledgeRefutedMatch",
+              "description": "An active human refutation that a submitted text restates (refuted_matches, APP_DESIGN 12.4, 10.19). It informs and never blocks.",
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "description": "The refuted inference as a person recorded it.",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why it was refuted."
+                },
+                "correct_statement": {
+                  "type": "string",
+                  "description": "The correct statement the person recorded, if any."
+                },
+                "at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When it was refuted (UTC)."
+                },
+                "by": {
+                  "type": "string",
+                  "description": "Who refuted it: always human."
+                },
+                "match": {
+                  "type": "string",
+                  "description": "How the text matched: pattern_key or subject_object."
+                },
+                "sentence": {
+                  "type": "string",
+                  "description": "The sentence of the submitted text that matched."
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance: don't state it as fact without new evidence."
+                }
+              },
+              "required": [
+                "statement",
+                "reason",
+                "at",
+                "by",
+                "match",
+                "guidance"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSource": {
+              "title": "KnowledgeSource",
+              "description": "Where a piece of knowledge was found: a file and line, and the commit and date when known.",
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Repository-relative path of the source file."
+                },
+                "line": {
+                  "type": "integer",
+                  "description": "1-based line in that file.",
+                  "minimum": 1
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "Commit the knowledge was recorded in."
+                },
+                "date": {
+                  "type": "string",
+                  "description": "When it was decided or recorded (UTC).",
+                  "format": "date-time"
+                }
+              },
+              "required": []
+            },
+            "ProposalRef": {
+              "title": "ProposalRef",
+              "description": "A short reference to another proposal.",
+              "type": "object",
+              "properties": {
+                "proposal_id": {
+                  "type": "string",
+                  "description": "The proposal.",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Its title."
+                },
+                "status": {
+                  "$ref": "#/$defs/ProposalStatus"
+                }
+              },
+              "required": [
+                "proposal_id",
+                "title",
+                "status"
+              ]
+            },
+            "ProposalStatus": {
+              "title": "ProposalStatus",
+              "description": "Where a proposal is in review (ledger proposals.status, APP_DESIGN 12.6).",
+              "type": "string",
+              "enum": [
+                "pending",
+                "applied",
+                "accepted",
+                "rejected",
+                "deferred",
+                "outdated",
+                "observed_in_git",
+                "expired",
+                "undone"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.supersede",
+      "tool": {
+        "name": "supersede",
+        "description": "Propose that one document replaces another. A person reviews it; nothing is written to the repository. Returns what accepting it would affect (APP_DESIGN 12.2.2, 12.6).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "old": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "The document being replaced: doc id or path."
+            },
+            "new": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "description": "The document that replaces it: doc id or path."
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000,
+              "description": "Why."
+            },
+            "session_id": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The agent session this belongs to, if known."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "old",
+            "new",
+            "reason"
+          ]
+        },
+        "outputSchema": {
+          "title": "KnowledgeSupersedeResult",
+          "description": "Result of knowledge.supersede (MCP tool supersede): queued for review; nothing is written to the repository.",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "submission_id": {
+              "type": "string",
+              "description": "The queued proposal.",
+              "minLength": 1
+            },
+            "status": {
+              "type": "string",
+              "description": "Always queued_for_review.",
+              "minLength": 1
+            },
+            "effect_preview": {
+              "$ref": "#/$defs/KnowledgeSupersedeEffect"
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "submission_id",
+            "status",
+            "effect_preview"
+          ],
+          "$defs": {
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSupersedeEffect": {
+              "title": "KnowledgeSupersedeEffect",
+              "description": "What accepting a supersede would change.",
+              "type": "object",
+              "properties": {
+                "inbound_links_to_old": {
+                  "type": "integer",
+                  "description": "Documents that link to the old one.",
+                  "minimum": 0
+                },
+                "instruction_files_pointing_to_old": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Agent instruction files that link to the old document."
+                }
+              },
+              "required": [
+                "inbound_links_to_old",
+                "instruction_files_pointing_to_old"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    },
+    {
+      "method": "knowledge.reportSession",
+      "tool": {
+        "name": "report_session",
+        "description": "Tell Plumb what you did in this session: a summary, what you did not verify and the documents you touched. Recorded for the person's review (APP_DESIGN 12.2.2, 12.8). Refuted matches inform and never block.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000,
+              "description": "What you did."
+            },
+            "unverified": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeUnverifiedItem"
+              },
+              "maxItems": 50,
+              "description": "What you did not verify."
+            },
+            "docs_touched": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "maxItems": 200,
+              "description": "Documents you changed."
+            },
+            "no_doc_change_reason": {
+              "type": "string",
+              "maxLength": 2000,
+              "description": "Why no document needed a change, if none did."
+            },
+            "session_id": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "The agent session this belongs to, if known."
+            },
+            "repo_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "Absolute path anywhere inside the target repository or worktree; absent: the MCP roots, the --repo argument, the working directory or the only registered repository decide (APP_DESIGN 12.2)."
+            }
+          },
+          "required": [
+            "summary"
+          ],
+          "$defs": {
+            "KnowledgeUnverifiedItem": {
+              "title": "KnowledgeUnverifiedItem",
+              "description": "Something an agent says it did not verify (report_session).",
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "description": "What was not verified.",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "doc": {
+                  "type": "string",
+                  "description": "The document it concerns, if any.",
+                  "maxLength": 1000
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why it was not verified.",
+                  "maxLength": 2000
+                }
+              },
+              "required": [
+                "text"
+              ]
+            }
+          }
+        },
+        "outputSchema": {
+          "title": "KnowledgeReportSessionResult",
+          "description": "Result of knowledge.reportSession (MCP tool report_session).",
+          "type": "object",
+          "properties": {
+            "index": {
+              "$ref": "#/$defs/KnowledgeIndexInfo"
+            },
+            "trust": {
+              "type": "string",
+              "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+              "minLength": 1
+            },
+            "ack": {
+              "type": "boolean",
+              "description": "Always true: the report was recorded for review."
+            },
+            "proposal_id": {
+              "type": "string",
+              "description": "The recorded report.",
+              "minLength": 1
+            },
+            "gate": {
+              "$ref": "#/$defs/KnowledgeSessionGate"
+            },
+            "refuted_matches": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/KnowledgeRefutedMatch"
+              },
+              "description": "Refuted inferences the summary restates."
+            }
+          },
+          "required": [
+            "index",
+            "trust",
+            "ack",
+            "proposal_id",
+            "gate",
+            "refuted_matches"
+          ],
+          "$defs": {
+            "KnowledgeIndexInfo": {
+              "title": "KnowledgeIndexInfo",
+              "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Repository name."
+                },
+                "worktree": {
+                  "type": "string",
+                  "description": "Absolute path of the worktree that answered."
+                },
+                "branch": {
+                  "type": "string",
+                  "description": "Branch checked out in that worktree; absent when detached."
+                },
+                "head": {
+                  "type": "string",
+                  "description": "Commit the snapshot was indexed at."
+                },
+                "resolution": {
+                  "$ref": "#/$defs/KnowledgeResolution"
+                },
+                "indexed_at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When the snapshot was indexed (UTC)."
+                }
+              },
+              "required": [
+                "repo"
+              ]
+            },
+            "KnowledgeRefutedMatch": {
+              "title": "KnowledgeRefutedMatch",
+              "description": "An active human refutation that a submitted text restates (refuted_matches, APP_DESIGN 12.4, 10.19). It informs and never blocks.",
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "description": "The refuted inference as a person recorded it.",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Why it was refuted."
+                },
+                "correct_statement": {
+                  "type": "string",
+                  "description": "The correct statement the person recorded, if any."
+                },
+                "at": {
+                  "type": "string",
+                  "format": "date-time",
+                  "description": "When it was refuted (UTC)."
+                },
+                "by": {
+                  "type": "string",
+                  "description": "Who refuted it: always human."
+                },
+                "match": {
+                  "type": "string",
+                  "description": "How the text matched: pattern_key or subject_object."
+                },
+                "sentence": {
+                  "type": "string",
+                  "description": "The sentence of the submitted text that matched."
+                },
+                "guidance": {
+                  "type": "string",
+                  "description": "Static guidance: don't state it as fact without new evidence."
+                }
+              },
+              "required": [
+                "statement",
+                "reason",
+                "at",
+                "by",
+                "match",
+                "guidance"
+              ]
+            },
+            "KnowledgeResolution": {
+              "title": "KnowledgeResolution",
+              "description": "How the repository was chosen for a knowledge result (APP_DESIGN 12.2 repo resolution). Open: a client shows a value it does not know generically.",
+              "type": "string",
+              "enum": [
+                "repo_path",
+                "roots",
+                "arg",
+                "cwd",
+                "only"
+              ]
+            },
+            "KnowledgeSessionGate": {
+              "title": "KnowledgeSessionGate",
+              "description": "The documentation check of a session report.",
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "description": "not_checked until the documentation gate ships (APP_DESIGN 12.5).",
+                  "minLength": 1
+                },
+                "message": {
+                  "type": "string",
+                  "description": "What the status means, in plain words.",
+                  "minLength": 1
+                },
+                "impacted_docs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Documents the session's changes affect, when checked."
+                }
+              },
+              "required": [
+                "status",
+                "message",
+                "impacted_docs"
+              ]
+            }
+          }
+        },
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NeverReadDoc.json",
+  "title": "NeverReadDoc",
+  "description": "A relevant document the agent never read.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Document, repository-relative.",
+      "minLength": 1
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The document, when Plumb indexes it."
+    },
+    "title": {
+      "type": "string",
+      "description": "Its title.",
+      "minLength": 1
+    },
+    "why": {
+      "type": "string",
+      "description": "Why it is relevant: the line that matches the premise.",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "path",
+    "title",
+    "why"
+  ]
+}

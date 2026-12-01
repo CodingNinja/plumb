@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDirectiveConflict.json",
+  "title": "KnowledgeDirectiveConflict",
+  "description": "Two instructions in scope that say opposite things about one subject.",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "description": "What they disagree about."
+    },
+    "a": {
+      "$ref": "KnowledgeDirective.json"
+    },
+    "b": {
+      "$ref": "KnowledgeDirective.json"
+    },
+    "why": {
+      "type": "string",
+      "description": "The disagreement, in plain words."
+    }
+  },
+  "required": [
+    "subject",
+    "a",
+    "b",
+    "why"
+  ]
+}

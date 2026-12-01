@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentDetection.json",
+  "title": "AgentDetection",
+  "description": "How Plumb knows an agent session happened (APP_DESIGN 12.8). Open: a client shows a value it does not know generically, with detection_reason.",
+  "type": "string",
+  "enum": [
+    "hooked",
+    "mcp",
+    "inferred"
+  ],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "hooked": "Reported by the agent's own hooks (Claude Code): exact, confidence 1.",
+    "mcp": "Seen from the agent's calls to Plumb's MCP server, without hooks: confidence 0.8.",
+    "inferred": "Worked out from signs such as commit trailers, branch names and bursts of writes; confidence and detection_reason say how sure and why."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/UnscoredSignal.json",
+  "title": "UnscoredSignal",
+  "description": "An AI signal listed in the popover, dashed, never scored.",
+  "type": "object",
+  "properties": {
+    "text": {"type": "string", "minLength": 1, "description": "For example 'model suspects an outdated section (not scored)'."},
+    "hypothesis": {"$ref": "HypothesisLine.json"}
+  },
+  "required": ["text", "hypothesis"]
+}

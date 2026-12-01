@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/JudgmentExtent.json",
+  "title": "JudgmentExtent",
+  "description": "How far a finding judgment reaches (APP_DESIGN 4.5.3 ⌥E, ⇧⌥E).",
+  "type": "string",
+  "enum": ["item", "document", "docs_like_this"],
+  "x-enum-descriptions": {
+    "item": "This finding only.",
+    "document": "Every finding of this rule on the document (a scope rule).",
+    "docs_like_this": "A rule for documents like this one (a scope rule)."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIContradictionCheck.json",
+  "title": "AIContradictionCheck",
+  "description": "contradiction.check output.",
+  "type": "object",
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "description": "contradict, compatible, different_scope_or_time or unclear."
+    },
+    "distinguishing_factor": {
+      "type": "string",
+      "description": "What distinguishes them, for different_scope_or_time."
+    },
+    "decisive_quote": {
+      "type": "string",
+      "description": "Exact quote from the cited evidence that decides it."
+    },
+    "cited_evidence": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Evidence positions."
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Why, at most 2 sentences."
+    }
+  },
+  "required": [
+    "verdict",
+    "decisive_quote",
+    "cited_evidence"
+  ]
+}

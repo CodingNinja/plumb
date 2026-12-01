@@ -1,0 +1,3 @@
+{"send":{"jsonrpc":"2.0","id":"1","method":"session.hello","params":{"auth":{"kind":"peer"}}}}
+{"recv":{"jsonrpc":"2.0","id":"1","error":{"code":-32602,"message":"client: is required","data":{"plumb_code":"invalid_params","message_key":"error.invalid_params","retryable":false,"details":{"path":"client"}}}}}
+{"close":4400}

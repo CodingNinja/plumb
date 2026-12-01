@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/WhatIfAction.json",
+  "title": "WhatIfAction",
+  "description": "A change to try in a what-if.",
+  "type": "string",
+  "enum": ["edit", "delete", "rename"],
+  "x-enum-descriptions": {
+    "edit": "The file's contents change.",
+    "delete": "The file is removed.",
+    "rename": "The file moves to a new path (new_path)."
+  }
+}

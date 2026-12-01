@@ -1,0 +1,281 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "settings.cli.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command-line tool"
+          }
+        }
+      }
+    },
+    "settings.cli.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The command-line tool lets Terminal, scripts and AI assistants ask Plumb about your documents. Installing adds two shortcuts to the .local/bin folder in your home folder; nothing else on your Mac changes, and Remove takes them away again."
+          }
+        }
+      }
+    },
+    "settings.cli.install": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Command Line Tool"
+          }
+        }
+      }
+    },
+    "settings.cli.install.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds the shortcuts \"plumb\" and \"plumb-hook\" to ~/.local/bin so Terminal can find them."
+          }
+        }
+      }
+    },
+    "settings.cli.uninstall": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "settings.cli.uninstall.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removes the shortcuts this copy of Plumb added to ~/.local/bin. Shortcuts set up by another copy of Plumb, and files you put there yourself, are left alone."
+          }
+        }
+      }
+    },
+    "settings.cli.state.installed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installed. Terminal can run \"plumb\"."
+          }
+        }
+      }
+    },
+    "settings.cli.state.notInstalled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not installed. Terminal can't run \"plumb\" yet."
+          }
+        }
+      }
+    },
+    "settings.cli.state.elsewhere %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something else is already at %@, so Plumb left it alone. Move it away, then install again."
+          }
+        }
+      }
+    },
+    "settings.cli.state.toolMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This copy of Plumb doesn't contain the command-line tool, so it can't be installed from here."
+          }
+        }
+      }
+    },
+    "settings.cli.path": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If Terminal says \"command not found\""
+          }
+        }
+      }
+    },
+    "settings.cli.path.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add this line to your shell's startup file (for example ~/.zshrc), then open a new Terminal window."
+          }
+        }
+      }
+    },
+    "settings.cli.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "settings.cli.copy.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies this to the clipboard so you can paste it into Terminal or a settings file."
+          }
+        }
+      }
+    },
+    "settings.cli.copy.label %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the %@ line"
+          }
+        }
+      }
+    },
+    "settings.cli.connect": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect an AI assistant"
+          }
+        }
+      }
+    },
+    "settings.cli.connect.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb doesn't change your assistant's settings for you. Copy a line, paste it where the assistant says, and it can then read your documents through Plumb. Nothing leaves your Mac."
+          }
+        }
+      }
+    },
+    "settings.cli.claude.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste into Terminal. Adds Plumb to Claude Code for your user."
+          }
+        }
+      }
+    },
+    "settings.cli.cursor.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as ~/.cursor/mcp.json, or merge it into the file if you already have one."
+          }
+        }
+      }
+    },
+    "settings.cli.codex.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste into Terminal. Adds Plumb to Codex."
+          }
+        }
+      }
+    },
+    "settings.cli.msg.nothingToRemove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There was nothing to remove."
+          }
+        }
+      }
+    },
+    "settings.cli.msg.removed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed: %@."
+          }
+        }
+      }
+    },
+    "settings.cli.msg.leftAlone %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left %@ alone because Plumb didn't create it."
+          }
+        }
+      }
+    },
+    "settings.cli.msg.otherCopy %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left %1$@ alone because another copy of Plumb set it up (%2$@). To remove it, open that copy and press Remove there."
+          }
+        }
+      }
+    },
+    "settings.cli.msg.removeFailed %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't remove %@. Check that you're allowed to change that folder, then try again."
+          }
+        }
+      }
+    }
+  }
+}

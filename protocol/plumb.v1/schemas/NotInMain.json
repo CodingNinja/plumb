@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NotInMain.json",
+  "title": "NotInMain",
+  "description": "What a branch or worktree has that the default branch lacks (Not yet in main).",
+  "type": "object",
+  "properties": {
+    "docs": {"type": "integer", "minimum": 0, "description": "Documents added or changed."},
+    "conflicts": {"type": "integer", "minimum": 0, "description": "Conflicts with the default branch."},
+    "findings": {"type": "integer", "minimum": 0, "description": "New findings."},
+    "not_computed": {"type": "array", "items": {"type": "string"}, "description": "Names of members of this object that no engine has computed yet. Their values are placeholders (0) and must be shown as unknown, never as a number. Absent when everything is computed."}
+  },
+  "required": ["docs", "conflicts", "findings"]
+}

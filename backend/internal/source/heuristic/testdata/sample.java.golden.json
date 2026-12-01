@@ -1,0 +1,261 @@
+{
+  "language": "java",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.java::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 71,
+        "end_byte": 738,
+        "start_line": 7,
+        "end_line": 36,
+        "col": 1
+      },
+      "signature": "public class Decoder<T extends Frame> implements Closeable",
+      "signature_hash": "f973d70a7a7f672c28449516c4c08bb65abd0a94bef994e3730af0e3fbd61669",
+      "body_hash": "b80b684475d298805df9f5f2ae8620c0b96af36dd36ebfe8ebfa3354ade84c1b",
+      "doc_comment": "A frame decoder.",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Decoder.MAX",
+      "name": "MAX",
+      "qualified_name": "Decoder.MAX",
+      "kind": "const",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 136,
+        "end_byte": 168,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 5
+      },
+      "signature": "public static final int MAX = 8",
+      "signature_hash": "3ae5762e8d43a6597f7578f0258bc18ad95625215955b523fff3ce9795be0710",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Decoder.Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder.Decoder",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 228,
+        "end_byte": 289,
+        "start_line": 11,
+        "end_line": 13,
+        "col": 5
+      },
+      "signature": "public Decoder(int depth)",
+      "signature_hash": "238a055686433ba014191bd9c876bbaf99a1c5bd2c48810ea76a4403121620be",
+      "body_hash": "8eb1f122d1aaf4b643a5352ea803cb84163f868e97db952c1c8075883bc4b00b",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 335,
+        "end_byte": 516,
+        "start_line": 17,
+        "end_line": 22,
+        "col": 5
+      },
+      "signature": "public Frame decode(byte[] bytes, int off) throws IOException",
+      "signature_hash": "986fe06992052f5b652b3970e61ac95bb78fdff5683e1a15a2e477ef1a24e451",
+      "body_hash": "1c17effca057a2deec4de02a1399a5d9efc74f3b1a87e5d869d23b1a2266909c",
+      "doc_comment": "Decodes bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Decoder.index",
+      "name": "index",
+      "qualified_name": "Decoder.index",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 522,
+        "end_byte": 605,
+        "start_line": 24,
+        "end_line": 26,
+        "col": 5
+      },
+      "signature": "private static <U> Map<String, U> index(List<U> items)",
+      "signature_hash": "c6ce46482d2977f7879516ad97a902b85b516862ac46eb13ca2eb6ea5da1fae4",
+      "body_hash": "04df21b3fd6979d05a1dc82091bc87bd5e2778be6a448b586ed6acf9654b5cd8",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.java::Decoder.decodesShort",
+      "name": "decodesShort",
+      "qualified_name": "Decoder.decodesShort",
+      "kind": "test",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 621,
+        "end_byte": 643,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 5
+      },
+      "signature": "void decodesShort()",
+      "signature_hash": "0e558773492ecfeb70ad9b52b012c62de6df4726bedd45f189f7e3f394471da9",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.java::Decoder.Listener",
+      "name": "Listener",
+      "qualified_name": "Decoder.Listener",
+      "kind": "interface",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 649,
+        "end_byte": 706,
+        "start_line": 31,
+        "end_line": 33,
+        "col": 5
+      },
+      "signature": "interface Listener",
+      "signature_hash": "ae7cf71db1d936da9da4d8cdf7b181bff54f4d80ab001a17ce5d279c33e5e57e",
+      "body_hash": "2e537a4471aef998dc003ee8b1c93e9a107be714022f3a84de4d7faa7838f4c4",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.java::Decoder.Listener.onFrame",
+      "name": "onFrame",
+      "qualified_name": "Decoder.Listener.onFrame",
+      "kind": "method",
+      "container": "Decoder.Listener",
+      "range": {
+        "start_byte": 678,
+        "end_byte": 700,
+        "start_line": 32,
+        "end_line": 32,
+        "col": 9
+      },
+      "signature": "void onFrame(Frame f)",
+      "signature_hash": "2152f63c2f9ee0850f20e07a64975a5fabd7d4b9df42bb43f702efab7b88cd47",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Decoder.Mode",
+      "name": "Mode",
+      "qualified_name": "Decoder.Mode",
+      "kind": "enum",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 712,
+        "end_byte": 736,
+        "start_line": 35,
+        "end_line": 35,
+        "col": 5
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "3bf09e7dba70bac5d29c68e1715e5c8ef8039e12fabc92d08c3734c919009724",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.java::Source",
+      "name": "Source",
+      "qualified_name": "Source",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 740,
+        "end_byte": 778,
+        "start_line": 38,
+        "end_line": 40,
+        "col": 1
+      },
+      "signature": "interface Source",
+      "signature_hash": "d863c78c0e28fe57be0ef1c9f3254520f579bf205132eb2bfa1359626caf6e6d",
+      "body_hash": "39c900577bf1125e4c5afe886ea203b05bc9d2d5d0a0648d45caae9ca60c57a7",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.java::Source.next",
+      "name": "next",
+      "qualified_name": "Source.next",
+      "kind": "method",
+      "container": "Source",
+      "range": {
+        "start_byte": 763,
+        "end_byte": 776,
+        "start_line": 39,
+        "end_line": 39,
+        "col": 5
+      },
+      "signature": "Frame next()",
+      "signature_hash": "cad347806ff6cdfbd3300920dfb469e51d20cc3ff2989f1616e675149c86815e",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.java::Pair",
+      "name": "Pair",
+      "qualified_name": "Pair",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 780,
+        "end_byte": 808,
+        "start_line": 42,
+        "end_line": 42,
+        "col": 1
+      },
+      "signature": "record Pair(int a, int b)",
+      "signature_hash": "f1b240b53c46eb3e746f067fcd84428b4719649e844e94a228398e688c24440c",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A frame decoder.",
+      "range": {
+        "start_byte": 38,
+        "end_byte": 61,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 295,
+        "end_byte": 316,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 5
+      },
+      "documents": "Decoder.decode"
+    }
+  ]
+}

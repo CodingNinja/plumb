@@ -1,0 +1,215 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "ai.model.available.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb writes short summaries and explanations on this Mac, using Apple's on-device model. Nothing is sent anywhere. They're marked as AI suggestions."
+          }
+        }
+      }
+    },
+    "ai.model.available.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI is ready"
+          }
+        }
+      }
+    },
+    "ai.model.busy.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple's on-device model is busy or unavailable right now. Plumb tries again in a little while."
+          }
+        }
+      }
+    },
+    "ai.model.busy.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-device AI is paused for a moment"
+          }
+        }
+      }
+    },
+    "ai.model.downloading.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS is still getting Apple's on-device model ready. AI summaries start on their own once it's done."
+          }
+        }
+      }
+    },
+    "ai.model.downloading.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The on-device model is downloading"
+          }
+        }
+      }
+    },
+    "ai.model.off.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Apple Intelligence in System Settings to get AI summaries and explanations. Everything else in Plumb works without it."
+          }
+        }
+      }
+    },
+    "ai.model.off.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence is turned off"
+          }
+        }
+      }
+    },
+    "ai.model.openSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Apple Intelligence Settings…"
+          }
+        }
+      }
+    },
+    "ai.model.unsupported.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence needs a Mac with Apple silicon and a supported language. Plumb works fully without AI summaries."
+          }
+        }
+      }
+    },
+    "ai.model.unsupported.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Mac can't run Apple Intelligence"
+          }
+        }
+      }
+    },
+    "ai.worker.connecting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for Plumb's background service."
+          }
+        }
+      }
+    },
+    "ai.worker.waiting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb writes summaries on this Mac as soon as the model is ready, starting with what you open."
+          }
+        }
+      }
+    },
+    "ai.worker.working.answer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing an answer on this Mac…"
+          }
+        }
+      }
+    },
+    "ai.worker.working.change": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explaining a change on this Mac…"
+          }
+        }
+      }
+    },
+    "ai.worker.working.contradiction": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking two statements on this Mac…"
+          }
+        }
+      }
+    },
+    "ai.worker.working.duplicate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparing similar documents on this Mac…"
+          }
+        }
+      }
+    },
+    "ai.worker.working.fix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drafting a fix prompt on this Mac…"
+          }
+        }
+      }
+    },
+    "ai.worker.working.summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing a summary on this Mac…"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

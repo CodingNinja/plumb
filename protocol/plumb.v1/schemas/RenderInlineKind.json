@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderInlineKind.json",
+  "title": "RenderInlineKind",
+  "description": "Kind of an inline; selects its data.",
+  "type": "string",
+  "enum": ["text", "emphasis", "strong", "strikethrough", "code", "link", "image", "wikilink", "mention", "footnote_ref", "math", "html_inline", "soft_break", "hard_break", "html_raw"],
+  "x-enum-descriptions": {
+    "text": "RenderText.",
+    "emphasis": "RenderSpan.",
+    "strong": "RenderSpan.",
+    "strikethrough": "RenderSpan.",
+    "code": "RenderInlineCode.",
+    "link": "RenderLink.",
+    "image": "RenderImage.",
+    "wikilink": "RenderWikilink.",
+    "mention": "RenderMention.",
+    "footnote_ref": "RenderFootnoteRef.",
+    "math": "RenderMath (inline).",
+    "html_inline": "RenderHtmlInline.",
+    "soft_break": "RenderEmpty.",
+    "hard_break": "RenderEmpty.",
+    "html_raw": "RenderHtmlRaw (dimmed source)."
+  }
+}

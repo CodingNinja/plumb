@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PlumbCode.json",
+  "title": "PlumbCode",
+  "description": "Stable application error code in error.data.plumb_code (AM1 5.4).",
+  "type": "string",
+  "enum": ["not_found", "forbidden", "conflict", "stale_snapshot", "blob_unavailable", "repo_missing", "invalid_params", "rate_limited", "deadline_exceeded", "unavailable", "repo_not_registered", "ambiguous_repo", "anchor_not_found", "indexing"],
+  "x-enum-descriptions": {
+    "not_found": "The named object does not exist.",
+    "forbidden": "The principal lacks the permission the op declares.",
+    "conflict": "The write conflicts with the current state.",
+    "stale_snapshot": "The snapshot the request names is no longer available.",
+    "blob_unavailable": "The blob behind a stream id cannot be read.",
+    "repo_missing": "The repository is not on disk.",
+    "invalid_params": "The params do not match the op's schema.",
+    "rate_limited": "Too many requests in flight or per second.",
+    "deadline_exceeded": "The deadline in _meta.deadline_ms passed.",
+    "unavailable": "The server cannot serve the request now; retry later.",
+    "repo_not_registered": "The repository the request resolved to is not in Plumb; the message says: This repository isn't in Plumb. Open Plumb › Add Repository, or run `plumb add .` (APP_DESIGN 12.2).",
+    "ambiguous_repo": "Several registered repositories match and nothing picks one; details list them, and the caller passes repo_path (APP_DESIGN 12.2).",
+    "anchor_not_found": "The document has no section with the anchor the request names.",
+    "indexing": "The repository's index has not reached what the request names yet (its first index, or the snapshot's, is still running); retryable. details: phase, done and total (decimal) of the run. Clients say so with progress, follow index.progress and ask again when it moves on or ends; a later not_found is real (b2-16)."
+  }
+}

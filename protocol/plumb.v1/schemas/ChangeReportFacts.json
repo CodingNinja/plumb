@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ChangeReportFacts.json",
+  "title": "ChangeReportFacts",
+  "description": "The deterministic part of a Change Report: the same two versions always give the same facts.",
+  "type": "object",
+  "properties": {
+    "sections_added": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sections added."
+    },
+    "sections_removed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sections removed."
+    },
+    "sections_modified": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sections changed."
+    },
+    "rewrite_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "The share of the words that changed."
+    },
+    "lines_added": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Lines added."
+    },
+    "lines_removed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Lines removed."
+    },
+    "tasks_completed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Tasks ticked off."
+    },
+    "claim_changes": {
+      "type": "array",
+      "items": {
+        "$ref": "ChangeReportClaim.json"
+      },
+      "description": "Facts whose value changed, at most 50."
+    },
+    "links_added": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Links and file mentions added, at most 50."
+    },
+    "links_removed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Links and file mentions removed, at most 50."
+    }
+  },
+  "required": [
+    "sections_added",
+    "sections_removed",
+    "sections_modified",
+    "rewrite_ratio",
+    "lines_added",
+    "lines_removed",
+    "tasks_completed",
+    "claim_changes",
+    "links_added",
+    "links_removed"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoState.json",
+  "title": "RepoState",
+  "description": "A repository's index state.",
+  "type": "string",
+  "enum": ["ready", "indexing", "stale", "missing", "paused", "empty", "needs_upgrade", "newer_version"],
+  "x-enum-descriptions": {
+    "ready": "Indexed and current.",
+    "indexing": "Indexing now.",
+    "stale": "The repository changed since the last index.",
+    "missing": "The folder is missing; the last index is browsable read-only.",
+    "paused": "Watching is paused.",
+    "empty": "No documents.",
+    "needs_upgrade": "The saved results were made by another version of Plumb and are out of date. They stay readable; repos.upgradeIndex rebuilds them (the old ones are backed up first).",
+    "newer_version": "The saved results were made by a newer version of Plumb. Nothing is changed; the person should update Plumb."
+  }
+}

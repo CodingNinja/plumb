@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeSearchHit.json",
+  "title": "KnowledgeSearchHit",
+  "description": "One knowledge.search hit (APP_DESIGN 12.2.1 search results, subset).",
+  "type": "object",
+  "properties": {
+    "kind": {"$ref": "KnowledgeResultKind.json"},
+    "id": {"type": "string", "minLength": 1, "description": "Hit id: the doc id, the doc id and anchor for a section, or the key of a system, decision or idea."},
+    "doc": {"$ref": "KnowledgeDocRef.json", "description": "The document the hit is in; absent for kinds that are not in a document."},
+    "anchor": {"type": "string", "description": "Section anchor; pass it as get_document section."},
+    "heading": {"type": "string", "description": "Section heading text, or the title of a system, decision or idea."},
+    "snippet": {"type": "string", "description": "Matching text, untrusted repository content."},
+    "line": {"type": "integer", "minimum": 1, "description": "1-based line of the hit in the document."},
+    "why": {"$ref": "KnowledgeWhy.json"},
+    "highlights": {"$ref": "KnowledgeHighlights.json", "description": "The matched characters of heading, doc.title, doc.path and snippet."},
+    "refuted": {"type": "boolean", "description": "True when a person recorded that what this passage says is not true. Do not rely on it."},
+    "known_non_fact": {"type": "string", "maxLength": 500, "description": "Set with refuted: the statement a person recorded as not true. Absent when the hit restates nothing recorded."}
+  },
+  "required": ["kind", "id", "snippet", "why"]
+}

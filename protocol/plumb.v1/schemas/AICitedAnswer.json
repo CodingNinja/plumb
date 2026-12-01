@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AICitedAnswer.json",
+  "title": "AICitedAnswer",
+  "description": "answer.cite output; uncited sentences are dropped.",
+  "type": "object",
+  "properties": {
+    "sentences": {
+      "type": "array",
+      "items": {
+        "$ref": "AICitedSentence.json"
+      },
+      "description": "At most 8 sentences."
+    },
+    "insufficient": {
+      "type": "boolean",
+      "description": "True when the evidence does not establish an answer."
+    }
+  },
+  "required": [
+    "sentences",
+    "insufficient"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Connection.json",
+  "title": "Connection",
+  "description": "One edge of the Connections outline.",
+  "type": "object",
+  "properties": {
+    "direction": {"$ref": "EdgeDirection.json"},
+    "kind": {"$ref": "ConnectionKind.json"},
+    "tier": {"$ref": "RelationshipTier.json"},
+    "basis": {"$ref": "Basis.json"},
+    "target_kind": {"$ref": "TargetKind.json"},
+    "doc": {"$ref": "DocRef.json", "description": "For documents."},
+    "path": {"type": "string", "description": "For files."},
+    "symbol": {"type": "string", "description": "For symbols."},
+    "url": {"type": "string", "description": "For URLs."},
+    "status": {"$ref": "LinkStatus.json", "description": "Resolution, for links and mentions."},
+    "label": {"type": "string", "description": "Link text or rule label."},
+    "derivation": {"$ref": "Derivation.json"}
+  },
+  "required": ["direction", "kind", "tier", "basis", "target_kind"]
+}

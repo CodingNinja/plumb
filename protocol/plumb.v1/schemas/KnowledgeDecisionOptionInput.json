@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDecisionOptionInput.json",
+  "title": "KnowledgeDecisionOptionInput",
+  "description": "One option an agent weighed in register_decision.",
+  "type": "object",
+  "properties": {
+    "option": {
+      "type": "string",
+      "description": "The option.",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "outcome": {
+      "$ref": "KnowledgeOptionOutcome.json"
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why.",
+      "maxLength": 2000
+    }
+  },
+  "required": [
+    "option",
+    "outcome"
+  ]
+}

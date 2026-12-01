@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TripwireHit.json",
+  "title": "TripwireHit",
+  "description": "One place a decision's tripwire matched in the indexed documents (APP_DESIGN 4.5.6).",
+  "type": "object",
+  "properties": {
+    "path": {"type": "string", "description": "Repository-relative path of the file that matched.", "minLength": 1},
+    "line": {"type": "integer", "minimum": 1, "description": "Line of the match; absent when the match has no line (a path pattern)."},
+    "source": {"type": "string", "description": "What matched, an open string: doc, dependency, import or path."},
+    "excerpt": {"type": "string", "description": "The matching text, clipped; absent when none."},
+    "since": {"type": "string", "description": "How the matching text relates to the decision's date, an open string (decisions/dg-02-after-decision.md): after (added after the decision; see added_at), uncommitted (in changes not committed yet), unchecked (not checked against the decision date yet: the history is still being read, or only part of it is available; it still counts), undated (the decision has no date, so it counts wherever it appears). Absent for a hit found before this was checked. Text that was already there when the decision was made is not a hit."},
+    "added_at": {"type": "string", "format": "date-time", "description": "When the commit that added the matching text was made (UTC); absent when since is not after or the date is not known."}
+  },
+  "required": ["path"]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TargetKind.json",
+  "title": "TargetKind",
+  "description": "What a connection or implementation item points at.",
+  "type": "string",
+  "enum": ["document", "file", "symbol", "url"],
+  "x-enum-descriptions": {
+    "document": "A document.",
+    "file": "A file.",
+    "symbol": "A symbol.",
+    "url": "An external URL."
+  }
+}

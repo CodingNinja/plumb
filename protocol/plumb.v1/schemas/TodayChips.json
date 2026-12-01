@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayChips.json",
+  "title": "TodayChips",
+  "description": "Counts of the Today filter chips.",
+  "type": "object",
+  "properties": {
+    "sessions": {"type": "integer", "minimum": 0, "description": "Agent sessions."},
+    "findings": {"type": "integer", "minimum": 0, "description": "Findings."},
+    "new_docs": {"type": "integer", "minimum": 0, "description": "New documents."},
+    "proposals": {"type": "integer", "minimum": 0, "description": "Proposals."},
+    "conflicts": {"type": "integer", "minimum": 0, "description": "Conflicts."}
+  },
+  "required": ["sessions", "findings", "new_docs", "proposals", "conflicts"]
+}

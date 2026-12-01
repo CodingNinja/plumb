@@ -1,0 +1,572 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "scope.menu.branches": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branches"
+          }
+        }
+      }
+    },
+    "scope.menu.merged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merged, nothing new"
+          }
+        }
+      }
+    },
+    "scope.menu.merged_count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld merged copy, nothing new"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld merged copies, nothing new"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope.menu.merged_more %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "and %lld more (search with “Pick a commit or tag…”)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "and %lld more (search with “Pick a commit or tag…”)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope.row.indexing": {
+      "comment": "Scope menu row suffix: this branch or worktree is still being indexed in the background; picking it indexes it next.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading…"
+          }
+        }
+      }
+    },
+    "scope.row.merged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "merged, nothing new"
+          }
+        }
+      }
+    },
+    "scope.menu.pick": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a commit or tag…"
+          }
+        }
+      }
+    },
+    "scope.menu.tags": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tags"
+          }
+        }
+      }
+    },
+    "scope.menu.worktrees": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies of the project"
+          }
+        }
+      }
+    },
+    "scope.not_in_main.conflicts %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld conflict"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld conflicts"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope.not_in_main.docs %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "+%lld doc"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "+%lld docs"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope.not_in_main.join %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "scope.picker.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "scope.picker.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching scope"
+          }
+        }
+      }
+    },
+    "scope.picker.error": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopes could not be loaded"
+          }
+        }
+      }
+    },
+    "scope.picker.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch, copy, tag or commit"
+          }
+        }
+      }
+    },
+    "scope.picker.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch scope"
+          }
+        }
+      }
+    },
+    "scope.checked_out_branch %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (checked out)"
+          }
+        }
+      }
+    },
+    "scope.working_tree": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree"
+          }
+        }
+      }
+    },
+    "scope.pill.title %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "scope.pill.uncommitted %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld uncommitted"
+          }
+        }
+      }
+    },
+    "scope.pill.a11y %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "scope.pill.uncommitted_a11y %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld uncommitted change"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld uncommitted changes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope.pill.a11y_label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scope"
+          }
+        }
+      }
+    },
+    "scope.pill.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a branch, copy or tag to look at"
+          }
+        }
+      }
+    },
+    "scope.pill.help %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking at %@. Choose a different branch, copy or tag."
+          }
+        }
+      }
+    },
+    "scope.menu.error": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t load branches"
+          }
+        }
+      }
+    },
+    "scope.menu.error_partial": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t load all branches"
+          }
+        }
+      }
+    },
+    "scope.menu.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "scope.menu.truncated %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Showing the first %lld. Search to find the rest."
+          }
+        }
+      }
+    },
+    "scope.picker.switch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch"
+          }
+        }
+      }
+    },
+    "scope.picker.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "scope.picker.searching": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching…"
+          }
+        }
+      }
+    },
+    "scope.picker.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return switches to the highlighted row"
+          }
+        }
+      }
+    },
+    "scope.pill.help_dirty %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking at %@, which has changes not yet saved as a commit. Choose a different branch, copy or tag."
+          }
+        }
+      }
+    },
+    "scope.menu.not_read": {
+      "comment": "Scope menu section: branches and copies Plumb has not read.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not read yet"
+          }
+        }
+      }
+    },
+    "scope.row.not_read": {
+      "comment": "Row suffix: Plumb has not read this branch or copy; choosing it reads it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not read yet"
+          }
+        }
+      }
+    },
+    "scope.row.not_read_off": {
+      "comment": "Row suffix: Settings keep this branch or copy out, so Plumb cannot read it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left out in Settings"
+          }
+        }
+      }
+    },
+    "scope.row.not_read_off_help": {
+      "comment": "Tooltip of a disabled not-read row.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings keep this branch or copy out, so Plumb has not read it. Change that in Settings > Repositories."
+          }
+        }
+      }
+    },
+    "scope.row.read_now %@": {
+      "comment": "Menu item: reads this branch or copy at once.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read “%@” Now"
+          }
+        }
+      }
+    },
+    "scope.row.read_now_help %@": {
+      "comment": "Tooltip of Read Now.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb has not read “%@” yet. Click to read it now; you can switch to it when it is done."
+          }
+        }
+      }
+    },
+    "scope.row.read_now_short": {
+      "comment": "Picker row button: reads this branch or copy at once.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read Now"
+          }
+        }
+      }
+    },
+    "scope.row.reading %@": {
+      "comment": "Disabled menu item while Plumb reads this branch or copy.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading “%@”…"
+          }
+        }
+      }
+    },
+    "scope.row.reading_short": {
+      "comment": "Picker row: Plumb is reading this branch or copy.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading…"
+          }
+        }
+      }
+    },
+    "scope.row.read_failed %@": {
+      "comment": "Menu line after a failed Read Now.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb could not read “%@”. Try again in a moment."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

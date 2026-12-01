@@ -1,0 +1,116 @@
+{
+  "language": "tsx",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.tsx::Props",
+      "name": "Props",
+      "qualified_name": "Props",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 28,
+        "end_byte": 59,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "signature": "type Props = { title: string }",
+      "signature_hash": "5e102b9617d6796edf28cd78c697d010555cb8e0eada6882d8529342165559ab",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.tsx::Heading",
+      "name": "Heading",
+      "qualified_name": "Heading",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 79,
+        "end_byte": 165,
+        "start_line": 6,
+        "end_line": 8,
+        "col": 1
+      },
+      "signature": "export function Heading({ title }: Props)",
+      "signature_hash": "7f95dc65376df1de0c1c8d6f0591872c5032bcc8d24d7152d1ec99e53f68d51e",
+      "body_hash": "a1e58865ef2ec1bbb34ea7bc42815dfa1814590f3e6f9e692b4bbd474fc55748",
+      "doc_comment": "A heading.",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Card",
+      "name": "Card",
+      "qualified_name": "Card",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 167,
+        "end_byte": 293,
+        "start_line": 10,
+        "end_line": 16,
+        "col": 1
+      },
+      "signature": "export const Card: React.FC<Props> = (props)",
+      "signature_hash": "2a557c2811c315cbd6958567ab6564e3b2e0de9ddf61aaca875d18180647f93b",
+      "body_hash": "f6844be3e47e7b2bd629a1aea6c18b175454dfe2d8e9f61ff22e523d7ed2dd45",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Page",
+      "name": "Page",
+      "qualified_name": "Page",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 296,
+        "end_byte": 404,
+        "start_line": 18,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "export default class Page extends React.Component<Props>",
+      "signature_hash": "913f39fe22b4a0f3e57d3bff77b8434bf954ffccd22b8e63d907daa2ad2c6644",
+      "body_hash": "8d0052d89c46cfb3829ad86d113dc37fac9d4910c5693ac413503cb99229172c",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.tsx::Page.render",
+      "name": "render",
+      "qualified_name": "Page.render",
+      "kind": "method",
+      "container": "Page",
+      "range": {
+        "start_byte": 357,
+        "end_byte": 402,
+        "start_line": 19,
+        "end_line": 21,
+        "col": 3
+      },
+      "signature": "render()",
+      "signature_hash": "32e122e0f466a800de17b860d39b9ec0b2135af68ac3ef4266aaacb3da6eddb9",
+      "body_hash": "e9c6ec39bd0d8c631adeef24bf5e507c79a52ff424e1b3484c2ee76a3787c5c8",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A heading.",
+      "range": {
+        "start_byte": 61,
+        "end_byte": 78,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "Heading"
+    }
+  ]
+}

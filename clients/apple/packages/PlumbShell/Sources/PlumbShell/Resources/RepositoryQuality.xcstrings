@@ -1,0 +1,292 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "quality.measuring %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measuring… %1$lld of %2$lld measures"
+          }
+        }
+      }
+    },
+    "quality.ready.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How true the documents are"
+          }
+        }
+      }
+    },
+    "quality.ready.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These are counts from what Plumb has already read. They are not a score. Where there is something to look at, a button shows it."
+          }
+        }
+      }
+    },
+    "quality.row.measuring": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measuring…"
+          }
+        }
+      }
+    },
+    "quality.row.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't measure this"
+          }
+        }
+      }
+    },
+    "quality.row.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "quality.value.of %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "quality.value.count %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "quality.outOfDate.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents out of date"
+          }
+        }
+      }
+    },
+    "quality.outOfDate.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents whose code or neighbours have changed since they were last checked."
+          }
+        }
+      }
+    },
+    "quality.outOfDate.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Documents"
+          }
+        }
+      }
+    },
+    "quality.mayBeWrong.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that may be wrong"
+          }
+        }
+      }
+    },
+    "quality.mayBeWrong.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents that point at code or files that no longer match what they say."
+          }
+        }
+      }
+    },
+    "quality.mayBeWrong.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Documents"
+          }
+        }
+      }
+    },
+    "quality.thingsToCheck.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Things to check"
+          }
+        }
+      }
+    },
+    "quality.thingsToCheck.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problems Plumb found that are still open."
+          }
+        }
+      }
+    },
+    "quality.thingsToCheck.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Things to Check"
+          }
+        }
+      }
+    },
+    "quality.noSourceOfTruth.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systems without a source of truth"
+          }
+        }
+      }
+    },
+    "quality.noSourceOfTruth.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parts of the project with no document that says how they should work."
+          }
+        }
+      }
+    },
+    "quality.noSourceOfTruth.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Systems"
+          }
+        }
+      }
+    },
+    "quality.competingSources.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systems with competing documents"
+          }
+        }
+      }
+    },
+    "quality.competingSources.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parts of the project where two or more documents claim to be the one to trust."
+          }
+        }
+      }
+    },
+    "quality.competingSources.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Systems"
+          }
+        }
+      }
+    },
+    "quality.decisions.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decisions written down"
+          }
+        }
+      }
+    },
+    "quality.decisions.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choices the project has recorded, so no one has to guess why."
+          }
+        }
+      }
+    },
+    "quality.decisions.action": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Decisions"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

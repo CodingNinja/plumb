@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoScanResult.json",
+  "title": "RepoScanResult",
+  "description": "repos.scan: what is in a folder. Nothing is added or changed.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "The folder that was scanned."
+    },
+    "outcome": {
+      "$ref": "RepoScanOutcome.json"
+    },
+    "repos": {
+      "type": "array",
+      "items": {
+        "$ref": "RepoScanRepo.json"
+      },
+      "description": "The repositories found, most documents first; empty unless outcome is repository or folder_of_repositories."
+    },
+    "truncated": {
+      "type": "boolean",
+      "description": "True when more repositories were found than max_repos allowed, so repos holds only the ones with the most documents."
+    },
+    "git": {
+      "$ref": "RepoScanGit.json"
+    },
+    "skipped_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Folders left out because they hold generated or downloaded files (node_modules, .build, DerivedData, Pods, vendor, .venv, target, dist, build)."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "path",
+    "outcome",
+    "repos",
+    "truncated",
+    "git",
+    "skipped_count",
+    "_meta"
+  ]
+}

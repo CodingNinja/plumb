@@ -1,0 +1,41 @@
+---
+// Documentation (/docs): the repository's docs/ folder as a reading page, laid out like the privacy promise: the
+// title and lead at page scale, then each group's title at the side of its pages. Pages come from src/lib/docs.ts;
+// every word is from src/copy/docs.ts or the documents themselves.
+import Page from "../../layouts/Page.astro";
+import Section from "../../components/page/Section.astro";
+import "../../components/docs/docs.css";
+import { docs as c } from "../../copy/docs.ts";
+import { grouped } from "../../lib/docs.ts";
+import { blobUrl } from "../../lib/github.ts";
+---
+<Page title={c.meta.title} description={c.meta.description}>
+  <Section ground="reader" labelledby="docs-title" class="pl-paper docs-index">
+    <h1 id="docs-title" class="t-web-display page-title docs-index__title">{c.title}</h1>
+    <p class="docs-index__lead">{c.lead}</p>
+    {grouped.map((g) => (
+      <div class="page-split page-split--wide page-split--top docs-index__group">
+        <h2 id={`docs-${g.id}`} class="t-web-h1 page-title page-split__words">{g.title}</h2>
+        <ul class="docs-index__list page-split__visual" aria-labelledby={`docs-${g.id}`}>
+          {g.docs.map((d) => (
+            <li>
+              <a class="docs-index__link" href={`/docs/${d.slug}`}>{d.title}</a>
+              {d.summary && <p class="docs-index__summary">{d.summary}</p>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    <div class="page-split page-split--wide page-split--top docs-index__group">
+      <h2 id="docs-github" class="t-web-h1 page-title page-split__words">{c.github.title}</h2>
+      <ul class="docs-index__list page-split__visual" aria-labelledby="docs-github">
+        {c.github.items.map((item) => (
+          <li>
+            <a class="docs-index__link" href={blobUrl(item.path, item.hash)}>{item.title}<span class="docs-index__away" aria-hidden="true">↗</span></a>
+            <p class="docs-index__summary">{item.summary}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </Section>
+</Page>

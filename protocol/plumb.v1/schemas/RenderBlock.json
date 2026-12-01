@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderBlock.json",
+  "title": "RenderBlock",
+  "description": "One block of the render tree (decisions/m6a-01-render-tree.md).",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "Block id, stable for the same content_oid; overlays and anchors refer to it."},
+    "kind": {"$ref": "RenderBlockKind.json"},
+    "range": {"$ref": "SourceRange.json"},
+    "section_path": {"type": "array", "items": {"type": "string"}, "description": "Heading titles of the enclosing sections, outermost first; empty in the preamble."},
+    "data": {"$ref": "RenderBlockData.json"}
+  },
+  "required": ["id", "kind", "range", "section_path", "data"]
+}

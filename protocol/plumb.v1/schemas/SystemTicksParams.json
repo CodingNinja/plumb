@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemTicksParams.json",
+  "title": "SystemTicksParams",
+  "description": "Params for the system.ticks topic.",
+  "type": "object",
+  "properties": {
+    "interval_ms": {"type": "integer", "minimum": 0, "maximum": 60000, "description": "Milliseconds between ticks; 0 or absent means 1000."}
+  }
+}

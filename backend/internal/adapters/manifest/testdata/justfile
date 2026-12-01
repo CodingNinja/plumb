@@ -1,0 +1,11 @@
+set shell := ["bash", "-c"]
+version := "1.0"
+
+# build it
+build:
+    cargo build
+
+@test target="all": build
+    cargo test {{target}}
+
+fmt:

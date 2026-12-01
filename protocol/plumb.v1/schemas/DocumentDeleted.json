@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentDeleted.json",
+  "title": "DocumentDeleted",
+  "description": "The document was deleted in the scope.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "The document."},
+    "commit": {"type": "string", "minLength": 1, "description": "The deleting commit."}
+  },
+  "required": ["doc_uid", "commit"]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderFrontmatter.json",
+  "title": "RenderFrontmatter",
+  "description": "The document's frontmatter (first page only).",
+  "type": "object",
+  "properties": {
+    "format": {"$ref": "FrontmatterFormat.json"},
+    "range": {"$ref": "SourceRange.json"},
+    "properties": {"type": "array", "items": {"$ref": "FrontmatterProperty.json"}, "maxItems": 200, "description": "Keys in file order."},
+    "error": {"$ref": "FrontmatterError.json", "description": "Set when the frontmatter does not parse."}
+  },
+  "required": ["format", "range", "properties"]
+}

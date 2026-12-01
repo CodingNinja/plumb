@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeRefutedMatch.json",
+  "title": "KnowledgeRefutedMatch",
+  "description": "An active human refutation that a submitted text restates (refuted_matches, APP_DESIGN 12.4, 10.19). It informs and never blocks.",
+  "type": "object",
+  "properties": {
+    "statement": {
+      "type": "string",
+      "description": "The refuted inference as a person recorded it.",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why it was refuted."
+    },
+    "correct_statement": {
+      "type": "string",
+      "description": "The correct statement the person recorded, if any."
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was refuted (UTC)."
+    },
+    "by": {
+      "type": "string",
+      "description": "Who refuted it: always human."
+    },
+    "match": {
+      "type": "string",
+      "description": "How the text matched: pattern_key or subject_object."
+    },
+    "sentence": {
+      "type": "string",
+      "description": "The sentence of the submitted text that matched."
+    },
+    "guidance": {
+      "type": "string",
+      "description": "Static guidance: don't state it as fact without new evidence."
+    }
+  },
+  "required": [
+    "statement",
+    "reason",
+    "at",
+    "by",
+    "match",
+    "guidance"
+  ]
+}

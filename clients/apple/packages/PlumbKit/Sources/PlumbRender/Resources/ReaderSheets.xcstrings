@@ -1,0 +1,414 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "sheet.cancel": {
+      "comment": "Cancel button of both sheets.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "verify.title %@": {
+      "comment": "Verify sheet title: document title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify %@"
+          }
+        }
+      }
+    },
+    "verify.loading": {
+      "comment": "Verify sheet while the proposal loads.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading what this document depends on…"
+          }
+        }
+      }
+    },
+    "verify.lockHeader": {
+      "comment": "Verify sheet list header.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb will remember the state of these, so it can tell when they change:"
+          }
+        }
+      }
+    },
+    "verify.noDependencies": {
+      "comment": "Verify sheet, empty dependency list.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No dependencies were found for this document."
+          }
+        }
+      }
+    },
+    "verify.kind.file": {
+      "comment": "Dependency kind.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "file"
+          }
+        }
+      }
+    },
+    "verify.kind.symbol": {
+      "comment": "Dependency kind.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "symbol"
+          }
+        }
+      }
+    },
+    "verify.kind.literal": {
+      "comment": "Dependency kind.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "literal"
+          }
+        }
+      }
+    },
+    "verify.hash.symbol %@ %@": {
+      "comment": "Symbol hashes: signature, body (short).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signature %1$@, body %2$@"
+          }
+        }
+      }
+    },
+    "verify.tier.direct": {
+      "comment": "Relationship tier.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "written in the text"
+          }
+        }
+      }
+    },
+    "verify.tier.structural": {
+      "comment": "Relationship tier.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "from the project's layout"
+          }
+        }
+      }
+    },
+    "verify.tier.semantic": {
+      "comment": "Relationship tier.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "by similar meaning"
+          }
+        }
+      }
+    },
+    "verify.tier.optional %@": {
+      "comment": "Tier word of an optional dependency.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (optional)"
+          }
+        }
+      }
+    },
+    "verify.note.label": {
+      "comment": "Verify note field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note (optional)"
+          }
+        }
+      }
+    },
+    "verify.warning.uncommitted": {
+      "comment": "Verify warning.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some of these files have changes that aren't committed yet. Plumb verifies the last committed version."
+          }
+        }
+      }
+    },
+    "verify.warning.notDefaultBranch": {
+      "comment": "Verify warning.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This isn't the project's main version. You're verifying this version's latest commit."
+          }
+        }
+      }
+    },
+    "verify.warning.missingDependency": {
+      "comment": "Verify warning.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A file or symbol this document refers to is missing."
+          }
+        }
+      }
+    },
+    "refute.title": {
+      "comment": "Refute sheet title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record as refuted"
+          }
+        }
+      }
+    },
+    "refute.loading": {
+      "comment": "Refute sheet while the claim loads.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the claim…"
+          }
+        }
+      }
+    },
+    "refute.subject": {
+      "comment": "Field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "refute.predicate": {
+      "comment": "Field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relationship"
+          }
+        }
+      }
+    },
+    "refute.object": {
+      "comment": "Field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Value"
+          }
+        }
+      }
+    },
+    "refute.reason": {
+      "comment": "Field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reason (required)"
+          }
+        }
+      }
+    },
+    "refute.reason.prompt": {
+      "comment": "Reason placeholder.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One line: why is this wrong or unproven?"
+          }
+        }
+      }
+    },
+    "refute.correct": {
+      "comment": "Field label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correct statement (optional)"
+          }
+        }
+      }
+    },
+    "refute.correct.prompt": {
+      "comment": "Correct statement placeholder.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is true instead"
+          }
+        }
+      }
+    },
+    "refute.confirm": {
+      "comment": "Refute confirm button.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record"
+          }
+        }
+      }
+    },
+    "sheet.tryAgain": {
+      "comment": "sheet.tryAgain",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "verify.intro": {
+      "comment": "verify.intro",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're confirming this document is correct as of the latest commit."
+          }
+        }
+      }
+    },
+    "verify.intro.branch %@": {
+      "comment": "verify.intro.branch %@",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're confirming this document is correct as of the latest commit on %@."
+          }
+        }
+      }
+    },
+    "verify.confirm": {
+      "comment": "verify.confirm",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify"
+          }
+        }
+      }
+    },
+    "verify.details": {
+      "comment": "verify.details",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technical details"
+          }
+        }
+      }
+    },
+    "verify.details.commit %@": {
+      "comment": "verify.details.commit %@",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest commit: %@"
+          }
+        }
+      }
+    },
+    "refute.editDetails": {
+      "comment": "refute.editDetails",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit details"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

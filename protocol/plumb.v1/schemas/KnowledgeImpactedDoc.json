@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeImpactedDoc.json",
+  "title": "KnowledgeImpactedDoc",
+  "description": "One document a change reaches (APP_DESIGN 12.2.1 impact_of_changes).",
+  "type": "object",
+  "properties": {
+    "doc": {
+      "$ref": "KnowledgeDocRef.json"
+    },
+    "tier": {
+      "$ref": "RelationshipTier.json"
+    },
+    "confidence": {
+      "type": "number",
+      "description": "Propagation score, 0 to 1.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "via": {
+      "type": "string",
+      "description": "The edge path, for example docs/x.md -references-> src/a.go."
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "description": "Lines of the document that point at the change, when known."
+    },
+    "excerpt": {
+      "type": "string",
+      "description": "The referencing line's text (untrusted)."
+    },
+    "updated_in_change": {
+      "type": "boolean",
+      "description": "True when the change also edits this document."
+    }
+  },
+  "required": [
+    "doc",
+    "tier",
+    "confidence",
+    "via",
+    "updated_in_change"
+  ]
+}

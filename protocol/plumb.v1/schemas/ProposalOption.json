@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalOption.json",
+  "title": "ProposalOption",
+  "description": "One way a proposed decision could go, as the agent weighed it. A person picks one when they accept, or answers in their own words.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Names the option when accepting (proposals.accept option_id). Stable for the proposal.",
+      "minLength": 1
+    },
+    "label": {
+      "type": "string",
+      "description": "The option in a few words.",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "description": "One line on what it means. Absent when the label says it all."
+    },
+    "recommended": {
+      "type": "boolean",
+      "description": "True for the option the agent picked."
+    },
+    "why": {
+      "type": "string",
+      "description": "Why the agent weighed it that way, in its own words (attested). Absent when it gave none."
+    },
+    "outcome": {
+      "type": "string",
+      "description": "Absent while the proposal waits. After a person decides: chosen for the option they picked, considered for the others (looked at, not chosen)."
+    }
+  },
+  "required": ["id", "label", "recommended"]
+}

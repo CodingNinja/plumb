@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ValidityInfo.json",
+  "title": "ValidityInfo",
+  "description": "The validity clock (APP_DESIGN 5.4.5).",
+  "type": "object",
+  "properties": {
+    "state": {"$ref": "ValidityState.json"},
+    "basis": {"$ref": "Basis.json"},
+    "verified": {"$ref": "VerificationStamp.json", "description": "The newest verification, if any."},
+    "reason": {"type": "string", "description": "Why, for example '1 referenced symbol is missing'."},
+    "diverged": {"type": "integer", "minimum": 0, "description": "Lockfile entries that no longer match."}
+  },
+  "required": ["state", "basis", "diverged"]
+}

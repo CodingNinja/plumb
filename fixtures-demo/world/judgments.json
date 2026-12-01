@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "j_f1dac641c4c8",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-06-01T22:12:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_link@1 finding 1 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_d4643462e9bb",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-06-01T22:13:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_anchor@1 finding 2 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_66583d1201c6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-06-01T22:14:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.case_mismatch@1 finding 3 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_fc7bcb6ae32c",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-06-01T22:15:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.link_to_renamed@1 finding 4 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_5999b4a445d5",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-06-01T22:16:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.missing_reference@1 finding 5 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_9d9911b31947",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-06-01T22:17:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed instructions.command_mismatch@1 finding 6 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_c9b1f2372f0c",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-06-01T22:18:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.toolchain_mismatch@1 finding 7 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_065cc6bb2215",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-06-01T22:19:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.exact@1 finding 8 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_b17f9540585d",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-06-01T22:20:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.near@2 finding 9 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_e3c2592d004f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-06-01T22:21:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.no_inbound@1 finding 10 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_f97ce7471ab6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-06-01T22:22:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.unreachable@1 finding 11 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_cbf2af11db16",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-06-01T22:23:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.island@1 finding 12 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_3238e54b4a61",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-06-01T22:24:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.plan_probably_completed@1 finding 13 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_87f1327060eb",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-06-01T22:25:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.temporary_never_finalised@1 finding 14 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_1da2d5695dd6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-06-01T22:26:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed authority.competing_descriptions@1 finding 15 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_81f19f8eec97",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-06-01T22:27:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.doc_divergence@1 finding 16 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_dca9c85c9ccb",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-06-01T22:28:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed freshness.claim_age@1 finding 17 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_cce07133d632",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-06-01T22:29:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed ownership.no_owner@1 finding 18 on LEDGER_DESIGN.md",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_808561899f09",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "verification",
+    "state": "verified",
+    "at": "2026-06-01T22:30:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Read through against the code",
+    "commit": "a63148a4b9ef896a5926814236e8d054c4235440",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_2e4db6f4fff7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_6fac83976725",
+    "kind": "doc_override",
+    "state": "working_notes",
+    "at": "2026-06-01T22:31:27Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Working notes, not a reference",
+    "scenario": "squashMergeAgentBranch"
+  },
+  {
+    "id": "j_42d825845e09",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-07-04T20:23:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_link@1 finding 1 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_b74c3a907d08",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-07-04T20:24:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_anchor@1 finding 2 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_a7e03e03f5a7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-07-04T20:25:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.case_mismatch@1 finding 3 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_63f15d4eadbf",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-07-04T20:26:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.link_to_renamed@1 finding 4 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_dad9e9f25216",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-07-04T20:27:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.missing_reference@1 finding 5 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_698728340a7f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-07-04T20:28:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed instructions.command_mismatch@1 finding 6 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_9fda3cccc45c",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-07-04T20:29:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.toolchain_mismatch@1 finding 7 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_f4b9cecde99f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-07-04T20:30:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.exact@1 finding 8 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_8f480d760626",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-07-04T20:31:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.near@2 finding 9 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_2dc9c72c19cb",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-07-04T20:32:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.no_inbound@1 finding 10 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_cc32c5228814",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-07-04T20:33:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.unreachable@1 finding 11 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_925698e719cd",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-07-04T20:34:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.island@1 finding 12 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_ba8930f1517b",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-07-04T20:35:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.plan_probably_completed@1 finding 13 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_51120d47ef0e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-07-04T20:36:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.temporary_never_finalised@1 finding 14 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_182f99d610db",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-07-04T20:37:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed authority.competing_descriptions@1 finding 15 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_742e4a79febc",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-07-04T20:38:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.doc_divergence@1 finding 16 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_5675f7885b0d",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-07-04T20:39:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed freshness.claim_age@1 finding 17 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_ead0e433e3af",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-07-04T20:40:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed ownership.no_owner@1 finding 18 on docs/trim-tuning-notes.md",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_da36f9c34631",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "verification",
+    "state": "verified",
+    "at": "2026-07-04T20:41:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Read through against the code",
+    "commit": "3abf8ce4a6114ac9006c9b23b1af96f9c501d822",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_2f55603048df",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_018e14498a3d",
+    "kind": "doc_override",
+    "state": "working_notes",
+    "at": "2026-07-04T20:42:55Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Working notes, not a reference",
+    "scenario": "rebaseAgentBranch"
+  },
+  {
+    "id": "j_563506cbf6ae",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_f02784215f2b",
+    "kind": "verification",
+    "state": "verified",
+    "at": "2026-10-20T09:42:41Z",
+    "actor": {
+      "kind": "human",
+      "name": "a reviewer"
+    },
+    "basis": "judged",
+    "note": "Checked the rate against the decoder source.",
+    "commit": "961016e6094bb4c2d247a95d6ff33608c6aa8643",
+    "scenario": "claimValues"
+  },
+  {
+    "id": "j_fd680d9e9f27",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_fbde0045242f",
+    "kind": "refutation",
+    "state": "refuted",
+    "at": "2026-10-21T16:19:12Z",
+    "actor": {
+      "kind": "human",
+      "name": "a reviewer"
+    },
+    "basis": "judged",
+    "note": "our binnacle · is · S12X. The nearest-relative image is not identity evidence, and the owner states the MCU is unknown and not S12X.",
+    "scenario": "premiseRefusal"
+  },
+  {
+    "id": "j_8e55c0a2648b",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:08:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_link@1 finding 1 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_dccb53686b9f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:08:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_link@1 finding 1 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_3b133525538b",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:09:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_anchor@1 finding 2 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_801305da1379",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:09:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.broken_anchor@1 finding 2 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_6726298fe7a7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:10:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.case_mismatch@1 finding 3 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_9a1b66f1e352",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:10:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.case_mismatch@1 finding 3 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_bc314c7c3792",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:11:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.link_to_renamed@1 finding 4 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_c6eaa560cf7e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:11:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.link_to_renamed@1 finding 4 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_510528ecabb2",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:12:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.missing_reference@1 finding 5 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_5cbad4b388ae",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:12:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed integrity.missing_reference@1 finding 5 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_18f9e0d7cfce",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:13:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed instructions.command_mismatch@1 finding 6 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_f0ee5b72ed29",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:13:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed instructions.command_mismatch@1 finding 6 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_2f1b33f61bf0",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:14:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.toolchain_mismatch@1 finding 7 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_9d18c8c3f0ba",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:14:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.toolchain_mismatch@1 finding 7 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_25d6a23a2a54",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:15:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.exact@1 finding 8 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_2f1134b5000f",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:15:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.exact@1 finding 8 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_1b2f11d8270e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:16:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.near@2 finding 9 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_9423e0b97ec8",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:16:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed duplication.near@2 finding 9 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_4215514c6686",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:17:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.no_inbound@1 finding 10 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_eb75476818e7",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:17:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.no_inbound@1 finding 10 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_638001a6d51a",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:18:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.unreachable@1 finding 11 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_d45754ce8f8a",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:18:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.unreachable@1 finding 11 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_72e54af1897a",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:19:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.island@1 finding 12 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_f0f12d395c79",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:19:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed orphan.island@1 finding 12 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_12119ed1e61a",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:20:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.plan_probably_completed@1 finding 13 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_e7cd867d24cc",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "confirmed",
+    "at": "2026-10-22T18:20:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.plan_probably_completed@1 finding 13 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_3d0b41d19165",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:21:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.temporary_never_finalised@1 finding 14 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_df8d1f5d5090",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "suspected",
+    "at": "2026-10-22T18:21:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed lifecycle.temporary_never_finalised@1 finding 14 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_b7829cd86db9",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:22:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed authority.competing_descriptions@1 finding 15 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_c0941b6a9b3e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "historical",
+    "at": "2026-10-22T18:22:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed authority.competing_descriptions@1 finding 15 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_0639d97214b1",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:23:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.doc_divergence@1 finding 16 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_3d55215a5d59",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "intentional_exception",
+    "at": "2026-10-22T18:23:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed consistency.doc_divergence@1 finding 16 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_22ad3ad2ef68",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:24:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed freshness.claim_age@1 finding 17 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_c14f0cd643c6",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "dismissed",
+    "at": "2026-10-22T18:24:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed freshness.claim_age@1 finding 17 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_844e24494a8b",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:25:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed ownership.no_owner@1 finding 18 on docs/data-retention-policy.md",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_ec8b75b62472",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "finding_state",
+    "state": "verified_correct",
+    "at": "2026-10-22T18:25:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Reviewed ownership.no_owner@1 finding 18 on docs/field-test-log.md",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_03eed2ade74e",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "verification",
+    "state": "verified",
+    "at": "2026-10-22T18:26:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Read through against the code",
+    "commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_9ec0f593ec28",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "verification",
+    "state": "verified",
+    "at": "2026-10-22T18:26:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Read through against the code",
+    "commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494",
+    "scenario": "filterRepoRewrite"
+  },
+  {
+    "id": "j_538f7ddefc25",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_28a7cd504cea",
+    "kind": "doc_override",
+    "state": "working_notes",
+    "at": "2026-10-22T18:27:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Working notes, not a reference",
+    "scenario": "shallowThenUnshallow"
+  },
+  {
+    "id": "j_67ca81705af5",
+    "repo_id": "r_9776797959db",
+    "doc_id": "d_d52ba2170fd4",
+    "kind": "doc_override",
+    "state": "working_notes",
+    "at": "2026-10-22T18:27:24Z",
+    "actor": {
+      "kind": "human",
+      "name": "mara"
+    },
+    "basis": "judged",
+    "note": "Working notes, not a reference",
+    "scenario": "filterRepoRewrite"
+  }
+]

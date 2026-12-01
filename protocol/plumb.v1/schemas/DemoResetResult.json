@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DemoResetResult.json",
+  "title": "DemoResetResult",
+  "description": "demo.reset restored the initial demo state.",
+  "type": "object",
+  "properties": {
+    "as_of": {"type": "string", "format": "date-time", "description": "The demo world's as_of instant (UTC)."}
+  },
+  "required": ["as_of"]
+}

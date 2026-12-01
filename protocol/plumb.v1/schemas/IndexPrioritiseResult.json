@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IndexPrioritiseResult.json",
+  "title": "IndexPrioritiseResult",
+  "description": "index.prioritise: where the file now stands in the queue of files Plumb reads.",
+  "type": "object",
+  "properties": {
+    "position": {"type": "integer", "minimum": 0, "description": "Place in the queue: 0 means it is being read now or has just been read; 1 is next."}
+  },
+  "required": ["position"]
+}

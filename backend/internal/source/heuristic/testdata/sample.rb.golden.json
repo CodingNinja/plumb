@@ -1,0 +1,235 @@
+{
+  "language": "ruby",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.rb::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 67,
+        "end_byte": 464,
+        "start_line": 5,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "class Decoder < Base",
+      "signature_hash": "5d491d9316efb03203b8785738430b3cf5f59bdd2988d83f4a7a92133b07adfc",
+      "body_hash": "3284d6c9a73efc133f7af96e1f9a67b885b25623035114a03f92f79a31dbaebe",
+      "doc_comment": "A frame decoder.\nDecodes bytes.",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.MAX",
+      "name": "MAX",
+      "qualified_name": "Decoder.MAX",
+      "kind": "const",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 90,
+        "end_byte": 97,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 3
+      },
+      "signature": "MAX = 8",
+      "signature_hash": "c41ea01c457ba1dd29905476fb7317d441365b627dfb96fdd0ecd6e6f188b26b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 120,
+        "end_byte": 336,
+        "start_line": 9,
+        "end_line": 20,
+        "col": 3
+      },
+      "signature": "def decode(bytes, strict: false)",
+      "signature_hash": "95dfeec9d5048bbc3893f5cb55e219a4638ed82cfdd2ab0dddecf57d17c6c10e",
+      "body_hash": "aedf539084f3e510d5aa2efe2612a9ceabf87c5f84ad5b94c77d7a561018c84f",
+      "doc_comment": "Decodes bytes.",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.create",
+      "name": "create",
+      "qualified_name": "Decoder.create",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 340,
+        "end_byte": 369,
+        "start_line": 22,
+        "end_line": 24,
+        "col": 3
+      },
+      "signature": "def self.create",
+      "signature_hash": "42c836be7a80f270e8214a269616084a86b46d16e7fc6ecdefd5b99390a65ed7",
+      "body_hash": "2fa86cf8414847fb61e8910005c70a77246ea37c772572e8d773a7d0e295c122",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.size",
+      "name": "size",
+      "qualified_name": "Decoder.size",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 373,
+        "end_byte": 385,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 3
+      },
+      "signature": "def size = 4",
+      "signature_hash": "6b52fe3fe89d283f12fac852ad336ddff382f5f658abb74dcc44ff2fed154e6f",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.build",
+      "name": "build",
+      "qualified_name": "Decoder.build",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 407,
+        "end_byte": 421,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 5
+      },
+      "signature": "def build; end",
+      "signature_hash": "1c0b7512dcba75e0718d525684472440c1210dd62a8019f297e62ee58553498f",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Decoder.secret",
+      "name": "secret",
+      "qualified_name": "Decoder.secret",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 442,
+        "end_byte": 460,
+        "start_line": 34,
+        "end_line": 34,
+        "col": 3
+      },
+      "signature": "def secret; 1; end",
+      "signature_hash": "c78f0857ed8d112f74b7f03e97910952ddaafb0a845779c899897fb477549bdf",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Util",
+      "name": "Util",
+      "qualified_name": "Util",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 466,
+        "end_byte": 509,
+        "start_line": 37,
+        "end_line": 41,
+        "col": 1
+      },
+      "signature": "module Util",
+      "signature_hash": "c59b1da24b1a32b87331b064bab89d86e1e0fd35b92aece695c01e99ebba8092",
+      "body_hash": "b91e90c7ccd5df5f27c99dca99a4ec96c6bbf5be7109d359ab840a22d6efce21",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::Util.helper",
+      "name": "helper",
+      "qualified_name": "Util.helper",
+      "kind": "method",
+      "container": "Util",
+      "range": {
+        "start_byte": 480,
+        "end_byte": 505,
+        "start_line": 38,
+        "end_line": 40,
+        "col": 3
+      },
+      "signature": "def helper(x)",
+      "signature_hash": "6fcc76341e8eb57d16b8944cde6bc08faa7722548ef0cb174872860915045396",
+      "body_hash": "08cfad8c3f502347cf3c498ca5486193eed54c34e05840f2f693da9ccfded448",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rb::top_level",
+      "name": "top_level",
+      "qualified_name": "top_level",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 511,
+        "end_byte": 532,
+        "start_line": 43,
+        "end_line": 45,
+        "col": 1
+      },
+      "signature": "def top_level",
+      "signature_hash": "6f10bc2d523953ea458e5f2eb4d37c35ba02211fccff02beebf4809dcabc69cc",
+      "body_hash": "d17276ea789103604bcae045c75e4e941d8e78bf7189ded0481bbaad3d93e9e9",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "line",
+      "text": "frozen_string_literal: true",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 29,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "A frame decoder.\nDecodes bytes.",
+      "range": {
+        "start_byte": 31,
+        "end_byte": 66,
+        "start_line": 3,
+        "end_line": 4,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 101,
+        "end_byte": 117,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 3
+      },
+      "documents": "Decoder.decode"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIRoute.json",
+  "title": "AIRoute",
+  "description": "How a subject's latest input was answered.",
+  "type": "string",
+  "enum": [
+    "cache",
+    "provider",
+    "queued",
+    "skipped"
+  ],
+  "x-enum-descriptions": {
+    "cache": "From an earlier identical answer.",
+    "provider": "By the on-device model.",
+    "queued": "Waiting its turn for the on-device model.",
+    "skipped": "Not run; skip_reason says why."
+  }
+}

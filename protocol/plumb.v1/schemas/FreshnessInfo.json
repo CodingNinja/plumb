@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FreshnessInfo.json",
+  "title": "FreshnessInfo",
+  "description": "The freshness clock (APP_DESIGN 4.1.2, 5.7.4, 10.6).",
+  "type": "object",
+  "properties": {
+    "band": {"$ref": "FreshnessBand.json"},
+    "top_reason": {"type": "string", "description": "The top reason, shown next to the band."},
+    "score": {"$ref": "FreshnessScore.json", "description": "Absent for unknown and exempt."},
+    "contributions": {"type": "array", "items": {"$ref": "FreshnessContribution.json"}, "maxItems": 10, "description": "Penalties in popover order."},
+    "baseline": {"$ref": "FreshnessBaseline.json"},
+    "unscored": {"type": "array", "items": {"$ref": "UnscoredSignal.json"}, "maxItems": 10, "description": "AI signals, never scored."},
+    "not_considered": {"type": "array", "items": {"type": "string"}, "description": "What the score never considers, for example semantic relationships."},
+    "monitoring": {"$ref": "MonitoringLine.json"}
+  },
+  "required": ["band", "contributions", "unscored", "not_considered"]
+}

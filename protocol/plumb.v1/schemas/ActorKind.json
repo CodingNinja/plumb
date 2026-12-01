@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ActorKind.json",
+  "title": "ActorKind",
+  "description": "Who did something.",
+  "type": "string",
+  "enum": ["human", "agent", "companion", "system"],
+  "x-enum-descriptions": {
+    "human": "A person.",
+    "agent": "An AI agent (Claude Code, Codex, Cursor, …).",
+    "companion": "A person through the iPhone or iPad companion.",
+    "system": "Plumb itself (automatic)."
+  }
+}

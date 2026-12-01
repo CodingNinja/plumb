@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionWatchSource.json",
+  "title": "DecisionWatchSource",
+  "description": "Who made a decision watch.",
+  "type": "string",
+  "enum": ["suggested", "person"],
+  "x-enum-descriptions": {
+    "suggested": "Plumb suggested it from an option the decision rejected or put off, and switched it on by itself.",
+    "person": "A person added it."
+  }
+}

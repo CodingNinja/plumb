@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderSpan.json",
+  "title": "RenderSpan",
+  "description": "Emphasis, strong or strikethrough around inline children.",
+  "type": "object",
+  "properties": {
+    "children": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "The inlines inside."}
+  },
+  "required": ["children"]
+}

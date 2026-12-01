@@ -1,0 +1,13 @@
+{
+  "facts": [
+    {
+      "key": "python.version",
+      "value": "3.12.4",
+      "line": 1,
+      "rule_id": "manifest.python-version@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

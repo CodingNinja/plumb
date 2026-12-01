@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderHtmlRaw.json",
+  "title": "RenderHtmlRaw",
+  "description": "HTML outside the safe subset: shown dimmed as source, never executed.",
+  "type": "object",
+  "properties": {
+    "source": {"type": "string", "description": "The HTML as written."}
+  },
+  "required": ["source"]
+}

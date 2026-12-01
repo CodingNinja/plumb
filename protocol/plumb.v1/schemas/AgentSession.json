@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentSession.json",
+  "title": "AgentSession",
+  "description": "An agent session.",
+  "type": "object",
+  "properties": {
+    "session_id": {"type": "string", "minLength": 1, "description": "The session."},
+    "repo_id": {"type": "string", "minLength": 1, "description": "Repository."},
+    "agent": {"type": "string", "minLength": 1, "description": "Agent name."},
+    "branch": {"type": "string", "description": "Branch."},
+    "worktree": {"type": "string", "description": "Worktree path."},
+    "started_at": {"type": "string", "format": "date-time", "description": "Start (UTC)."},
+    "ended_at": {"type": "string", "format": "date-time", "description": "End (UTC); absent while live."},
+    "live": {"type": "boolean", "description": "True while in progress."},
+    "docs_touched": {"type": "integer", "minimum": 0, "description": "Documents touched."},
+    "commits": {"type": "integer", "minimum": 0, "description": "Commits."},
+    "item_id": {"type": "string", "description": "Its session_receipt Today item, once it exists."}
+  },
+  "required": ["session_id", "repo_id", "agent", "started_at", "live", "docs_touched", "commits"]
+}

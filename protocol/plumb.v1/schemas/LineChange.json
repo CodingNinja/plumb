@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LineChange.json",
+  "title": "LineChange",
+  "description": "One line of a line diff.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "$ref": "LineChangeKind.json"
+    },
+    "old_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Line number in the earlier version; absent for an added line."
+    },
+    "new_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Line number in the later version; absent for a removed line."
+    },
+    "text": {
+      "type": "string",
+      "description": "The line, without its line ending."
+    }
+  },
+  "required": [
+    "kind",
+    "text"
+  ]
+}

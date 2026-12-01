@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HistoryState.json",
+  "title": "HistoryState",
+  "description": "What the History tab can say about a document's past.",
+  "type": "string",
+  "enum": [
+    "available",
+    "empty",
+    "no_docs_touched",
+    "shallow"
+  ],
+  "x-enum-descriptions": {
+    "available": "The document's history is there.",
+    "empty": "No documentation history yet: the repository has no commits that touch documents.",
+    "no_docs_touched": "The repository has commits, but none touched a document.",
+    "shallow": "Only part of the repository's history was fetched, so older changes are missing; the client offers how to fetch the full history."
+  }
+}

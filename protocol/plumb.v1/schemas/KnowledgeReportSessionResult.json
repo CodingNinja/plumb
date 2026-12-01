@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeReportSessionResult.json",
+  "title": "KnowledgeReportSessionResult",
+  "description": "Result of knowledge.reportSession (MCP tool report_session).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "ack": {
+      "type": "boolean",
+      "description": "Always true: the report was recorded for review."
+    },
+    "proposal_id": {
+      "type": "string",
+      "description": "The recorded report.",
+      "minLength": 1
+    },
+    "gate": {
+      "$ref": "KnowledgeSessionGate.json"
+    },
+    "refuted_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeRefutedMatch.json"
+      },
+      "description": "Refuted inferences the summary restates."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "ack",
+    "proposal_id",
+    "gate",
+    "refuted_matches",
+    "_meta"
+  ]
+}

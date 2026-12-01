@@ -1,0 +1,239 @@
+# The state matrix (APP_DESIGN §5.12): every v1 screen and the states it must design and snapshot.
+#
+# Schema 1: screen -> state -> {copy, snapshot, milestone}.
+#   screen     the screen's name as §5.12 lists it
+#   milestone  the milestone that builds the screen (BUILD_PROMPT §6); every cell has its screen's milestone
+#   state      empty | loading | partial | error | ai-off | offline (companion) | a screen's own state
+#   copy       the words the state shows (§4.5.9, §4.5.24, §5.12), or what it does when it has no words
+#   snapshot   the committed reference: <test folder under Tests/>/<suite file>/<reference name>, without the mode
+#              (the four pictures are <reference name>-{light,dark,increaseContrast,reduceTransparency}.png); empty
+#              until the screen's milestone writes it
+#
+# StateMatrixTests (PlumbRenderTests/Coverage) parses this file and fails when a screen at or before
+# clients/apple/Config/CurrentMilestone lacks a row for each of empty, loading, partial, error and ai-off, when a
+# cell at or before that milestone has no snapshot, or when a snapshot named here is missing from disk. Later
+# milestones add their screens' cells here as they write the snapshots; the copy of a cell not drawn in §4.5 is
+# written when the cell is designed.
+schema: 1
+screens:
+  - screen: "Today"
+    milestone: M7a
+    states: []
+  - screen: "Systems"
+    milestone: M7b
+    states:
+      - state: loading
+        copy: "Rows from cached data; on the first index \"Finding systems… 3 of 5 manifests read\"."
+        snapshot: ""
+        milestone: M7b
+      - state: error
+        copy: "Couldn't read Package.swift (it doesn't parse). Systems from the other manifests are shown. [Open in Editor]"
+        snapshot: ""
+        milestone: M7b
+  - screen: "System page"
+    milestone: M7b
+    states: []
+  - screen: "Decisions"
+    milestone: M7b
+    states:
+      - state: ai-off
+        copy: "No \"Possible decisions\" group; footnote \"AI-extracted decisions are off.\" Deterministic sources are unchanged."
+        snapshot: ""
+        milestone: M7b
+  - screen: "Ideas"
+    milestone: M7b
+    states:
+      - state: error
+        copy: "As Decisions: the row keeps a struck source chip \"source missing since a83f21d\"."
+        snapshot: ""
+        milestone: M7b
+  - screen: "Documents"
+    milestone: M7b
+    states:
+      - state: loading
+        copy: "Cards drop in as the index publishes, never reordering under the pointer; header caption \"Indexing 412/2,300\"."
+        snapshot: ""
+        milestone: M7b
+      - state: ai-off
+        copy: "Card summaries show the quoted first paragraph (●) instead of ✦."
+        snapshot: ""
+        milestone: M7b
+  - screen: "Reader"
+    milestone: M6b
+    states:
+      - state: empty
+        copy: "Empty file · created by Cursor 2 d ago, with the quality.empty_document finding shown."
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/anEmptyFile.empty-file"
+        milestone: M6b
+      - state: loading
+        copy: "Loading…: raw text from disk renders at once; inspector sections fill as the index answers; a static caption, never a spinner."
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/loadingIsAStaticCaption.loading"
+        milestone: M6b
+      - state: partial
+        copy: "More of the source loads as you scroll."
+        snapshot: "PlumbRenderTests/Reader/Modes/ReaderModesSnapshotTests/modes.source-large-first-chunk"
+        milestone: M6b
+      - state: error
+        copy: "Couldn't read TRIM_CONTROL.md (permission denied). Showing the last indexed version from a83f21d. [Locate…]"
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/aReadErrorWithTheLastIndexedVersion.error"
+        milestone: M6b
+      - state: ai-off
+        copy: "No ✦ pins; deterministic claim pins are unchanged. One footnote: AI is off. Only checks that don't need AI are shown."
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/aiOffHasNoSparklePinsAndOneFootnote.ai-off"
+        milestone: M6b
+      - state: deleted-since-index
+        copy: "Deleted — showing last version. [Show what referenced it]"
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/deletedSinceTheIndex.deleted"
+        milestone: M6b
+      - state: over-2mb
+        copy: "This file is over 2 MB, so Plumb shows its source and loads it as you scroll."
+        snapshot: "PlumbRenderTests/Reader/Screen/ReaderScreenSnapshotTests/overTwoMegabytes.over-2mb"
+        milestone: M6b
+  - screen: "Agent Context"
+    milestone: M7c
+    states:
+      - state: loading
+        copy: "Stacks render from cached rows; token estimates show \"≈ …\" until counted."
+        snapshot: ""
+        milestone: M7c
+      - state: error
+        copy: "Couldn't read .cursor/rules/arch.mdc (invalid frontmatter, line 3). The other files are checked."
+        snapshot: ""
+        milestone: M7c
+      - state: ai-off
+        copy: "Only lexicon conflicts (commands, package managers, frameworks) are listed; footnote \"Other conflicts need Apple Intelligence.\""
+        snapshot: ""
+        milestone: M7c
+  - screen: "Timeline"
+    milestone: M7c
+    states:
+      - state: loading
+        copy: "Reading history… 412/2,300 commits; recent days are usable immediately."
+        snapshot: ""
+        milestone: M7c
+      - state: partial
+        copy: "History starts 1 Sep (shallow clone). [How to fetch full history]"
+        snapshot: ""
+        milestone: M7c
+      - state: error
+        copy: "git couldn't read history (object a83f21d is missing). Run `git fsck` in Terminal. [Copy command]"
+        snapshot: ""
+        milestone: M7c
+  - screen: "Change Report"
+    milestone: M7c
+    states:
+      - state: ai-off
+        copy: "The Concepts tab is absent; Facts is the default anyway."
+        snapshot: ""
+        milestone: M7c
+  - screen: "Agents"
+    milestone: M7c
+    states:
+      - state: partial
+        copy: "Unhooked sessions show \"inferred ◐\" with the rule and \"Connect your agent for exact receipts.\""
+        snapshot: ""
+        milestone: M7c
+  - screen: "Findings (incl. Safe to archive)"
+    milestone: M7b
+    states:
+      - state: loading
+        copy: "Static \"23 checks running\"; rows appear per check as each finishes. Safe to archive: groups render as their rules publish; the header count reads \"Counting…\" until the first pass ends."
+        snapshot: ""
+        milestone: M7b
+  - screen: "Search/palette"
+    milestone: M7c
+    states:
+      - state: error
+        copy: "The search index is rebuilding. Results may be incomplete. Exact search keeps working on the previous index."
+        snapshot: ""
+        milestone: M7c
+      - state: ai-off
+        copy: "Ask returns the deterministic operator table without prose; footnote."
+        snapshot: ""
+        milestone: M7c
+  - screen: "Refusal Report"
+    milestone: M13
+    states:
+      - state: empty
+        copy: "Paste field focused: \"Paste an agent's reply to see where its reason came from.\""
+        snapshot: ""
+        milestone: M13
+      - state: no-candidates
+        copy: "No project source matches this reply. It may come from the agent's own reasoning or a session instruction."
+        snapshot: ""
+        milestone: M13
+      - state: model-policy
+        copy: "This doesn't come from your project's instructions. No fix options."
+        snapshot: ""
+        milestone: M13
+      - state: ai-off
+        copy: "Attribution stops at Subject match (no Inferred tier); premise extraction is rule-only and says so."
+        snapshot: ""
+        milestone: M13
+  - screen: "Session review"
+    milestone: M13
+    states:
+      - state: ai-off
+        copy: "Paraphrase matching uses FTS (plus embeddings when available); the fault is the deterministic class and its rule, with no model phrasing."
+        snapshot: ""
+        milestone: M13
+  - screen: "Repository page"
+    milestone: M7c
+    states:
+      - state: loading
+        copy: "Briefing as §4.5.2; Quality \"Measuring… 4 of 7 metrics\"; Integrations is immediate."
+        snapshot: ""
+        milestone: M7c
+      - state: partial
+        copy: "Partial (no git): Quality shows only the metrics that don't need history, each labelled \"needs git history\" otherwise."
+        snapshot: ""
+        milestone: M7c
+  - screen: "Settings panes"
+    milestone: M7c
+    states:
+      - state: error
+        copy: "Settings > Companion: the entitlement self-check copy; LAN pairing stays available."
+        snapshot: ""
+        milestone: M7c
+  - screen: "Menu bar extra"
+    milestone: M7a
+    states:
+      - state: empty
+        copy: "No repositories yet. [Add Repository…]"
+        snapshot: ""
+        milestone: M7a
+      - state: error
+        copy: "\"Watching paused\" [Resume] · per repo \"Lost access to telltale\" [Locate…]."
+        snapshot: ""
+        milestone: M7a
+  - screen: "Companion Welcome/Pairing"
+    milestone: M10
+    states: []
+  - screen: "Companion Today"
+    milestone: M10
+    states: []
+  - screen: "Companion Knowledge"
+    milestone: M10
+    states:
+      - state: partial
+        copy: "Decisions aren't included in Studio's iCloud snapshot yet. Connect on the same network to load them."
+        snapshot: ""
+        milestone: M10
+  - screen: "Companion Library"
+    milestone: M10
+    states: []
+  - screen: "Companion Activity"
+    milestone: M10
+    states: []
+  - screen: "Companion Search"
+    milestone: M10
+    states: []
+  - screen: "Companion Reader"
+    milestone: M10
+    states: []
+  - screen: "Companion Findings"
+    milestone: M10
+    states: []
+  - screen: "Companion Settings"
+    milestone: M10
+    states: []

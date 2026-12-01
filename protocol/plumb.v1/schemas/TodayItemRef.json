@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodayItemRef.json",
+  "title": "TodayItemRef",
+  "description": "A short reference to a Today item, for the repo row and menu bar.",
+  "type": "object",
+  "properties": {
+    "item_id": {"type": "string", "minLength": 1, "description": "The item."},
+    "kind": {"$ref": "TodayItemKind.json"},
+    "title": {"type": "string", "minLength": 1, "description": "Its title."}
+  },
+  "required": ["item_id", "kind", "title"]
+}

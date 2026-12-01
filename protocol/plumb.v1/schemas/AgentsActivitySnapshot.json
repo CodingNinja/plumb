@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentsActivitySnapshot.json",
+  "title": "AgentsActivitySnapshot",
+  "description": "Agent sessions in progress.",
+  "type": "object",
+  "properties": {
+    "live": {"type": "array", "items": {"$ref": "AgentSession.json"}, "maxItems": 200, "description": "Live sessions."}
+  },
+  "required": ["live"]
+}

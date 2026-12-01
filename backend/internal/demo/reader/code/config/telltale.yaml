@@ -1,0 +1,7 @@
+trim:
+  rate_hz: 20
+  max_angle: 12
+ble:
+  scan_timeout_ms: 5000
+dashboard:
+  refresh_s: 5

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionsWhyResult.json",
+  "title": "SessionsWhyResult",
+  "description": "Result of sessions.why: why the agent said what it said in one turn.",
+  "type": "object",
+  "properties": {
+    "premises": {
+      "type": "array",
+      "items": {
+        "$ref": "BeliefPremise.json"
+      },
+      "description": "What the turn relied on, weakest first."
+    },
+    "never_read": {
+      "type": "array",
+      "items": {
+        "$ref": "NeverReadDoc.json"
+      },
+      "description": "Relevant documents the agent never read, at most 3.",
+      "maxItems": 3
+    },
+    "fault": {
+      "$ref": "SessionFault.json"
+    },
+    "fixes": {
+      "type": "array",
+      "items": {
+        "$ref": "CorrectionFix.json"
+      },
+      "description": "The correction plan, in order; empty when fault is none."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "premises",
+    "never_read",
+    "fault",
+    "fixes",
+    "_meta"
+  ]
+}

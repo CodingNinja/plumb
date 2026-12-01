@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/FindingCategory.json",
+  "title": "FindingCategory",
+  "description": "Finding category (APP_DESIGN 9.2 findings.category).",
+  "type": "string",
+  "enum": ["integrity", "staleness", "duplication", "orphan", "authority", "lifecycle", "consistency", "coverage", "provenance", "agent", "instructions", "quality", "decision", "safety"],
+  "x-enum-descriptions": {
+    "integrity": "Integrity findings.",
+    "staleness": "Staleness findings.",
+    "duplication": "Duplication findings.",
+    "orphan": "Orphan findings.",
+    "authority": "Authority findings.",
+    "lifecycle": "Lifecycle findings.",
+    "consistency": "Consistency findings.",
+    "coverage": "Coverage findings.",
+    "provenance": "Provenance findings.",
+    "agent": "Agent findings.",
+    "instructions": "Instructions findings.",
+    "quality": "Quality findings.",
+    "decision": "Decision findings.",
+    "safety": "Safety findings."
+  }
+}

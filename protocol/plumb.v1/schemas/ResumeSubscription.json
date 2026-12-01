@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ResumeSubscription.json",
+  "title": "ResumeSubscription",
+  "description": "A subscription the client had before it reconnected.",
+  "type": "object",
+  "properties": {
+    "sub": {"type": "string", "minLength": 1, "description": "The subscription id from the earlier session."},
+    "topic": {"$ref": "Topic.json"},
+    "cursor": {"type": "string", "minLength": 1, "description": "The last cursor the client applied."}
+  },
+  "required": ["sub", "topic", "cursor"]
+}

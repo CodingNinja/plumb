@@ -1,0 +1,11 @@
+{
+  "kind": "plumb-demo",
+  "world_version": 1,
+  "generated_from": {
+    "profile": "small",
+    "seed": 42,
+    "generator_version": 3,
+    "head_commit": "4ed00099eb5a96ac8320a2f027f91428bdd1d494"
+  },
+  "as_of": "2026-10-23T09:00:00Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Severity.json",
+  "title": "Severity",
+  "description": "Finding severity (APP_DESIGN 5.4.4).",
+  "type": "string",
+  "enum": ["critical", "high", "medium", "low", "info"],
+  "x-enum-descriptions": {
+    "critical": "Critical.",
+    "high": "High.",
+    "medium": "Medium.",
+    "low": "Low.",
+    "info": "Info."
+  }
+}

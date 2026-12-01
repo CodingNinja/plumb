@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/IdeaRow.json",
+  "title": "IdeaRow",
+  "description": "One row of the Ideas list (APP_DESIGN 4.5.7): an idea, open question or rejected alternative found in the repository.",
+  "type": "object",
+  "properties": {
+    "key": {"type": "string", "description": "The idea's key.", "minLength": 1},
+    "title": {"type": "string", "description": "Title.", "minLength": 1},
+    "status": {"type": "string", "description": "An open string: proposed, exploring, deferred, rejected, abandoned, open_question or implemented."},
+    "basis": {"$ref": "Basis.json", "description": "How it is known."},
+    "extractor": {"type": "string", "description": "What found it, for example rule:madr-options@1 or agent."},
+    "summary": {"type": "string", "description": "Summary."},
+    "source_path": {"type": "string", "description": "Repository-relative path of the source document, when it is a document in the scope; absent otherwise."},
+    "source_line": {"type": "integer", "minimum": 1, "description": "Line in the source; absent when unknown."},
+    "reasoning": {"type": "string", "description": "Reasoning text."},
+    "why_not": {"type": "string", "description": "Why it was not taken."},
+    "revisit_when": {"type": "string", "description": "The condition to revisit it."},
+    "related_decision": {"type": "string", "description": "Key of the related decision."},
+    "subsystem": {"type": "string", "description": "Key of the system it belongs to."},
+    "source_doc_uid": {"type": "string", "description": "The source document's id, so a client can open it; absent when the source is not a document in the scope."},
+    "related_paths": {"type": "array", "items": {"type": "string"}, "maxItems": 50, "description": "Repository-relative paths of the code the idea is about."},
+    "related_decision_title": {"type": "string", "description": "The title of the related decision; absent when there is none or it is not visible."},
+    "subsystem_title": {"type": "string", "description": "The title of the system it belongs to; absent when it has none."},
+    "related_documents": {"type": "array", "items": {"$ref": "IdeaRelatedDocument.json"}, "maxItems": 12, "description": "Every document in the repository the idea's line links to, with its role. Absent when there is none."},
+    "revisit_milestone": {"$ref": "IdeaMilestone.json", "description": "The milestone the revisit condition names, when the repository's plans have it. Absent otherwise."},
+    "source_label": {"type": "string", "description": "A plain sentence for where the idea was found, for example 'Backlog list in docs/plans/backlog.md'. Absent when the client should word it from the extractor."},
+    "date": {"type": "string", "minLength": 10, "maxLength": 10, "description": "When the idea was written down (YYYY-MM-DD): the source document's front matter date, else when that document first appeared in the repository. Absent when neither is known (an idea from a commit or an agent)."},
+    "date_from": {"$ref": "KnowledgeDateSource.json", "description": "Where date came from: frontmatter or first_seen. Absent with date."}
+  },
+  "required": ["key", "title", "status", "basis", "extractor"]
+}

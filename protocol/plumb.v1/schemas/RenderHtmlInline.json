@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderHtmlInline.json",
+  "title": "RenderHtmlInline",
+  "description": "Inline HTML of the safe subset.",
+  "type": "object",
+  "properties": {
+    "tag": {"$ref": "HtmlInlineTag.json"},
+    "children": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Content; empty for br."}
+  },
+  "required": ["tag", "children"]
+}

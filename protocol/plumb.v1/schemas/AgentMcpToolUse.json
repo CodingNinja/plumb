@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AgentMcpToolUse.json",
+  "title": "AgentMcpToolUse",
+  "description": "One MCP tool an agent called in a session, and how many times.",
+  "type": "object",
+  "properties": {
+    "tool": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Tool name as the agent calls it, for example mcp__plumb__search."
+    },
+    "calls": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "How many times it was called."
+    }
+  },
+  "required": [
+    "tool",
+    "calls"
+  ]
+}

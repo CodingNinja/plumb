@@ -1,0 +1,78 @@
+---
+// Every page: the head (title, description, canonical, social card, theme colours, icons, manifest), the mark
+// sprite once, the skip link and header, the page's content in <main id="main">, and the footer.
+import "../styles/tokens.css";
+import "../styles/components.css";
+import "../styles/base.css";
+import { site } from "../copy/site.ts";
+import { colour } from "../lib/tokens.ts";
+import Sprite from "../components/ui/Sprite.astro";
+import Header from "../components/shell/Header.astro";
+import Footer from "../components/shell/Footer.astro";
+
+interface Props {
+  /** The whole <title>, from the page's copy `meta.title`. */
+  title: string;
+  /** From the page's copy `meta.description`. */
+  description: string;
+  /** Keep the page out of search results (the closed account pages, the 404). */
+  noindex?: boolean;
+  /** The social card; defaults to /social.jpg. */
+  image?: { src: string; width: number; height: number; alt: string };
+  /** The canonical route; defaults to this page's path. */
+  path?: string;
+  mainClass?: string;
+}
+const {
+  title,
+  description,
+  noindex = false,
+  image = { src: "/social.jpg", width: 1200, height: 630, alt: `${site.name}: ${site.tagline}` },
+  mainClass,
+} = Astro.props;
+const raw = Astro.props.path ?? Astro.url.pathname;
+// With build.format "file" the home page renders as /index; every route is written without a trailing slash.
+const path = raw.replace(/\.html$/, "").replace(/\/index$/, "").replace(/\/$/, "") || "/";
+const canonical = new URL(path, site.url).href;
+const imageUrl = new URL(image.src, site.url).href;
+---
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content={colour("ds-bg-window", "light")} />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content={colour("ds-bg-window", "dark")} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/icons/plumb-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:width" content={String(image.width)} />
+    <meta property="og:image:height" content={String(image.height)} />
+    <meta property="og:image:alt" content={image.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    <meta name="twitter:image:alt" content={image.alt} />
+  </head>
+  <body>
+    <Sprite />
+    <Header path={path} />
+    <main id="main" tabindex="-1" class={mainClass}>
+      <slot />
+    </main>
+    <Footer path={path} />
+  </body>
+</html>

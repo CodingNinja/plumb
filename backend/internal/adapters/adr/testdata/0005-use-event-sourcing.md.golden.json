@@ -1,0 +1,272 @@
+{
+  "minhash_sha256": "d617094504318314bb89fd238c0f74121fdffadbffd2d44a4d3a4c1fd6859cc8",
+  "output": {
+    "content": {
+      "byte_size": 401,
+      "line_count": 19,
+      "word_count": 62,
+      "title": "5. Use event sourcing for the order service",
+      "title_source": "h1",
+      "first_paragraph": "Date: 2024-03-14",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "1ff503056e087c52b189dcd210de7a05d244f93215e00c55842d96000e0d2c27",
+      "minhash": [],
+      "simhash": 12254050272104493107,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 4
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0.14285714285714285
+        },
+        {
+          "name": "headings",
+          "value": 5
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "5. Use event sourcing for the order service",
+        "anchor": "5-use-event-sourcing-for-the-order-service",
+        "path": "5. Use event sourcing for the order service",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 400,
+          "start_line": 1,
+          "end_line": 19,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 45,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 10,
+        "body_sha256": "1f329042e6ec6c87df0ba9a1422f09ca9b5eddde9f1d502a7e3dc5cb49d60843",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "Status",
+        "anchor": "status",
+        "path": "5. Use event sourcing for the order service › Status",
+        "range": {
+          "start_byte": 65,
+          "end_byte": 84,
+          "start_line": 5,
+          "end_line": 7,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 65,
+          "end_byte": 74,
+          "start_line": 5,
+          "end_line": 5,
+          "col": 1
+        },
+        "word_count": 2,
+        "body_sha256": "a00fb0c50741f81bb51d35b4475a4357f8039aabd896a21036bc516839401595",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 3,
+        "parent": 1,
+        "level": 2,
+        "heading": "Context",
+        "anchor": "context",
+        "path": "5. Use event sourcing for the order service › Context",
+        "range": {
+          "start_byte": 86,
+          "end_byte": 210,
+          "start_line": 9,
+          "end_line": 11,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 86,
+          "end_byte": 96,
+          "start_line": 9,
+          "end_line": 9,
+          "col": 1
+        },
+        "word_count": 21,
+        "body_sha256": "42e922a27c83a41e3ada8f15fe8516b386e0e4478227ce66ca654e0d430bef19",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 4,
+        "parent": 1,
+        "level": 2,
+        "heading": "Decision",
+        "anchor": "decision",
+        "path": "5. Use event sourcing for the order service › Decision",
+        "range": {
+          "start_byte": 212,
+          "end_byte": 325,
+          "start_line": 13,
+          "end_line": 15,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 212,
+          "end_byte": 223,
+          "start_line": 13,
+          "end_line": 13,
+          "col": 1
+        },
+        "word_count": 19,
+        "body_sha256": "6076d4bca57003748d860c17fdd21fc7da0d8ad352dc5ddc440815c68c92be21",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 5,
+        "parent": 1,
+        "level": 2,
+        "heading": "Consequences",
+        "anchor": "consequences",
+        "path": "5. Use event sourcing for the order service › Consequences",
+        "range": {
+          "start_byte": 327,
+          "end_byte": 400,
+          "start_line": 17,
+          "end_line": 19,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 327,
+          "end_byte": 342,
+          "start_line": 17,
+          "end_line": 17,
+          "col": 1
+        },
+        "word_count": 10,
+        "body_sha256": "a76ac598650134e1fbc79b448f999fa4aae9c165bc80662e6a8fdd5445744eb9",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [
+      {
+        "key": "adr:0005",
+        "title": "Use event sourcing for the order service",
+        "question": "",
+        "status": "accepted",
+        "decided_at": "2024-03-14T00:00:00Z",
+        "decided_commit": "",
+        "source_kind": "adr",
+        "source_anchor": "5-use-event-sourcing-for-the-order-service",
+        "source_range": {
+          "start_byte": 0,
+          "end_byte": 400,
+          "start_line": 1,
+          "end_line": 19,
+          "col": 1
+        },
+        "context": "The order service must keep a full audit trail and rebuild any past state. Updating rows in place loses history.",
+        "decision_text": "We will record every order change as an immutable event and derive current state from the event log.",
+        "consequences": "Reads need projections. The team must learn the pattern.",
+        "rationale_quote": "",
+        "superseded_by_key": "",
+        "options": [],
+        "extractor": "adr.decision@1",
+        "basis": "observed"
+      }
+    ],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  }
+}

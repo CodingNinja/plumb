@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderTableCell.json",
+  "title": "RenderTableCell",
+  "description": "A table cell.",
+  "type": "object",
+  "properties": {
+    "inlines": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "Cell text."},
+    "numeric": {"type": "boolean", "description": "True when the cell is a number, so clients right-align it without parsing text."}
+  },
+  "required": ["inlines", "numeric"]
+}

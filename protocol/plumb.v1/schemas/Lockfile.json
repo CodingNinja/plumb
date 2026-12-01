@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Lockfile.json",
+  "title": "Lockfile",
+  "description": "The verification lockfile.",
+  "type": "object",
+  "properties": {
+    "commit": {"type": "string", "minLength": 1, "description": "Verified commit."},
+    "verified_at": {"type": "string", "format": "date-time", "description": "When (UTC)."},
+    "by": {"$ref": "ActorInfo.json"},
+    "note": {"type": "string", "description": "Note given at verification."},
+    "entries": {"type": "array", "items": {"$ref": "LockEntry.json"}, "maxItems": 2000, "description": "Locked dependencies."}
+  },
+  "required": ["commit", "verified_at", "by", "entries"]
+}

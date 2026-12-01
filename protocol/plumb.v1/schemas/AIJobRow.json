@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIJobRow.json",
+  "title": "AIJobRow",
+  "description": "One AI job in ai.jobs' snapshot: what is being worked on now.",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The job."
+    },
+    "task": {
+      "type": "string",
+      "description": "Which kind of task it is, for example summaries."
+    },
+    "state": {
+      "$ref": "AIJobRowState.json",
+      "description": "Waiting or being worked on."
+    },
+    "partial": {
+      "type": "string",
+      "description": "The text written so far while the job runs (streaming); absent until the model has produced some and once the job is done."
+    }
+  },
+  "required": [
+    "job_id",
+    "task",
+    "state"
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "language": "javascript",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.js::trim",
+      "name": "trim",
+      "qualified_name": "trim",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 35,
+        "end_byte": 161,
+        "start_line": 4,
+        "end_line": 8,
+        "col": 1
+      },
+      "signature": "export function trim(input, depth = 1)",
+      "signature_hash": "ee5bea1dab2a5c2812646d1f545e550a5d4d8ebf8cc9df5a9b18cb7df88c5c09",
+      "body_hash": "eac8eba7123a2a9703272cae67c653681855a45b4cf41626912d99c31acc3fc7",
+      "doc_comment": "Trims input.",
+      "exported": true
+    },
+    {
+      "key": "sample.js::double",
+      "name": "double",
+      "qualified_name": "double",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 163,
+        "end_byte": 198,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "signature": "export const double = (x)",
+      "signature_hash": "466c7907242d8d9229b5b50a11c8c1694e298eafabc8ebbabb9f6e90ffc5facd",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::handler",
+      "name": "handler",
+      "qualified_name": "handler",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 199,
+        "end_byte": 249,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 1
+      },
+      "signature": "const handler = async function (req)",
+      "signature_hash": "9cb23e4883912e7f463daa4f86f80c9c7889822a988b817874f336ba48221d91",
+      "body_hash": "4c071c3330125cde9ce10b97f2627e3d5deea2bd316f9f4cd761a92b5e426d4d",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.js::MAX_DEPTH",
+      "name": "MAX_DEPTH",
+      "qualified_name": "MAX_DEPTH",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 251,
+        "end_byte": 271,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 1
+      },
+      "signature": "const MAX_DEPTH = 8",
+      "signature_hash": "6a89ba57f63d42154a239a78fcb625941821a4b8fa37c8b4eebbf3241c00f36b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.js::counter",
+      "name": "counter",
+      "qualified_name": "counter",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 272,
+        "end_byte": 288,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 1
+      },
+      "signature": "let counter = 0",
+      "signature_hash": "97a3464990d24f4d743810f715b2bc255e26ab1011e5508a43f9ab70fca50c4b",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.js::Engine",
+      "name": "Engine",
+      "qualified_name": "Engine",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 309,
+        "end_byte": 667,
+        "start_line": 16,
+        "end_line": 31,
+        "col": 1
+      },
+      "signature": "export class Engine extends Base",
+      "signature_hash": "00b4e80d8706d9faedb61a5290e1dfcc169767df3e022d2a5eded09e6c89243a",
+      "body_hash": "9ecf7d31dece2afe6b12b7fa9980ee70e420d260f12c9990fcdf6198658c0fcf",
+      "doc_comment": "The engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.VERSION",
+      "name": "VERSION",
+      "qualified_name": "Engine.VERSION",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 346,
+        "end_byte": 365,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 3
+      },
+      "signature": "static VERSION = 3",
+      "signature_hash": "8cbcdd5f879f8b95ccc241b995d6dbcf4a31b81cf46e674f900125fbd9ee316e",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.#cache",
+      "name": "#cache",
+      "qualified_name": "Engine.#cache",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 368,
+        "end_byte": 387,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 3
+      },
+      "signature": "#cache = new Map()",
+      "signature_hash": "4c625695b61ffec077f20b282e16dc9c72e4a6d016b86b8df601bb9394f24e69",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.js::Engine.constructor",
+      "name": "constructor",
+      "qualified_name": "Engine.constructor",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 391,
+        "end_byte": 439,
+        "start_line": 20,
+        "end_line": 20,
+        "col": 3
+      },
+      "signature": "constructor(name)",
+      "signature_hash": "2d712f7283f606372f3b85be4317b80b365ed417a787fbe12b03607dd6cd97f6",
+      "body_hash": "90601924cd4a6565757c295fa7daeb721a2316191a7aa4cacc470d38563b3d61",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.apply",
+      "name": "apply",
+      "qualified_name": "Engine.apply",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 471,
+        "end_byte": 537,
+        "start_line": 23,
+        "end_line": 26,
+        "col": 3
+      },
+      "signature": "apply(input)",
+      "signature_hash": "065975ada02157bdd74ba3a10681f882a24a887814ae81176d8c352d9309ee1c",
+      "body_hash": "cae7d25bb4b436a252e318a7a5bc9b175cd6f23923762c8e3e24818c7a5ffc44",
+      "doc_comment": "Applies the rules.",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.create",
+      "name": "create",
+      "qualified_name": "Engine.create",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 541,
+        "end_byte": 584,
+        "start_line": 28,
+        "end_line": 28,
+        "col": 3
+      },
+      "signature": "static create()",
+      "signature_hash": "0ef1702e58349bb3f9ab88f64c6651d6759c838656f1b2b777fe341e263f23c8",
+      "body_hash": "90b86f4477d02c9830b2b292bcdae8229907328208c3603f9d869c75069ec991",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.size",
+      "name": "size",
+      "qualified_name": "Engine.size",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 587,
+        "end_byte": 626,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 3
+      },
+      "signature": "get size()",
+      "signature_hash": "c0fa818bc542c85f00c995fd2e81a7bdebe43c7d6af61abf63229f4ef951ad66",
+      "body_hash": "7c55b8f0eb9ea664621f64da7bd17c98933a132ab037ec6c1e2bb4e7918184e0",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::Engine.onClick",
+      "name": "onClick",
+      "qualified_name": "Engine.onClick",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 629,
+        "end_byte": 665,
+        "start_line": 30,
+        "end_line": 30,
+        "col": 3
+      },
+      "signature": "onClick = () => { this.apply(''); }",
+      "signature_hash": "33bab9245950631cb056b142f8ada68952c554527488e441519a7d4fadea251a",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.js::legacy",
+      "name": "legacy",
+      "qualified_name": "legacy",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 669,
+        "end_byte": 713,
+        "start_line": 33,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "function legacy()",
+      "signature_hash": "40f8ef5fe59bb732c5153b05808f029baeb951d609e9e0c5f87b421a7c7da148",
+      "body_hash": "a1536a56fb2041beb58295e61a163e350f3aebd86d342a4658ac29747f35bb39",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Trims input.",
+      "range": {
+        "start_byte": 15,
+        "end_byte": 34,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "trim"
+    },
+    {
+      "kind": "doc",
+      "text": "The engine.",
+      "range": {
+        "start_byte": 290,
+        "end_byte": 308,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 1
+      },
+      "documents": "Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies the rules.",
+      "range": {
+        "start_byte": 443,
+        "end_byte": 468,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 3
+      },
+      "documents": "Engine.apply"
+    }
+  ]
+}

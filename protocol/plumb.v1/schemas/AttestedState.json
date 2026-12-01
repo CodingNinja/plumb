@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AttestedState.json",
+  "title": "AttestedState",
+  "description": "An agent's attested state: shown as 'Agent says: …', never effective.",
+  "type": "object",
+  "properties": {
+    "state": {"$ref": "FindingJudgment.json"},
+    "agent": {"type": "string", "minLength": 1, "description": "The agent."},
+    "at": {"type": "string", "format": "date-time", "description": "When (UTC)."}
+  },
+  "required": ["state", "agent", "at"]
+}

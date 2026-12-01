@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/Account.json",
+  "title": "Account",
+  "description": "What the principal may use (AM1 6.1 Entitlements). The daemon and the UI read this, never a hard-coded flag.",
+  "type": "object",
+  "properties": {
+    "subject_id": {"type": "string", "minLength": 1, "description": "The principal's subject id."},
+    "display": {"type": "string", "description": "Display name."},
+    "email": {"type": "string", "description": "Email address, when the identity system has one."},
+    "avatar_url": {"type": "string", "description": "Avatar image URL, when the identity system has one."},
+    "org": {"$ref": "AccountOrg.json"},
+    "features": {"type": "object", "additionalProperties": {"type": "boolean"}, "description": "Feature key to enabled. A key that is absent is off."},
+    "limits": {"type": "object", "additionalProperties": {"type": "integer", "minimum": -1}, "description": "Limit key to its value; -1 means unlimited."},
+    "billing_state": {"$ref": "BillingState.json"}
+  },
+  "required": ["subject_id", "display", "org", "features", "limits", "billing_state"]
+}

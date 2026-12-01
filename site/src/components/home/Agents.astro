@@ -1,0 +1,24 @@
+---
+// AI tools (BRIEF 8.2): title, paragraph, the four points as a list, the note.
+import Section from "../page/Section.astro";
+import { home } from "../../copy/home.ts";
+
+const a = home.agents;
+---
+<Section ground="reader" labelledby="agents-title">
+  <div class="page-split page-split--flip page-split--top">
+    <div class="page-split__words">
+      <h2 id="agents-title" class="t-web-h2 page-title">{a.title}</h2>
+      <p class="t-web-lead page-lead">{a.body}</p>
+      <p class="t-web-small page-note">{a.note}</p>
+    </div>
+    <ul class="page-list page-split__visual agents__points">
+      {a.points.map((p) => <li class="t-web-h3">{p}</li>)}
+    </ul>
+  </div>
+</Section>
+
+<style>
+  .agents__points > li { font-size: 26px; line-height: 34px; padding-block: var(--ds-space-xl); }
+  @media (max-width: 734px) { .agents__points > li { font-size: 20px; line-height: 27px; padding-block: var(--ds-space-l); } }
+</style>

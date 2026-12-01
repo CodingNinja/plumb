@@ -1,0 +1,303 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "notif.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading your notification settings…"
+          }
+        }
+      }
+    },
+    "notif.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb couldn’t read your notification settings"
+          }
+        }
+      }
+    },
+    "notif.needsRestart": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb’s background service is older than this app. Quit and reopen Plumb to change notification settings."
+          }
+        }
+      }
+    },
+    "notif.master": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        }
+      }
+    },
+    "notif.master.on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On. Plumb sends a short daily summary and, rarely, an alert that can’t wait."
+          }
+        }
+      }
+    },
+    "notif.master.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off. Plumb sends nothing; everything waits in Today. Turn on to get a daily summary."
+          }
+        }
+      }
+    },
+    "notif.master.notAsked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off. Plumb needs your permission to show notifications. Choose Turn On… and macOS will ask you once."
+          }
+        }
+      }
+    },
+    "notif.master.denied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications are off in System Settings, so Plumb can’t show any. Open System Settings, find Plumb and allow notifications."
+          }
+        }
+      }
+    },
+    "notif.master.turnOn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On…"
+          }
+        }
+      }
+    },
+    "notif.master.openSystemSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        }
+      }
+    },
+    "notif.section.summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily summary"
+          }
+        }
+      }
+    },
+    "notif.summary.time": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send it at"
+          }
+        }
+      }
+    },
+    "notif.summary.time.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One notification a day, at this time on this Mac."
+          }
+        }
+      }
+    },
+    "notif.summary.onlyIfChanged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only when something changed"
+          }
+        }
+      }
+    },
+    "notif.summary.onlyIfChanged.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On a quiet day, nothing is sent."
+          }
+        }
+      }
+    },
+    "notif.section.alerts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alerts that can’t wait"
+          }
+        }
+      }
+    },
+    "notif.alert.sourceOfTruth": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A trusted document or agent file broke"
+          }
+        }
+      }
+    },
+    "notif.alert.sourceOfTruth.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A source of truth or an agent instruction file now points at something that is gone or wrong."
+          }
+        }
+      }
+    },
+    "notif.alert.sessionDocDebt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An agent finished and left documents out of date"
+          }
+        }
+      }
+    },
+    "notif.alert.sessionDocDebt.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A coding agent’s session ended without updating the documents it changed things for."
+          }
+        }
+      }
+    },
+    "notif.alert.dejaVu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An agent suggested something you rejected before"
+          }
+        }
+      }
+    },
+    "notif.alert.dejaVu.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An agent proposed an option that was already turned down."
+          }
+        }
+      }
+    },
+    "notif.caps": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At most 2 alerts per repository a day, 4 in all. Everything else waits in Today. Plumb will never ask for more than about five minutes a day."
+          }
+        }
+      }
+    },
+    "notif.focus": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plumb respects Focus: while a Focus is on, nothing is shown unless you allow Plumb in that Focus."
+          }
+        }
+      }
+    },
+    "notif.section.mute": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mute a repository"
+          }
+        }
+      }
+    },
+    "notif.mute.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A muted repository sends no alerts and no summary lines. Its news still waits in Today."
+          }
+        }
+      }
+    },
+    "notif.mute.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on to stop notifications about this repository. Its news still waits in Today."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

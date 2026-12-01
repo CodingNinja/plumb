@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/EpistemicLabel.json",
+  "title": "EpistemicLabel",
+  "description": "The repository's own epistemic label and how Plumb maps it (APP_DESIGN 4.5.9).",
+  "type": "object",
+  "properties": {
+    "repo_label": {"type": "string", "minLength": 1, "description": "For example INFERRED."},
+    "maps_to": {"$ref": "AssertionStrength.json"}
+  },
+  "required": ["repo_label", "maps_to"]
+}

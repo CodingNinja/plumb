@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SettingData.json",
+  "title": "SettingData",
+  "description": "A setting value. kind says which member holds it; the others are absent.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "$ref": "SettingKind.json",
+      "description": "Which member holds the value."
+    },
+    "bool": {
+      "type": "boolean",
+      "description": "A bool value."
+    },
+    "int": {
+      "type": "integer",
+      "description": "An int value."
+    },
+    "string": {
+      "type": "string",
+      "description": "An enum value, or a time value (HH:MM, 24-hour)."
+    },
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "A string_list value."
+    }
+  },
+  "required": [
+    "kind"
+  ]
+}

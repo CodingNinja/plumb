@@ -1,0 +1,223 @@
+{
+  "language": "scala",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.scala::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 31,
+        "end_byte": 260,
+        "start_line": 4,
+        "end_line": 15,
+        "col": 1
+      },
+      "signature": "class Decoder(depth: Int) extends Closeable",
+      "signature_hash": "f89eef1d4078a4d621937bf5d12e3d7fc78e816ee38b00b659264a62fdb81c08",
+      "body_hash": "bf91188df7849af047e877e3a2cb476ae52804ea2e62f9f06391f719ddbff84a",
+      "doc_comment": "A decoder.",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Decoder.name",
+      "name": "name",
+      "qualified_name": "Decoder.name",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 79,
+        "end_byte": 95,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 3
+      },
+      "signature": "val name = \"dec\"",
+      "signature_hash": "6871df9bf5e7ffffe29b1c010336a40efcd89b7045021e6a1bda5cc81ccfd99a",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Decoder.count",
+      "name": "count",
+      "qualified_name": "Decoder.count",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 98,
+        "end_byte": 119,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 3
+      },
+      "signature": "private var count = 0",
+      "signature_hash": "158168a0c53c4907b0533a2e4934faf418d9f894b45e387c3f33d44c71af845f",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.scala::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 147,
+        "end_byte": 233,
+        "start_line": 9,
+        "end_line": 12,
+        "col": 3
+      },
+      "signature": "def decode(bytes: Array[Byte]): Option[Frame]",
+      "signature_hash": "0ea21c73cab9494b1143f8248f93e97b732183ff6e5a0bb38be17af9c358d757",
+      "body_hash": "12e8cd4e99b2acd1c5dcf1554717fe8130fb29f8295852b3ad67bbef7c415b84",
+      "doc_comment": "Decodes bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Decoder.size",
+      "name": "size",
+      "qualified_name": "Decoder.size",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 237,
+        "end_byte": 258,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 3
+      },
+      "signature": "def size: Int = count",
+      "signature_hash": "5ab7f873a31cd2ea2e71ec4630563045f56a5783c6da9e49df9a5efc2512bfd2",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Source",
+      "name": "Source",
+      "qualified_name": "Source",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 262,
+        "end_byte": 296,
+        "start_line": 17,
+        "end_line": 17,
+        "col": 1
+      },
+      "signature": "trait Source",
+      "signature_hash": "f050dec6639856694a9836be20cdfbe8a57d4c39abdd5ae910bbc3045ec5b124",
+      "body_hash": "ae193d797f1cd04977209c9705f66b9231f67eba1fdf9b430eb6a039e7a8c379",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Registry",
+      "name": "Registry",
+      "qualified_name": "Registry",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 298,
+        "end_byte": 353,
+        "start_line": 19,
+        "end_line": 19,
+        "col": 1
+      },
+      "signature": "object Registry",
+      "signature_hash": "ad1fc44d268e6bbd6e65bafd8bb5d01b4e503dfbd69f9b632cff7f636d3dd215",
+      "body_hash": "89ec01545d4d2542ae60c797637ddb0506f148e834d38129c714eeb0941dd897",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Pair",
+      "name": "Pair",
+      "qualified_name": "Pair",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 355,
+        "end_byte": 386,
+        "start_line": 21,
+        "end_line": 21,
+        "col": 1
+      },
+      "signature": "case class Pair(a: Int, b: Int)",
+      "signature_hash": "9360582d7aed2e84ae39193580f4803b6aea36433b9d471ddef2b4806304dbe5",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 388,
+        "end_byte": 417,
+        "start_line": 23,
+        "end_line": 23,
+        "col": 1
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "f62b29fdcf6eddc148379f44a7b54669d65e8d67e7bc7ffb75c3c24e9842cc3b",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.scala::Handler",
+      "name": "Handler",
+      "qualified_name": "Handler",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 419,
+        "end_byte": 447,
+        "start_line": 25,
+        "end_line": 25,
+        "col": 1
+      },
+      "signature": "type Handler = Frame => Unit",
+      "signature_hash": "94013732073e39f2480050085ab4e9e55109b031b504dfd2d191bf9a0c7fc571",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "A decoder.",
+      "range": {
+        "start_byte": 13,
+        "end_byte": 30,
+        "start_line": 3,
+        "end_line": 3,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 123,
+        "end_byte": 144,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 3
+      },
+      "documents": "Decoder.decode"
+    }
+  ]
+}

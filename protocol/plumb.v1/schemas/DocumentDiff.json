@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentDiff.json",
+  "title": "DocumentDiff",
+  "description": "documents.diff: a page of the line diff between two versions of a document.",
+  "type": "object",
+  "properties": {
+    "from_commit": {
+      "type": "string",
+      "description": "Earlier version.",
+      "minLength": 1
+    },
+    "to_commit": {
+      "type": "string",
+      "description": "Later version; absent for the working copy."
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "$ref": "LineChange.json"
+      },
+      "x-page-items": true,
+      "description": "In document order, with a few lines of context around each change."
+    },
+    "lines_added": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Lines added in the whole diff."
+    },
+    "lines_removed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Lines removed in the whole diff."
+    },
+    "next_cursor": {
+      "type": "string",
+      "description": "Cursor of the next page; absent on the last page (S9)."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "from_commit",
+    "lines",
+    "lines_added",
+    "lines_removed",
+    "_meta"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/JudgmentResult.json",
+  "title": "JudgmentResult",
+  "description": "Result of a judgment write: the judgment id (for judgments.undo), what changed and the undo deadline.",
+  "type": "object",
+  "properties": {
+    "judgment_id": {"type": "string", "minLength": 1, "description": "Opaque judgment id."},
+    "applied": {"type": "array", "items": {"$ref": "AppliedJudgment.json"}, "description": "What changed, in order."},
+    "undo_until": {"type": "string", "format": "date-time", "description": "Undo is possible until then (UTC); absent when the judgment cannot be undone."}
+  },
+  "required": ["judgment_id", "applied"]
+}

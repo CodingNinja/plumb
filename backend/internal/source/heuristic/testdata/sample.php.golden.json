@@ -1,0 +1,273 @@
+{
+  "language": "php",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.php::VERSION",
+      "name": "VERSION",
+      "qualified_name": "VERSION",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 22,
+        "end_byte": 40,
+        "start_line": 4,
+        "end_line": 4,
+        "col": 1
+      },
+      "signature": "const VERSION = 3",
+      "signature_hash": "44f2401c9cf82bd7f4959e5b29e0c7b2bb48ee08388a9a3a101b8632d9fb4601",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Decoder",
+      "name": "Decoder",
+      "qualified_name": "Decoder",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 69,
+        "end_byte": 535,
+        "start_line": 9,
+        "end_line": 29,
+        "col": 1
+      },
+      "signature": "abstract class Decoder implements Source",
+      "signature_hash": "a14612cb06d2f91190c64d94a9e21a97dc42d1ad667f0a2cd02ab98970ce77f3",
+      "body_hash": "7cbfccfea6f72e94079771b2b9e96a68e9878ea222b81cb4f80a6d9ace875eb1",
+      "doc_comment": "Decodes frames.",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Decoder.MAX",
+      "name": "MAX",
+      "qualified_name": "Decoder.MAX",
+      "kind": "const",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 116,
+        "end_byte": 137,
+        "start_line": 11,
+        "end_line": 11,
+        "col": 5
+      },
+      "signature": "public const MAX = 8",
+      "signature_hash": "6ff1bdda70082390802168a45584ec85534f4103ca6719f167f6dae148770a39",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Decoder.depth",
+      "name": "depth",
+      "qualified_name": "Decoder.depth",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 142,
+        "end_byte": 165,
+        "start_line": 12,
+        "end_line": 12,
+        "col": 5
+      },
+      "signature": "private int $depth = 0",
+      "signature_hash": "2ea051c46f53d321b24cdb0a074ac3f0c8ac3a589c66eaad90457d132355103d",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.php::Decoder.name",
+      "name": "name",
+      "qualified_name": "Decoder.name",
+      "kind": "field",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 170,
+        "end_byte": 205,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 5
+      },
+      "signature": "public static ?string $name = null",
+      "signature_hash": "d30db10f10e0b2bb16ed99025d0060de53d0fbf4ff8ece3bb2b2b5560b7e01b0",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Decoder.decode",
+      "name": "decode",
+      "qualified_name": "Decoder.decode",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 237,
+        "end_byte": 441,
+        "start_line": 16,
+        "end_line": 24,
+        "col": 5
+      },
+      "signature": "public function decode(string $bytes, int $off = 0): ?Frame",
+      "signature_hash": "d56bb41935d9b63e0318b0cfe4ecf66565240043ee11696750ca7d57a3f00c01",
+      "body_hash": "2840ae86de5a6ab487210c70690c30a3f6009d193573a77284f5329fa7fb67d2",
+      "doc_comment": "Decodes bytes.",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Decoder.helper",
+      "name": "helper",
+      "qualified_name": "Decoder.helper",
+      "kind": "method",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 447,
+        "end_byte": 495,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 5
+      },
+      "signature": "protected static function helper()",
+      "signature_hash": "aa2de251d93a134cba03e6d39c958a32c7c91d6c9ed92a6f000c87998de0c037",
+      "body_hash": "4c071c3330125cde9ce10b97f2627e3d5deea2bd316f9f4cd761a92b5e426d4d",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.php::Decoder.testDecodes",
+      "name": "testDecodes",
+      "qualified_name": "Decoder.testDecodes",
+      "kind": "test",
+      "container": "Decoder",
+      "range": {
+        "start_byte": 501,
+        "end_byte": 533,
+        "start_line": 28,
+        "end_line": 28,
+        "col": 5
+      },
+      "signature": "public function testDecodes()",
+      "signature_hash": "700949af6122342150f08811262b89b0d1cc9ea036af7594c0942d9a6ba5857a",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Source",
+      "name": "Source",
+      "qualified_name": "Source",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 537,
+        "end_byte": 588,
+        "start_line": 31,
+        "end_line": 31,
+        "col": 1
+      },
+      "signature": "interface Source",
+      "signature_hash": "d863c78c0e28fe57be0ef1c9f3254520f579bf205132eb2bfa1359626caf6e6d",
+      "body_hash": "96cb01d0289cf6011db17ba5548276e7328d34031e9f5a803d7102dfddbfc06f",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Loggable",
+      "name": "Loggable",
+      "qualified_name": "Loggable",
+      "kind": "class",
+      "container": "",
+      "range": {
+        "start_byte": 590,
+        "end_byte": 635,
+        "start_line": 33,
+        "end_line": 33,
+        "col": 1
+      },
+      "signature": "trait Loggable",
+      "signature_hash": "44cc98d86c63cabb56ca12fa6bdac847ebe72eddf9a540836804d2b2973c2cc3",
+      "body_hash": "df3954e23ecea0c4dcc78d03c44f22860758343d5d962d6f40cf87a3ea052aa5",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 637,
+        "end_byte": 661,
+        "start_line": 35,
+        "end_line": 35,
+        "col": 1
+      },
+      "signature": "enum Mode",
+      "signature_hash": "3d534bc63b05c0a8f890704a365886da4fcca1bacc207edcf91ae56f1249c582",
+      "body_hash": "a613f95ab6c79f5c9f1dd9ca19e0b2655c60b0f3f40f1ac33fe85a5f6dc65171",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.php::top_level",
+      "name": "top_level",
+      "qualified_name": "top_level",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 663,
+        "end_byte": 709,
+        "start_line": 37,
+        "end_line": 37,
+        "col": 1
+      },
+      "signature": "function top_level(int $x): int",
+      "signature_hash": "b77d7bc5530c026546a223deb256208f13a4353975484c7839d8b51f0056b8f0",
+      "body_hash": "6cb1f1bd533cdd3a16c9f7fc81cc20cf7bda2eeb80c85f9f40a379ba44e35756",
+      "doc_comment": "",
+      "exported": true
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Decodes frames.",
+      "range": {
+        "start_byte": 42,
+        "end_byte": 68,
+        "start_line": 6,
+        "end_line": 8,
+        "col": 1
+      },
+      "documents": "Decoder"
+    },
+    {
+      "kind": "doc",
+      "text": "Decodes bytes.",
+      "range": {
+        "start_byte": 211,
+        "end_byte": 232,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 5
+      },
+      "documents": "Decoder.decode"
+    },
+    {
+      "kind": "line",
+      "text": "hash comment {",
+      "range": {
+        "start_byte": 398,
+        "end_byte": 414,
+        "start_line": 22,
+        "end_line": 22,
+        "col": 9
+      },
+      "documents": ""
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ConnectionDirection.json",
+  "title": "ConnectionDirection",
+  "description": "Which edges to list.",
+  "type": "string",
+  "enum": ["in", "out", "both"],
+  "x-enum-descriptions": {
+    "in": "Inbound.",
+    "out": "Outbound.",
+    "both": "Both."
+  }
+}

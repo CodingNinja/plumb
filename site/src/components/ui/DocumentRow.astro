@@ -1,0 +1,44 @@
+---
+// DocumentRow (DocumentRow README): one document on one line. Title, path in mono, then fixed trailing columns that
+// scan down a list: badge, health mark, age in words. Superseded and archived rows drop their title to secondary.
+// The props match the row objects in src/copy: <DocumentRow {...row} />.
+import Tile from "./Tile.astro";
+import Mark from "./Mark.astro";
+import Tip from "./Tip.astro";
+import Pill from "./Pill.astro";
+import { healthMark, intentFor, isRetired, pillVariantFor, type Intent } from "../../lib/marks.ts";
+
+interface Props {
+  title: string;
+  path: string;
+  /** The kind, as a word, shown after the path: "Reference", "Working notes"… */
+  kind: string;
+  intent?: Intent;
+  /** An authority word ("Source of truth", "Superseded"…) for exceptions only; ordinary documents carry none. */
+  badge?: string;
+  badgeHelp?: string;
+  /** One of the health words, shown as its mark with the word as tooltip and accessible label. */
+  health: string;
+  healthHelp?: string;
+  /** "3 weeks ago". Always words. */
+  age: string;
+  /** The 28px single-line row. */
+  compact?: boolean;
+  /** Hover wash: only for a row that opens something. */
+  interactive?: boolean;
+  class?: string;
+}
+const { title, path, kind, intent, badge, badgeHelp, health, healthHelp, age, compact = false, interactive = false, class: cls } = Astro.props;
+---
+<div class:list={["pl-row", !interactive && "pl-row--static", compact && "pl-row--compact", isRetired(badge) && "pl-row--dimmed", cls]}>
+  <Tile intent={intent ?? intentFor(kind)} />
+  <div class="pl-row__text">
+    <div class="pl-row__title">{title}</div>
+    {!compact && <div class="pl-row__path">{path} · {kind}</div>}
+  </div>
+  <div class="pl-row__trail">
+    {badge && <Pill variant={pillVariantFor(badge)} compact help={badgeHelp} align="end">{badge}</Pill>}
+    <Tip text={healthHelp ?? health} label={health} align="end"><Mark name={healthMark(health)} size={10} /></Tip>
+    <span>{age}</span>
+  </div>
+</div>

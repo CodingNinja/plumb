@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemSummary.json",
+  "title": "SystemSummary",
+  "description": "A system in one paragraph: a quote from its source of truth, with where it is from.",
+  "type": "object",
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "The quoted paragraph, verbatim.",
+      "minLength": 1
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The document it is quoted from.",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "description": "That document's path."
+    }
+  },
+  "required": [
+    "text",
+    "doc_uid"
+  ]
+}

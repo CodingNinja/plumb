@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/StateActor.json",
+  "title": "StateActor",
+  "description": "Who set a finding's displayed state (APP_DESIGN 4.11.2 rule 8).",
+  "type": "string",
+  "enum": ["human", "companion", "agent"],
+  "x-enum-descriptions": {
+    "human": "A person at the Mac.",
+    "companion": "A person on the companion (phone triage).",
+    "agent": "An agent (attested, never effective)."
+  }
+}

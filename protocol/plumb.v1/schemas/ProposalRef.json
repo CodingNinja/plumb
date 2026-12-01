@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalRef.json",
+  "title": "ProposalRef",
+  "description": "A short reference to another proposal.",
+  "type": "object",
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "description": "The proposal.",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "description": "Its title."
+    },
+    "status": {
+      "$ref": "ProposalStatus.json"
+    }
+  },
+  "required": [
+    "proposal_id",
+    "title",
+    "status"
+  ]
+}

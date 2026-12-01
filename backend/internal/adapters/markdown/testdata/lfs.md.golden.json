@@ -1,0 +1,49 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 74,
+      "line_count": 4,
+      "word_count": 0,
+      "title": "lfs",
+      "title_source": "filename",
+      "first_paragraph": "",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "0eae007f7541844b024d4d24ef9bf0dacbb14281bde96b3d8b2371f7b28dc659",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "",
+      "generated_reason": "",
+      "is_lfs_pointer": true,
+      "parse_status": "source_only"
+    },
+    "sections": [],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [
+      {
+        "intent": "lfs_pointer",
+        "weight": 10,
+        "rule_id": "lfs.pointer@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": []
+  },
+  "minhash_sha256": ""
+}

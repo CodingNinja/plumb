@@ -1,0 +1,159 @@
+{
+  "language": "bash",
+  "extractor": "heuristic@1",
+  "partial": true,
+  "symbols": [
+    {
+      "key": "sample.sh::ROOT",
+      "name": "ROOT",
+      "qualified_name": "ROOT",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 55,
+        "end_byte": 77,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "signature": "readonly ROOT=\"$(pwd)\"",
+      "signature_hash": "610d495c8c7aee55e9ba509fedd61bc77baf7e4444cbc6cdf4d5fba41439a271",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.sh::VERSION",
+      "name": "VERSION",
+      "qualified_name": "VERSION",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 78,
+        "end_byte": 87,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "VERSION=3",
+      "signature_hash": "bb93c9156623a06b022b975adbd6565fea42dcf31e0f2f1695d647991bb09076",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.sh::log",
+      "name": "log",
+      "qualified_name": "log",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 124,
+        "end_byte": 160,
+        "start_line": 10,
+        "end_line": 12,
+        "col": 1
+      },
+      "signature": "log()",
+      "signature_hash": "497a3aeb231a4efebb5e750e629abf70d07074e8825f96c47f68d622ede382f4",
+      "body_hash": "dc28031dfd31885f75401317cff3b08f9bccd60035ce4f0fb51f1bf1f5a86ef2",
+      "doc_comment": "Prints a message.\nSecond line.",
+      "exported": null
+    },
+    {
+      "key": "sample.sh::build",
+      "name": "build",
+      "qualified_name": "build",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 162,
+        "end_byte": 280,
+        "start_line": 14,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "function build",
+      "signature_hash": "c02d0f464c4a5f38149d0ad9fa1b662bbdf19dee972c0c92331a189f64531d5c",
+      "body_hash": "ca39b739237e432d2701615815b270fccde116da8a0c7ead4c92b429cd97f53c",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.sh::clean",
+      "name": "clean",
+      "qualified_name": "clean",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 282,
+        "end_byte": 325,
+        "start_line": 24,
+        "end_line": 27,
+        "col": 1
+      },
+      "signature": "clean()",
+      "signature_hash": "8fa98b2cc9fd19e7ee112e49926651afc9d4d94e68a1869e513706aa8484d749",
+      "body_hash": "a45b442ca685322ebc5c4218792e71f9fbb3ad5af8cefffe4c6496f11c8d0c61",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.sh::main",
+      "name": "main",
+      "qualified_name": "main",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 327,
+        "end_byte": 344,
+        "start_line": 29,
+        "end_line": 29,
+        "col": 1
+      },
+      "signature": "main()",
+      "signature_hash": "ea1a0f9102305e02f12ac58acc01ab6365ca5bb5e56e25b917139808b9c932c1",
+      "body_hash": "f6552c643f069d3db0f69e004fc30668a6e2682f205bffaf0e6f4e27fc822701",
+      "doc_comment": "",
+      "exported": null
+    }
+  ],
+  "comments": [
+    {
+      "kind": "line",
+      "text": "Build helper.",
+      "range": {
+        "start_byte": 20,
+        "end_byte": 35,
+        "start_line": 2,
+        "end_line": 2,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "Prints a message.\nSecond line.",
+      "range": {
+        "start_byte": 89,
+        "end_byte": 123,
+        "start_line": 8,
+        "end_line": 9,
+        "col": 1
+      },
+      "documents": "log"
+    },
+    {
+      "kind": "line",
+      "text": "remove {",
+      "range": {
+        "start_byte": 313,
+        "end_byte": 323,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 22
+      },
+      "documents": ""
+    }
+  ]
+}

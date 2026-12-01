@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PrincipalKind.json",
+  "title": "PrincipalKind",
+  "description": "What kind of actor a principal is (AM1 6.1).",
+  "type": "string",
+  "enum": ["user", "agent", "device", "service"],
+  "x-enum-descriptions": {
+    "user": "A human.",
+    "agent": "A coding agent acting for a user; never passes repo:triage.",
+    "device": "A paired phone or tablet acting for a user; never passes repo:triage.",
+    "service": "A server-side component."
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "authority.contested.a11y": {
+      "comment": "VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contested: no clear source of truth among the candidates"
+          }
+        }
+      }
+    },
+    "authority.contested.label": {
+      "comment": "Authority badge label for a cluster with no clear source of truth.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contested"
+          }
+        }
+      }
+    },
+    "authority.current.label": {
+      "comment": "Authority label (drawn as no badge).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current"
+          }
+        }
+      }
+    },
+    "authority.historical.label": {
+      "comment": "Authority badge label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historical"
+          }
+        }
+      }
+    },
+    "authority.proposal.label": {
+      "comment": "Authority badge label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposal"
+          }
+        }
+      }
+    },
+    "authority.reason.a11y": {
+      "comment": "VoiceOver label: authority, then the reason.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "authority.sourceOfTruth.declared.a11y": {
+      "comment": "VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source of truth, declared"
+          }
+        }
+      }
+    },
+    "authority.sourceOfTruth.inferred.a11y": {
+      "comment": "VoiceOver label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source of truth, inferred"
+          }
+        }
+      }
+    },
+    "authority.sourceOfTruth.label": {
+      "comment": "Authority badge label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source of truth"
+          }
+        }
+      }
+    },
+    "authority.successor.open": {
+      "comment": "Accessibility hint of the successor link.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open %@"
+          }
+        }
+      }
+    },
+    "authority.superseded.a11y": {
+      "comment": "VoiceOver label: successor title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superseded by %@"
+          }
+        }
+      }
+    },
+    "authority.superseded.arrow": {
+      "comment": "Joins Superseded and its successor.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "→"
+          }
+        }
+      }
+    },
+    "authority.superseded.label": {
+      "comment": "Authority badge label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superseded"
+          }
+        }
+      }
+    },
+    "authority.superseded.noSuccessor.a11y": {
+      "comment": "VoiceOver label without a known successor.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superseded"
+          }
+        }
+      }
+    },
+    "authority.workingNotes.label": {
+      "comment": "Authority badge label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working notes"
+          }
+        }
+      }
+    },
+    "basis.attested.a11y": {
+      "comment": "VoiceOver label for the attested basis.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An agent said this, and Plumb checked it"
+          }
+        }
+      }
+    },
+    "basis.attested.a11y.plain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI assistant said this, and Plumb checked it"
+          }
+        }
+      }
+    },
+    "basis.attested.label": {
+      "comment": "Basis name: asserted by an agent and re-checked.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent says"
+          }
+        }
+      }
+    },
+    "basis.attested.label.plain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI assistant says"
+          }
+        }
+      }
+    },
+    "basis.hypothesis.a11y": {
+      "comment": "VoiceOver label for the hypothesis basis.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by AI, not checked yet"
+          }
+        }
+      }
+    },
+    "basis.hypothesis.label": {
+      "comment": "Basis name: an AI interpretation.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hypothesis"
+          }
+        }
+      }
+    },
+    "basis.inferred.a11y": {
+      "comment": "VoiceOver label for the inferred basis.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worked out by a rule, not proven"
+          }
+        }
+      }
+    },
+    "basis.inferred.label": {
+      "comment": "Basis name: a stated heuristic rule.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inferred"
+          }
+        }
+      }
+    },
+    "basis.judged.a11y": {
+      "comment": "VoiceOver label for the judged basis.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You decided this"
+          }
+        }
+      }
+    },
+    "basis.judged.label": {
+      "comment": "Basis name: a human decision in the ledger.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Judged by you"
+          }
+        }
+      }
+    },
+    "basis.observed.a11y": {
+      "comment": "VoiceOver label for the observed basis.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seen in your files or git history"
+          }
+        }
+      }
+    },
+    "basis.observed.label": {
+      "comment": "Basis name: a deterministic fact from files or git.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Observed"
+          }
+        }
+      }
+    },
+    "hypothesis.a11y": {
+      "comment": "VoiceOver label of the hypothesis mark: model.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by AI (%@, on this Mac), not checked yet"
+          }
+        }
+      }
+    },
+    "hypothesis.help": {
+      "comment": "Tooltip of the hypothesis mark: model, then the date (medium style).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested by %@ on %@. Not a checked fact."
+          }
+        }
+      }
+    },
+    "intent.a11y": {
+      "comment": "VoiceOver label of an intent label: title.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ document"
+          }
+        }
+      }
+    },
+    "intent.hypothesisOnly.a11y": {
+      "comment": "VoiceOver label when the classification is hypothesis-only.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ document, intent is an AI hypothesis, not verified"
+          }
+        }
+      }
+    },
+    "why.action": {
+      "comment": "Accessibility action that opens the Why? popover.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why?"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,53 @@
+/* The word switch. A segmented control (two radios, the way macOS draws a two-way choice), then the window. */
+.ws__switch { margin: 0 0 var(--ds-space-xl); padding: 0; border: 0; min-width: 0; }
+.ws__legend { padding: 0; margin-bottom: var(--ds-space-s); font: 400 14px/21px var(--font-sans); color: var(--ds-label-secondary); }
+.ws__segments {
+  display: inline-flex; flex-wrap: wrap; gap: var(--ds-space-xxs); padding: var(--ds-space-xxs);
+  border-radius: var(--ds-radius-capsule); background: var(--ds-bg-selectionInactive);
+}
+.ws__segment {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  min-height: var(--ds-metric-rowRegular); padding: 0 var(--ds-space-xl);
+  border-radius: var(--ds-radius-capsule); cursor: pointer;
+  font: 600 15px/20px var(--font-sans); color: var(--ds-label-secondary);
+  transition: background-color var(--ds-duration-quick) ease-out, color var(--ds-duration-quick) ease-out;
+}
+.ws__segment:hover { color: var(--ds-label-primary); }
+.ws__segment.is-on, .ws__segment:has(input:checked) { background: var(--ds-bg-raised); color: var(--ds-label-primary); box-shadow: 0 0 0 1px var(--ds-separator), var(--ds-elevation-e1); }
+.ws__segment input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.ws__segment:has(input:focus-visible) { outline: var(--ds-focus-ring-width) solid var(--ds-accent); outline-offset: var(--ds-focus-ring-outset); }
+
+/* Both versions share one grid cell: the window keeps the taller one's height, and only the words cross-fade. */
+.ws__body { padding: var(--ds-space-l) var(--ds-space-m) var(--ds-space-m); }
+.ws__versions { display: grid; }
+.ws__version {
+  grid-area: 1 / 1; min-width: 0;
+  opacity: 0; visibility: hidden;
+  transition: opacity var(--ds-duration-quick) ease-out, visibility 0s linear var(--ds-duration-quick);
+}
+.ws__version.is-on { opacity: 1; visibility: visible; transition: opacity var(--ds-duration-quick) ease-out, visibility 0s; }
+.ws__label { display: none; }
+.ws__headline { padding: 0 var(--ds-space-s) var(--ds-space-s); font: 600 15px/20px var(--font-serif); color: var(--ds-label-primary); }
+.ws__rows { list-style: none; margin: 0; padding: 0; }
+.ws__row { display: flex; align-items: flex-start; gap: var(--ds-space-s); padding: var(--ds-space-s); }
+.ws__row + .ws__row { border-top: 1px solid var(--ds-separator); }
+.ws__row > span:first-child { padding-top: var(--ds-space-xxs); }
+.ws__text { display: grid; gap: var(--ds-space-xxs); min-width: 0; }
+.ws__title { font: 500 13px/17px var(--font-sans); color: var(--ds-label-primary); }
+.ws__meta { font: 400 11px/14px var(--font-sans); color: var(--ds-label-secondary); }
+
+/* Without script: no switch; both versions, one after the other, each labelled with its option. */
+@media (scripting: none) {
+  .ws__switch { display: none; }
+  .ws__versions { display: block; }
+  .ws__version, .ws__version.is-on { opacity: 1; visibility: visible; }
+  .ws__version + .ws__version { margin-top: var(--ds-space-l); padding-top: var(--ds-space-l); border-top: 1px solid var(--ds-separator); }
+  .ws__label { display: block; padding: 0 var(--ds-space-s) var(--ds-space-xs); font: 600 11px/14px var(--font-sans); color: var(--ds-label-secondary); }
+}
+@media print {
+  .ws__switch { display: none; }
+  .ws__versions { display: block; }
+  .ws__version, .ws__version.is-on { opacity: 1; visibility: visible; }
+  .ws__version + .ws__version { margin-top: 12pt; }
+  .ws__label { display: block; font-weight: 600; }
+}

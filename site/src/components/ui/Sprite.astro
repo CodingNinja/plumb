@@ -1,0 +1,6 @@
+---
+// The mark sprite (design-system/components/Marks/sprite.svg), inlined once per page by the Page layout.
+import sprite from "../../../design-system/components/Marks/sprite.svg?raw";
+const svg = sprite.replace("<svg ", '<svg focusable="false" ');
+---
+<Fragment set:html={svg} />

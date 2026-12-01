@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemCoverage.json",
+  "title": "SystemCoverage",
+  "description": "One row of the compact systems table.",
+  "type": "object",
+  "properties": {
+    "system": {"type": "string", "minLength": 1, "description": "System name."},
+    "coverage": {"type": "number", "minimum": 0, "maximum": 1, "description": "Documentation coverage."},
+    "freshness": {"$ref": "FreshnessBand.json"}
+  },
+  "required": ["system", "coverage", "freshness"]
+}

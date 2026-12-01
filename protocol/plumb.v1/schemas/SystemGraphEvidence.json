@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemGraphEvidence.json",
+  "title": "SystemGraphEvidence",
+  "description": "One concrete thing behind a connection between two systems: a document of the first system that points at a document or file of the second.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "description": "What kind of evidence, an open string: doc_link (a document of the first system links to, or names, a document or file of the second) or code_import (a code file of the first system imports a file of the second; doc_path is the importing file, line its import statement)."
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The evidence in one plain sentence, for display and VoiceOver (for example: docs/billing.md points to backend/accounts/ledger.go)."
+    },
+    "doc_uid": {
+      "type": "string",
+      "description": "The document that holds the reference."
+    },
+    "doc_path": {
+      "type": "string",
+      "description": "That document's path in the scope."
+    },
+    "line": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The line of the reference in that document; 0 or absent when unknown."
+    },
+    "target_path": {
+      "type": "string",
+      "description": "The path the reference points at (a file, or a document's path)."
+    },
+    "target_doc_uid": {
+      "type": "string",
+      "description": "The document the reference points at; absent when it points at a source file."
+    }
+  },
+  "required": ["kind", "text"]
+}

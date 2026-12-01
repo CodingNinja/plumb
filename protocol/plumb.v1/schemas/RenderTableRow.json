@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderTableRow.json",
+  "title": "RenderTableRow",
+  "description": "A table body row.",
+  "type": "object",
+  "properties": {
+    "cells": {"type": "array", "items": {"$ref": "RenderTableCell.json"}, "description": "Cells in column order."}
+  },
+  "required": ["cells"]
+}

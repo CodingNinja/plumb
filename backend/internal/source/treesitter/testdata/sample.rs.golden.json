@@ -1,0 +1,414 @@
+{
+  "language": "rust",
+  "extractor": "ts:rust@1",
+  "partial": false,
+  "symbols": [
+    {
+      "key": "sample.rs::MAX_TRIM",
+      "name": "MAX_TRIM",
+      "qualified_name": "MAX_TRIM",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 73,
+        "end_byte": 102,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "signature": "pub const MAX_TRIM: u32",
+      "signature_hash": "432ee4d171a24f352dbd77057e5c3f2dff455ba3a9fd022a82d9f4411799ab84",
+      "body_hash": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b",
+      "doc_comment": "The largest trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::COUNTER",
+      "name": "COUNTER",
+      "qualified_name": "COUNTER",
+      "kind": "const",
+      "container": "",
+      "range": {
+        "start_byte": 104,
+        "end_byte": 128,
+        "start_line": 8,
+        "end_line": 8,
+        "col": 1
+      },
+      "signature": "static COUNTER: u32",
+      "signature_hash": "226b6552d61919640e6682ca1aff1bdfc030c7a5b89272eb661ac11422234001",
+      "body_hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.rs::Engine",
+      "name": "Engine",
+      "qualified_name": "Engine",
+      "kind": "struct",
+      "container": "",
+      "range": {
+        "start_byte": 173,
+        "end_byte": 274,
+        "start_line": 12,
+        "end_line": 16,
+        "col": 1
+      },
+      "signature": "pub struct Engine",
+      "signature_hash": "8eb0d6ab2abf2c1b8bc5b0171c9620a7b32b32899fa48eb04789d3228e00abbb",
+      "body_hash": "27f7a691242b3f1758aabb92cbe2bc8e1b6235533e7d5ed1ab87536814a4195f",
+      "doc_comment": "A trim engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Engine::level",
+      "name": "level",
+      "qualified_name": "Engine::level",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 224,
+        "end_byte": 238,
+        "start_line": 14,
+        "end_line": 14,
+        "col": 5
+      },
+      "signature": "pub level: u32",
+      "signature_hash": "5e158acbea5aca2988b5304f8bdb7c7b87632dc335a7a066a3a44919cf008d33",
+      "body_hash": "",
+      "doc_comment": "The current level.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Engine::cache",
+      "name": "cache",
+      "qualified_name": "Engine::cache",
+      "kind": "field",
+      "container": "Engine",
+      "range": {
+        "start_byte": 244,
+        "end_byte": 271,
+        "start_line": 15,
+        "end_line": 15,
+        "col": 5
+      },
+      "signature": "cache: HashMap<String, u32>",
+      "signature_hash": "e114186e745f11e5dd817e5f14915a91fd7e7d2a3ecebc51e919c46b9edf36dd",
+      "body_hash": "",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.rs::Mode",
+      "name": "Mode",
+      "qualified_name": "Mode",
+      "kind": "enum",
+      "container": "",
+      "range": {
+        "start_byte": 292,
+        "end_byte": 329,
+        "start_line": 19,
+        "end_line": 22,
+        "col": 1
+      },
+      "signature": "pub enum Mode",
+      "signature_hash": "1c33da6c749f61f3bcfc67823ca3fede26a9e7f1a96b170838b744e00f6ba44c",
+      "body_hash": "17294e383ac04260a9af695999d9ef5ff670b2c7c0a274d1bd14123aec4ee00c",
+      "doc_comment": "Trim modes.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Trimmer",
+      "name": "Trimmer",
+      "qualified_name": "Trimmer",
+      "kind": "interface",
+      "container": "",
+      "range": {
+        "start_byte": 356,
+        "end_byte": 442,
+        "start_line": 25,
+        "end_line": 28,
+        "col": 1
+      },
+      "signature": "pub trait Trimmer",
+      "signature_hash": "3853d06e674b6c4c0f7a0139507a9b1ee634489d609deb3fd8860e235ec2dd4f",
+      "body_hash": "6dc628e4f1c2d61a5ff2996017f715a8dccb39c0841702a92593f6bf48009886",
+      "doc_comment": "Anything that trims.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Trimmer::apply",
+      "name": "apply",
+      "qualified_name": "Trimmer::apply",
+      "kind": "method",
+      "container": "Trimmer",
+      "range": {
+        "start_byte": 404,
+        "end_byte": 440,
+        "start_line": 27,
+        "end_line": 27,
+        "col": 5
+      },
+      "signature": "fn apply(&self, amount: u32) -> u32",
+      "signature_hash": "0c22daf02526a09d60b7880bd9f82b7812140e243ff4901f85cd3807b890add0",
+      "body_hash": "",
+      "doc_comment": "Applies a trim.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Engine::new",
+      "name": "new",
+      "qualified_name": "Engine::new",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 487,
+        "end_byte": 573,
+        "start_line": 32,
+        "end_line": 34,
+        "col": 5
+      },
+      "signature": "pub fn new(level: u32) -> Self",
+      "signature_hash": "8d87d3a4371541d4661c769c6b18a05f61bac0acd6515ba21d42e2893e6ec2b0",
+      "body_hash": "51a4ff92ce7a0b398deca42359245bea190aad67a68f30c98d537951ec5cebe4",
+      "doc_comment": "Makes an engine.",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::Engine::reset",
+      "name": "reset",
+      "qualified_name": "Engine::reset",
+      "kind": "method",
+      "container": "Engine",
+      "range": {
+        "start_byte": 579,
+        "end_byte": 630,
+        "start_line": 36,
+        "end_line": 38,
+        "col": 5
+      },
+      "signature": "fn reset(&mut self)",
+      "signature_hash": "71fb171937cf8fb9ffe60dd756a46d49ce7fb297c8b0a6d342139545178e636b",
+      "body_hash": "8d69ae82aa9b952636887932ae3269593b9a27b7a2cd0fe5cebf5a6ca915adee",
+      "doc_comment": "",
+      "exported": false
+    },
+    {
+      "key": "sample.rs::Engine::Trimmer::apply",
+      "name": "apply",
+      "qualified_name": "Engine::Trimmer::apply",
+      "kind": "method",
+      "container": "Engine::Trimmer",
+      "range": {
+        "start_byte": 664,
+        "end_byte": 735,
+        "start_line": 42,
+        "end_line": 44,
+        "col": 5
+      },
+      "signature": "fn apply(&self, amount: u32) -> u32",
+      "signature_hash": "0c22daf02526a09d60b7880bd9f82b7812140e243ff4901f85cd3807b890add0",
+      "body_hash": "c1c23c0b111e019ea19425fb48177fdeb55d7dcd8139487b29c5aece85199214",
+      "doc_comment": "",
+      "exported": null
+    },
+    {
+      "key": "sample.rs::Level",
+      "name": "Level",
+      "qualified_name": "Level",
+      "kind": "type",
+      "container": "",
+      "range": {
+        "start_byte": 739,
+        "end_byte": 760,
+        "start_line": 47,
+        "end_line": 47,
+        "col": 1
+      },
+      "signature": "pub type Level",
+      "signature_hash": "7ffc7fdf84c6afaf2ff97551359d518d201cc04eaac43d54c7df3a1b8323657b",
+      "body_hash": "d7649d428b9ff33d188ecbf38a7e4d8fd167fa01b2e10fe9a8f9308e52f1d7cc",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::square",
+      "name": "square",
+      "qualified_name": "square",
+      "kind": "macro",
+      "container": "",
+      "range": {
+        "start_byte": 784,
+        "end_byte": 849,
+        "start_line": 50,
+        "end_line": 54,
+        "col": 1
+      },
+      "signature": "macro_rules! square { ($x:expr) => { $x * $x }; }",
+      "signature_hash": "f015ee6a1e3bbcf45c9425a4d2f9b3bb0f324dc28f5e392e8ff6a8868a2cf37f",
+      "body_hash": "",
+      "doc_comment": "Squares a number.",
+      "exported": false
+    },
+    {
+      "key": "sample.rs::inner::helper",
+      "name": "helper",
+      "qualified_name": "inner::helper",
+      "kind": "function",
+      "container": "inner",
+      "range": {
+        "start_byte": 867,
+        "end_byte": 885,
+        "start_line": 57,
+        "end_line": 57,
+        "col": 5
+      },
+      "signature": "pub fn helper()",
+      "signature_hash": "89cf2bd118897d41b241c0b8f7f544be3a217e01e20898d708267c77755e4619",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": true
+    },
+    {
+      "key": "sample.rs::private_helper",
+      "name": "private_helper",
+      "qualified_name": "private_helper",
+      "kind": "function",
+      "container": "",
+      "range": {
+        "start_byte": 911,
+        "end_byte": 933,
+        "start_line": 61,
+        "end_line": 61,
+        "col": 1
+      },
+      "signature": "fn private_helper()",
+      "signature_hash": "4ecf825732e279201f150f744b61ffb5efd16cdabf73612464c1c74b88af9e3a",
+      "body_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "doc_comment": "",
+      "exported": false
+    }
+  ],
+  "comments": [
+    {
+      "kind": "doc",
+      "text": "Trim helpers.",
+      "range": {
+        "start_byte": 0,
+        "end_byte": 17,
+        "start_line": 1,
+        "end_line": 1,
+        "col": 1
+      },
+      "documents": ""
+    },
+    {
+      "kind": "doc",
+      "text": "The largest trim.",
+      "range": {
+        "start_byte": 51,
+        "end_byte": 72,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "documents": "MAX_TRIM"
+    },
+    {
+      "kind": "doc",
+      "text": "A trim engine.",
+      "range": {
+        "start_byte": 130,
+        "end_byte": 148,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "documents": "Engine"
+    },
+    {
+      "kind": "doc",
+      "text": "The current level.",
+      "range": {
+        "start_byte": 197,
+        "end_byte": 219,
+        "start_line": 13,
+        "end_line": 13,
+        "col": 5
+      },
+      "documents": "Engine::level"
+    },
+    {
+      "kind": "doc",
+      "text": "Trim modes.",
+      "range": {
+        "start_byte": 276,
+        "end_byte": 291,
+        "start_line": 18,
+        "end_line": 18,
+        "col": 1
+      },
+      "documents": "Mode"
+    },
+    {
+      "kind": "doc",
+      "text": "Anything that trims.",
+      "range": {
+        "start_byte": 331,
+        "end_byte": 355,
+        "start_line": 24,
+        "end_line": 24,
+        "col": 1
+      },
+      "documents": "Trimmer"
+    },
+    {
+      "kind": "doc",
+      "text": "Applies a trim.",
+      "range": {
+        "start_byte": 380,
+        "end_byte": 399,
+        "start_line": 26,
+        "end_line": 26,
+        "col": 5
+      },
+      "documents": "Trimmer::apply"
+    },
+    {
+      "kind": "doc",
+      "text": "Makes an engine.",
+      "range": {
+        "start_byte": 462,
+        "end_byte": 482,
+        "start_line": 31,
+        "end_line": 31,
+        "col": 5
+      },
+      "documents": "Engine::new"
+    },
+    {
+      "kind": "doc",
+      "text": "Squares a number.",
+      "range": {
+        "start_byte": 762,
+        "end_byte": 783,
+        "start_line": 49,
+        "end_line": 49,
+        "col": 1
+      },
+      "documents": "square"
+    },
+    {
+      "kind": "line",
+      "text": "Not a doc comment.",
+      "range": {
+        "start_byte": 889,
+        "end_byte": 910,
+        "start_line": 60,
+        "end_line": 60,
+        "col": 1
+      },
+      "documents": ""
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionLimits.json",
+  "title": "SessionLimits",
+  "description": "Per-session limits the server enforces (AM1 5.3).",
+  "type": "object",
+  "properties": {
+    "max_frame": {"type": "integer", "minimum": 1, "description": "Largest text frame in bytes."},
+    "max_inflight": {"type": "integer", "minimum": 1, "description": "Concurrent requests per connection; more are refused with rate_limited."},
+    "max_subscriptions": {"type": "integer", "minimum": 1, "description": "Open subscriptions per connection."},
+    "rate_per_second": {"type": "integer", "minimum": 1, "description": "Sustained requests per second per connection."}
+  },
+  "required": ["max_frame", "max_inflight", "max_subscriptions", "rate_per_second"]
+}

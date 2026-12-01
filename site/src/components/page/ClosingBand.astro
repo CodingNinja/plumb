@@ -1,0 +1,36 @@
+---
+// The closing band of a page other than home (BRIEF 4.1 item 4, 8.4): the page's one deep navy band, edge to edge,
+// meeting the footer. The title on one side, the sentence and the button on the other; on narrow screens they stack.
+// The large icon belongs to the home page's closing band alone (4.1 item 6), so it is not here.
+import Section from "./Section.astro";
+import Button from "../ui/Button.astro";
+
+interface Props {
+  id: string;
+  title: string;
+  body: string;
+  primary: { label: string; href: string };
+}
+const { id, title, body, primary } = Astro.props;
+---
+<Section ground="navy" labelledby={id}>
+  <div class="page-split page-split--wide closing-band">
+    <h2 id={id} class="t-web-h2 page-split__words closing-band__title">{title}</h2>
+    <div class="page-split__visual">
+      <p class="t-web-lead closing-band__body">{body}</p>
+      <div class="site-actions pl-on-navy closing-band__actions">
+        <Button variant="prominent" href={primary.href}>{primary.label}</Button>
+      </div>
+    </div>
+  </div>
+</Section>
+
+<style>
+  .closing-band { align-items: end; }
+  .closing-band__title { color: var(--brand-paper); }
+  .closing-band__body { max-width: 30em; color: color-mix(in srgb, var(--brand-paper) 82%, transparent); }
+  .closing-band__actions { margin-top: var(--ds-space-xl); }
+  @media print {
+    .closing-band__title, .closing-band__body { color: var(--ds-label-primary); }
+  }
+</style>

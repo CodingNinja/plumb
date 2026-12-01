@@ -1,0 +1,26 @@
+{
+  "score": 94,
+  "band": "fresh",
+  "rule": "freshness@4",
+  "baseline": {
+    "kind": "last_change",
+    "commit": "91a2b30",
+    "date": "2026-04-15",
+    "age_days": 200
+  },
+  "signals": [
+    {
+      "id": "churn",
+      "points": 0,
+      "detail": "0 of 2 dependencies changed (weighted drift 0.00)"
+    },
+    {
+      "id": "age",
+      "points": 5.7,
+      "detail": "200 days; plan half-life 45 d; nothing moved, so at most 6 points"
+    }
+  ],
+  "not_considered": [
+    "semantic relationships (AI-derived; never scored)"
+  ]
+}

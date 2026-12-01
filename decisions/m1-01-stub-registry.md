@@ -1,0 +1,5 @@
+### m1-01-stub-registry · 2026-11-13 · M1 · What the stub registry covers
+Context: m1-01 must register a stub for every §15.4 scenario, so no later task edits Core or the registry.
+Decision: Area files hold `static let all` plus one function per scenario: Scenarios/Docs (m1-03), Scenarios/Agents (m1-04), Scenarios/History (m1-05), Scenarios/Golden (m1-06), Profiles/Refusals, Injection and Secrets (m1-07), Profiles/Edge (m1-08, one scenario per §10.17 case). small = telltaleBase, then Docs, Agents, History and Golden, then the fillPolicy (Telltale/, m1-02). largeProfile has no stub, and the profiles large, agentSprawl, adrHeavy and polyglot exit 2 with "profile not in generator_version 3". The compact profiles create their own repository in their scenario, under the folder name in the area file's `repo`. small's setup creates the telltale plan with mainLength 420.
+Why: The plan's layout contract, and the plan's out-of-scope list.
+Revisit if: M12 adds the large profiles. Register them in Registry.swift then.

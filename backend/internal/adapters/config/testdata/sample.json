@@ -1,0 +1,7 @@
+{
+  "name": "demo",
+  "server": {"port": 80, "tls": {"cert": "c", "deep": {"x": 1}}},
+  "tags": ["a", "b"],
+  "empty": null,
+  "ünï": "ü"
+}

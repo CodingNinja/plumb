@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LineChangeKind.json",
+  "title": "LineChangeKind",
+  "description": "What a line is in a line diff.",
+  "type": "string",
+  "enum": [
+    "context",
+    "added",
+    "removed"
+  ],
+  "x-enum-descriptions": {
+    "context": "Unchanged, shown for orientation.",
+    "added": "Only in the later version.",
+    "removed": "Only in the earlier version."
+  }
+}

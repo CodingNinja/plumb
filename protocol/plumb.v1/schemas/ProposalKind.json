@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalKind.json",
+  "title": "ProposalKind",
+  "description": "What an agent submitted for review (ledger proposals.kind, APP_DESIGN 12.6).",
+  "type": "string",
+  "enum": [
+    "change",
+    "decision",
+    "idea",
+    "supersede",
+    "verification",
+    "session_report"
+  ],
+  "x-enum-descriptions": {
+    "change": "A change to one file: a patch or new content (propose_change).",
+    "decision": "A decision to record (register_decision).",
+    "idea": "An idea to record (register_idea).",
+    "supersede": "One document replaces another (supersede).",
+    "verification": "An agent says a document is verified (verify, attested).",
+    "session_report": "What an agent says it did in a session (report_session)."
+  }
+}

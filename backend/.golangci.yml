@@ -1,0 +1,107 @@
+# golangci-lint v2 for the Go backend (AM1 §4.2, §4.4). Zero findings is the bar: nothing is excluded by default
+# and every //nolint needs a linter name and a reason. Run through `make lint-backend`.
+version: "2"
+
+run:
+  timeout: 5m
+  tests: true
+
+linters:
+  default: standard # errcheck, govet, ineffassign, staticcheck, unused
+  enable:
+    - bodyclose
+    - contextcheck
+    - depguard
+    - errorlint
+    - exhaustive
+    - forbidigo
+    - gocritic
+    - gosec
+    - intrange
+    - misspell
+    - modernize
+    - nolintlint
+    - perfsprint
+    - sloglint
+    - unconvert
+    - unparam
+    - usestdlibvars
+    - usetesting
+  settings:
+    depguard:
+      rules:
+        banned:
+          list-mode: lax
+          files:
+            - $all
+          deny:
+            - pkg: encoding/json$
+              desc: "json v1 is banned: use encoding/json/v2 and encoding/json/jsontext (AM1 §4.1)"
+            - pkg: log$
+              desc: "use log/slog (AM1 §4.1)"
+            - pkg: github.com/sirupsen/logrus
+              desc: "use log/slog (AM1 §4.1)"
+            - pkg: go.uber.org/zap
+              desc: "use log/slog (AM1 §4.1)"
+            - pkg: gopkg.in/yaml.v3
+              desc: "unmaintained: use github.com/goccy/go-yaml (AM1 §4.2)"
+            - pkg: github.com/gorilla/websocket
+              desc: "use github.com/coder/websocket (AM1 §4.2)"
+            - pkg: github.com/go-git/go-git
+              desc: "git through the git CLI only (A5)"
+            - pkg: github.com/libgit2/git2go
+              desc: "git through the git CLI only (A5)"
+            - pkg: github.com/pkg/errors
+              desc: "use the standard errors package with %w and errors.Join"
+        storage:
+          list-mode: lax
+          files:
+            - $all
+            - "!**/internal/store/**"
+            - "!**/spikes/**"
+          deny:
+            - pkg: database/sql
+              desc: "storage boundary: only internal/store/... uses SQL; use a store interface (AM1 §4.4, §4.5)"
+            - pkg: modernc.org/sqlite
+              desc: "storage boundary: only internal/store/... uses the SQLite driver (AM1 §4.4, §4.5)"
+    forbidigo:
+      analyze-types: true
+      forbid:
+        # AM1 §4.1 / §4.4: json/v2 only. depguard bans the import of encoding/json; this bans the identifiers that
+        # exist only in v1. forbidigo sees the package name ("json"), not its path, and v2 also has Marshal and
+        # Unmarshal, so those two cannot be listed here: depguard is what stops them.
+        - pattern: '^json\.(NewEncoder|NewDecoder|MarshalIndent|Indent|Compact|HTMLEscape|Valid|RawMessage|Number|Encoder|Decoder|Delim|Token|SyntaxError|UnmarshalTypeError|InvalidUnmarshalError|MarshalerError|UnsupportedTypeError|UnsupportedValueError)$'
+          msg: "json v1 is banned: use encoding/json/v2 and encoding/json/jsontext (AM1 §4.1)"
+    exhaustive:
+      default-signifies-exhaustive: true
+    gocritic:
+      enabled-tags:
+        - diagnostic
+        - performance
+    gosec:
+      excludes:
+        - G104 # unhandled errors are errcheck's job
+    nolintlint:
+      require-explanation: true
+      require-specific: true
+    sloglint:
+      no-mixed-args: true
+      context: scope
+  exclusions:
+    generated: strict
+    presets: []
+
+formatters:
+  enable:
+    - gofumpt
+    - goimports
+  settings:
+    gofumpt:
+      module-path: plumb.app/backend
+    goimports:
+      local-prefixes:
+        - plumb.app/backend
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0

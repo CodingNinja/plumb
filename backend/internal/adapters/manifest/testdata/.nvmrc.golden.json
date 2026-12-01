@@ -1,0 +1,13 @@
+{
+  "facts": [
+    {
+      "key": "node.version",
+      "value": "22",
+      "line": 2,
+      "rule_id": "manifest.nvmrc@1"
+    }
+  ],
+  "entities": [],
+  "symbols": [],
+  "diagnostics": []
+}

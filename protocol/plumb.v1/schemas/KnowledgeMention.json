@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeMention.json",
+  "title": "KnowledgeMention",
+  "description": "Where a document points at a file or symbol.",
+  "type": "object",
+  "properties": {
+    "line": {
+      "type": "integer",
+      "description": "1-based line in the document.",
+      "minimum": 1
+    },
+    "text": {
+      "type": "string",
+      "description": "That line's text (untrusted)."
+    }
+  },
+  "required": [
+    "line"
+  ]
+}

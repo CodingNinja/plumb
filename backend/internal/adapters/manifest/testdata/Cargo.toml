@@ -1,0 +1,15 @@
+[package]
+name = "gateway"
+edition = "2021"
+rust-version = "1.78"
+
+[workspace]
+members = ["crates/core", "crates/cli"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+tokio = "1.37"
+local = { path = "../local" }
+
+[dev-dependencies]
+insta = "1.38"

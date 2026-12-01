@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AppliedJudgment.json",
+  "title": "AppliedJudgment",
+  "description": "One change a judgment made.",
+  "type": "object",
+  "properties": {
+    "target_kind": {"$ref": "JudgmentTarget.json"},
+    "target_id": {"type": "string", "minLength": 1, "description": "The changed object."},
+    "state": {"$ref": "FindingState.json", "description": "New finding state, for finding targets."},
+    "effect": {"type": "string", "description": "Short description key of the change."}
+  },
+  "required": ["target_kind", "target_id"]
+}

@@ -1,0 +1,246 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 252,
+      "line_count": 17,
+      "word_count": 37,
+      "title": "ADR-0007: Use SQLite",
+      "title_source": "h1",
+      "first_paragraph": "Accepted",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "af84af302e2f24e6a92b26098c4e666cf4b028817e99d08962bb3e59d37fa776",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 4
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0.14285714285714285
+        },
+        {
+          "name": "headings",
+          "value": 5
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "ADR-0007: Use SQLite",
+        "anchor": "adr-0007-use-sqlite",
+        "path": "ADR-0007: Use SQLite",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 251,
+          "start_line": 1,
+          "end_line": 17,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 0,
+          "end_byte": 22,
+          "start_line": 1,
+          "end_line": 1,
+          "col": 1
+        },
+        "word_count": 3,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 2,
+        "parent": 1,
+        "level": 2,
+        "heading": "Status",
+        "anchor": "status",
+        "path": "ADR-0007: Use SQLite › Status",
+        "range": {
+          "start_byte": 24,
+          "end_byte": 43,
+          "start_line": 3,
+          "end_line": 5,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 24,
+          "end_byte": 33,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 1
+        },
+        "word_count": 2,
+        "body_sha256": "a00fb0c50741f81bb51d35b4475a4357f8039aabd896a21036bc516839401595",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 3,
+        "parent": 1,
+        "level": 2,
+        "heading": "Context",
+        "anchor": "context",
+        "path": "ADR-0007: Use SQLite › Context",
+        "range": {
+          "start_byte": 45,
+          "end_byte": 114,
+          "start_line": 7,
+          "end_line": 9,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 45,
+          "end_byte": 55,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 1
+        },
+        "word_count": 12,
+        "body_sha256": "06121040131fcd029a4a147e95575301af9f919d56c64dd6295f297588075f78",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 4,
+        "parent": 1,
+        "level": 2,
+        "heading": "Decision",
+        "anchor": "decision",
+        "path": "ADR-0007: Use SQLite › Decision",
+        "range": {
+          "start_byte": 116,
+          "end_byte": 191,
+          "start_line": 11,
+          "end_line": 13,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 116,
+          "end_byte": 127,
+          "start_line": 11,
+          "end_line": 11,
+          "col": 1
+        },
+        "word_count": 12,
+        "body_sha256": "8ae9d8f6f2be3c903c2f68ee9c8198ca09e5da3d3c870f7f423c0397657b55cb",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      },
+      {
+        "ordinal": 5,
+        "parent": 1,
+        "level": 2,
+        "heading": "Consequences",
+        "anchor": "consequences",
+        "path": "ADR-0007: Use SQLite › Consequences",
+        "range": {
+          "start_byte": 193,
+          "end_byte": 251,
+          "start_line": 15,
+          "end_line": 17,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 193,
+          "end_byte": 208,
+          "start_line": 15,
+          "end_line": 15,
+          "col": 1
+        },
+        "word_count": 8,
+        "body_sha256": "1d042648c5a11076d9ff9c0ca4efc911055d6540d2f153032112bef8b5637a2d",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  },
+  "minhash_sha256": "90678b5cf5c6df45f24d67d8ed139f52aed4dcac5aefed9e3ba96ecd20fa4eba"
+}

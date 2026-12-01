@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RefusalsAnalyseResult.json",
+  "title": "RefusalsAnalyseResult",
+  "description": "What an agent's refusal most likely rests on. Deterministic, no AI: wording and subject matching against the repository's agent instructions and documents. The pasted text is not stored.",
+  "type": "object",
+  "properties": {
+    "basis": {"type": "string", "description": "What kind of refusal it reads as (rule-based), an open string: directive (it cites instructions or rules), premise (it says the request does not fit the project), policy, harness, session or unsourced."},
+    "premise": {"type": "string", "description": "For a premise refusal: the claim it rests on, in plain words, for example \"our binnacle is X\"; absent otherwise or when it could not be read."},
+    "sources": {"type": "array", "maxItems": 10, "items": {"$ref": "RefusalSource.json"}, "description": "The most likely sources, best match first."},
+    "already_refuted": {"type": "array", "maxItems": 10, "items": {"type": "string"}, "description": "Statements you already recorded as refuted that this refusal restates."},
+    "contradicted_by": {"type": "array", "maxItems": 10, "items": {"$ref": "RefusalSource.json"}, "description": "Owner-stated claims that say otherwise."},
+    "fixes": {"type": "array", "maxItems": 10, "items": {"$ref": "RefusalFix.json"}, "description": "Suggested next steps, most useful first."},
+    "checked": {"$ref": "RefusalChecked.json", "description": "What was looked at, so that no source found is an honest answer."},
+    "_meta": {"$ref": "ResultMeta.json", "description": "Freshness of the index state this result read (AM1 5.4)."}
+  },
+  "required": ["basis", "sources", "already_refuted", "contradicted_by", "fixes", "checked", "_meta"]
+}

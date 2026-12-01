@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SubResetReason.json",
+  "title": "SubResetReason",
+  "description": "Why the server reset a subscription (AM1 5.5). Open: clients treat unknown reasons as a reset.",
+  "type": "string",
+  "enum": ["cursor_expired", "overflow", "invalidated"],
+  "x-open-enum": true,
+  "x-enum-descriptions": {
+    "cursor_expired": "The resume cursor is older than the retained history.",
+    "overflow": "The client lagged past the connection's send queue.",
+    "invalidated": "The topic's state was replaced as a whole (for example a rebuild)."
+  }
+}

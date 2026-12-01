@@ -1,0 +1,95 @@
+{
+  "facts": [
+    {
+      "key": "package.name",
+      "value": "telemetry",
+      "line": 2,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "python.requires",
+      "value": ">=3.11",
+      "line": 3,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "python.build_backend",
+      "value": "hatchling.build",
+      "line": 16,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "package_manager",
+      "value": "uv",
+      "line": 18,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "script:telemetry",
+      "value": "telemetry.cli:main",
+      "line": 13,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "module_root:telemetry",
+      "value": "services/telemetry/telemetry",
+      "line": 22,
+      "rule_id": "manifest.pyproject@1"
+    },
+    {
+      "key": "module_root:telemetry.sub",
+      "value": "services/telemetry/telemetry/sub",
+      "line": 22,
+      "rule_id": "manifest.pyproject@1"
+    }
+  ],
+  "entities": [
+    {
+      "kind": "dependency",
+      "key": "pypi:fastapi",
+      "name": "fastapi",
+      "value": ">=0.110",
+      "range": {
+        "start_byte": 73,
+        "end_byte": 92,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "rule_id": "manifest.pyproject@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "pypi:uvicorn",
+      "name": "uvicorn",
+      "value": "~=0.29",
+      "range": {
+        "start_byte": 93,
+        "end_byte": 121,
+        "start_line": 6,
+        "end_line": 6,
+        "col": 1
+      },
+      "rule_id": "manifest.pyproject@1",
+      "basis": "observed"
+    },
+    {
+      "kind": "dependency",
+      "key": "pypi:ruff",
+      "name": "ruff",
+      "value": ">=0.4",
+      "range": {
+        "start_byte": 157,
+        "end_byte": 176,
+        "start_line": 10,
+        "end_line": 10,
+        "col": 1
+      },
+      "rule_id": "manifest.pyproject@1",
+      "basis": "observed"
+    }
+  ],
+  "symbols": [],
+  "diagnostics": []
+}

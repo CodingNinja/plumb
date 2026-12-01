@@ -1,0 +1,121 @@
+{
+  "encoding": "utf-8",
+  "bom_length": 0,
+  "line_endings": "lf",
+  "parse_status": "complete",
+  "byte_size": 50,
+  "line_count": 7,
+  "word_count": 3,
+  "frontmatter": null,
+  "frontmatter_error": "yaml: [1:8] sequence end token ']' not found\n>  1 | title: [unclosed\n              ^\n",
+  "title": "Fallback Title",
+  "title_source": "h1",
+  "first_paragraph": "Body.",
+  "sections": [
+    {
+      "ordinal": 1,
+      "parent": -1,
+      "level": 1,
+      "heading": "Fallback Title",
+      "anchor": "fallback-title",
+      "path": "Fallback Title",
+      "range": {
+        "start_byte": 26,
+        "end_byte": 49,
+        "start_line": 5,
+        "end_line": 7,
+        "col": 1
+      },
+      "heading_range": {
+        "start_byte": 26,
+        "end_byte": 42,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      },
+      "word_count": 3,
+      "body_sha256": "521b25cc458684eb504a7c885adccd748cf2f97429ff80a14886d0804d62c862",
+      "simhash": 0,
+      "tasks": {
+        "total": 0,
+        "checked": 0
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "slug": "fallback-title",
+      "source": "heading",
+      "section_ordinal": 1,
+      "range": {
+        "start_byte": 26,
+        "end_byte": 42,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      }
+    }
+  ],
+  "links": [],
+  "code_blocks": [],
+  "math": [],
+  "text_blocks": [
+    {
+      "kind": "heading",
+      "section_ordinal": 1,
+      "text": "Fallback Title",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 14,
+          "kind": "text",
+          "source": {
+            "start_byte": 28,
+            "end_byte": 42,
+            "start_line": 5,
+            "end_line": 5,
+            "col": 3
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 26,
+        "end_byte": 42,
+        "start_line": 5,
+        "end_line": 5,
+        "col": 1
+      }
+    },
+    {
+      "kind": "paragraph",
+      "section_ordinal": 1,
+      "text": "Body.",
+      "spans": [
+        {
+          "text_start": 0,
+          "text_end": 5,
+          "kind": "text",
+          "source": {
+            "start_byte": 44,
+            "end_byte": 49,
+            "start_line": 7,
+            "end_line": 7,
+            "col": 1
+          }
+        }
+      ],
+      "range": {
+        "start_byte": 44,
+        "end_byte": 49,
+        "start_line": 7,
+        "end_line": 7,
+        "col": 1
+      }
+    }
+  ],
+  "claims": [],
+  "directives": [],
+  "epistemic_labels": [],
+  "language": "",
+  "generated": ""
+}

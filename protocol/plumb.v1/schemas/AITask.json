@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AITask.json",
+  "title": "AITask",
+  "description": "An on-device AI task of the v1 catalogue (APP_DESIGN 11.4).",
+  "type": "string",
+  "enum": [
+    "doc.summarize",
+    "change.explain",
+    "answer.cite",
+    "duplicate.adjudicate",
+    "contradiction.check",
+    "fix.prompt.draft"
+  ],
+  "x-enum-descriptions": {
+    "doc.summarize": "A one-line hypothesis of what a document says.",
+    "change.explain": "What changed in meaning between two versions of a section.",
+    "answer.cite": "Cited prose: Ask answers, How does X work?, the Today briefing paragraph.",
+    "duplicate.adjudicate": "Whether up to three similar documents say the same thing.",
+    "contradiction.check": "Whether two statements really contradict each other.",
+    "fix.prompt.draft": "A drafted prompt for a coding agent that fixes a finding."
+  }
+}

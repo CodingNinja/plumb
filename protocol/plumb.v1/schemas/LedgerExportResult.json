@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LedgerExportResult.json",
+  "title": "LedgerExportResult",
+  "description": "ledger.export: the JSON Lines file written. One JSON object per line; the first line is the header {version: 1, generated_by, exported_at}, then one line per judgment row of every repository.",
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Absolute path of the file written.",
+      "minLength": 1
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Size of the file in bytes."
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Judgment rows written (the header not counted)."
+    },
+    "repos": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Repositories the rows belong to."
+    }
+  },
+  "required": [
+    "path",
+    "bytes",
+    "rows",
+    "repos"
+  ]
+}

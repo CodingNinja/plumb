@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionRow.json",
+  "title": "DecisionRow",
+  "description": "One row of the Decisions list (APP_DESIGN 4.5.6). The text fields are as extracted, never rewritten. A decision's options and what it replaced come from decisions.get.",
+  "type": "object",
+  "properties": {
+    "key": {"type": "string", "description": "The decision's key (for example adr:0007).", "minLength": 1},
+    "title": {"type": "string", "description": "Title.", "minLength": 1},
+    "status": {"type": "string", "description": "An open string: proposed, accepted, rejected, deferred, superseded, reverted or unknown."},
+    "source_kind": {"type": "string", "description": "Where it was found, an open string: adr, doc_section, commit_trailer, commit_pattern, code_comment, agent or ai_extracted."},
+    "basis": {"$ref": "Basis.json", "description": "How it is known."},
+    "question": {"type": "string", "description": "The question it answers; absent when unknown."},
+    "decided_at": {"type": "string", "format": "date-time", "description": "When it was decided (UTC); absent when unknown."},
+    "decided_commit": {"type": "string", "description": "The commit that decided it; absent when unknown."},
+    "source_path": {"type": "string", "description": "Repository-relative path of the source; absent for commit-sourced decisions."},
+    "source_line": {"type": "integer", "minimum": 1, "description": "Line in the source; absent when unknown."},
+    "context": {"type": "string", "description": "Context text."},
+    "decision": {"type": "string", "description": "The decision text."},
+    "consequences": {"type": "string", "description": "Consequences text."},
+    "rationale": {"type": "string", "description": "Rationale as quoted from the source."},
+    "superseded_by": {"type": "string", "description": "Key of the decision that replaced it."},
+    "subsystem": {"type": "string", "description": "Key of the system it belongs to."},
+    "source_doc_uid": {"type": "string", "description": "The source document's id, so a client can open it; absent when the source is not a document."},
+    "subsystem_title": {"type": "string", "description": "The title of the system it belongs to; absent when it has none."},
+    "superseded_by_title": {"type": "string", "description": "The title of the decision that replaced it; absent when it was not replaced or that decision is not in this snapshot."},
+    "tripwires_set": {"type": "integer", "minimum": 1, "description": "How many watches are on for this decision: the ones Plumb suggested (on by themselves) that a person has not switched off, plus the ones a person added (things Plumb watches for, so it can tell the decision no longer holds); absent when none, or for a decision that is not accepted."},
+    "assumptions_held": {"type": "integer", "minimum": 1, "description": "How many of its assumptions Plumb checked and found still true; absent when none."},
+    "assumptions_changed": {"type": "integer", "minimum": 1, "description": "How many of its assumptions Plumb checked and found may have changed; absent when none."},
+    "tripwire_hits": {"type": "integer", "minimum": 1, "description": "How many places a watch that is on for this decision matched in the documents Plumb has read; absent when none (or when the lookup was not possible). The page of the decision lists them."}
+  },
+  "required": ["key", "title", "status", "source_kind", "basis"]
+}

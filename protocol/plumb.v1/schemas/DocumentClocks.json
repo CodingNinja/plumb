@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocumentClocks.json",
+  "title": "DocumentClocks",
+  "description": "The three clocks, never blended (APP_DESIGN 4.1.2).",
+  "type": "object",
+  "properties": {
+    "age": {"$ref": "AgeClock.json"},
+    "freshness": {"$ref": "FreshnessInfo.json"},
+    "validity": {"$ref": "ValidityInfo.json"}
+  },
+  "required": ["age", "freshness", "validity"]
+}

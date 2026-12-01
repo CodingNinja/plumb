@@ -1,0 +1,19 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "docs.count %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : { "stringUnit" : { "state" : "translated", "value" : "%lld document" } },
+              "other" : { "stringUnit" : { "state" : "translated", "value" : "%lld documents" } }
+            }
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

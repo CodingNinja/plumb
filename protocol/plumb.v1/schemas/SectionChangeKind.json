@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SectionChangeKind.json",
+  "title": "SectionChangeKind",
+  "description": "How a section changed.",
+  "type": "string",
+  "enum": ["added", "changed", "removed"],
+  "x-enum-descriptions": {
+    "added": "Added.",
+    "changed": "Changed.",
+    "removed": "Removed."
+  }
+}

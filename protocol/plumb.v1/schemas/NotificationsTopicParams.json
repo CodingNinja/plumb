@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/NotificationsTopicParams.json",
+  "title": "NotificationsTopicParams",
+  "description": "Params for topic notifications (none).",
+  "type": "object",
+  "properties": {}
+}

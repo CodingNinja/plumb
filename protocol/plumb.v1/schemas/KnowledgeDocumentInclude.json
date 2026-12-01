@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeDocumentInclude.json",
+  "title": "KnowledgeDocumentInclude",
+  "description": "An extra part of a document that knowledge.getDocument can add to its answer (APP_DESIGN 12.2.1).",
+  "type": "string",
+  "enum": [
+    "claims",
+    "findings",
+    "links",
+    "history",
+    "authority"
+  ],
+  "x-enum-descriptions": {
+    "claims": "The claims the document makes and whether each still holds.",
+    "findings": "Problems found in the document, such as broken links or out-of-date statements.",
+    "links": "What the document links to and which documents link to it.",
+    "history": "The commits that changed the document, newest first.",
+    "authority": "How trustworthy the document is: its authority label and why."
+  }
+}

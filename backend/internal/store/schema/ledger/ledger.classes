@@ -1,0 +1,432 @@
+# ledger.sqlite column classes (AM1 §12 S42; format: decisions/m2-go-01-classification-sidecar.md).
+# secret_prone: every free-text column that can hold user-pasted or agent-supplied text (§9.4: reason, note,
+#   pasted_text_redacted, payload and the like), plus paths, names, JSON settings and URLs/hosts.
+# user: what a person chose (states, marks, pins, patterns, scopes, revocations). telemetry: usage counters and
+# last-seen times. doc / code: keys and paths into the repository's documents or source. derived: ids, hashes,
+# enums set by Plumb, flags and judgment timestamps.
+
+# ledger_meta
+ledger_meta.key                                  derived
+ledger_meta.value                                derived
+
+# repositories
+repositories.id                                  derived
+repositories.display_name                        secret_prone
+repositories.root_path                           secret_prone
+repositories.org_id                              derived
+repositories.locator                             derived
+repositories.locator_kind                        derived
+repositories.is_confidential                     user
+repositories.added_at                            derived
+repositories.last_opened_at                      telemetry
+repositories.quiet_start_until                   derived
+repositories.settings                            secret_prone
+
+# removed_repositories (migration 0002, an-05: the tombstone that lets a re-added folder keep its id)
+removed_repositories.id                          derived
+removed_repositories.display_name                secret_prone
+removed_repositories.root_path                   secret_prone
+removed_repositories.org_id                      derived
+removed_repositories.locator                     derived
+removed_repositories.locator_kind                derived
+removed_repositories.added_at                    derived
+
+# consents
+consents.id                                      derived
+consents.repo_id                                 derived
+consents.kind                                    user
+consents.scope                                   secret_prone
+consents.granted_at                              derived
+consents.revoked_at                              user
+consents.org_id                                  derived
+consents.actor_id                                derived
+
+# doc_aliases
+doc_aliases.repo_id                              derived
+doc_aliases.alias_doc_id                         derived
+doc_aliases.canonical_doc_id                     derived
+doc_aliases.reason                               derived
+doc_aliases.method                               derived
+doc_aliases.at                                   derived
+doc_aliases.org_id                               derived
+doc_aliases.actor_id                             derived
+
+# doc_aliases_v1 (migration 0004: the table before history_deepened; kept, never read)
+doc_aliases_v1.repo_id                                  derived
+doc_aliases_v1.alias_doc_id                             derived
+doc_aliases_v1.canonical_doc_id                         derived
+doc_aliases_v1.reason                                   derived
+doc_aliases_v1.method                                   derived
+doc_aliases_v1.at                                       derived
+doc_aliases_v1.org_id                                   derived
+doc_aliases_v1.actor_id                                 derived
+
+# doc_anchors
+doc_anchors.repo_id                              derived
+doc_anchors.doc_id                               derived
+doc_anchors.path                                 doc
+doc_anchors.content_oid                          derived
+doc_anchors.normalized_sha256                    derived
+doc_anchors.minhash_sig                          derived
+doc_anchors.captured_at                          derived
+
+# doc_overrides
+doc_overrides.repo_id                            derived
+doc_overrides.doc_id                             derived
+doc_overrides.intent                             user
+doc_overrides.lifecycle                          user
+doc_overrides.authority_pin                      user
+doc_overrides.supersedes_doc_id                  derived
+doc_overrides.superseded_by_doc_id               derived
+doc_overrides.note                               secret_prone
+doc_overrides.actor_kind                         derived
+doc_overrides.actor_id                           derived
+doc_overrides.at                                 derived
+doc_overrides.org_id                             derived
+
+# subsystem_overrides
+subsystem_overrides.id                           derived
+subsystem_overrides.repo_id                      derived
+subsystem_overrides.op                           user
+subsystem_overrides.subsystem_key                derived
+subsystem_overrides.value                        secret_prone
+subsystem_overrides.actor_kind                   derived
+subsystem_overrides.actor_id                     derived
+subsystem_overrides.at                           derived
+subsystem_overrides.org_id                       derived
+
+# finding_states
+finding_states.repo_id                           derived
+finding_states.fingerprint                       derived
+finding_states.actor_kind                        derived
+finding_states.actor_id                          derived
+finding_states.state                             user
+finding_states.reason                            secret_prone
+finding_states.evidence_hash                     derived
+finding_states.reopen_on_change                  user
+finding_states.attested                          derived
+finding_states.at                                derived
+finding_states.org_id                            derived
+
+# finding_state_history
+finding_state_history.id                         derived
+finding_state_history.repo_id                    derived
+finding_state_history.fingerprint                derived
+finding_state_history.from_state                 user
+finding_state_history.to_state                   user
+finding_state_history.reason                     secret_prone
+finding_state_history.actor_kind                 derived
+finding_state_history.actor_id                   derived
+finding_state_history.at                         derived
+finding_state_history.org_id                     derived
+
+# suppressions
+suppressions.id                                  derived
+suppressions.repo_id                             derived
+suppressions.rule_id                             derived
+suppressions.category                            derived
+suppressions.doc_id                              derived
+suppressions.path_glob                           user
+suppressions.intent                              user
+suppressions.reason                              secret_prone
+suppressions.actor_kind                          derived
+suppressions.at                                  derived
+suppressions.expires_at                          user
+suppressions.org_id                              derived
+suppressions.actor_id                            derived
+
+# verifications
+verifications.id                                 derived
+verifications.repo_id                            derived
+verifications.doc_id                             derived
+verifications.claim_key                          doc
+verifications.section_anchor                     doc
+verifications.verified_commit_oid                derived
+verifications.doc_content_oid                    derived
+verifications.worktree_dirty                     derived
+verifications.method                             user
+verifications.basis                              derived
+verifications.actor_kind                         derived
+verifications.actor_id                           derived
+verifications.note                               secret_prone
+verifications.at                                 derived
+verifications.superseded_by                      derived
+verifications.promoted_from                      derived
+verifications.org_id                             derived
+
+# verification_dependencies
+verification_dependencies.verification_id        derived
+verification_dependencies.ordinal                derived
+verification_dependencies.dep_kind               derived
+verification_dependencies.path                   code
+verification_dependencies.symbol_key             code
+verification_dependencies.literal                secret_prone
+verification_dependencies.fact_key               code
+verification_dependencies.content_oid            derived
+verification_dependencies.symbol_signature_hash  derived
+verification_dependencies.symbol_body_hash       derived
+verification_dependencies.fact_value             secret_prone
+verification_dependencies.tier                   derived
+
+# directive_confirmations
+directive_confirmations.repo_id                  derived
+directive_confirmations.directive_key            doc
+directive_confirmations.confirmed_at             derived
+directive_confirmations.note                     secret_prone
+directive_confirmations.org_id                   derived
+directive_confirmations.actor_id                 derived
+
+# decision_tripwires
+decision_tripwires.id                            derived
+decision_tripwires.repo_id                       derived
+decision_tripwires.decision_key                  doc
+decision_tripwires.kind                          user
+decision_tripwires.pattern                       user
+decision_tripwires.enabled                       user
+decision_tripwires.at                            derived
+decision_tripwires.org_id                        derived
+decision_tripwires.actor_id                      derived
+
+# attention_marks
+attention_marks.repo_id                          derived
+attention_marks.item_key                         derived
+attention_marks.mark                             user
+attention_marks.until                            user
+attention_marks.note                             secret_prone
+attention_marks.seen_content_oid                 derived
+attention_marks.actor_kind                       derived
+attention_marks.actor_id                         derived
+attention_marks.at                               derived
+
+# attention_budget
+attention_budget.repo_id                         derived
+attention_budget.day                             derived
+attention_budget.shown_noncritical               telemetry
+attention_budget.realtime_notifications          telemetry
+
+# refutations
+refutations.id                                   derived
+refutations.repo_id                              derived
+refutations.subject_text                         secret_prone
+refutations.predicate_text                       secret_prone
+refutations.object_text                          secret_prone
+refutations.pattern_key                          derived
+refutations.subject_key                          derived
+refutations.reason                               secret_prone
+refutations.correct_statement                    secret_prone
+refutations.source_claim_key                     doc
+refutations.source_doc_id                        derived
+refutations.origin                               derived
+refutations.actor_kind                           derived
+refutations.actor_id                             derived
+refutations.at                                   derived
+refutations.revoked_at                           user
+refutations.org_id                               derived
+
+# accepted_registrations
+accepted_registrations.repo_id                   derived
+accepted_registrations.key                       doc
+accepted_registrations.proposal_id               derived
+accepted_registrations.accepted_status           user
+accepted_registrations.actor_id                  derived
+accepted_registrations.at                        derived
+accepted_registrations.org_id                    derived
+
+# instruction_tests
+instruction_tests.id                             derived
+instruction_tests.repo_id                        derived
+instruction_tests.kind                           derived
+instruction_tests.prompt                         secret_prone
+instruction_tests.expected                       secret_prone
+instruction_tests.origin                         derived
+instruction_tests.status                         user
+instruction_tests.last_run_at                    derived
+instruction_tests.last_result                    secret_prone
+instruction_tests.created_at                     derived
+
+# agent_sessions
+agent_sessions.id                                derived
+agent_sessions.repo_id                           derived
+agent_sessions.worktree_path                     secret_prone
+agent_sessions.branch                            secret_prone
+agent_sessions.agent                             telemetry
+agent_sessions.detection                         telemetry
+agent_sessions.confidence                        telemetry
+agent_sessions.detection_rule                    secret_prone
+agent_sessions.parent_session_id                 derived
+agent_sessions.model                             secret_prone
+agent_sessions.client_name                       secret_prone
+agent_sessions.started_at                        telemetry
+agent_sessions.ended_at                          telemetry
+agent_sessions.head_before_oid                   derived
+agent_sessions.head_after_oid                    derived
+agent_sessions.end_reason                        secret_prone
+agent_sessions.receipt                           secret_prone
+
+# gate_results
+gate_results.id                                  derived
+gate_results.repo_id                             derived
+gate_results.session_id                          derived
+gate_results.range_spec                          secret_prone
+gate_results.at                                  derived
+gate_results.status                              derived
+gate_results.source_changed                      telemetry
+gate_results.docs_changed                        telemetry
+gate_results.impacted_docs                       derived
+gate_results.ack_reason                          secret_prone
+
+# proposals
+proposals.id                                     derived
+proposals.repo_id                                derived
+proposals.session_id                             derived
+proposals.client_name                            secret_prone
+proposals.origin                                 derived
+proposals.kind                                   derived
+proposals.target_doc_id                          derived
+proposals.target_path                            secret_prone
+proposals.base_blob                              derived
+proposals.payload                                secret_prone
+proposals.payload_sha256                         derived
+proposals.prior_matches                          secret_prone
+proposals.authority_warnings                     secret_prone
+proposals.status                                 user
+proposals.decided_at                             derived
+proposals.decided_by                             derived
+proposals.decision_reason                        secret_prone
+proposals.applied_pre_image_sha256               derived
+proposals.reconciled_commit_oid                  derived
+proposals.idempotency_key                        derived
+proposals.created_at                             derived
+proposals.org_id                                 derived
+proposals.undone_at                              derived
+
+# alignment_marks
+alignment_marks.repo_id                          derived
+alignment_marks.item_key                         derived
+alignment_marks.reason                           secret_prone
+alignment_marks.evidence_hash                    derived
+alignment_marks.actor_kind                       derived
+alignment_marks.actor_id                         derived
+alignment_marks.at                               derived
+alignment_marks.revoked_at                       user
+alignment_marks.org_id                           derived
+
+# refusal_reports
+refusal_reports.id                               derived
+refusal_reports.repo_id                          derived
+refusal_reports.agent                            derived
+refusal_reports.path_context                     secret_prone
+refusal_reports.pasted_text_sha256               derived
+refusal_reports.pasted_text_redacted             secret_prone
+refusal_reports.redactions                       derived
+refusal_reports.refused_action                   secret_prone
+refusal_reports.stated_reason                    secret_prone
+refusal_reports.basis                            derived
+refusal_reports.premise_text                     secret_prone
+refusal_reports.premise_subject                  secret_prone
+refusal_reports.premise_predicate                secret_prone
+refusal_reports.premise_object                   secret_prone
+refusal_reports.premise_pattern_key              derived
+refusal_reports.refutation_id                    derived
+refusal_reports.root_cause                       user
+refusal_reports.outcome                          user
+refusal_reports.created_at                       derived
+refusal_reports.org_id                           derived
+refusal_reports.actor_id                         derived
+
+# refusal_attributions
+refusal_attributions.report_id                   derived
+refusal_attributions.rank                        derived
+refusal_attributions.source_kind                 derived
+refusal_attributions.directive_key               doc
+refusal_attributions.doc_id                      derived
+refusal_attributions.path                        secret_prone
+refusal_attributions.line                        derived
+refusal_attributions.tier                        derived
+refusal_attributions.score                       derived
+refusal_attributions.basis                       derived
+
+# inbox_marks
+inbox_marks.repo_id                              derived
+inbox_marks.doc_id                               derived
+inbox_marks.seen_content_oid                     derived
+inbox_marks.at                                   derived
+inbox_marks.actor_id                             derived
+
+# api_clients
+api_clients.id                                   derived
+api_clients.name                                 secret_prone
+api_clients.token_sha256                         derived
+api_clients.scopes                               user
+api_clients.issued_via                           derived
+api_clients.confirmed_in_app_at                  derived
+api_clients.created_at                           derived
+api_clients.last_used_at                         telemetry
+api_clients.revoked_at                           derived
+api_clients.org_id                               derived
+api_clients.actor_id                             derived
+
+# paired_devices
+paired_devices.id                                derived
+paired_devices.name                              secret_prone
+paired_devices.platform                          derived
+paired_devices.model                             secret_prone
+paired_devices.cert_sha256                       derived
+paired_devices.away_public_key                   derived
+paired_devices.signing_public_key                derived
+paired_devices.current_key_epochs                derived
+paired_devices.needs_repair                      derived
+paired_devices.allowed_repo_ids                  user
+paired_devices.away_grants                       user
+paired_devices.notification_prefs                user
+paired_devices.paired_at                         derived
+paired_devices.last_seen_at                      telemetry
+paired_devices.last_channel                      telemetry
+paired_devices.revoked_at                        derived
+paired_devices.org_id                            derived
+paired_devices.actor_id                          derived
+
+# command_replay
+command_replay.device_id                         derived
+command_replay.command_id                        derived
+command_replay.issued_at                         derived
+
+# away_key_epochs
+away_key_epochs.repo_id                          derived
+away_key_epochs.epoch                            derived
+away_key_epochs.created_at                       derived
+away_key_epochs.retired_at                       derived
+
+# egress_log
+egress_log.id                                    derived
+egress_log.at                                    telemetry
+egress_log.repo_id                               derived
+egress_log.destination                           secret_prone
+egress_log.purpose                               telemetry
+egress_log.consent_id                            derived
+egress_log.bytes_sent                            telemetry
+egress_log.payload_sha256                        derived
+egress_log.redactions                            telemetry
+egress_log.status                                telemetry
+
+# health_snapshots
+health_snapshots.repo_id                         derived
+health_snapshots.day                             derived
+health_snapshots.metrics                         telemetry
+health_snapshots.counts                          telemetry
+
+# change_feed
+change_feed.seq                                  derived
+change_feed.org_id                               derived
+change_feed.repo_id                              derived
+change_feed.entity_kind                          derived
+change_feed.entity_id                            derived
+change_feed.op                                   derived
+change_feed.actor_id                             derived
+change_feed.at                                   derived
+
+# schema_migrations
+schema_migrations.name                           derived
+schema_migrations.sha256                         derived
+schema_migrations.applied_at                     derived
+schema_migrations.seq                            derived

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionsDiscoverResult.json",
+  "title": "SessionsDiscoverResult",
+  "description": "Result of sessions.discover.",
+  "type": "object",
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "description": "The repository setting agents.discover_transcripts is on. When off, files is empty and nothing was looked at: say so and offer Choose… instead."
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "$ref": "DiscoveredTranscript.json"
+      },
+      "description": "Recent session files for this repository, newest first, at most 20.",
+      "maxItems": 20
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "enabled",
+    "files",
+    "_meta"
+  ]
+}

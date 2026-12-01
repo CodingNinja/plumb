@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/HelloResume.json",
+  "title": "HelloResume",
+  "description": "Resume data for a reconnecting client (AM1 5.5).",
+  "type": "object",
+  "properties": {
+    "session_id": {"type": "string", "minLength": 1, "description": "The earlier session id."},
+    "subscriptions": {"type": "array", "items": {"$ref": "ResumeSubscription.json"}, "description": "The subscriptions to resume."}
+  },
+  "required": ["session_id", "subscriptions"]
+}

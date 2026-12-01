@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeAgentStack.json",
+  "title": "KnowledgeAgentStack",
+  "description": "The instruction files one agent reads for a path, in reading order.",
+  "type": "object",
+  "properties": {
+    "agent": {
+      "type": "string",
+      "description": "Agent id, for example claude or cursor."
+    },
+    "directory": {
+      "type": "string",
+      "description": "The directory the stack is for; empty for the repository root."
+    },
+    "tokens_est": {
+      "type": "integer",
+      "description": "Estimated tokens of the whole stack.",
+      "minimum": 0
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeStackFile.json"
+      },
+      "description": "In the order the agent reads them."
+    }
+  },
+  "required": [
+    "agent",
+    "directory",
+    "tokens_est",
+    "files"
+  ]
+}

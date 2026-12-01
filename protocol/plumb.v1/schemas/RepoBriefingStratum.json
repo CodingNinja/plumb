@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoBriefingStratum.json",
+  "title": "RepoBriefingStratum",
+  "description": "How many documents serve one purpose.",
+  "type": "object",
+  "properties": {
+    "intent": {
+      "type": "string",
+      "description": "The purpose in plain words, such as plans, decisions, how-to guides."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Documents with that purpose."
+    }
+  },
+  "required": [
+    "intent",
+    "count"
+  ]
+}

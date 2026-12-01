@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeOmittedSection.json",
+  "title": "KnowledgeOmittedSection",
+  "description": "A capsule section cut to fit the budget.",
+  "type": "object",
+  "properties": {
+    "section": {
+      "type": "string",
+      "description": "Section id; pass it in a later call to read more."
+    },
+    "count": {
+      "type": "integer",
+      "description": "Entries left out.",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "section",
+    "count"
+  ]
+}

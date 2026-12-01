@@ -1,0 +1,39 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "today.checking.headline %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking %@…"
+          }
+        }
+      }
+    },
+    "today.checking.help %lld %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still checking: %1$lld found so far, %2$lld left after checks so far. Counts settle when indexing finishes."
+          }
+        }
+      }
+    },
+    "today.checking.chip_count": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still checking"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

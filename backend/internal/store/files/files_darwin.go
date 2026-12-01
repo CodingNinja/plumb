@@ -1,0 +1,30 @@
+package files
+
+import (
+	"errors"
+	"fmt"
+	"io/fs"
+
+	"golang.org/x/sys/unix"
+)
+
+// backupExcludeAttr and backupExcludeValue are what NSURL's isExcludedFromBackup writes and what `tmutil
+// isexcluded` reads: an extended attribute holding the binary plist string "com.apple.backupd".
+const backupExcludeAttr = "com.apple.metadata:com_apple_backup_excludeItem"
+
+var backupExcludeValue = []byte{
+	0x62, 0x70, 0x6c, 0x69, 0x73, 0x74, 0x30, 0x30, 0x5f, 0x10, 0x11, 0x63, 0x6f, 0x6d, 0x2e, 0x61,
+	0x70, 0x70, 0x6c, 0x65, 0x2e, 0x62, 0x61, 0x63, 0x6b, 0x75, 0x70, 0x64, 0x08, 0x00, 0x00, 0x00,
+	0x00, 0x00, 0x00, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00,
+	0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x1c,
+}
+
+// excludeFromBackup marks path (a file or directory) as excluded from Time Machine. A path that does not exist is
+// skipped: SQLite creates its -wal and -shm lazily, and the next open marks them.
+func excludeFromBackup(path string) error {
+	err := unix.Setxattr(path, backupExcludeAttr, backupExcludeValue, 0)
+	if err == nil || errors.Is(err, fs.ErrNotExist) {
+		return nil
+	}
+	return fmt.Errorf("files: exclude %s from backup: %w", path, err)
+}

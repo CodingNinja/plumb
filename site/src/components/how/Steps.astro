@@ -1,0 +1,143 @@
+---
+// The five steps (BRIEF 8.4, 4.1 items 1 and 2): a real ordered list, each step's words beside a large product window
+// showing that step, sides alternating on wide screens and the words first on narrow ones. Every picture is built from
+// the design-system components and the live example's own project and check (home/sample.ts), so the files in step 1
+// are the files the document in step 2 mentions, and the cards in step 3 are what the check finds in them.
+import AppWindow from "../ui/AppWindow.astro";
+import FindingCard from "../ui/FindingCard.astro";
+import KnowledgeCard from "../ui/KnowledgeCard.astro";
+import DocumentRow from "../ui/DocumentRow.astro";
+import Signal from "../ui/Signal.astro";
+import { how } from "../../copy/how.ts";
+import { home } from "../../copy/home.ts";
+import { demo } from "../../copy/demo.ts";
+import { segments } from "../../lib/demo/check.ts";
+import { filesFor, initialDoc, NO_CHANGES } from "../../lib/demo/project.ts";
+import { bodyOf, countText, evidenceOf, findings, plainLine, titleOf, urgencyOf } from "../home/sample.ts";
+
+const files = filesFor(NO_CHANGES);
+const lines = initialDoc().map(segments);
+const decision = home.does.items[2].card;
+const [mainDoc, olderDoc] = home.does.items[1].rows;
+const actions = home.does.items[0].sample.actions;
+const checking = demo.status.checking;
+const steps = how.steps.map((step) => ({ title: step.title, body: step.body, note: "note" in step ? step.note : undefined }));
+---
+<ol class="steps" role="list">
+  {steps.map((step, i) => (
+    <li class:list={["page-split", "steps__step", i % 2 === 1 && "page-split--flip"]}>
+      <div class="page-split__words">
+        <p class="steps__n" aria-hidden="true">{i + 1}</p>
+        <h2 class="t-web-h1 page-title">{step.title}</h2>
+        <p class="t-web-body page-body steps__body">{step.body}</p>
+        {step.note && <p class="t-web-small page-note">{step.note}</p>}
+      </div>
+      <div class="page-split__visual">
+        {i === 0 && (
+          <AppWindow showcase title={demo.windowTitle} bodyClass="steps__files">
+            <p class="steps__files-label">{demo.code.filesLabel}</p>
+            <ul class="steps__file-list">{files.map((f) => <li>{f}</li>)}</ul>
+          </AppWindow>
+        )}
+        {i === 1 && (
+          <AppWindow showcase title={demo.document.path}>
+            <div class="pl-paper steps-doc">
+              <div class="steps-doc__head">
+                <span class="steps-doc__title">{demo.document.title}</span>
+                <Signal mark="not-checked-yet" word={checking.word} help={checking.help} size={12} knockout="var(--ds-bg-reader)" align="end" />
+              </div>
+              {lines.map((parts) => (
+                <p class="steps-doc__line">{parts.map((p) => (p.code ? <code>{p.text}</code> : <span>{p.text}</span>))}</p>
+              ))}
+            </div>
+          </AppWindow>
+        )}
+        {i === 2 && (
+          <AppWindow showcase title={demo.windowTitle} bodyClass="page-window-body steps__well">
+            <p class="steps__count">{countText}</p>
+            <div class="steps__cards">
+              {findings.map((f) => (
+                <FindingCard
+                  urgency={urgencyOf(f)}
+                  urgencyHelp={demo.findings.urgencyHelp[urgencyOf(f)]}
+                  state={demo.findings.state}
+                  stateHelp={demo.findings.stateHelp}
+                  title={titleOf(f)}
+                  body={bodyOf(f)}
+                  done={demo.findings.done}
+                  evidence={evidenceOf(f)}
+                  quote={{ line: f.doc.line, text: plainLine(f.doc.line), mark: f.said }}
+                  actions={actions}
+                  headingLevel={3}
+                />
+              ))}
+            </div>
+          </AppWindow>
+        )}
+        {i === 3 && (
+          <AppWindow showcase title={demo.windowTitle} bodyClass="page-window-body steps__well">
+            <KnowledgeCard {...decision} headingLevel={3} />
+          </AppWindow>
+        )}
+        {i === 4 && (
+          <AppWindow showcase title={how.steps[4].window} bodyClass="steps__handover">
+            <div class="steps__rows">
+              <DocumentRow {...mainDoc} />
+              <DocumentRow {...olderDoc} />
+            </div>
+            <div class="steps__decision"><KnowledgeCard {...decision} headingLevel={3} /></div>
+          </AppWindow>
+        )}
+      </div>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--web-space-section); }
+  /* The step's number: real (an ordered list), shown large in the serif above its title. */
+  .steps__n {
+    margin-bottom: var(--ds-space-m);
+    font: 600 56px/60px var(--font-serif); font-variant-numeric: tabular-nums; color: var(--ds-label-tertiary);
+  }
+  .steps__body { font-size: 19px; line-height: 30px; }
+
+  /* Step 1: the files in the folder. */
+  .steps :global(.steps__files) { padding: var(--ds-space-l) var(--ds-space-m) var(--ds-space-m); }
+  .steps__files-label { padding: 0 var(--ds-space-s) var(--ds-space-s); font: 600 15px/20px var(--font-serif); }
+  .steps__file-list { list-style: none; margin: 0; padding: 0; }
+  .steps__file-list li {
+    padding: var(--ds-space-s); font: 400 13px/18px var(--font-mono); color: var(--ds-label-primary);
+    border-top: 1px solid var(--ds-separator);
+  }
+
+  /* Step 2: the document on paper, its mentions of the code in their wells, while Plumb reads it. */
+  .steps-doc { padding: var(--ds-space-xl) var(--ds-space-xl) var(--ds-space-xxl); }
+  .steps-doc__head { display: flex; align-items: center; gap: var(--ds-space-m); margin-bottom: var(--ds-space-m); }
+  .steps-doc__title { flex: 1; font: 600 20px/26px var(--font-serif); color: var(--ds-label-primary); }
+  .steps-doc__line { font: 400 15px/24px var(--font-sans); color: var(--ds-reader-text); }
+  .steps-doc__line + .steps-doc__line { margin-top: var(--ds-space-s); }
+  .steps-doc code { font: 400 0.88em var(--font-mono); background: var(--ds-bg-sunken); padding: 2px 4px; border-radius: var(--ds-radius-xs); }
+
+  /* Steps 3 and 4: the Today list and the decision, on the window's ground. */
+  .steps :global(.steps__well) { background: var(--ds-bg-window); }
+  .steps__count { margin-bottom: var(--ds-space-m); font: 600 15px/20px var(--font-serif); }
+  .steps__cards { display: grid; gap: var(--ds-space-m); }
+
+  /* Step 5: what an AI tool is handed: the main document, the one that is out of date, the decision. */
+  .steps :global(.steps__handover) { background: var(--ds-bg-window); padding-bottom: var(--ds-space-xl); }
+  .steps__rows { padding: var(--ds-space-s); background: var(--ds-bg-content); border-bottom: 1px solid var(--ds-separator); }
+  .steps__decision { padding: var(--ds-space-xl) var(--ds-space-xl) 0; }
+
+  @media (max-width: 734px) {
+    .steps { gap: var(--web-space-block); }
+    .steps__n { font-size: 40px; line-height: 44px; margin-bottom: var(--ds-space-s); }
+    .steps__body { font-size: 17px; line-height: 27px; }
+    .steps-doc { padding: var(--ds-space-l); }
+    .steps__decision { padding: var(--ds-space-l) var(--ds-space-l) 0; }
+  }
+  @media print {
+    .steps { gap: 24pt; }
+    .steps__n { font-size: 20pt; line-height: 1.2; }
+  }
+</style>

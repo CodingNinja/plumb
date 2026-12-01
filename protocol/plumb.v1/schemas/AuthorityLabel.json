@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AuthorityLabel.json",
+  "title": "AuthorityLabel",
+  "description": "The authority vocabulary (APP_DESIGN 4.1.3); contested is a separate flag.",
+  "type": "string",
+  "enum": ["source_of_truth", "current", "proposal", "working_notes", "historical", "superseded", "unknown"],
+  "x-enum-descriptions": {
+    "source_of_truth": "Authoritative description of its area right now.",
+    "current": "Accurate, describes the present, not the canonical home.",
+    "proposal": "Describes intended or future state.",
+    "working_notes": "Investigations and scratch: hypotheses, not guidance.",
+    "historical": "Intentionally describes the past.",
+    "superseded": "Replaced; always links its successor.",
+    "unknown": "Not computed: the authority engine has not run."
+  }
+}

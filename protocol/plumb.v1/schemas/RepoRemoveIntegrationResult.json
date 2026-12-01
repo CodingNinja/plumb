@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoRemoveIntegrationResult.json",
+  "title": "RepoRemoveIntegrationResult",
+  "description": "repos.removeIntegration: what was, or with preview would be, taken out.",
+  "type": "object",
+  "properties": {
+    "removed": {
+      "type": "boolean",
+      "description": "True when it was taken out; false for a preview."
+    },
+    "diff_preview": {
+      "type": "string",
+      "description": "The change to the file, as text, so the person sees what goes."
+    }
+  },
+  "required": [
+    "removed",
+    "diff_preview"
+  ]
+}

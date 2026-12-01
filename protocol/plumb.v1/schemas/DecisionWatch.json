@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DecisionWatch.json",
+  "title": "DecisionWatch",
+  "description": "One thing Plumb watches for to tell whether a decision still holds: a suggested watch (on until a person switches it off) or one a person added, with where it matched in the indexed documents. Today only documents are checked; code imports are not indexed yet (decisions/dw-01-watches.md).",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "description": "The watch's stable id: the same decision and phrase always give the same id. Pass it to decisions.setWatch.", "minLength": 1},
+    "text": {"type": "string", "description": "What the watch does, in plain words, ready to show beside its switch (for example \"Plumb will tell you if postgres starts being used here\").", "minLength": 1},
+    "kind": {"type": "string", "description": "An open string: package, import, keyword or path_glob."},
+    "pattern": {"type": "string", "description": "What it watches for.", "minLength": 1},
+    "source": {"$ref": "DecisionWatchSource.json", "description": "suggested: Plumb derived it (show \"Suggested by Plumb\"); person: someone added it."},
+    "on": {"type": "boolean", "description": "Whether it is switched on. A watch that is off has no hits and does not count toward the decision's health line."},
+    "hit_count": {"type": "integer", "minimum": 0, "description": "How many files matched; 0 means none did in the documents Plumb has read."},
+    "hits": {"type": "array", "items": {"$ref": "TripwireHit.json"}, "maxItems": 5, "description": "The first matches, by path."}
+  },
+  "required": ["id", "text", "kind", "pattern", "source", "on", "hit_count", "hits"]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIOutput.json",
+  "title": "AIOutput",
+  "description": "A task output: exactly the field of the job's task is set.",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "$ref": "AIDocSummary.json",
+      "description": "doc.summarize."
+    },
+    "change": {
+      "$ref": "AIChangeExplanation.json",
+      "description": "change.explain."
+    },
+    "answer": {
+      "$ref": "AICitedAnswer.json",
+      "description": "answer.cite."
+    },
+    "duplicate": {
+      "$ref": "AIDuplicateAdjudication.json",
+      "description": "duplicate.adjudicate."
+    },
+    "contradiction": {
+      "$ref": "AIContradictionCheck.json",
+      "description": "contradiction.check."
+    },
+    "fix_prompt": {
+      "$ref": "AIFixPromptDraft.json",
+      "description": "fix.prompt.draft."
+    }
+  },
+  "required": []
+}

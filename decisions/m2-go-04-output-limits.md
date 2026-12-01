@@ -1,0 +1,5 @@
+### m2-go-04-output-limits · 2026-11-25 · M2-go · 64 MiB per record and per Run stdout; raw 64 KB chunks for sessions
+Context: The card asks for a bounded reader with a maximum record size; Swift had no explicit record cap (it buffered one 64 KB chunk plus one partial record).
+Decision: `runner.DefaultMaxOutput = 64 MiB` (Config.MaxOutput overrides) bounds one record in Records (bufio.Scanner with that max) and a whole Run stdout. Passing it stops git (SIGTERM, then SIGKILL) and returns contract.ErrOutputTooLarge. stderr keeps its first 64 KB (StderrCap) and drops the rest without blocking git. Session Records yield raw chunks of at most 64 KB (no splitting), as decisions/m2-01-session-records.md did, because cat-file replies contain any byte.
+Why: The largest legitimate records are commit messages and paths, far below 64 MiB; blob contents travel through sessions, not records. A hard cap keeps a pathological repo from exhausting memory.
+Revisit if: a real repository hits ErrOutputTooLarge on a legitimate record.

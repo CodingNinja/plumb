@@ -1,0 +1,74 @@
+# S42 column classes for cache.sqlite: one `table.column class` per line (decisions/m2-go-01-classification-sidecar.md).
+# code/doc: repo-derived content; secret_prone: free text that can hold pasted or agent text; telemetry: activity;
+# derived: computed values; user: user-entered settings.
+schema_migrations.name derived
+schema_migrations.sha256 derived
+schema_migrations.applied_at derived
+schema_migrations.seq derived
+
+ai_analyses.cache_key derived
+ai_analyses.task_id derived
+ai_analyses.prompt_version derived
+ai_analyses.output_schema_version derived
+ai_analyses.provider derived
+ai_analyses.model_id derived
+ai_analyses.model_generation derived
+ai_analyses.input_hash derived
+ai_analyses.audience derived
+ai_analyses.input_manifest secret_prone
+ai_analyses.evidence_ids secret_prone
+ai_analyses.output secret_prone
+ai_analyses.basis derived
+ai_analyses.citations_valid derived
+ai_analyses.status derived
+ai_analyses.skip_reason telemetry
+ai_analyses.tokens_in telemetry
+ai_analyses.tokens_out telemetry
+ai_analyses.duration_ms telemetry
+ai_analyses.left_device telemetry
+ai_analyses.consent_id telemetry
+ai_analyses.superseded_by_version derived
+ai_analyses.created_at derived
+ai_analyses.last_hit_at derived
+
+ai_jobs.id derived
+ai_jobs.repo_id derived
+ai_jobs.task_id derived
+ai_jobs.input_hash derived
+ai_jobs.subject_kind derived
+ai_jobs.subject_id derived
+ai_jobs.priority derived
+ai_jobs.enqueued_at derived
+ai_jobs.not_before derived
+ai_jobs.attempts derived
+
+embeddings.owner_kind derived
+embeddings.owner_key derived
+embeddings.embedder_id derived
+embeddings.dim derived
+embeddings.vector derived
+embeddings.input_sha256 derived
+embeddings.created_at derived
+
+search_picks.repo_id derived
+search_picks.query_prefix secret_prone
+search_picks.item_id derived
+search_picks.kind derived
+search_picks.count telemetry
+search_picks.last_at telemetry
+
+ai_jobs.input secret_prone
+ai_jobs.state derived
+ai_jobs.worker_id derived
+ai_jobs.lease_until derived
+
+ai_subject_results.repo_id derived
+ai_subject_results.task_id derived
+ai_subject_results.subject_kind derived
+ai_subject_results.subject_id derived
+ai_subject_results.audience derived
+ai_subject_results.input_hash derived
+ai_subject_results.cache_key derived
+ai_subject_results.route derived
+ai_subject_results.skip_reason derived
+ai_subject_results.updated_at derived

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-11-25",
+  "note": "Rule 3 signatures. Each entry is documented with its source in decisions/m3b-07-agent-signatures.md. Unverified signatures stay out.",
+  "agents": [
+    {
+      "kind": "codex",
+      "coAuthorEmails": ["noreply@openai.com"]
+    },
+    {
+      "kind": "cursor",
+      "coAuthorEmails": ["cursoragent@cursor.com"],
+      "bodyMarkers": ["Made-with: Cursor"]
+    },
+    {
+      "kind": "copilot",
+      "identityNames": ["copilot-swe-agent[bot]"],
+      "identityEmailSuffixes": ["+copilot@users.noreply.github.com"]
+    },
+    {
+      "kind": "gemini"
+    }
+  ]
+}

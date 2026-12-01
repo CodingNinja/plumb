@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/PhoneRequest.json",
+  "title": "PhoneRequest",
+  "description": "A judgment made on the companion that the Mac confirms or flags.",
+  "type": "object",
+  "properties": {
+    "device": {"type": "string", "minLength": 1, "description": "Device name, for example Jordan's iPhone."},
+    "text": {"type": "string", "minLength": 1, "description": "Deterministic question or note, for example 'Mark ENGINE_V1.md Historical?'."},
+    "finding_id": {"type": "string", "description": "The finding judged on the phone."}
+  },
+  "required": ["device", "text"]
+}

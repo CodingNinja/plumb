@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/DocRef.json",
+  "title": "DocRef",
+  "description": "A reference to a document: id, path and, when known, title and authority.",
+  "type": "object",
+  "properties": {
+    "doc_uid": {"type": "string", "minLength": 1, "description": "Opaque document id, stable across renames."},
+    "path": {"type": "string", "minLength": 1, "description": "Repository-relative path in the scope."},
+    "title": {"type": "string", "description": "Title, when known."},
+    "authority": {"$ref": "AuthorityLabel.json", "description": "Authority label, when known."}
+  },
+  "required": ["doc_uid", "path"]
+}

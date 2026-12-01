@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeImpactResult.json",
+  "title": "KnowledgeImpactResult",
+  "description": "Result of knowledge.impactOfChanges (MCP tool impact_of_changes).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "changed": {
+      "$ref": "KnowledgeChangedPaths.json"
+    },
+    "impacted": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgeImpactedDoc.json"
+      },
+      "description": "Documents the change reaches, strongest tier first, then by rank."
+    },
+    "gate": {
+      "$ref": "DocGate.json",
+      "description": "With session_id: the documentation gate for that session's changes, the same one its receipt shows. Absent without session_id."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "changed",
+    "impacted",
+    "_meta"
+  ]
+}

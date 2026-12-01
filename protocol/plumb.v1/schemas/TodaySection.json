@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TodaySection.json",
+  "title": "TodaySection",
+  "description": "A section of Today.",
+  "type": "string",
+  "enum": ["needs_you", "later", "resolved"],
+  "x-enum-descriptions": {
+    "needs_you": "NEEDS YOU.",
+    "later": "LATER: held by the attention budget.",
+    "resolved": "RESOLVED THIS WEEK."
+  }
+}

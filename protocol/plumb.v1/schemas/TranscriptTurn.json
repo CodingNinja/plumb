@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/TranscriptTurn.json",
+  "title": "TranscriptTurn",
+  "description": "One turn of the transcript.",
+  "type": "object",
+  "properties": {
+    "n": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Turn number, from 1."
+    },
+    "role": {
+      "type": "string",
+      "description": "Who spoke: user, assistant or tool (a tool result). Other values are shown as they are.",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When (UTC); absent when the file does not say."
+    },
+    "text": {
+      "type": "string",
+      "description": "What was said, at most 2 KB, secrets already replaced.",
+      "maxLength": 2048
+    },
+    "truncated": {
+      "type": "boolean",
+      "description": "The text was cut to 2 KB."
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "$ref": "TranscriptToolCall.json"
+      },
+      "description": "Tool calls made in this turn, in order."
+    }
+  },
+  "required": [
+    "n",
+    "role",
+    "text",
+    "tools"
+  ]
+}

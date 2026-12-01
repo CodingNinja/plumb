@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SystemNonFact.json",
+  "title": "SystemNonFact",
+  "description": "A statement a person refuted, with what is correct instead.",
+  "type": "object",
+  "properties": {
+    "statement": {
+      "type": "string",
+      "description": "The refuted statement.",
+      "minLength": 1
+    },
+    "correct": {
+      "type": "string",
+      "description": "What is correct, when given."
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why it was refuted, when given."
+    },
+    "at": {
+      "type": "string",
+      "description": "When it was refuted (UTC).",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "statement"
+  ]
+}

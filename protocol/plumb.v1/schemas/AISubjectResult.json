@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AISubjectResult.json",
+  "title": "AISubjectResult",
+  "description": "One task's latest answer about a subject. Always a hypothesis: show it labelled, with provenance in Why?.",
+  "type": "object",
+  "properties": {
+    "task": {
+      "$ref": "AITask.json",
+      "description": "The task."
+    },
+    "audience": {
+      "type": "string",
+      "description": "The lens."
+    },
+    "route": {
+      "$ref": "AIRoute.json",
+      "description": "How it was answered."
+    },
+    "skip_reason": {
+      "type": "string",
+      "description": "Why it was not run, when route is skipped."
+    },
+    "basis": {
+      "type": "string",
+      "description": "Always hypothesis: AI output is never shown as fact."
+    },
+    "status": {
+      "$ref": "AIResultStatus.json",
+      "description": "The analysis outcome, when there is one."
+    },
+    "output": {
+      "$ref": "AIOutput.json",
+      "description": "The checked output, when status is ok."
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Evidence refs the output's positions point at."
+    },
+    "provenance": {
+      "type": "string",
+      "description": "Route line for Why?, for example on-device, fm-26.4, prompt v1."
+    },
+    "model_generation": {
+      "type": "string",
+      "description": "Model generation."
+    },
+    "prompt_version": {
+      "type": "integer",
+      "description": "Prompt version."
+    },
+    "refreshing": {
+      "type": "boolean",
+      "description": "True while a newer on-device model recomputes this answer; the answer shown meanwhile came from the older model."
+    },
+    "created_at": {
+      "type": "string",
+      "description": "When it was computed (UTC).",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "description": "When the subject last changed route (UTC).",
+      "format": "date-time"
+    },
+    "dropped": {
+      "type": "integer",
+      "description": "Sentences or citations the checks removed.",
+      "minimum": 0
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Why they were removed, in plain words."
+    },
+    "bytes_sent": {
+      "type": "integer",
+      "description": "Bytes sent off this Mac: always 0 in v1.",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "task",
+    "audience",
+    "route",
+    "basis",
+    "evidence",
+    "updated_at",
+    "bytes_sent"
+  ]
+}

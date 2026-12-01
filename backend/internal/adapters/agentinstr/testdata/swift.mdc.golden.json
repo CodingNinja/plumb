@@ -1,0 +1,294 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 202,
+      "line_count": 10,
+      "word_count": 14,
+      "title": "Swift",
+      "title_source": "h1",
+      "first_paragraph": "",
+      "frontmatter": {
+        "format": "yaml",
+        "range": {
+          "start_byte": 0,
+          "end_byte": 102,
+          "start_line": 1,
+          "end_line": 5,
+          "col": 1
+        },
+        "fields": [
+          {
+            "key": "description",
+            "value": {
+              "kind": "string",
+              "text": "Swift conventions",
+              "items": [],
+              "fields": []
+            },
+            "line": 2
+          },
+          {
+            "key": "globs",
+            "value": {
+              "kind": "string",
+              "text": "Sources/**/*.swift, Tests/**/*.swift",
+              "items": [],
+              "fields": []
+            },
+            "line": 3
+          },
+          {
+            "key": "alwaysApply",
+            "value": {
+              "kind": "bool",
+              "text": "false",
+              "items": [],
+              "fields": []
+            },
+            "line": 4
+          }
+        ]
+      },
+      "frontmatter_error": "",
+      "normalized_sha256": "70e11093c38e18953c79b8d15f7b6c852ef64ab80180b1469879454af193eddd",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 2
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Swift",
+        "anchor": "swift",
+        "path": "Swift",
+        "range": {
+          "start_byte": 103,
+          "end_byte": 201,
+          "start_line": 7,
+          "end_line": 10,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 103,
+          "end_byte": 110,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 1
+        },
+        "word_count": 14,
+        "body_sha256": "b24bea42034097ca64ce576226e0fa87209207406b95210101c531822223ae71",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [
+      {
+        "section_ordinal": 1,
+        "text": "Use Observation instead of Combine for new view models.",
+        "normalised_text": "use observation instead of combine for new view models",
+        "modality": "should",
+        "subject": "observation",
+        "subject_tokens": [
+          {
+            "kind": "framework",
+            "value": "Observation"
+          },
+          {
+            "kind": "framework",
+            "value": "Combine"
+          }
+        ],
+        "scope_glob": "Sources/**/*.swift,Tests/**/*.swift",
+        "agents": [
+          "cursor"
+        ],
+        "is_absolute": false,
+        "range": {
+          "start_byte": 114,
+          "end_byte": 169,
+          "start_line": 9,
+          "end_line": 9,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      },
+      {
+        "section_ordinal": 1,
+        "text": "Never force unwrap optionals.",
+        "normalised_text": "never force unwrap optionals",
+        "modality": "must_not",
+        "subject": "unwrap optionals",
+        "subject_tokens": [],
+        "scope_glob": "Sources/**/*.swift,Tests/**/*.swift",
+        "agents": [
+          "cursor"
+        ],
+        "is_absolute": true,
+        "range": {
+          "start_byte": 172,
+          "end_byte": 201,
+          "start_line": 10,
+          "end_line": 10,
+          "col": 3
+        },
+        "rule_id": "instructions.directive@2"
+      }
+    ],
+    "decisions": [],
+    "ideas": [],
+    "facts": [
+      {
+        "key": "instructions.scope",
+        "value": "Sources/**/*.swift,Tests/**/*.swift",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.agent",
+        "value": "cursor",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.layer:cursor",
+        "value": "matching-rules",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.role:cursor",
+        "value": "rule",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      },
+      {
+        "key": "instructions.stack:cursor",
+        "value": "matching-rules>legacy-file",
+        "line": 0,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "edges": [
+      {
+        "src": {
+          "kind": "doc",
+          "id": "."
+        },
+        "type": "INSTRUCTS",
+        "dst": {
+          "kind": "file",
+          "id": "Sources/**/*.swift"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "instructions.scope@1"
+      },
+      {
+        "src": {
+          "kind": "doc",
+          "id": "."
+        },
+        "type": "INSTRUCTS",
+        "dst": {
+          "kind": "file",
+          "id": "Tests/**/*.swift"
+        },
+        "tier": "structural",
+        "confidence": 1,
+        "rule_id": "instructions.scope@1"
+      }
+    ],
+    "intent_hints": [
+      {
+        "intent": "agent_instructions",
+        "weight": 6,
+        "rule_id": "instructions.discovery@1"
+      }
+    ],
+    "source_parse": null,
+    "extractors": [
+      {
+        "name": "instructions.directive",
+        "version": 2
+      }
+    ]
+  },
+  "minhash_sha256": "b906be33360269877f48efc748bae62d55113e4a7b2114b6201404d013b57fe8"
+}

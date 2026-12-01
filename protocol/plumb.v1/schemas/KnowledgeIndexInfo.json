@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeIndexInfo.json",
+  "title": "KnowledgeIndexInfo",
+  "description": "The index part of the common envelope of every knowledge result (APP_DESIGN 12.2): which repository, worktree and snapshot answered. Members not served yet are absent.",
+  "type": "object",
+  "properties": {
+    "repo": {"type": "string", "minLength": 1, "description": "Repository name."},
+    "worktree": {"type": "string", "description": "Absolute path of the worktree that answered."},
+    "branch": {"type": "string", "description": "Branch checked out in that worktree; absent when detached."},
+    "head": {"type": "string", "description": "Commit the snapshot was indexed at."},
+    "resolution": {"$ref": "KnowledgeResolution.json"},
+    "indexed_at": {"type": "string", "format": "date-time", "description": "When the snapshot was indexed (UTC)."}
+  },
+  "required": ["repo"]
+}

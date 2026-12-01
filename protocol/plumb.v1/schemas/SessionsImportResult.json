@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/SessionsImportResult.json",
+  "title": "SessionsImportResult",
+  "description": "Result of sessions.import.",
+  "type": "object",
+  "properties": {
+    "transcript_id": {
+      "type": "string",
+      "description": "The imported transcript, for sessions.review and sessions.why.",
+      "minLength": 1
+    },
+    "already_imported": {
+      "type": "boolean",
+      "description": "True when the same file content was imported before: nothing new was stored and transcript_id is the earlier one."
+    },
+    "turns": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Turns in the transcript."
+    },
+    "reads": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "File reads found in it (the context ledger rows)."
+    },
+    "redactions": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Secrets found and replaced before anything was stored."
+    }
+  },
+  "required": [
+    "transcript_id",
+    "already_imported",
+    "turns",
+    "reads",
+    "redactions"
+  ]
+}

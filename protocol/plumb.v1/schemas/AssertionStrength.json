@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AssertionStrength.json",
+  "title": "AssertionStrength",
+  "description": "How strongly the text asserts a claim.",
+  "type": "string",
+  "enum": ["asserted", "hedged"],
+  "x-enum-descriptions": {
+    "asserted": "Asserted.",
+    "hedged": "Hedged."
+  }
+}

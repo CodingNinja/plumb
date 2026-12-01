@@ -1,0 +1,102 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "math.failure": {
+      "comment": "Caption under the TeX of a formula that could not be typeset. The tool's message is the tooltip.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This formula has a mistake, so it can't be set. Its TeX is shown as written."
+          }
+        }
+      }
+    },
+    "math.failure.detail %@": {
+      "comment": "Second line of the tooltip of a failed formula. The argument is the raw message, verbatim.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the maths tool said: %@"
+          }
+        }
+      }
+    },
+    "math.label %@": {
+      "comment": "VoiceOver label of a formula. The argument is the formula spoken in words, such as a over b.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equation: %@"
+          }
+        }
+      }
+    },
+    "math.overflow": {
+      "comment": "Tooltip of a formula too wide to fit.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This formula is wider than the page, so its right edge fades out. Control-click it to copy the TeX."
+          }
+        }
+      }
+    },
+    "math.copyTeX": {
+      "comment": "Menu item on a formula: copies its TeX text.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy TeX Source"
+          }
+        }
+      }
+    },
+    "math.copyImage": {
+      "comment": "Menu item on a formula: copies it as a PDF picture.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Image"
+          }
+        }
+      }
+    },
+    "math.savePDF": {
+      "comment": "Menu item on a display formula: saves it as a PDF file.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as PDF…"
+          }
+        }
+      }
+    },
+    "math.savePDF.name": {
+      "comment": "Default file name (without extension) when saving a formula as PDF.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equation"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

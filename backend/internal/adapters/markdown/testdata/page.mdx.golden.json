@@ -1,0 +1,149 @@
+{
+  "output": {
+    "content": {
+      "byte_size": 140,
+      "line_count": 7,
+      "word_count": 8,
+      "title": "Dashboard",
+      "title_source": "h1",
+      "first_paragraph": "Text after the component. Read the guide.",
+      "frontmatter": null,
+      "frontmatter_error": "",
+      "normalized_sha256": "21b1c7a63ccdace31800618cee2b2b7dc0dcc4c8068ef377a84ca8ec84ac6578",
+      "minhash": [],
+      "simhash": 0,
+      "tasks_total": 0,
+      "tasks_checked": 0,
+      "has_mermaid": false,
+      "has_math": false,
+      "structure_features": [
+        {
+          "name": "adr_headings",
+          "value": 0
+        },
+        {
+          "name": "code_blocks",
+          "value": 0
+        },
+        {
+          "name": "dated_headings",
+          "value": 0
+        },
+        {
+          "name": "future_modal_ratio",
+          "value": 0
+        },
+        {
+          "name": "headings",
+          "value": 1
+        },
+        {
+          "name": "hex_literals",
+          "value": 0
+        },
+        {
+          "name": "http_endpoints",
+          "value": 0
+        },
+        {
+          "name": "install_headings",
+          "value": 0
+        },
+        {
+          "name": "investigation_headings",
+          "value": 0
+        },
+        {
+          "name": "list_items",
+          "value": 0
+        },
+        {
+          "name": "offset_table_rows",
+          "value": 0
+        },
+        {
+          "name": "shell_blocks",
+          "value": 0
+        },
+        {
+          "name": "task_density",
+          "value": 0
+        },
+        {
+          "name": "version_headings",
+          "value": 0
+        }
+      ],
+      "hedge_density": 0,
+      "source_encoding": "utf-8",
+      "line_endings": "lf",
+      "doc_language": "en",
+      "generated_reason": "",
+      "is_lfs_pointer": false,
+      "parse_status": "complete"
+    },
+    "sections": [
+      {
+        "ordinal": 1,
+        "parent": -1,
+        "level": 1,
+        "heading": "Dashboard",
+        "anchor": "dashboard",
+        "path": "Dashboard",
+        "range": {
+          "start_byte": 33,
+          "end_byte": 139,
+          "start_line": 3,
+          "end_line": 7,
+          "col": 1
+        },
+        "heading_range": {
+          "start_byte": 33,
+          "end_byte": 44,
+          "start_line": 3,
+          "end_line": 3,
+          "col": 1
+        },
+        "word_count": 8,
+        "body_sha256": "29f016ede31b7436e1ef89ff233e8547526de3740ceae9fa24f0827075e68972",
+        "simhash": 0,
+        "tasks": {
+          "total": 0,
+          "checked": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "kind": "inline",
+        "section_ordinal": 1,
+        "raw": "[guide](guide.md)",
+        "destination": "guide.md",
+        "text": "guide",
+        "target_path": "docs/guide.md",
+        "target_anchor": "",
+        "is_external": false,
+        "context_supersedes": false,
+        "range": {
+          "start_byte": 121,
+          "end_byte": 138,
+          "start_line": 7,
+          "end_line": 7,
+          "col": 36
+        }
+      }
+    ],
+    "symbols": [],
+    "entities": [],
+    "claims": [],
+    "directives": [],
+    "decisions": [],
+    "ideas": [],
+    "facts": [],
+    "edges": [],
+    "intent_hints": [],
+    "source_parse": null,
+    "extractors": []
+  },
+  "minhash_sha256": "84e3ee57ab3168fac72ba51dddac35e15608b26789778c3ee41ba69a0f3ade83"
+}

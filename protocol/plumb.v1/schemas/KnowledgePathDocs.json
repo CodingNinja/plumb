@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgePathDocs.json",
+  "title": "KnowledgePathDocs",
+  "description": "The documents about one target.",
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "The path or symbol asked about.",
+      "minLength": 1
+    },
+    "docs": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgePathDoc.json"
+      },
+      "description": "Strongest first."
+    }
+  },
+  "required": [
+    "target",
+    "docs"
+  ]
+}

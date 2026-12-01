@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ProposalsPending.json",
+  "title": "ProposalsPending",
+  "description": "The number of proposals waiting for review in one repository.",
+  "type": "object",
+  "properties": {
+    "repo_id": {
+      "type": "string",
+      "description": "The repository."
+    },
+    "pending_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many proposals wait for a person to review them."
+    }
+  },
+  "required": [
+    "repo_id",
+    "pending_count"
+  ]
+}

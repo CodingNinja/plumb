@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/CorrectionRefutation.json",
+  "title": "CorrectionRefutation",
+  "description": "The statement add_known_non_fact records, ready for refutations.record.",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "description": "Subject.",
+      "minLength": 1
+    },
+    "predicate": {
+      "type": "string",
+      "description": "Predicate.",
+      "minLength": 1
+    },
+    "object": {
+      "type": "string",
+      "description": "Object.",
+      "minLength": 1
+    },
+    "correct_statement": {
+      "type": "string",
+      "description": "What is true instead, when known."
+    }
+  },
+  "required": [
+    "subject",
+    "predicate",
+    "object"
+  ]
+}

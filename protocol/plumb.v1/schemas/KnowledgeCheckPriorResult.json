@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/KnowledgeCheckPriorResult.json",
+  "title": "KnowledgeCheckPriorResult",
+  "description": "Result of knowledge.checkPriorDecisions (MCP tool check_prior_decisions).",
+  "type": "object",
+  "properties": {
+    "index": {
+      "$ref": "KnowledgeIndexInfo.json"
+    },
+    "trust": {
+      "type": "string",
+      "description": "The untrusted-content notice, always the trust_notice constant (APP_DESIGN 12.2).",
+      "minLength": 1
+    },
+    "prior_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "KnowledgePriorMatch.json"
+      },
+      "description": "At most three, best first."
+    },
+    "none_found": {
+      "type": "boolean",
+      "description": "True when nothing resembles the proposal."
+    },
+    "truncated": {
+      "type": "boolean",
+      "description": "True when the repository holds more rejected knowledge than one check reads (the first 500 of each kind were compared)."
+    },
+    "_meta": {
+      "$ref": "ResultMeta.json",
+      "description": "Freshness of the index state this result read (AM1 5.4)."
+    }
+  },
+  "required": [
+    "index",
+    "trust",
+    "prior_matches",
+    "none_found",
+    "_meta"
+  ]
+}

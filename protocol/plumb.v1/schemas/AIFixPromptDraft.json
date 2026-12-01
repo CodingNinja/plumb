@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/AIFixPromptDraft.json",
+  "title": "AIFixPromptDraft",
+  "description": "fix.prompt.draft output: quotes the finding, its evidence and an acceptance check.",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Short title."
+    },
+    "sentences": {
+      "type": "array",
+      "items": {
+        "$ref": "AICitedSentence.json"
+      },
+      "description": "The prompt, sentence by sentence."
+    },
+    "acceptance_check": {
+      "$ref": "AICitedSentence.json",
+      "description": "How to tell the fix worked."
+    }
+  },
+  "required": [
+    "sentences",
+    "acceptance_check"
+  ]
+}

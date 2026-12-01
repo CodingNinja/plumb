@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/LedgerImportResult.json",
+  "title": "LedgerImportResult",
+  "description": "ledger.import: what importing the file did (or, with dry_run, would do).",
+  "type": "object",
+  "properties": {
+    "imported": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Rows added or replaced."
+    },
+    "unchanged": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Rows the ledger already held exactly."
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "$ref": "LedgerConflict.json"
+      },
+      "description": "Judgments both held differently; the newer one was kept."
+    },
+    "waiting": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Imported rows whose document is not in the index yet: they re-attach when it is found (APP_DESIGN 9.1.2)."
+    },
+    "unmatched_repos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Root paths of repositories in the file that are not added to Plumb on this Mac; their rows were not imported. Add the repository, then import again."
+    }
+  },
+  "required": [
+    "imported",
+    "unchanged",
+    "conflicts",
+    "waiting",
+    "unmatched_repos"
+  ]
+}

@@ -1,0 +1,52 @@
+---
+// A tooltip in the same words as the accessible description: shown on hover and on keyboard focus, dismissed with
+// Esc. It is never the only place a meaning lives: the mark or control it explains has its word beside it or a
+// visually hidden label (pass `label`). Without `text` it renders the content alone.
+import { nextId } from "../../lib/ids.ts";
+
+interface Props {
+  /** What it means, why it is there and what to do. */
+  text?: string | undefined;
+  /** Accessible name for content that has no visible word (a mark on its own). */
+  label?: string | undefined;
+  /** "end" anchors the bubble to the right edge, for marks at the end of a row. */
+  align?: "start" | "end";
+  placement?: "above" | "below";
+  /** False when the content is itself focusable (a link): focus shows the bubble, the content carries the description. */
+  focusable?: boolean;
+  /** Set the bubble's id, so focusable content can point aria-describedby at it. */
+  bubbleId?: string;
+  class?: string;
+}
+const { text, label, align = "start", placement = "above", focusable = true, bubbleId, class: cls } = Astro.props;
+const id = bubbleId ?? nextId("tip");
+// When the tooltip only repeats the hidden label, screen readers hear it once, as the label.
+const describes = focusable && text !== label;
+---
+{text ? (
+  <span
+    class:list={["pl-tip", { "pl-tip--end": align === "end", "pl-tip--below": placement === "below" }, cls]}
+    tabindex={focusable ? 0 : undefined}
+    aria-describedby={describes ? id : undefined}
+    data-pl-tip
+  ><slot />{label && <span class="visually-hidden">{label}</span>}<span class="pl-tip__bubble" role="tooltip" id={id} aria-hidden={describes || !focusable ? undefined : "true"}>{text}</span></span>
+) : (
+  <span class={cls}><slot />{label && <span class="visually-hidden">{label}</span>}</span>
+)}
+<script>
+  // Esc hides the tooltip under the pointer or focus until the pointer leaves or focus moves (WCAG 1.4.13).
+  const tips = () => document.querySelectorAll<HTMLElement>("[data-pl-tip]");
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    tips().forEach((t) => {
+      if (t.matches(":hover, :focus-within")) t.setAttribute("data-dismissed", "");
+    });
+  });
+  const reset = (e: Event) => {
+    const t = (e.target as Element | null)?.closest?.("[data-pl-tip]");
+    const to = (e as FocusEvent).relatedTarget as Node | null;
+    if (t && !(to && t.contains(to))) t.removeAttribute("data-dismissed");
+  };
+  document.addEventListener("pointerout", reset);
+  document.addEventListener("focusout", reset);
+</script>

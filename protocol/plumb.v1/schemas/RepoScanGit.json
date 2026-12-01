@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RepoScanGit.json",
+  "title": "RepoScanGit",
+  "description": "Git as Plumb found it while scanning, with what to do when it is not usable.",
+  "type": "object",
+  "properties": {
+    "state": {
+      "$ref": "RepoScanGitState.json"
+    },
+    "version": {
+      "type": "string",
+      "description": "The git version found, such as 2.44.0; empty when git is missing."
+    },
+    "fix_command": {
+      "type": "string",
+      "description": "A command the person can copy to fix the problem, in plain terms; empty when state is ok or missing."
+    },
+    "problem_path": {
+      "type": "string",
+      "description": "The folder git refused (dubious_ownership); empty otherwise."
+    }
+  },
+  "required": [
+    "state"
+  ]
+}

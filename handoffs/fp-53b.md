@@ -1,0 +1,3 @@
+# fp-53b
+Done: get_document `include` (claims, findings, links, authority; history points to get_history) appended as plain lists after the content, capped at 30 rows each (document.go). get_context `sections` keeps only the asked sections in markdown and JSON (context.go). docs_for_paths `line` keeps documents whose mention points at that line (small edit in impact.go, approved by conductor). MCP get_context rendering lists omitted sections.
+Not done: the result type has no fields for include output (no contract change), so it is text in `content`; include history is a pointer; no tests (PO 2026-11-30).

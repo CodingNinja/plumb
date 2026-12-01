@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/RenderDetails.json",
+  "title": "RenderDetails",
+  "description": "A <details> block of the safe HTML subset.",
+  "type": "object",
+  "properties": {
+    "summary": {"type": "array", "items": {"$ref": "RenderInline.json"}, "description": "The <summary> text."},
+    "open": {"type": "boolean", "description": "True when written with the open attribute."},
+    "children": {"type": "array", "items": {"$ref": "RenderBlock.json"}, "description": "Body blocks."}
+  },
+  "required": ["summary", "open", "children"]
+}

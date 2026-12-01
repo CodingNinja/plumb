@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plumb.app/protocol/plumb.v1/schemas/ResultMeta.json",
+  "title": "ResultMeta",
+  "description": "Freshness metadata on every result that reads indexed state (AM1 5.4).",
+  "type": "object",
+  "properties": {
+    "snapshot_id": {"type": "string", "minLength": 1, "description": "The index snapshot the result was read from."},
+    "generation": {"type": "integer", "minimum": 0, "description": "Index generation of that snapshot."},
+    "indexed_at": {"type": "string", "format": "date-time", "description": "When that snapshot was indexed (UTC)."},
+    "stale": {"type": "boolean", "description": "True when the repository has changed since the snapshot."},
+    "history": {"$ref": "HistoryMeta.json", "description": "On results that read history: how far back the history reaches (absent when the result does not read history, or the first read has not finished)."},
+    "indexing": {"$ref": "IndexProgress.json", "description": "Present while the repository's first index (or this snapshot's) is still running: the run's progress. An empty or short answer may fill in when it ends; clients say so instead of an empty state (b2-16)."}
+  },
+  "required": ["snapshot_id", "generation", "indexed_at", "stale"]
+}
