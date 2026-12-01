@@ -1,0 +1,15 @@
+critical AGENTS.md:24  AGENTS.md points agents to a file that no longer exists: ops/failover.sh
+high     docs/research/feeder-relay-integration-notes.md:30  feeder-relay-integration-notes.md contains text addressed to AI agents
+high     docs/specs/switching-validation.md:18  switching-validation.md mentions a file that was deleted: switching/limits.yaml
+medium   README.md:18  README.md says Python 3.11, but .python-version says 3.12.6
+medium   docs/runbooks/control-centre-failover.md:22  control-centre-failover.md mentions a file that was deleted: ops/failover.sh
+medium   docs/specs/customer-notices.md:14  customer-notices.md and storm-mode.md give different values for the same fact
+medium   docs/runbooks/storm-mode.md:23  storm-mode.md and customer-notices.md give different values for the same fact
+medium   AGENTS.md:25  AGENTS.md has 2 rules written by an AI agent that nobody has reviewed
+low      AGENTS.md:26  AGENTS.md matches redis, which decision adr:0003 rejected or deferred
+info     notify/retry_queue.py:5  retry_queue.py matches redis, which decision adr:0003 rejected or deferred
+info     docs/runbooks/storm-mode.md:24  storm-mode.md matches redis, which decision adr:0003 rejected or deferred
+
+11 open finding(s); 3 at high or above.
+As Plumb last read the repository, 23:44 on 1 Dec 2026.
+exit status 1

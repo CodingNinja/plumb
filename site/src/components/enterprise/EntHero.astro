@@ -1,0 +1,32 @@
+---
+// The top of an enterprise page: a small label, the page's one h1, the lead, the actions, and optionally a product
+// picture at full page width below the words (the slot).
+import Section from "../page/Section.astro";
+import Button from "../ui/Button.astro";
+import "./ent.css";
+
+interface Link { label: string; href: string }
+interface Props {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  primary: Link;
+  secondary?: Link;
+  note?: string;
+}
+const { eyebrow, title, lead, primary, secondary, note } = Astro.props;
+const visual = Astro.slots.has("default");
+---
+<Section ground="window" labelledby="ent-hero-title" class="ent-hero">
+  <div class="ent-hero__words">
+    <p class="ent-eyebrow">{eyebrow}</p>
+    <h1 id="ent-hero-title" class="t-web-display page-title ent-hero__title">{title}</h1>
+    <p class="ent-hero__lead">{lead}</p>
+    <div class="site-actions ent-hero__actions">
+      <Button variant="prominent" href={primary.href}>{primary.label}</Button>
+      {secondary && <Button variant="secondary" href={secondary.href}>{secondary.label}</Button>}
+    </div>
+    {note && <p class="t-web-small ent-hero__note">{note}</p>}
+  </div>
+  {visual && <div class="ent-hero__shot"><slot /></div>}
+</Section>

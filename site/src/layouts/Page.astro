@@ -22,6 +22,9 @@ interface Props {
   /** The canonical route; defaults to this page's path. */
   path?: string;
   mainClass?: string;
+  /** Which site the page belongs to: the retail site (default) or Plumb for Enterprise, which has its own header,
+   *  nav and footer and never links into the retail pages. */
+  edition?: "retail" | "enterprise";
 }
 const {
   title,
@@ -29,6 +32,7 @@ const {
   noindex = false,
   image = { src: "/social.jpg", width: 1200, height: 630, alt: `${site.name}: ${site.tagline}` },
   mainClass,
+  edition = "retail",
 } = Astro.props;
 const raw = Astro.props.path ?? Astro.url.pathname;
 // With build.format "file" the home page renders as /index; every route is written without a trailing slash.
@@ -69,10 +73,10 @@ const imageUrl = new URL(image.src, site.url).href;
   </head>
   <body>
     <Sprite />
-    <Header path={path} />
+    <Header path={path} edition={edition} />
     <main id="main" tabindex="-1" class={mainClass}>
       <slot />
     </main>
-    <Footer path={path} />
+    <Footer path={path} edition={edition} />
   </body>
 </html>

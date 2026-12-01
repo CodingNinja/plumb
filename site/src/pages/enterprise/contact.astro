@@ -1,0 +1,31 @@
+---
+// Contact sales (/enterprise/contact): the one way to buy Plumb for Enterprise. An email to sales, with what helps
+// us answer. A static page: the button opens the visitor's own mail app.
+import Page from "../../layouts/Page.astro";
+import Section from "../../components/page/Section.astro";
+import Button from "../../components/ui/Button.astro";
+import "../../components/enterprise/ent.css";
+import { enterprise as e } from "../../copy/enterprise.ts";
+
+const c = e.contact;
+const mailto = `mailto:${c.address}?subject=${encodeURIComponent(c.subject)}`;
+---
+<Page title={c.meta.title} description={c.meta.description} edition="enterprise">
+  <Section ground="window" labelledby="ct-title" class="ent-hero">
+    <div class="page-split page-split--wide page-split--top">
+      <div class="page-split__words">
+        <p class="ent-eyebrow">{c.eyebrow}</p>
+        <h1 id="ct-title" class="t-web-display page-title">{c.title}</h1>
+        <p class="ent-hero__lead">{c.lead}</p>
+        <div class="site-actions ent-hero__actions">
+          <Button variant="prominent" href={mailto} title={c.buttonHelp}>{c.button}</Button>
+        </div>
+        <p class="t-web-small ent-hero__note">{c.orWrite} <a href={mailto}>{c.address}</a></p>
+      </div>
+      <div class="page-split__visual">
+        <h2 class="t-web-h3 page-title">{c.includeTitle}</h2>
+        <ul class="ent-ticks">{c.include.map((i) => <li>{i}</li>)}</ul>
+      </div>
+    </div>
+  </Section>
+</Page>

@@ -1,0 +1,106 @@
+---
+// Plumb for Enterprise, overview (/enterprise). The story in order: the hero with the real app beside the words;
+// what goes wrong when agents work without guardrails; how Plumb answers it, before the code, at the gate, in review
+// and on the record; the five parts, each shown working (a tab per part); every screen; security; how a pilot
+// starts; every part in full; the closing band. A separate site with its own header and footer (edition
+// "enterprise") that links only within /enterprise.
+import Page from "../../layouts/Page.astro";
+import Section from "../../components/page/Section.astro";
+import ClosingBand from "../../components/page/ClosingBand.astro";
+import Button from "../../components/ui/Button.astro";
+import Points from "../../components/enterprise/Points.astro";
+import Shot from "../../components/enterprise/Shot.astro";
+import Showcase from "../../components/enterprise/Showcase.astro";
+import AreaCards from "../../components/enterprise/AreaCards.astro";
+import Lightbox from "../../components/enterprise/Lightbox.astro";
+import "../../components/enterprise/ent.css";
+import { enterprise as e } from "../../copy/enterprise.ts";
+import { appScreens, featureCopy } from "../../copy/enterpriseFeatures.ts";
+
+const o = e.overview;
+const h = o.hero;
+const gallery = appScreens;
+---
+<Page title={o.meta.title} description={o.meta.description} edition="enterprise">
+  <Section ground="window" labelledby="ent-hero-title" class="ent-hero ent-hero--split">
+    <div class="ent-hero__grid">
+      <div class="ent-hero__words">
+        <p class="ent-eyebrow">{h.eyebrow}</p>
+        <h1 id="ent-hero-title" class="t-web-display page-title ent-hero__title">{h.title}</h1>
+        <p class="ent-hero__lead">{h.lead}</p>
+        <div class="site-actions ent-hero__actions">
+          <Button variant="prominent" href={h.primary.href}>{h.primary.label}</Button>
+          <Button variant="secondary" href={h.secondary.href}>{h.secondary.label}</Button>
+        </div>
+        <p class="t-web-small ent-hero__note">{h.note}</p>
+      </div>
+      <div class="ent-hero__shot"><Shot name="today" eager /></div>
+    </div>
+  </Section>
+
+  <Section ground="reader" labelledby="why">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.why.eyebrow}</p>
+      <h2 id="why" class="t-web-h2 page-title">{o.why.title}</h2>
+      <p class="t-web-lead ent-sub">{o.why.body}</p>
+    </div>
+    <Points items={o.why.points} columns={2} />
+  </Section>
+
+  <Section ground="window" labelledby="how">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.how.eyebrow}</p>
+      <h2 id="how" class="t-web-h2 page-title">{o.how.title}</h2>
+    </div>
+    <Points items={o.how.steps} columns={4} steps />
+  </Section>
+
+  <Section ground="content" labelledby="features">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.showcase.eyebrow}</p>
+      <h2 id="features" class="t-web-h2 page-title">{o.showcase.title}</h2>
+      <p class="t-web-lead ent-sub">{o.showcase.lead}</p>
+    </div>
+    <Showcase label={o.showcase.tabsLabel} />
+  </Section>
+
+  <Section ground="reader" labelledby="screens">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.gallery.eyebrow}</p>
+      <h2 id="screens" class="t-web-h2 page-title">{o.gallery.title}</h2>
+      <p class="t-web-lead ent-sub">{o.gallery.lead}</p>
+    </div>
+    <div class="ent-gallery">{gallery.map((n) => <Shot name={n} caption />)}</div>
+    <p class="ent-gallery__note">{featureCopy.exampleNote}</p>
+  </Section>
+
+  <Section ground="window" labelledby="walls">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.walls.eyebrow}</p>
+      <h2 id="walls" class="t-web-h2 page-title">{o.walls.title}</h2>
+      <p class="t-web-lead ent-sub">{o.walls.body}</p>
+    </div>
+    <Points items={o.walls.points} columns={3} />
+    <p><a class="ent-more" href={o.walls.link.href}>{o.walls.link.label} →</a></p>
+  </Section>
+
+  <Section ground="content" labelledby="pilot">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.pilot.eyebrow}</p>
+      <h2 id="pilot" class="t-web-h2 page-title">{o.pilot.title}</h2>
+    </div>
+    <Points items={o.pilot.steps} columns={3} steps />
+  </Section>
+
+  <Section ground="window" labelledby="all">
+    <div class="ent-head">
+      <p class="ent-eyebrow">{o.all.eyebrow}</p>
+      <h2 id="all" class="t-web-h2 page-title">{o.all.title}</h2>
+      <p class="t-web-lead ent-sub">{o.all.lead}</p>
+    </div>
+    <AreaCards />
+  </Section>
+
+  <ClosingBand id="ent-closing" {...o.closing} />
+  <Lightbox />
+</Page>

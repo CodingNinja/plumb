@@ -1,0 +1,22 @@
+---
+// "Every part, in full": one linked block per area, with its first five features and how many it has.
+// `except` leaves one out (on a feature page, the area you're on).
+import AreaIcon from "./AreaIcon.astro";
+import { areas, featureCopy } from "../../copy/enterpriseFeatures.ts";
+import "./ent.css";
+
+interface Props { except?: string; limit?: number }
+const { except, limit } = Astro.props;
+const list = areas.filter((a) => a.slug !== except).slice(0, limit);
+---
+<div class="ent-areas">
+  {list.map((a) => (
+    <a class="ent-acard" href={`/enterprise/features/${a.slug}`}>
+      <AreaIcon slug={a.slug} tone={a.tone} />
+      <span class="ent-acard__name">{a.name}</span>
+      <span class="ent-acard__menu">{a.menu}</span>
+      <ul>{a.features.slice(0, 5).map((f) => <li>{f.title}</li>)}</ul>
+      <span class="ent-acard__go">{featureCopy.count.replace("{n}", String(a.features.length))} →</span>
+    </a>
+  ))}
+</div>

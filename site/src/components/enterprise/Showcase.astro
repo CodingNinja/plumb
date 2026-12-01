@@ -1,0 +1,65 @@
+---
+// The overview's feature showcase (as on the swairm site): a row of tabs, one per area, over a panel with the area's
+// name, lead, highlights, "Everything in …" link and its picture or listing (an area without one shows four of its features). Without script there are no tabs and every panel
+// shows, one after another; with script the tabs work as ARIA tabs (arrow keys move between them).
+import AreaIcon from "./AreaIcon.astro";
+import Visual from "./Visual.astro";
+import { areas, featureCopy } from "../../copy/enterpriseFeatures.ts";
+import "./ent.css";
+
+interface Props { label: string }
+const { label } = Astro.props;
+const fill = (s: string, name: string) => s.replace("{name}", name);
+// `code` in the words is shown as code.
+const parts = (s: string) => s.split(/`([^`]+)`/);
+---
+<div class="ent-showcase" data-tabs>
+  <div class="ent-tabs" role="tablist" aria-label={label}>
+    {areas.map((a, i) => (
+      <button class="ent-tab" type="button" role="tab" id={`tab-${a.slug}`} aria-controls={`panel-${a.slug}`} aria-selected={i === 0 ? "true" : "false"} tabindex={i === 0 ? 0 : -1}>
+        <AreaIcon slug={a.slug} tone={a.tone} />{a.name}
+      </button>
+    ))}
+  </div>
+  {areas.map((a) => (
+    <section class:list={["ent-panel", !a.visual && "ent-panel--words"]} id={`panel-${a.slug}`} aria-labelledby={`panel-${a.slug}-name`}>
+      <div>
+        <h3 class="ent-panel__name" id={`panel-${a.slug}-name`}><AreaIcon slug={a.slug} tone={a.tone} size="lg" />{a.name}</h3>
+        <p class="ent-panel__lead">{parts(a.lead).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</p>
+        <ul class="ent-hl">{a.highlights.map((h) => <li>{h}</li>)}</ul>
+        <a class="ent-more" href={`/enterprise/features/${a.slug}`}>{fill(featureCopy.more, a.name)} →</a>
+      </div>
+      {a.visual
+        ? <Visual visual={a.visual} caption />
+        : <ul class="ent-panel__facts">{a.features.slice(0, 4).map((f) => <li><b>{f.title}</b><span>{parts(f.body).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</span></li>)}</ul>}
+    </section>
+  ))}
+</div>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-tabs]")) {
+    const list = root.querySelector<HTMLElement>("[role=tablist]")!;
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>("[role=tab]")];
+    const panels = tabs.map((t) => document.getElementById(t.getAttribute("aria-controls")!)!);
+    const select = (i: number, focus = false) => {
+      tabs.forEach((t, j) => {
+        t.setAttribute("aria-selected", String(i === j));
+        t.tabIndex = i === j ? 0 : -1;
+        panels[j]!.hidden = i !== j;
+      });
+      if (focus) tabs[i]!.focus();
+    };
+    for (const p of panels) p.setAttribute("role", "tabpanel");
+    list.dataset.ready = "";
+    root.dataset.tabsReady = "";
+    select(0);
+    tabs.forEach((t, i) => t.addEventListener("click", () => select(i)));
+    list.addEventListener("keydown", (e) => {
+      const i = tabs.indexOf(document.activeElement as HTMLButtonElement);
+      if (i < 0) return;
+      const n = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : null;
+      if (n === null) return;
+      e.preventDefault();
+      select((n + tabs.length) % tabs.length, true);
+    });
+  }
+</script>

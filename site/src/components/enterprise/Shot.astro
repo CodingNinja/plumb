@@ -1,0 +1,22 @@
+---
+// A product screenshot: a photograph of the real Plumb window (scripts/capture), light or dark to match the reader's
+// setting, with nothing drawn around it. The picture is a link to the full-size image; with script it opens in the
+// page's lightbox (Lightbox.astro) instead. Lazy-loaded unless `eager` (the hero's).
+import { shot } from "../../lib/shots.ts";
+import { shots, featureCopy } from "../../copy/enterpriseFeatures.ts";
+import "./ent.css";
+
+interface Props { name: string; eager?: boolean; caption?: boolean; class?: string }
+const { name, eager = false, caption = false, class: cls } = Astro.props;
+const s = shot(name);
+const c = shots[name]!;
+---
+<figure class:list={["ent-shot", cls]}>
+  <a class="ent-shot__zoom" href={s.light} data-zoom data-dark={s.dark} data-caption={c.caption} title={featureCopy.zoomHelp}>
+    <picture>
+      <source srcset={s.dark} media="(prefers-color-scheme: dark)" />
+      <img src={s.light} width={s.width} height={s.height} alt={c.caption} loading={eager ? "eager" : "lazy"} decoding="async" fetchpriority={eager ? "high" : undefined} />
+    </picture>
+  </a>
+  {caption && <figcaption class="ent-shot__caption">{c.caption}</figcaption>}
+</figure>

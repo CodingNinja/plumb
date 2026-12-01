@@ -1,0 +1,24 @@
+---
+// Short titled paragraphs in a grid (two or three across, one on phones). `steps` numbers them; an item's `mark`
+// sits beside its title, and the title names what the mark means.
+import Mark from "../ui/Mark.astro";
+import type { MarkName } from "../../lib/marks.ts";
+import "./ent.css";
+
+interface Props {
+  items: readonly { title: string; body: string; mark?: string }[];
+  columns?: 2 | 3 | 4;
+  steps?: boolean;
+  label?: string;
+}
+const { items, columns = 2, steps = false, label } = Astro.props;
+const Tag = steps ? "ol" : "ul";
+---
+<Tag class:list={["ent-points", steps && "ent-steps"]} style={`--ent-cols:${columns}`} aria-label={label}>
+  {items.map((p) => (
+    <li>
+      <p class="ent-points__title">{p.mark && <Mark name={p.mark as MarkName} knockout="var(--ds-bg-window)" />}{p.title}</p>
+      <p class="ent-points__body">{p.body}</p>
+    </li>
+  ))}
+</Tag>

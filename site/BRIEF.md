@@ -245,6 +245,21 @@ statements, the date. No ornament.
   `noindex` while closed.
 - **`404`.** The copy's title, sentence and two links.
 
+### 8.7 Plumb for Enterprise (`/enterprise`), copy `enterprise.ts`, `enterpriseFeatures.ts`
+A separate site for engineering organisations, under `/enterprise`: its own header, Features menu and footer
+(`edition="enterprise"` on `Page`), and it links only within `/enterprise`. Pages: the overview, one page per feature
+area (`/enterprise/features/<slug>`), pricing (contact sales only) and contact.
+
+**Everything shown is real.** Each picture is a photograph of the real Mac app's window, and each terminal listing is
+the exact output of the `plumb` command line, both reading an example repository with real git history
+(`scripts/capture/world.py`). `npm run capture` builds the repository, starts a private daemon and makes them again
+(`public/enterprise/shots/*.webp`, `src/copy/enterprise-output/*.txt`). Never draw a product screen, and never edit a
+picture or a listing by hand. Claim only what the app or the command line does; when a claim has no picture, say it in
+words.
+
+One picture is not a capture: `pull-request-*.webp` shows Plumb Sign-off, the pull-request check, rendered on the same
+example data. Replace it with a capture of the real check on the example repository.
+
 ## 9. The gate
 
 `cd site && npm ci && npm run check` must pass from a clean checkout. `check` runs, in order: type checking

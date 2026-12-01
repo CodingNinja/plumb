@@ -1,0 +1,11 @@
+::error file=AGENTS.md,line=24::AGENTS.md points agents to a file that no longer exists: ops/failover.sh
+::error file=docs/research/feeder-relay-integration-notes.md,line=30::feeder-relay-integration-notes.md contains text addressed to AI agents
+::error file=docs/specs/switching-validation.md,line=18::switching-validation.md mentions a file that was deleted: switching/limits.yaml
+::warning file=README.md,line=18::README.md says Python 3.11, but .python-version says 3.12.6
+::warning file=docs/runbooks/control-centre-failover.md,line=22::control-centre-failover.md mentions a file that was deleted: ops/failover.sh
+::warning file=docs/specs/customer-notices.md,line=14::customer-notices.md and storm-mode.md give different values for the same fact
+::warning file=docs/runbooks/storm-mode.md,line=23::storm-mode.md and customer-notices.md give different values for the same fact
+::warning file=AGENTS.md,line=25::AGENTS.md has 2 rules written by an AI agent that nobody has reviewed
+::warning file=AGENTS.md,line=26::AGENTS.md matches redis, which decision adr:0003 rejected or deferred
+::warning file=notify/retry_queue.py,line=5::retry_queue.py matches redis, which decision adr:0003 rejected or deferred
+::warning file=docs/runbooks/storm-mode.md,line=24::storm-mode.md matches redis, which decision adr:0003 rejected or deferred

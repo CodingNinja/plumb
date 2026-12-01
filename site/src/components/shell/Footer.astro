@@ -2,12 +2,14 @@
 // The site footer (BRIEF 8.1): the requirement line, the links, the legal line. Quiet: web-small, secondary.
 import { site } from "../../copy/site.ts";
 import { resolveHref } from "../../lib/github.ts";
+import { enterprise } from "../../copy/enterprise.ts";
 
 interface Props {
   path: string;
+  edition?: "retail" | "enterprise";
 }
-const { path } = Astro.props;
-const f = site.footer;
+const { path, edition = "retail" } = Astro.props;
+const f = edition === "enterprise" ? { ...site.footer, ...enterprise.shell.footer } : site.footer;
 ---
 <footer class="site-footer">
   <div class="site-width site-footer__inner">

@@ -1,0 +1,35 @@
+---
+// The screenshot lightbox: one <dialog> per page. A click on any screenshot (Shot.astro), or Enter on it, opens it
+// here at full size, in the reader's colour scheme, with its caption; Esc, the Close button or a click outside
+// closes it. The picture is made when it opens. Without script the screenshot's link opens the image itself.
+import { featureCopy } from "../../copy/enterpriseFeatures.ts";
+import "./ent.css";
+---
+<dialog class="ent-lightbox" data-lightbox>
+  <form method="dialog" class="ent-lightbox__close"><button class="pl-button pl-button--secondary pl-button--compact">{featureCopy.closeZoom}</button></form>
+  <div data-picture></div>
+  <p class="ent-lightbox__caption"></p>
+</dialog>
+<script>
+  const box = document.querySelector<HTMLDialogElement>("[data-lightbox]");
+  if (box) {
+    const holder = box.querySelector<HTMLElement>("[data-picture]")!;
+    const cap = box.querySelector("p")!;
+    const dark = matchMedia("(prefers-color-scheme: dark)");
+    document.addEventListener("click", (e) => {
+      const a = (e.target as Element).closest<HTMLAnchorElement>("a[data-zoom]");
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      const small = a.querySelector("img")!;
+      const img = document.createElement("img");
+      img.width = Number(small.getAttribute("width"));
+      img.height = Number(small.getAttribute("height"));
+      img.alt = a.dataset.caption ?? "";
+      img.src = dark.matches ? a.dataset.dark! : a.getAttribute("href")!;
+      holder.replaceChildren(img);
+      cap.textContent = a.dataset.caption ?? "";
+      box.showModal();
+    });
+    box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
+  }
+</script>

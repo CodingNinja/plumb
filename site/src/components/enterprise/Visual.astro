@@ -1,0 +1,10 @@
+---
+// What a feature area shows: a window photograph (Shot) or a terminal listing (Listing).
+import Shot from "./Shot.astro";
+import Listing from "./Listing.astro";
+import type { Visual } from "../../copy/enterpriseFeatures.ts";
+
+interface Props { visual: Visual; eager?: boolean; caption?: boolean }
+const { visual, eager = false, caption = false } = Astro.props;
+---
+{"shot" in visual ? <Shot name={visual.shot} eager={eager} caption={caption} /> : <Listing name={visual.listing} caption={caption} />}

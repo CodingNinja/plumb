@@ -167,6 +167,12 @@ span.pl-link:hover { text-decoration: none; }
 }
 .site-brand:hover { text-decoration: none; }
 .site-brand img { width: 28px; height: 28px; }
+/* Plumb for Enterprise: the edition beside the name, quieter, in the sans. */
+.site-brand__edition {
+  margin-left: calc(-1 * var(--ds-space-xxs)); padding: 2px var(--ds-space-s); border-radius: var(--ds-radius-capsule);
+  font: 600 12px/16px var(--font-sans); letter-spacing: 0.02em; color: var(--ds-label-secondary);
+  box-shadow: inset 0 0 0 1px var(--ds-separator-strong);
+}
 .site-nav { margin-left: auto; }
 .site-nav ul, .site-menu__panel ul, .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-nav ul { display: flex; align-items: center; gap: var(--ds-space-xl); }
@@ -183,6 +189,41 @@ span.pl-link:hover { text-decoration: none; }
 .site-menu__panel .site-nav__github { gap: var(--ds-space-s); }
 .site-menu__panel .site-nav__github svg { width: 20px; height: 20px; }
 .site-header__cta { flex: none; }
+
+/* Plumb for Enterprise: feature-area icons (also in the header menu, so they live here). */
+.ent-icon { --tone: var(--ds-accent); display: inline-grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 10px; color: var(--tone); background: color-mix(in srgb, var(--tone) 13%, transparent); }
+.ent-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ent-icon--lg { width: 48px; height: 48px; border-radius: 13px; }
+.ent-icon--lg svg { width: 26px; height: 26px; }
+.ent-icon--ok { --tone: var(--ds-signal-ok); }
+.ent-icon--act { --tone: var(--ds-signal-act); }
+.ent-icon--violet { --tone: var(--ds-hypothesis); }
+
+
+/* Plumb for Enterprise: the Features menu, a details element, so it opens without script. */
+.site-mega { position: relative; }
+.site-mega > summary {
+  list-style: none; display: inline-flex; align-items: center; gap: 4px; min-height: var(--ds-metric-rowRegular); cursor: pointer;
+  color: var(--ds-label-secondary); font-size: 14px; line-height: 21px; border-radius: var(--ds-radius-s);
+}
+.site-mega > summary::-webkit-details-marker { display: none; }
+.site-mega > summary:hover, .site-mega[open] > summary, .site-mega > summary[aria-current] { color: var(--ds-label-primary); }
+.site-mega > summary[aria-current] { font-weight: 600; }
+.site-mega > summary svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.site-mega[open] > summary svg { transform: rotate(180deg); }
+.site-mega__panel {
+  position: absolute; top: calc(100% + 6px); left: 50%; translate: -50% 0; width: 640px; z-index: 10;
+  padding: var(--ds-space-m); border-radius: 14px; background: var(--ds-bg-window);
+  box-shadow: 0 0 0 1px var(--ds-separator), var(--ds-elevation-e3);
+}
+.site-nav .site-mega__panel ul { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.site-nav .site-mega__panel a {
+  display: flex; align-items: flex-start; gap: var(--ds-space-m); margin: 0; padding: var(--ds-space-s) var(--ds-space-m);
+  border-radius: var(--ds-radius-m); color: var(--ds-label-primary); font-weight: 400;
+}
+.site-nav .site-mega__panel a:hover { background: var(--ds-bg-hover); }
+.site-mega__panel b { display: block; font: 600 14px/19px var(--font-sans); }
+.site-mega__panel small { display: block; margin-top: 2px; font: 400 12.5px/17px var(--font-sans); color: var(--ds-label-secondary); }
 
 /* Phone menu: a details element, so it works without script. */
 .site-menu { display: none; }

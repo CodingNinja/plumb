@@ -1,0 +1,68 @@
+---
+// One feature area (/enterprise/features/<slug>), built like a swairm feature page: breadcrumb, kicker, title, lead,
+// highlights and the area's picture or listing; "Everything in …" as numbered features; more pictures and listings;
+// more areas; the closing band.
+import Page from "../../../layouts/Page.astro";
+import Section from "../../../components/page/Section.astro";
+import ClosingBand from "../../../components/page/ClosingBand.astro";
+import AreaIcon from "../../../components/enterprise/AreaIcon.astro";
+import Visual from "../../../components/enterprise/Visual.astro";
+import AreaCards from "../../../components/enterprise/AreaCards.astro";
+import Lightbox from "../../../components/enterprise/Lightbox.astro";
+import "../../../components/enterprise/ent.css";
+import { enterprise as e } from "../../../copy/enterprise.ts";
+import { areas, featureCopy as f, type Area } from "../../../copy/enterpriseFeatures.ts";
+
+export function getStaticPaths() {
+  return areas.map((a) => ({ params: { slug: a.slug }, props: { area: a } }));
+}
+const { area: a } = Astro.props as { area: Area };
+const fill = (s: string) => s.replace("{name}", a.name);
+// `code` in the words is shown as code.
+const parts = (s: string) => s.split(/`([^`]+)`/);
+---
+<Page title={`${a.name}: Plumb for Enterprise`} description={a.lead.replaceAll("`", "")} edition="enterprise">
+  <Section ground="window" labelledby="f-title" class="ent-hero">
+    <nav class="ent-crumbs" aria-label={f.crumbsLabel}><a href="/enterprise">{f.crumbsHome}</a><span aria-hidden="true">/</span><a href="/enterprise#features">{f.crumbsFeatures}</a><span aria-hidden="true">/</span><span aria-current="page">{a.name}</span></nav>
+    <div class:list={["ent-fhero", !a.visual && "ent-fhero--words"]}>
+      <div>
+        <p class="ent-kicker"><AreaIcon slug={a.slug} tone={a.tone} />{a.kicker} · {a.name}</p>
+        <h1 id="f-title" class="ent-fhero__title">{a.title}</h1>
+        <p class="ent-fhero__lead">{parts(a.lead).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</p>
+        <ul class="ent-hl">{a.highlights.map((h) => <li><span>{parts(h).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</span></li>)}</ul>
+      </div>
+      {a.visual && <Visual visual={a.visual} eager caption />}
+    </div>
+  </Section>
+
+  <Section ground="content" labelledby="f-all">
+    <div class="ent-head"><h2 id="f-all" class="t-web-h2 page-title">{fill(f.everythingIn)}</h2></div>
+    <ol class="ent-feats">
+      {a.features.map((x, i) => (
+        <li>
+          <span class="ent-feats__n">{String(i + 1).padStart(2, "0")}</span>
+          <h3 class="ent-feats__title">{x.title}</h3>
+          <p class="ent-feats__body">{parts(x.body).map((p, j) => (j % 2 ? <code>{p}</code> : p))}</p>
+        </li>
+      ))}
+    </ol>
+  </Section>
+
+  {a.more?.map((m, i) => (
+    <Section ground={i % 2 ? "window" : "reader"} labelledby={`f-more-${i}`}>
+      <div class="ent-head">
+        <h2 id={`f-more-${i}`} class="t-web-h2 page-title">{m.title}</h2>
+        <p class="t-web-lead ent-sub">{parts(m.body).map((p, j) => (j % 2 ? <code>{p}</code> : p))}</p>
+      </div>
+      <Visual visual={m.visual} caption />
+    </Section>
+  ))}
+
+  <Section ground="window" labelledby="f-others">
+    <div class="ent-head"><h2 id="f-others" class="t-web-h2 page-title">{f.others}</h2></div>
+    <AreaCards except={a.slug} limit={3} />
+  </Section>
+
+  <ClosingBand id="f-closing" {...e.featureClosing} />
+  <Lightbox />
+</Page>

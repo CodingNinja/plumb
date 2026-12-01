@@ -1,0 +1,9 @@
+---
+// A feature area's icon on a soft tile of its colour. Decorative; the area's name is always beside it.
+import { areaIcon } from "../../lib/entIcons.ts";
+import type { Tone } from "../../copy/enterpriseFeatures.ts";
+
+interface Props { slug: string; tone: Tone; size?: "sm" | "lg" }
+const { slug, tone, size = "sm" } = Astro.props;
+---
+<span class:list={["ent-icon", `ent-icon--${tone}`, size === "lg" && "ent-icon--lg"]} aria-hidden="true"><svg viewBox="0 0 24 24"><path d={areaIcon[slug]} /></svg></span>

@@ -1,0 +1,20 @@
+---
+// A terminal listing: the command as typed and exactly what it printed (src/copy/enterprise-output, written by
+// scripts/capture). Text, so it can be read aloud, searched and copied; long lines wrap.
+import { listing } from "../../lib/listings.ts";
+import { listings, featureCopy } from "../../copy/enterpriseFeatures.ts";
+import "./ent.css";
+
+interface Props { name: string; caption?: boolean; class?: string }
+const { name, caption = true, class: cls } = Astro.props;
+const l = listings[name]!;
+const text = listing(name);
+---
+<figure class:list={["ent-listing", cls]}>
+  <div class="ent-listing__box">
+    <p class="ent-listing__label">{l.label}</p>
+    <pre class="ent-listing__command"><code><span aria-hidden="true">$ </span>{l.command}</code></pre>
+    <pre class="ent-listing__output" aria-label={featureCopy.outputLabel}><code>{text}</code></pre>
+  </div>
+  {caption && <figcaption class="ent-shot__caption">{l.caption}</figcaption>}
+</figure>

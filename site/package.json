@@ -18,7 +18,8 @@
     "social": "node scripts/social.mjs",
     "icons": "node scripts/icons.mjs",
     "render": "node scripts/render.mjs",
-    "a11y": "node scripts/a11y.mjs"
+    "a11y": "node scripts/a11y.mjs",
+    "capture": "bash scripts/capture/capture.sh"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "0.4.10",

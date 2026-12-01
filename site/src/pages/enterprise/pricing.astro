@@ -1,0 +1,28 @@
+---
+// Pricing (/enterprise/pricing): by agreement only, no price list and no checkout. How it starts (the pilot),
+// questions, and the way to a proposal: Contact sales.
+import Page from "../../layouts/Page.astro";
+import Section from "../../components/page/Section.astro";
+import ClosingBand from "../../components/page/ClosingBand.astro";
+import EntHero from "../../components/enterprise/EntHero.astro";
+import Points from "../../components/enterprise/Points.astro";
+import { enterprise as e } from "../../copy/enterprise.ts";
+
+const p = e.pricing;
+---
+<Page title={p.meta.title} description={p.meta.description} edition="enterprise">
+  {/* The contact and pricing pages carry no screenshots, so no lightbox. */}
+  <EntHero {...p.hero} />
+
+  <Section ground="reader" labelledby="pr-rollout">
+    <div class="ent-head"><h2 id="pr-rollout" class="t-web-h2 page-title">{p.rollout.title}</h2></div>
+    <Points items={e.overview.pilot.steps} columns={3} steps />
+  </Section>
+
+  <Section ground="window" labelledby="pr-faq">
+    <h2 id="pr-faq" class="t-web-h2 page-title">{p.faq.title}</h2>
+    <dl class="ent-faq">{p.faq.items.map((f) => <><dt>{f.q}</dt><dd>{f.a}</dd></>)}</dl>
+  </Section>
+
+  <ClosingBand id="pr-closing" {...p.closing} />
+</Page>

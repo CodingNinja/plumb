@@ -43,12 +43,12 @@ export const how = {
     ],
   },
   not: {
-    title: "What Plumb doesn't do",
+    title: "Plumb stays out of your way",
     items: [
-      { title: "It isn't an editor.", body: "Your editor edits. Plumb opens the exact line in it." },
-      { title: "It isn't a chatbot.", body: "Answers come from what is in your files, with the lines they came from." },
-      { title: "It isn't a cloud service.", body: "The work happens on your Mac." },
-      { title: "It doesn't tidy up for you.", body: "Plumb never deletes, moves or rewrites a document." },
+      { title: "Your editor stays your editor.", body: "Plumb opens the exact line in it, so you fix things where you already work." },
+      { title: "Answers you can check.", body: "Every answer comes from your own files, with the lines it came from." },
+      { title: "Your work stays on your Mac.", body: "Plumb checks everything on your computer. Nothing is uploaded." },
+      { title: "Your documents stay as you wrote them.", body: "Plumb never deletes, moves or rewrites a document. Every change is yours to make." },
     ],
   },
   faq: {

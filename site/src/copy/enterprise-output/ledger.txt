@@ -1,0 +1,54 @@
+{
+  "kind": "finding_states",
+  "fingerprint": "78155fbb58cdc86534e6f36b6f88d72543b27907b3e37540e60726024bd9ffdb",
+  "actor_kind": "human",
+  "actor_id": "user:local",
+  "state": "confirmed",
+  "reason": "The charter says 15 minutes (ADR-0004). The runbook is wrong; Aditi is correcting it.",
+  "evidence_hash": "4c4264e339f4c8fc14e982e51877f65246f8c612273333fefa51cb4599f0fa48",
+  "reopen_on_change": 1,
+  "attested": 0,
+  "at": 1796128921491,
+  "org_id": "local"
+}
+{
+  "kind": "verifications",
+  "id": "01a231a0-5779-76df-91b9-deea72ee18a6",
+  "doc_id": "d_i4ynthxjnegzj2ontqcb",
+  "claim_key": null,
+  "section_anchor": null,
+  "verified_commit_oid": "c5e67d3e77c90894da89343f7d75ef137f046c1c",
+  "doc_content_oid": "a73e94c9034274607dacd6b4625a0a5a97e6f69b",
+  "worktree_dirty": 0,
+  "method": "human_review",
+  "basis": "judged",
+  "actor_kind": "human",
+  "actor_id": "user:local",
+  "note": "Read against approvals/policy.py with Farah Haddad before the storm-season change freeze.",
+  "at": 1796128921414,
+  "superseded_by": null,
+  "promoted_from": null,
+  "org_id": "local"
+}
+{
+  "kind": "verification_dependencies",
+  "verification_id": "01a231a0-5779-76df-91b9-deea72ee18a6",
+  "ordinal": 0,
+  "dep_kind": "file",
+  "path": "approvals/policy.py",
+  "symbol_key": null,
+  "literal": null,
+  "fact_key": null,
+  "content_oid": "6709a80f971be491f4761282747cc8f6b8330999",
+  "symbol_signature_hash": null,
+  "symbol_body_hash": null,
+  "fact_value": null,
+  "tier": "direct"
+}
+{
+  "kind": "inbox_marks",
+  "doc_id": "d_pp33arjwjayw6u4ejlxh",
+  "seen_content_oid": "65d96d82313cd8f931b6a4ece7972fc732b304d0",
+  "at": 1796129028089,
+  "actor_id": "user:local"
+}

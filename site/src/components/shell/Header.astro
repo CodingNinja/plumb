@@ -8,32 +8,55 @@ import Button from "../ui/Button.astro";
 import GitHubMark from "./GitHubMark.astro";
 import { repoUrl } from "../../lib/github.ts";
 import { releases, latest } from "../../lib/release.ts";
+import { enterprise } from "../../copy/enterprise.ts";
+import { areas, featureCopy } from "../../copy/enterpriseFeatures.ts";
+import AreaIcon from "../enterprise/AreaIcon.astro";
 
 interface Props {
   /** The current route, for aria-current. */
   path: string;
+  /** Plumb for Enterprise has its own home, nav and button, and no repository link. */
+  edition?: "retail" | "enterprise";
 }
-const { path } = Astro.props;
+const { path, edition = "retail" } = Astro.props;
+const ent = edition === "enterprise";
+const e = enterprise.shell;
 // The page itself is "page"; a page inside a section (a docs page under /docs) marks the section's link "true".
 const current = (href: string) => (path === href ? "page" : href !== "/" && path.startsWith(`${href}/`) ? "true" : undefined);
-const cta = latest(releases) ? site.ctaReleased : site.cta;
+const cta = ent ? e.cta : latest(releases) ? site.ctaReleased : site.cta;
+const home = ent ? { href: "/enterprise", label: e.homeLabel } : { href: "/", label: site.homeLabel };
+const github = !ent;
 
 // The sign-in link appears only when accounts are open (BRIEF 8.6). Its words belong in site.ts as `signIn`.
 const signInCopy = (site as unknown as { signIn?: { label: string } }).signIn;
 if (accountsOpen && !signInCopy) {
   throw new Error("Accounts are open (PUBLIC_ACCOUNTS_OPEN) but src/copy/site.ts has no signIn label for the header link.");
 }
-const links: { label: string; href: string }[] = [...site.nav];
-if (accountsOpen && signInCopy) links.push({ label: signInCopy.label, href: accountRoutes.signIn });
+const links: { label: string; href: string }[] = ent ? [...e.nav] : [...site.nav];
+if (!ent && accountsOpen && signInCopy) links.push({ label: signInCopy.label, href: accountRoutes.signIn });
 ---
 <a class="pl-button pl-button--prominent pl-button--compact site-skip" href="#main">{site.skipLink}</a>
 <header class="site-header">
   <div class="site-width site-header__inner">
-    <a class="site-brand" href="/" aria-label={site.homeLabel} aria-current={current("/")}><BrandIcon /><span class="site-brand__name">{site.name}</span></a>
+    <a class="site-brand" href={home.href} aria-label={home.label} aria-current={path === home.href ? "page" : undefined}><BrandIcon /><span class="site-brand__name">{site.name}</span>{ent && " "}{ent && <span class="site-brand__edition">{e.edition}</span>}</a>
     <nav class="site-nav" aria-label={site.navLabel}>
       <ul>
+        {ent && (
+          <li>
+            <details class="site-mega" data-site-mega>
+              <summary aria-current={path.startsWith("/enterprise/features/") ? "true" : undefined}>{featureCopy.menuLabel}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg></summary>
+              <div class="site-mega__panel">
+                <ul>
+                  {areas.map((a) => (
+                    <li><a href={`/enterprise/features/${a.slug}`} aria-current={current(`/enterprise/features/${a.slug}`)}><AreaIcon slug={a.slug} tone={a.tone} /><span><b>{a.name}</b><small>{a.menu}</small></span></a></li>
+                  ))}
+                </ul>
+              </div>
+            </details>
+          </li>
+        )}
         {links.map((l) => <li><a href={l.href} aria-current={current(l.href)}>{l.label}</a></li>)}
-        <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>
+        {github && <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>}
       </ul>
     </nav>
     <Button variant="prominent" compact href={cta.href} class="site-header__cta" aria-current={current(cta.href)}>{cta.label}</Button>
@@ -44,8 +67,9 @@ if (accountsOpen && signInCopy) links.push({ label: signInCopy.label, href: acco
       </summary>
       <nav class="site-menu__panel" aria-label={site.navLabel}>
         <div class="site-width"><ul>
+          {ent && areas.map((a) => <li><a href={`/enterprise/features/${a.slug}`} aria-current={current(`/enterprise/features/${a.slug}`)}>{a.name}</a></li>)}
           {links.map((l) => <li><a href={l.href} aria-current={current(l.href)}>{l.label}</a></li>)}
-          <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>
+          {github && <li><a class="site-nav__github" href={repoUrl} title={site.github.help}><GitHubMark /><span>{site.github.label}</span></a></li>}
         </ul></div>
       </nav>
     </details>
@@ -54,6 +78,19 @@ if (accountsOpen && signInCopy) links.push({ label: signInCopy.label, href: acco
 <script>
   // Enhancement only (the menu works without script): Esc closes the phone menu and returns focus to its button;
   // a click outside it closes it too, as menus do on the Mac.
+  // The enterprise Features menu closes the same way: Esc (focus back on its button) or a click outside.
+  const mega = document.querySelector<HTMLDetailsElement>("[data-site-mega]");
+  if (mega) {
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && mega.open) {
+        mega.open = false;
+        mega.querySelector("summary")?.focus();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (mega.open && !mega.contains(e.target as Node)) mega.open = false;
+    });
+  }
   const menu = document.querySelector<HTMLDetailsElement>("[data-site-menu]");
   if (menu) {
     document.addEventListener("keydown", (e) => {

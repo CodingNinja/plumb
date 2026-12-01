@@ -21,6 +21,9 @@ export const BUDGETS = {
   blockingJs: 0,
   js: 75 * KB,
   image: 60 * KB,
+  // Product screenshots (public/enterprise/shots, photographs of the real app made by scripts/capture): the window at
+  // 2x, lazy-loaded below the first screen, and opened larger on click.
+  screenshot: 200 * KB,
 };
 
 /**
@@ -266,7 +269,8 @@ export function checkDist(dist) {
   // Images, whichever page uses them.
   for (const f of walk(dist).filter((x) => /\.(png|jpe?g|webp|avif|gif|svg|ico)$/i.test(x))) {
     const size = statSync(f).size;
-    if (size > BUDGETS.image) failures.push(`/${relative(dist, f)}: image is ${fmt(size)}, budget ${fmt(BUDGETS.image)}.`);
+    const budget = /(^|\/)enterprise\/shots\//.test(relative(dist, f)) ? BUDGETS.screenshot : BUDGETS.image;
+    if (size > budget) failures.push(`/${relative(dist, f)}: image is ${fmt(size)}, budget ${fmt(budget)}.`);
   }
   return { failures, warnings, report };
 }
@@ -413,7 +417,7 @@ async function main() {
   failures.push(...(await checkSources(join(root, "src"))));
   console.log("check: built pages (gzip)");
   for (const line of report) console.log("  " + line);
-  console.log(`  budgets: html ${fmt(BUDGETS.html)}, css ${fmt(BUDGETS.css)}, js ${fmt(BUDGETS.js)}, blocking js 0, image ${fmt(BUDGETS.image)}, other origins 0`);
+  console.log(`  budgets: html ${fmt(BUDGETS.html)}, css ${fmt(BUDGETS.css)}, js ${fmt(BUDGETS.js)}, blocking js 0, image ${fmt(BUDGETS.image)}, product screenshot ${fmt(BUDGETS.screenshot)}, other origins 0`);
   for (const w of [...new Set(warnings)]) console.log(`WARN ${w}`);
   if (failures.length) {
     for (const f of [...new Set(failures)]) console.error(`FAIL ${f}`);
